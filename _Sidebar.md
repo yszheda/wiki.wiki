@@ -1,3 +1,3 @@
 # Table of Contents
   * ***[[Tech]]***
-  * ***[[Classical Music]]***
+  * ***[[Classical Music|ClassicalMusic]]***
