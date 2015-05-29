@@ -1,10 +1,10 @@
-[[conductor-history|reading notes of "The Great Conductors"]]
+[[reading notes of "The Great Conductors"|conductor-history]]
 
-[[RichardStrauss|infos about Richard Strauss]]
+[[infos about Richard Strauss|RichardStrauss]]
 
-[[the-great-violinists|reading notes of "The Great Violinists"]]
+[[reading notes of "The Great Violinists"|the-great-violinists]]
 
 [[violin]]
 
-[[Dancing-Colours-of-the-Black-and-White-The-Art-of-Vladimir-Horowitz]]
+[[reading notes of the "Dancing Colours of the Black and White: The Art of Vladimir Horowitz"|Dancing-Colours-of-the-Black-and-White-The-Art-of-Vladimir-Horowitz]]
 
