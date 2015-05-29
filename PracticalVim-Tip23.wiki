@@ -1,0 +1,43 @@
+= Tip 23: Prefer Operators to Visual Commands Where Possible =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+`U`: converts the selected character to uppercase.
+
+Example: Uppercasing in Visual Mode
+{{images/PracticalVim/tip23-0.gif}}
+
+=== References: ===
+{{{
+# If you open the vimwiki file in vim,
+# then you can \"ayy@a the next line to execute the vim command: 
+:h v_U
+}}}
+
+== Using a Visual Operator ==
+
+When a Visual mode command is repeated, it affects the same range of text.
+
+Example: problem raises when using `j.`
+{{images/PracticalVim/tip23-1.gif}}
+
+=== References: ===
+{{{
+# If you open the vimwiki file in vim,
+# then you can \"ayy@a the next line to execute the vim command: 
+:h visual-repeat
+}}}
+
+== Using a Normal Operator ==
+
+The Visual mode `U` command has a Normal mode equivalent: `gU{motion}`.
+
+Example: 
+{{images/PracticalVim/tip23-2.gif}}
+
+=== References: ===
+{{{
+# If you open the vimwiki file in vim,
+# then you can \"ayy@a the next line to execute the vim command: 
+:h gU
+}}}
+

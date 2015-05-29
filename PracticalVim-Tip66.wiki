@@ -1,0 +1,3 @@
+= Tip 66: Play Back with a Count =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+

@@ -1,0 +1,8 @@
+= Tip 16: Do Back-of-the-Envelope Calculations in Place =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+Access the expression register: `<C-r>=`
+
+Example:
+{{images/PracticalVim/tip16.gif}}
+

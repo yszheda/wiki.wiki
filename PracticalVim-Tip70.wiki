@@ -1,0 +1,3 @@
+= Tip 70: Evaluate an Iteractor to Number Items in a List =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+

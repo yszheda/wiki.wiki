@@ -1,0 +1,4 @@
+= Tip 84: Operate on a Complete Search Match =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+== A Text Object for Search Matches ==

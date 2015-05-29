@@ -1,0 +1,6 @@
+= Tip 22: Repeat Line-Wise Visual Commands =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+Example: indent once, then repeat
+{{images/PracticalVim/tip22.gif}}
+

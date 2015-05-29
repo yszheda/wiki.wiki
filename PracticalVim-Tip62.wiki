@@ -1,0 +1,3 @@
+= Tip 62: Replace a Visual Selection with a Register =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+

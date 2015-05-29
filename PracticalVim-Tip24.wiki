@@ -1,0 +1,5 @@
+= Tip 24: Edit Tabular Data with Visual-Block Mode =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+Example: adding vertical pipes between columns and drawing a horizontal line to separate the table headers from the rows beneath.
+{{images/PracticalVim/tip24.gif}}

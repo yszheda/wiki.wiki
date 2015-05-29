@@ -1,0 +1,7 @@
+= Tip 64: Record and Execute a Macro =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+== Capture a Sequence of Commands by Recording a Macro ==
+
+== Play Back a Sequence of Commands by Executing a Macro ==
+

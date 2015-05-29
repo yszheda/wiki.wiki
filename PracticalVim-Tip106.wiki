@@ -1,0 +1,5 @@
+= Tip 106: Recall Results from a Previous Quickfix List =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+* `:colder`: recall an older version of the quickfix list
+* `:cnewer`: revert from an old quickfix list back to a newer one 

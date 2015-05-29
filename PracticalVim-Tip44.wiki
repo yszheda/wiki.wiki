@@ -1,0 +1,18 @@
+= Tip 44: Save Files to Nonexistent Directories =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+%toc
+
+Press `<C-g>` and check the file status:
+* "new file": can use `:write` directly
+* "new DIRECTORY": filepath contains nonexistent directories
+{{{
+:!mkdir -p %:h
+:write
+}}}
+
+=== References ===
+{{{
+# If you open the file in vim,
+# then you can \"ayy@a the next line to execute the vim command: 
+:h ctrl-G
+}}}

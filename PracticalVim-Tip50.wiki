@@ -1,0 +1,14 @@
+= Tip 50: Search to Navigate =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+== Operate with a Search Motion ==
+
+Combinating search motion and `d{motion}` command.
+The search command is an _exclusive_ motion.
+
+=== References ===
+{{{
+# If you open the file in vim,
+# then you can \"ayy@a the next line to execute the vim command: 
+:h exclusive
+}}}

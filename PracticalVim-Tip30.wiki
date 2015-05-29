@@ -1,0 +1,19 @@
+= Tip 30: Run Normal Mode Commands Across a Range =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+Example: append a semicolon at the end of a series of line.
+
+=== Way #1: dot command ===
+{{images/PracticalVim/tip30-0.gif}}
+
+=== Way #2: Visual mode + `:normal` Ex command ===
+{{images/PracticalVim/tip30-1gif}}
+
+=== Way #3: `:normal` Ex command ===
+{{images/PracticalVim/tip30-2.gif}}
+
+Example: comment out the entire JavaScript file.
+{{images/PracticalVim/tip30-3.gif}}
+
+
+

@@ -1,0 +1,19 @@
+= Tip 46: Keep Your Fingers on the Home Row =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+%toc
+
+| Command | Move cursor      |
+| `h`     | One column left  |
+| `l`     | One column right |
+| `j`     | One line down    |
+| `k`     | One line up      |
+
+[[http://www.catonmat.net/blog/why-vim-uses-hjkl-as-arrow-keys/|History]]
+
+== Break the Habit of Reaching for the Arrow Keys ==
+{{{
+noremap <Up> <Nop>
+noremap <Down> <Nop>
+noremap <Left> <Nop>
+noremap <Right> <Nop>
+}}}

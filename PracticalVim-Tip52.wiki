@@ -1,0 +1,12 @@
+= Tip 52: Delete Around, or Change Inside =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+| Keystrokes | Buffer Contents                  |
+| `iw`       | Current word                     |
+| `aw`       | Current word plus one space      |
+| `iW`       | Current WORD                     |
+| `aW`       | Current WORD plus one space      |
+| `is`       | Current sentence                 |
+| `as`       | Current sentence plus one space  |
+| `ip`       | Current paragraph                |
+| `ap`       | Current paragraph plus one space |

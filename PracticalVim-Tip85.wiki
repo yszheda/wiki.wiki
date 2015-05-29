@@ -1,0 +1,4 @@
+= Tip 85: Create Complex Patterns by Iterating upon Search History =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+`q/`: summon the command-line window and make the change in the command-line window. 

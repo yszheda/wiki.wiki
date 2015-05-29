@@ -1,0 +1,25 @@
+= Tip 11: Don't Count If You Can Repeat =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+Example: compare the following three ways of deleting two words
+
+=== Way #1: `d2w` ===
+
+{{images/PracticalVim/tip11-1.gif}}
+
+=== Way #2: `2dw` ===
+
+{{images/PracticalVim/tip11-2.gif}}
+
+=== Way #3: `dw.` ===
+
+{{images/PracticalVim/tip11-3.gif}}
+
+Here the author prefers the third one because he thinks that counting is tedious.
+
+
+== Use a Count When It Matters ==
+
+{{images/PracticalVim/tip11-count.gif}}
+
+Here the author prefers using the count because he thinks that counting gives us a clean and coherent undo history.

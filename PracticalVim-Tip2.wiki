@@ -1,0 +1,26 @@
+= Tip 2: Don't Repeat Yourself =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+Example: append a semicolon at the end of a series of lines.
+
+The most naive way:
+{{images/PracticalVim/tip2-0.gif}}
+
+A better way using the dot command:
+{{images/PracticalVim/tip2-1.gif}}
+
+Reduce extraneous movement:
+{{images/PracticalVim/tip2-2.gif}}
+
+
+== Two for the Price of One ==
+| Compound Command | Equivalent in Longhand |
+| `C`              | `c$`                   |
+| `s`              | `cl`                   |
+| `S`              | `^C`                   |
+| `I`              | `^i`                   |
+| `A`              | `$a`                   |
+| `o`              | `A<CR>`                |
+| `O`              | `ko`                   |
+
+

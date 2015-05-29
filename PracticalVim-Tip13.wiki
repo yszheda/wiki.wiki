@@ -1,0 +1,8 @@
+= Tip 13: Make Corrections Instantly from Insert Mode = 
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+| Keystrokes | Effect                                |
+| <C-h>      | Delete back one character (backspace) |
+| <C-w>      | Delete back one word                  |
+| <C-u>      | Delete back to start of line          |
+

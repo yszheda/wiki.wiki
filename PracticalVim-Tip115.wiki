@@ -1,0 +1,12 @@
+= Tip 115: Autocomplete Entire Lines =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+triggered by `<C-x><C-l>`
+=== References: ===
+{{{
+# If you open the file in vim,
+# then you can \"ayy@a the next line to execute the vim command: 
+:h compl-whole-line
+}}}
+
+

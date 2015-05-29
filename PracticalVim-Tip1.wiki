@@ -1,0 +1,23 @@
+= Tip 1: Meet the Dot Command =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+
+Dot command: repeat the last change.
+
+Example-1:
+{{images/PracticalVim/tip1-1.gif}}
+
+Example-2:
+{{images/PracticalVim/tip1-2.gif}}
+
+Example-3: `>G` increases the indentation from the current line until the end of the line.
+{{images/PracticalVim/tip1-3.gif}}
+
+The dot command is a _micro macro_.
+
+== References: ==
+{{{
+# If you open the vimwiki file in vim,
+# then you can \"ayy@a the next line to execute the vim command: 
+:h .
+}}}

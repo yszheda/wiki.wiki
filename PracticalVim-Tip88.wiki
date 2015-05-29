@@ -1,0 +1,5 @@
+= Tip 88: Find and Replace Every Match in a File =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+* `g` flag: "globally within the current line" → deals with the horizontal axis
+* `%` address deals with the vertical axis.

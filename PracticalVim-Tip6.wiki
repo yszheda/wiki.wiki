@@ -1,0 +1,4 @@
+= Tip 6: Meet the Dot Formula =
+[[PracticalVim|Return to the top: <<Practical Vim>>]]
+
+*The Ideal: One Keystroke to Move, One Keystroke to Execute*
