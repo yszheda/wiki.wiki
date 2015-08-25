@@ -87,6 +87,11 @@ $ git cherry-pick A..C
 
 == Rebase ==
 
+== Archive ==
+
+http://blog.nutsfactory.net/2010/02/01/git-archive-and-log/
+http://git-scm.com/docs/git-archive
+http://stackoverflow.com/questions/160608/do-a-git-export-like-svn-export
 
 == Stash ==
 
