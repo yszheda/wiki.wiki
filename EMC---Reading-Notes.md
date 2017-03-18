@@ -53,3 +53,7 @@ std::bind(
 [My Conclusions]
 * `std::bind`: parameter evaluation在bind调用时做，而非binded functor被调用时做
 * `std::bind` requires specifying the overloaded function.
+* lambda更易incline
+
+----
+* std::bind always copies its arguments, but callers can achieve the effect of having an argument stored by reference by applying std::ref to it. 
