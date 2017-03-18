@@ -30,6 +30,8 @@ auto func =
 );
 ```
 
+* [?]By default, the operator() member function inside the closure class generated from a lambda is const. That has the effect of rendering all data members in the closure const within the body of the lambda. The move-constructed copy of data inside the bind object is not const, however, so to prevent that copy of data from being modi‐ fied inside the lambda, the lambda’s parameter is declared reference-to-const. 
+
 ```cpp
 // C++11 emulation
 // of init capture
@@ -41,3 +43,8 @@ std::bind(
 { /* uses of data */ },
 );
 ```
+
+• It’s not possible to move-construct an object into a C++11 closure, but it is possible to move-construct an object into a C++11 bind object.
+• Emulating move-capture in C++11 consists of move-constructing an object into a bind object, then passing the move-constructed object to the lambda by reference.
+• Because the lifetime of the bind object is the same as that of the closure, it’s possible to treat objects in the bind object as if they were in the closure.
+
