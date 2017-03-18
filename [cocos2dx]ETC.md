@@ -5,10 +5,10 @@
 * https://www.khronos.org/registry/OpenGL/extensions/OES/OES_compressed_ETC1_RGB8_texture.txt
 * [KTX](https://github.com/KhronosGroup/KTX)
 
-* http://wiki.c3.99.com/index.php?title=%E6%89%8B%E6%8C%81%E5%B9%B3%E5%8F%B0%E7%BA%B9%E7%90%86%E6%A0%BC%E5%BC%8F%E8%AF%B4%E6%98%8E
+* [C3引擎手持平台纹理格式说明](http://wiki.c3.99.com/index.php?title=%E6%89%8B%E6%8C%81%E5%B9%B3%E5%8F%B0%E7%BA%B9%E7%90%86%E6%A0%BC%E5%BC%8F%E8%AF%B4%E6%98%8E)
 
 * [拒绝忽悠 移动GPU全解读（一）](http://www.igao7.com/news/201406/1217-vv-gpu.html)
-* http://www.igao7.com/news/201406/1218-vv-gpu.html
+* [拒绝忽悠 移动GPU全解读（二）](http://www.igao7.com/news/201406/1218-vv-gpu.html)
 
 * [使用PVRTexTool压缩纹理的基本用法](http://goldlion.blog.51cto.com/4127613/1539215)
 * [手机游戏开发纹理图片优化心得](http://kenkao.iteye.com/blog/2004005)
