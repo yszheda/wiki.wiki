@@ -44,7 +44,12 @@ std::bind(
 );
 ```
 
-• It’s not possible to move-construct an object into a C++11 closure, but it is possible to move-construct an object into a C++11 bind object.
-• Emulating move-capture in C++11 consists of move-constructing an object into a bind object, then passing the move-constructed object to the lambda by reference.
-• Because the lifetime of the bind object is the same as that of the closure, it’s possible to treat objects in the bind object as if they were in the closure.
+* It’s not possible to move-construct an object into a C++11 closure, but it is possible to move-construct an object into a C++11 bind object.
+* Emulating move-capture in C++11 consists of move-constructing an object into a bind object, then passing the move-constructed object to the lambda by reference.
+* Because the lifetime of the bind object is the same as that of the closure, it’s possible to treat objects in the bind object as if they were in the closure.
 
+# Item 34: Prefer lambdas to std::bind. #
+
+[My Conclusions]
+* `std::bind`: parameter evaluation在bind调用时做，而非binded functor被调用时做
+* `std::bind` requires specifying the overloaded function.
