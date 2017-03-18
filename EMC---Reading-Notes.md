@@ -15,7 +15,9 @@ std::vector<double> data;
 auto func = [data = std::move(data)] { /* uses of data */ };
 ```
 
-```
+```c++
+// C++11 emulation
+// of init capture
 std::vector<double> data;
 ...
 auto func =
@@ -23,4 +25,15 @@ auto func =
     [](const std::vector<double>& data) { /* uses of data */ },
     std::move(data)
 );
-``` 
+```
+
+```
+// C++11 emulation
+// of init capture
+// for mutable lambda std::move(data)
+auto func =
+std::bind(                               
+[](std::vector<double>& data) mutable
+{ /* uses of data */ },
+);
+```
