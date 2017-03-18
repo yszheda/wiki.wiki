@@ -56,4 +56,5 @@ std::bind(
 * lambda更易incline
 
 ----
-* std::bind always copies its arguments, but callers can achieve the effect of having an argument stored by reference by applying std::ref to it. 
+* std::bind always copies its arguments, but callers can achieve the effect of having an argument stored by reference by applying std::ref to it.
+* all arguments passed to bind objects are passed by reference, because the function call operator for such objects uses perfect forwarding.
