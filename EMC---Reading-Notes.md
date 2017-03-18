@@ -1,3 +1,11 @@
+# SmartPtr #
+
+* Prefer unique_ptr to auto_ptr:
+
+> C++98 didn’t have move semantics. As a workaround, std::auto_ptr co-opted its copy operations for moves. This led to surprising code (copying a std::auto_ptr sets it to null!) and frustrating usage restrictions (e.g., it’s not possible to store std::auto_ptrs in containers).
+
+## Item 18: Use std::unique_ptr for exclusive-ownership resource management. ##
+
 
 # Lambda #
 
@@ -48,7 +56,7 @@ std::bind(
 * Emulating move-capture in C++11 consists of move-constructing an object into a bind object, then passing the move-constructed object to the lambda by reference.
 * Because the lifetime of the bind object is the same as that of the closure, it’s possible to treat objects in the bind object as if they were in the closure.
 
-# Item 34: Prefer lambdas to std::bind. #
+## Item 34: Prefer lambdas to std::bind. ##
 
 [My Conclusions]
 * `std::bind`: parameter evaluation在bind调用时做，而非binded functor被调用时做
