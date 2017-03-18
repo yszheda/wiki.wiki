@@ -9,7 +9,9 @@
 
 ## Item 32: Use init capture to move objects into closures. ##
 
-```
+```c++
+// C++14
+
 std::vector<double> data;
 ...
 auto func = [data = std::move(data)] { /* uses of data */ };
@@ -18,6 +20,7 @@ auto func = [data = std::move(data)] { /* uses of data */ };
 ```c++
 // C++11 emulation
 // of init capture
+
 std::vector<double> data;
 ...
 auto func =
@@ -27,10 +30,11 @@ auto func =
 );
 ```
 
-```
+```cpp
 // C++11 emulation
 // of init capture
 // for mutable lambda std::move(data)
+
 auto func =
 std::bind(                               
 [](std::vector<double>& data) mutable
