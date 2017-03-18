@@ -6,6 +6,32 @@
 
 ## Item 18: Use std::unique_ptr for exclusive-ownership resource management. ##
 
+## Item 19: Use std::shared_ptr for shared-ownership resource management. ##
+
+* shared_ptr cost:
+* * std::shared_ptrs are twice the size of a raw pointer: _control block_
+* * * Reference Count
+* * * Weak Count
+* * * Other Data (e.g., custom deleter, allocator, etc.)
+* * Memory for the reference count must be dynamically allocated.
+* * Increments and decrements of the reference count must be atomic.
+
+* For std::unique_ptr, the type of the deleter is part of the type of the smart pointer. For std::shared_ptr, it’s not.
+
+* control block:
+* * std::make_shared (see Item 21) always creates a control block.
+* * A control block is created when a std::shared_ptr is constructed from a unique-ownership pointer (i.e., a std::unique_ptr or std::auto_ptr).
+* * When a std::shared_ptr constructor is called with a raw pointer,it creates a control block. 
+
+* `std::enable_shared_from_this`:
+* * The Curiously Recurring Template Pattern (CRTP)
+* * std::enable_shared_from_this defines a member function that creates a std::shared_ptr to the current object, but it does it without duplicating control blocks. 
+
+## Item 20: Use std::weak_ptr for std::shared_ptr-like pointers that can dangle. ##
+
+## Item 21: Prefer std::make_unique and std::make_shared to direct use of new. ##
+
+## Item 22: When using the Pimpl Idiom, define special member functions in the implementation file. ##
 
 # Lambda #
 
