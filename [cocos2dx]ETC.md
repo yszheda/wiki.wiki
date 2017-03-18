@@ -7,7 +7,12 @@
 
 * http://wiki.c3.99.com/index.php?title=%E6%89%8B%E6%8C%81%E5%B9%B3%E5%8F%B0%E7%BA%B9%E7%90%86%E6%A0%BC%E5%BC%8F%E8%AF%B4%E6%98%8E
 
+* [拒绝忽悠 移动GPU全解读（一）](http://www.igao7.com/news/201406/1217-vv-gpu.html)
 * http://www.igao7.com/news/201406/1218-vv-gpu.html
+
+* [使用PVRTexTool压缩纹理的基本用法](http://goldlion.blog.51cto.com/4127613/1539215)
+* [手机游戏开发纹理图片优化心得](http://kenkao.iteye.com/blog/2004005)
+* [COCOS2DX 纹理优化](http://codercdy.com/2014/05/24/cocos2dx-wen-li-you-hua/)
 
 # cocos2d-x #
 * [基于COCOS2DX的2D手游美术资源制作技术选型](http://www.cnblogs.com/jiffwan/p/3595188.html)
