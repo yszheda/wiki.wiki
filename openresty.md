@@ -62,6 +62,10 @@
 
 # websocket #
 * https://medium.com/technology-and-programming/websockets-with-openresty-1778601c9e05
+* []http://hambut.com/2016/10/13/how-to-use-websocket-in-openresty/?utm_source=tuicool&utm_medium=referral
+* []http://blog.csdn.net/orangleliu/article/details/50898014
+* []http://blog.csdn.net/orangleliu/article/details/50898014
+* []http://hambut.com/2016/10/13/how-to-use-websocket-in-openresty/
 
 # mysql failed to receive packet header: timeout #
 * https://groups.google.com/forum/#!topic/openresty/VJ6tOq0up_M
