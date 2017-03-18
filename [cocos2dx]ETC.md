@@ -1,0 +1,17 @@
+* http://malideveloper.arm.com/sample-code/etcv1-texture-compression-and-alpha-channels/
+* https://www.khronos.org/registry/OpenGL/extensions/OES/OES_compressed_ETC1_RGB8_texture.txt
+
+# cocos2d-x #
+* [基于COCOS2DX的2D手游美术资源制作技术选型](http://www.cnblogs.com/jiffwan/p/3595188.html)
+* [cocos2d-x v2][ktx][关于cocos2d-x对etc1图片支持的分析](http://blog.csdn.net/langresser_king/article/details/9339313)
+* [Cocos2dx在Android上使用ETC1+Alpha压缩纹理](http://dannyhe.wang/2016/07/15/etc1-alpha-on-android-cocos2dx/)
+
+* http://www.cocoachina.com/bbs/read.php?tid=212153
+
+* http://www.aichengxu.com/cyvyan/1636493.htm
+* http://www.cnblogs.com/fingerblog/p/5179544.html
+* http://forum.cocos.com/t/cocos2d-x/36192/32
+* https://github.com/cocos2d/cocos2d-x/issues/15538
+* https://github.com/cocos2d/cocos2d-x/pull/16111/files
+
+* http://discuss.cocos2d-x.org/t/help-with-etc1-alpha-glsl/22445
