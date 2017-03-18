@@ -1,3 +1,21 @@
+# Deducing Types #
+
+## Item 1: Understand template type deduction. ##
+
+### Case 1: ParamType is a Reference or Pointer, but not a Universal Reference ###
+1. If expr’s type is a reference, ignore the reference part.
+2. Then pattern-match expr’s type against ParamType to determine T.
+### Case 2: ParamType is a Universal Reference ###
+* If expr is an lvalue, both T and ParamType are deduced to be lvalue references. That’s doubly unusual. First, it’s the only situation in template type deduction where T is deduced to be a reference. Second, although ParamType is declared using the syntax for an rvalue reference, its deduced type is an lvalue reference.
+* If expr is an rvalue, the “normal” (i.e., Case 1) rules apply.
+### Case 3: ParamType is Neither a Pointer nor a Reference ###
+passed by value
+
+## Item 2: Understand auto type deduction. ##
+
+* auto type deduction is usually the same as template type deduction, but auto type deduction assumes that a braced initializer represents a std::initializer_list, and template type deduction doesn’t.
+* auto in a function return type or a lambda parameter implies template type deduction, not auto type deduction.
+
 # SmartPtr #
 
 * Prefer unique_ptr to auto_ptr:
