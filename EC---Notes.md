@@ -15,5 +15,11 @@
 
 Meyers很喜欢举的例子，smart pointer的创建需要保证原子性，但创建语句写在传实参时，compiler的out-of-order优化会破坏这种原子性，从而破坏smart pointer所要确保的RAII。
 
+# Designs and Declarations #
+
+## Item 18: Make interfaces easy to use correctly and hard to use incorrectly ##
+
+##  ##
+
 
 
