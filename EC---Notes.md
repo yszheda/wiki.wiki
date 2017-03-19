@@ -90,4 +90,92 @@ shared_ptr可以调用各自DLL的deleter，从而解决cross DLL问题。
 ## Item 25: Consider support for a non-throwing swap ##
 -- TODO
 
+# Implementations #
+
+## Item 26: Postpone variable definitions as long as possible. ##
+```
+for (int i = 0; i < n; i++)
+{
+  Widget w(...);
+  ...
+}
+```
+
+## Item 27: Minimize casting. ##
+
+* `const_cast` is typically used to cast away the constness of objects. It is the only C++-style cast that can do this.
+* `dynamic_cast` is primarily used to perform "safe downcasting," i.e., to determine whether an object is of a particular type in an inheritance hierarchy. It is the only cast that cannot be performed using the old-style syntax. It is also the only cast that may have a significant runtime cost.
+* `reinterpret_cast` is intended for low-level casts that yield implementation-dependent (i.e., unportable) results, e.g., casting a pointer to an int . Such casts should be rare outside low-level code.
+* `static_cast` can be used to force implicit conversions (e.g., non-const object to const object (as in Item 3(See 9.3)), int to double , etc.). It can also be used to perform the reverse of many such conversions (e.g., void* pointers to typed pointers, pointer-to-base to pointer-to-derived), though it cannot cast from const to non-const objects. (Only const_cast can do that.)
+
+重要：
+```cpp
+class Base { ... };
+class Derived: public Base { ... };
+Derived d;
+Base *pb = &d;  // implicitly convert Derived* to Base*
+```
+> Here we're just creating a base class pointer to a derived class object, but sometimes,
+> the two pointer values will not be the same. When that's the case, an offset is applied at
+> runtime to the Derived* pointer to get the correct Base* pointer value.
+
+> This last example demonstrates that a single object (e.g., an object of type Derived )
+> might have more than one address (e.g., its address when pointed to by a Base* pointer
+> and its address when pointed to by a Derived* pointer). That can't happen in C. It can't
+> happen in Java. It can't happen in C#. It does happen in C++. In fact, when multiple
+> inheritance is in use, it happens virtually all the time, but it can happen under single
+> inheritance, too. Among other things, that means you should generally avoid making
+> assumptions about how things are laid out in C++, and you should certainly not perform
+> casts based on such assumptions. 
+
+```cpp
+
+class Window {
+// base class
+public:
+virtual void onResize() { ... }  // base onResize impl
+...
+};
+
+
+class SpecialWindow: public Window {
+// derived class
+public:
+virtual void onResize() { // derived onResize impl;
+    static_cast<Window>(*this).onResize();  // cast *this to Window, then call its onResize
+    // this doesn't work!
+    // do SpecialWindow specific stuff
+    ...
+}
+};
+```
+> Instead, the cast
+> creates a new, temporary copy of the base class part of *this, then invokes onResize
+> on the copy! The above code doesn't call Window::onResize on the current object and
+> then perform the SpecialWindow-specific actions on that object — it calls
+> Window::onResize on a copy of the base class part of the current object before
+> performing SpecialWindow-specific actions on the current object. If
+> Window::onResize modifies the current object (hardly a remote possibility, since
+> onResize is a non- const member function), the current object won't be modified.
+> Instead, a copy of that object will be modified. If SpecialWindow::onResize modifies
+> the current object, however, the current object will be modified, leading to the prospect
+> that the code will leave the current object in an invalid state, one where base class
+> modifications have not been made, but derived class ones have been.
+```cpp
+class SpecialWindow: public Window {
+// derived class
+public:
+virtual void onResize() { // derived onResize impl;
+    Window::onResize();  // call Window::onResize on *this
+    ...
+}
+};
+```
+
+##  Item 28: Avoid returning "handles" to object internals. ##
+
+##  Item 29: Strive for exception-safe code. ##
+值得再看
+
+
 
