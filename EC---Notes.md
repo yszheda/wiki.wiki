@@ -54,6 +54,32 @@ shared_ptr可以调用各自DLL的deleter，从而解决cross DLL问题。
 > provides an example of a design where returning a reference to a local static is
 > reasonable, at least in single-threaded environments.)
 
+## Item 22: Declare data members private ##
+* Declare data members private . It gives clients syntactically uniform access to data, affords fine-grained access control, allows invariants to be enforced, and offers class authors implementation flexibility.
+* protected is no more encapsulated than public.
 
+## Item 23: Prefer non-member non-friend functions to member functions ##
+> If something is encapsulated, it's hidden from view.
+> The more something is encapsulated, the fewer things can see it. The fewer things can
+> see it, the greater flexibility we have to change it, because our changes directly affect
+> only those things that can see what we change. The greater something is encapsulated,
+> then, the greater our ability to change it. That's the reason we value encapsulation in the
+> first place: it affords us the flexibility to change things in a way that affects only a
+> limited number of clients.
+> Consider the data associated with an object. The less code that ca n see the data (i.e.,
+> access it), the more the data is encapsulated, and the more freely we can change
+> characteristics of an object's data, such as the number of data members, their types, etc.
+> As a coarse-grained measure of how much code can see a piece o f data, we can count
+> the number of functions that can access that data: the more functions that can access it,
+> the less encapsulated the data.
+> Item 22(See 12.5) explains that data members should be private, because if they're not,
+> an unlimited number of functions can access them. They have no encapsulation at all.
+> **For data members that are private, the number of functions that can access them is the number of member functions of the class plus the number of friend functions**, because
+> only members and friends have access to private members. Given a choice between a
+> member function (which can access not only the private data of a class, but also private
+> functions, enums, typedefs, etc.) and a non- member non-friend function (which can
+> access none of these things) providing the same functionality, the choice yielding
+> greater encapsulation is the non-member non- friend function, because it doesn't
+> increase the number of functions that can access the private parts of the class. 
 
 
