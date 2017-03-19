@@ -11,3 +11,9 @@
 
 对数组应用typedef会造成使用何种delete的困惑。
 
+## Item 17: Store newed objects in smart pointers in standalone statements. ##
+
+Meyers很喜欢举的例子，smart pointer的创建需要保证原子性，但创建语句写在传实参时，compiler的out-of-order优化会破坏这种原子性，从而破坏smart pointer所要确保的RAII。
+
+
+
