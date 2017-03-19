@@ -84,4 +84,10 @@ shared_ptr可以调用各自DLL的deleter，从而解决cross DLL问题。
 > greater encapsulation is the non-member non- friend function, because it doesn't
 > increase the number of functions that can access the private parts of the class. 
 
+> * Prefer non-member non-friend functions to member functions. Doing so increases encapsulation, packaging flexibility, and functional extensibility.
+
+## Item 24: Declare non-member functions when type conversions should apply to all parameters ##
+## Item 25: Consider support for a non-throwing swap ##
+-- TODO
+
 
