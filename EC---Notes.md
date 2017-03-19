@@ -66,12 +66,14 @@ shared_ptr可以调用各自DLL的deleter，从而解决cross DLL问题。
 > then, the greater our ability to change it. That's the reason we value encapsulation in the
 > first place: it affords us the flexibility to change things in a way that affects only a
 > limited number of clients.
+
 > Consider the data associated with an object. The less code that ca n see the data (i.e.,
 > access it), the more the data is encapsulated, and the more freely we can change
 > characteristics of an object's data, such as the number of data members, their types, etc.
 > As a coarse-grained measure of how much code can see a piece o f data, we can count
 > the number of functions that can access that data: the more functions that can access it,
 > the less encapsulated the data.
+
 > Item 22(See 12.5) explains that data members should be private, because if they're not,
 > an unlimited number of functions can access them. They have no encapsulation at all.
 > **For data members that are private, the number of functions that can access them is the number of member functions of the class plus the number of friend functions**, because
