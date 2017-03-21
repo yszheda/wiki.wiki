@@ -20,3 +20,9 @@ http://docs.nvidia.com/cuda/cuda-c-best-practices-guide
 * http://www.es.ele.tue.nl/~mwijtvliet/5KK73/?page=mmcuda
 * http://stackoverflow.com/questions/9244747/cuda-matrix-multiplication-write-to-wrong-memory-location
 * http://stackoverflow.com/questions/9250897/dynamic-matrix-multiplication-with-cuda
+
+# CUDA and OpenGL #
+* http://blog.csdn.net/ruby97/article/details/8851403
+* http://stackoverflow.com/questions/6481123/cuda-and-opengl-interop
+* http://www.nvidia.com/content/gtc/documents/1055_gtc09.pdf
+* http://www.seas.upenn.edu/~cis565/LECTURES/Lecture3.pdf
