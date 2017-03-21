@@ -35,3 +35,9 @@ optional<vector<gadget>> load_gadgets() noexcept {
 auto v = load_gadgets();
 if(v) use(*v);
 ```
+
+How `if (v)` works?
+
+```cpp
+constexpr explicit optional<T>::operator bool() const noexcept;
+```
