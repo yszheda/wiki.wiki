@@ -11,10 +11,28 @@
 ### Case 3: ParamType is Neither a Pointer nor a Reference ###
 passed by value
 
-## Item 2: Understand auto type deduction. ##
+---
+### Things to Remember ###
+* During template type deduction, arguments that are references are treated as non-references, i.e., their reference-ness is ignored.
+* When deducing types for universal reference parameters, lvalue arguments get special treatment.
+* When deducing types for by-value parameters,const and/or volatile arguments are treated as non-const and non-volatile.
+* During template type deduction, arguments that are array or function names decay to pointers, unless they’re used to initialize references.
 
-* auto type deduction is usually the same as template type deduction, but auto type deduction assumes that a braced initializer represents a std::initializer_list, and template type deduction doesn’t.
+## Item 2: Understand auto type deduction. ##
+### Things to Remember ###
+* auto type deduction is usually the same as template type deduction, but auto type deduction assumes that a braced initializer represents a std::initializer_list, and template type deduction doesn’t. (C++17有变化)
 * auto in a function return type or a lambda parameter implies template type deduction, not auto type deduction.
+
+## Item 3: Understand decltype. ##
+
+```cpp
+Widget w;
+const Widget& cw = w;
+// auto type deduction: myWidget1's type is Widget
+auto myWidget1 = cw;
+// decltype type deduction: myWidget2's type is const Widget&
+decltype(auto) myWidget2 = cw;
+```
 
 # SmartPtr #
 
