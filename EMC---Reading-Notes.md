@@ -54,6 +54,10 @@ decltype(auto) f2() {
 
 ## Item 4: Know how to view deduced types. ##
 
+# auto #
+
+## Item 5: Prefer auto to explicit type declarations. ##
+
 # SmartPtr #
 
 * Prefer unique_ptr to auto_ptr:
