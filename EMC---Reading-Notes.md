@@ -34,6 +34,26 @@ auto myWidget1 = cw;
 decltype(auto) myWidget2 = cw;
 ```
 
+* For lvalue expressions of type `T` other than names, decltype always reports a type of `T&`.
+
+```cpp
+// decltype(x) is int, so f1 returns int
+decltype(auto) f1() {
+    int x = 0;
+    return x;
+}
+
+// decltype((x)) is int&, so f2 returns int&
+decltype(auto) f2() {
+    int x = 0;
+    return (x);
+}
+```
+
+-- TODO: std::forward, universal reference
+
+## Item 4: Know how to view deduced types. ##
+
 # SmartPtr #
 
 * Prefer unique_ptr to auto_ptr:
@@ -100,7 +120,7 @@ auto func =
 );
 ```
 
-* [?]By default, the operator() member function inside the closure class generated from a lambda is const. That has the effect of rendering all data members in the closure const within the body of the lambda. The move-constructed copy of data inside the bind object is not const, however, so to prevent that copy of data from being modi‐ fied inside the lambda, the lambda’s parameter is declared reference-to-const. 
+* [?]By default, the operator() member function inside the closure class generated from a lambda is const. That has the effect of rendering all data members in the closure const within the body of the lambda. The move-constructed copy of data inside the bind object is not const, however, so to prevent that copy of data from being modified inside the lambda, the lambda’s parameter is declared reference-to-const. 
 
 ```cpp
 // C++11 emulation
@@ -123,7 +143,7 @@ std::bind(
 [My Conclusions]
 * `std::bind`: parameter evaluation在bind调用时做，而非binded functor被调用时做
 * `std::bind` requires specifying the overloaded function.
-* lambda更易incline
+* lambda更易inline
 
 ----
 * std::bind always copies its arguments, but callers can achieve the effect of having an argument stored by reference by applying std::ref to it.
