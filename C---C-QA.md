@@ -172,6 +172,12 @@ class B
 };
 ```
 
+## Object memory layout ##
+* http://stackoverflow.com/questions/1632600/memory-layout-c-objects
+
+## virtual table ##
+* https://en.wikipedia.org/wiki/Virtual_method_table
+
 ## C++ vs Java ##
 1. Java runs in a virtual machine.
 2. C++ natively supports unsigned arithmetic.
