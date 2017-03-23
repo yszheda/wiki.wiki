@@ -1,4 +1,5 @@
 * [Android* Texture Compression](https://software.intel.com/en-us/android/articles/android-texture-compression)
+* [!][ETC1压缩纹理格式详解](https://yq.aliyun.com/articles/57383)
 * [ETC 纹理压缩和 Alpha 通道处理](http://malideveloper.arm.com/zh-hans/sample-code-zh/etcv1-texture-compression-and-alpha-channels/)
 * [各种移动GPU压缩纹理的使用方法](http://www.cnblogs.com/luming1979/archive/2013/02/04/2891421.html)
 * http://malideveloper.arm.com/sample-code/etcv1-texture-compression-and-alpha-channels/
