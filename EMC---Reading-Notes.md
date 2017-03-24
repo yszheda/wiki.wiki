@@ -84,7 +84,7 @@ decltype(auto) f2() {
 * * When a std::shared_ptr constructor is called with a raw pointer,it creates a control block. 
 
 * `std::enable_shared_from_this`:
-* * The Curiously Recurring Template Pattern (CRTP)
+* * [The Curiously Recurring Template Pattern (CRTP)](https://en.wikipedia.org/wiki/Curiously_recurring_template_pattern)
 * * std::enable_shared_from_this defines a member function that creates a std::shared_ptr to the current object, but it does it without duplicating control blocks. 
 
 ## Item 20: Use std::weak_ptr for std::shared_ptr-like pointers that can dangle. ##
