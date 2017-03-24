@@ -93,6 +93,19 @@ decltype(auto) f2() {
 
 ## Item 22: When using the Pimpl Idiom, define special member functions in the implementation file. ##
 
+# Rvalue References, Move Semantics, and Perfect Forwarding #
+
+## Item 23: Understand std::move and std::forward. ##
+
+---
+Things to Remember:
+* `std::move` performs an unconditional cast to an rvalue. In and of itself, it doesn’t move anything.
+* `std::forward` casts its argument to an rvalue only if that argument is bound to an rvalue.
+* Neither `std::move` nor `std::forward` do anything at runtime.
+
+## Item 24: Distinguish universal references from rvalue references. ##
+
+
 # Lambda #
 
 * A closure is the runtime object created by a lambda.
