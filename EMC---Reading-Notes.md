@@ -105,6 +105,27 @@ Things to Remember:
 
 ## Item 24: Distinguish universal references from rvalue references. ##
 
+```cpp
+template<class T, class Allocator = allocator<T>>  // from C++
+class vector {                                     // Standards
+    public:
+        void push_back(T&& x);
+};
+```
+
+
+```cpp
+template<class T, class Allocator = allocator<T>>  // still from
+class vector {                                     // C++ Standards
+    public:
+        template <class... Args>
+            void emplace_back(Args&&... args);
+};
+```
+
+
+##  ##
+
 
 # Lambda #
 
