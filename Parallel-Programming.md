@@ -1,3 +1,28 @@
+# “Big Ideas”
+* Scale “out”, not “up”
+* * Scale out: add more computers
+* * Scale up: more powerful computer
+* Move processing to the data
+* * Cluster have limited bandwidth
+* Process data sequentially, avoid random access
+* * Seeks are expensive, disk throughput is reasonable
+* Seamless scalability
+* * From the mythical man-month to the tradable machine-hour
+
+# Parallel Programming Model
+* Shared Memory
+* * Pros: easy for data sharing and communication
+* * Cons: synchronization problem
+* Distributed Memory
+* * Pros: easy for programming
+* * Cons: communication cost
+* SPMD: Single Program Multiple Data
+* * programs have the necessary logic programmed into them to allow different tasks to branch or conditionally execute only parts of the program they are designed to execute
+* MPMD: Multiple Program Multiple Data
+* * Separate programs written for each processors
+* * Processes spawn from the master process
+
+
 * Pthread: shared memory, MPMD
 * MPI: distributed memory, SPMD
 
@@ -19,6 +44,10 @@
 * * Generally, a message buffer needed between source and destination to hold message
 * * Message buffer is a memory space at the sender and/or receiver side
 * * For send routine, once the local actions have been completed and the message is safely on its way, the process can continue with subsequent work
+
+# OpenMP
+Fork-Join model: the master thread forks a specified number of slave threads and divides task among them
+
 
 # Partitioning & Divide-And-Conquer Strategies
 
@@ -95,4 +124,27 @@ Termination at time t, must satisfy:
 // TODO
 * Single-Pass Ring Termination Algorithm
 * Dual-Pass Ring Termination Algorithm
+
+# Sorting
+## Parallel Bubble Sort: pipeline
+* Sequential: O(n^2)
+* Parallel: O(2n)
+## Merge Sort
+* Sequential: O(nlogn)
+* Parallel: O(2n)
+## Quick Sort
+* Sequential: O(nlogn)
+* Parallel: O(2n)
+## Bitonic Mergesort
+* 两个序列，一个升序，一个降序。
+* O(logn * logn)
+### Characteristic of Botonic Sequence
+对相应元素做compare-and-exchange，仍得到Botonic Sequence，且其中一个Botonic Sequence的元素都小于另一个Botonic Sequence的的元素。
+## Rank Sort
+## Counting Sort
+* If the numbers are integers and the range is known, Coding the rank sort algorithm to reduce the sequential time from O(n^2) to O(n) 
+* Use array c[] to count the histogram of values
+* Complexity:
+* * Sequential: O(n + m)
+* * Parallel with n processors: O(logn)
 
