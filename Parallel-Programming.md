@@ -38,6 +38,7 @@
 每个node比较是否是当前prime的倍数
 ### Linear Equation Solver
 
+
 # Synchronous Computation
 ## Barrier Implementations
 * Counter Implementation: 同步节点数
@@ -74,3 +75,24 @@ A set of blocked processes each holding some resources and waiting to acquire a 
 * Prefix Sum
 * System of Linear Equations
 * Heat Distribution
+
+// TODO
+
+
+# Load-Balancing & Termination Detection
+## Load-Balancing
+### Static Load-Balancing
+### Dynamic Load Balancing
+Approaches
+* Centralized Work Pool
+* Decentralized Work Pool
+* Fully Distributed Work Pool
+## Distributed Termination Detection
+Termination at time t, must satisfy:
+* Application-specific local termination conditions exist throughout the collection of processes
+* There are no messages in transit between processes
+
+// TODO
+* Single-Pass Ring Termination Algorithm
+* Dual-Pass Ring Termination Algorithm
+
