@@ -10,7 +10,35 @@ Constant	Off	Yes	R	All threads + host	Host allocation
 Texture	Off	Yes	R	All threads + host	Host allocation
 
 
-Read more at: http://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#ixzz4cRuKGN6w 
-Follow us: @GPUComputing on Twitter | NVIDIA on Facebook
+# Host Memory
+## Pinned memory
+* Host memory that is essentially from virtual memory 
+* OS guarantees the page-locked memory will never be <del>paged<del>swapped out, which means it’s always in physical memory. 
+* Also called Page-locked memory
+## Mapped memory
+* The page-locked host memory can be mapped into the address space of the device using flag cudaHostAllocMapped 
+* Hardware may not support this function
+* * Using cudaGetDeviceProperties to check the canMapHostMemory property
+* Advantages:
+* * No explicit memory copy. 
+* * Can perform read/write concurrently
+* Disadvantages:
+* * GPU and CPU can write the same address simultaneously
+* * Atomic functions cannot guarantee for CPU concurrent writes
+## Write-combining memory
+* Pinned memory is allocated as cacheable by default 
+* When allocated as write-combining memory, it frees up L1 and L2 cache resource usage.
+* Advantage and disadvantage
+* * Write-combining memory is not snooped during transfers across bus, which can improve transfer performance by up to 40%
+* * Reading from write-combining memory from host is slow, which should in general be used for memory that the host only write to.
+
+
+
+# Shared Memory Bank Conflict
+## 32-Bit Strided Access
+```c
+extern __shared__ float shared[];
+float data = shared[BaseIndex + s * tid];
+```
 
 
