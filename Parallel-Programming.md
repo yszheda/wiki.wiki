@@ -45,8 +45,293 @@
 * * Message buffer is a memory space at the sender and/or receiver side
 * * For send routine, once the local actions have been completed and the message is safely on its way, the process can continue with subsequent work
 
+# Pthread
+## Threads vs. Processes
+* Process (heavyweight process): complete separate program with its own variables, stack, heap, and everything else.
+* Thread (lightweight process): share the same memory space for global variables, resources.
+## Shared Segment
+* Shared segment memory space can also be created between processes
+* POSIX API:
+* * shmget(): allocate a shared memory segment
+* * shmat(): attach a shared memory segment to a process
+* * shmdt(): detach a shared memory segment from a process
+* * shmctl(): deallocate a shared memory segment
+
+
+* System calls or library routines are called “Thread-Safe” if they can be called from multiple threads simultaneously and always produce correct results.
+
+## Synchronization Tools
+---------
+<From OS Concept>
+
+The Critical-Section Problem: ensure that when one process is executing in its critical section, no other process is allowed to execute in its critical section.
+
+# Solution:
+* Mutual Exclusion - If process Pi is executing in its critical section, then no other processes can be executing in their critical sections
+* Progress - If no process is executing in its critical section and there exist some processes that wish to enter their critical section, then the selection of the processes that will enter the critical section next cannot be postponed indefinitely
+* Bounded Waiting -  A bound must exist on the number of times that other processes are allowed to enter their critical sections after a process has made a request to enter its critical section and before that request is granted
+
+
+## Peterson’s Solution
+```c
+	while (true) {
+               flag[i] = TRUE;
+               turn = j;
+               while ( flag[j] && turn == j);
+                     CRITICAL SECTION
+               flag[i] = FALSE;
+                       REMAINDER SECTION
+       }
+```
+
+## Bakery Algorithm 
+```c
+do { 
+	choosing[i] = true;
+	number[i] = max(number[0], number[1], …, number [n – 1])+1;
+	choosing[i] = false;
+	for (j = 0; j < n; j++) {
+		while (choosing[j]) ; 
+		while ((number[j] != 0)&&((number[j], j) < (number[i], i))) ;
+	}
+		critical section
+	number[i] = 0;
+		remainder section
+} while (1);
+```
+
+## Synchronization Hardware
+Modern machines provide special atomic hardware instructions:
+```
+Atomic = non-interruptible
+```
+Either test memory word and set value or swap contents of two memory words.
+
+```c
+         boolean TestAndSet (boolean *target)
+          {
+               boolean rv = *target;
+               *target = TRUE;
+               return rv:
+          }
+
+           while (true) {
+                     while ( TestAndSet (&lock ))
+                                 ;   /* do nothing
+                               //    critical section
+                     lock = FALSE;
+                               //      remainder section 
+           } 
+```
+
+```c
+        void Swap (boolean *a, boolean *b)
+        {
+                  boolean temp = *a;
+                  *a = *b;
+                  *b = temp:
+        }
+
+          while (true)  {
+                    key = TRUE;
+                    while ( key == TRUE)
+                             Swap (&lock, &key );
+                                 //    critical section
+                     lock = FALSE;
+                                //      remainder section 
+           }
+```
+
+## Semaphore
+### Semaphore Implementation
+```c
+    wait (S){ 
+       value--;
+       if (value < 0) { 
+         add this process to waiting queue
+       block();  }
+    }
+
+Signal (S){ 
+   value++;
+   if (value <= 0) { 
+      remove a process P from the waiting queue
+     wakeup(P);  }
+}
+
+Semaphore S;    //  initialized to 1
+do{
+     wait (S);
+            Critical Section
+     signal (S);
+            remainder section;
+} while(1);
+```
+
+## Classical Problems of Synchronization
+### Bounded-Buffer Problem
+
+* N buffers, each can hold one item
+* Semaphore `mutex` initialized to the value 1
+* Semaphore `full` initialized to the value 0
+* Semaphore `empty` initialized to the value N.
+
+```c
+// producer
+
+           while (true)  {
+                         //   produce an item
+                   wait (empty);
+                   wait (mutex);
+                         //  add the item to the  buffer
+                    signal (mutex);
+                    signal (full);
+           }
+```
+
+```c
+// consumer
+
+       while (true) {
+                wait (full);
+                wait (mutex);
+                         //  remove an item from  buffer
+                signal (mutex);
+                signal (empty);
+                         //  consume the removed item
+       }
+```
+
+### Readers and Writers Problem
+Allow multiple readers to read at the same time.  Only one single writer can access the shared data at the same time.
+
+* Semaphore `mutex` initialized to 1.
+* Semaphore `wrt` initialized to 1.
+* Integer `readcount` initialized to 0.
+
+```c
+// writer
+
+              while (true) {
+                        wait (wrt) ;
+                
+                             //    writing is performed
+
+                        signal (wrt) ;
+             }
+```
+
+```c
+// reader
+
+              while (true) {
+                       wait (mutex) ;
+                       readcount ++ ;
+                       if (readercount == 1)  wait (wrt) ;
+                       signal (mutex)
+                
+                               // reading is performed
+
+                        wait (mutex) ;
+                        readcount  - - ;
+                        if (redacount  == 0)  signal (wrt) ;
+                        signal (mutex) ;
+              }
+```
+
+### Dining-Philosophers Problem
+
+--------
+* Critical Section is a piece of code that can only be accessed by one process/thread at a time.
+* Mutual exclusion is the problem to insure only one process/thread can be in a critical section.
+
+### Lock/Mutex
+```c
+#include “pthread.h”
+pthread_mutex   mutex;
+pthread_mutex_init (&mutex, NULL);
+pthread_mutex_lock(&mutex);	// enter critical section
+
+
+pthread_mutex_unlock(&mutex);	// leave critical section
+pthread_mutex_destory(&mutex);
+```
+
+### Condition Variables (CV)
+* CV represent some condition that a thread can:
+* * Wait on, until the condition occurs; or 
+* * Notify other waiting threads that the condition has occurred
+* Three operations on condition variables:
+* * wait() --- Block until another thread calls signal() or boardcast() on the CV
+* * signal() --- Wake up one thread waiting on the CV
+* * broadcast() --- Wake up all threads waiting on the CV
+
+All condition variable operation MUST be performed while a mutex is locked!!!
+```c
+pthread_cond_t    cond;			pthread_mutex_t    mutex;
+pthread_cond_init (cond, NULL);		pthread_mutex_init (mutex, NULL);
+
+action() {
+    pthread_mutex_lock (&mutex)
+    while (x != 0)
+        pthread_cond_wait (cond, mutex);
+    pthread_mutex_unlock (&mutex);
+    take_action();
+}
+
+counter() {
+  thread_mutex_lock (&mutex)
+  x--;
+  if (x==0) 
+      pthread_cond_signal (cond);
+  pthread_mutex_unlock (&mutex);
+}
+```
+
+### Semaphore
+
+[My Conclusion]Semaphore控制有限资源访问数不超过资源数目。Mutex/Lock需要Lock拥有者释放，Semaphore不需要。
+
+* a record of how many units of a particular resource are available
+* * If #record = 1 -> binary semaphore, mutex lock
+* * If #record > 1 -> counting semaphore
+* accessed only through 2 atomic ops: wait & signal
+
+```c
+#include <semaphore.h>
+sem_t  sem;
+sem_init(&sem);
+sem_wait(&sem);
+// critical section
+sem_post(&sem);
+sem_destory(&sem);
+```
+
+### Monitor
+high-level抽象
+
+## Deadlock
+`pthread_mutex_trylock()`
+
+## Cache Coherence
+
+
 # OpenMP
 Fork-Join model: the master thread forks a specified number of slave threads and divides task among them
+
+## Working-Sharing Construct
+* DO/for Directive: shares iterations of a loop across the team. Represents a type of "data parallelism" （类似SPMD）
+* SECTIONS Directive: breaks work into separate, discrete sections of code. Each section is executed by a thread.
+* SINGLE Directive
+
+Definition:
+* A work-sharing construct divides the execution of the enclosed code region among the threads that encounter it
+* Work-sharing constructs DO NOT launch new threads 
+* There is no implied barrier upon entry to a work-sharing construct, however there is an implied barrier at the end of a work sharing construct
+
+
+## Synchronization Construct
+
 
 
 # Partitioning & Divide-And-Conquer Strategies
