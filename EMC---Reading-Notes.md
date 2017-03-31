@@ -100,8 +100,6 @@ decltype(auto) f2() {
 > First, don’t declare objects const if you want to be able to move from them. Move requests on const objects are
 > silently transformed into copy operations. Second, std::move not only doesn’t actually move anything, it doesn’t even guarantee that the object it’s casting will be eligible to be moved. The only thing you know for sure about the result of applying std::move to an object is that it’s an rvalue.
 
-
-
 ---
 Things to Remember:
 * `std::move` performs an unconditional cast to an rvalue. In and of itself, it doesn’t move anything.
@@ -110,11 +108,15 @@ Things to Remember:
 
 ## Item 24: Distinguish universal references from rvalue references. ##
 
+* universal references: type deduction
+* * function template parameters
+* * auto declarations
+
 ```cpp
 template<class T, class Allocator = allocator<T>>  // from C++
 class vector {                                     // Standards
     public:
-        void push_back(T&& x);
+        void push_back(T&& x);                     // rvalue reference
 };
 ```
 
@@ -128,8 +130,12 @@ class vector {                                     // C++ Standards
 };
 ```
 
+-----
+* If a function template parameter has type T&& for a deduced type T, or if an object is declared using auto&&, the parameter or object is a universal reference.
+* If the form of the type declaration isn’t precisely type&&, or if type deduction does not occur, type&& denotes an rvalue reference.
+* Universal references correspond to rvalue references if they’re initialized with rvalues. They correspond to lvalue references if they’re initialized with lvalues.
 
-##  ##
+## Item 25: Use std::move on rvalue references, std::forward on universal references. ##
 
 
 # Lambda #
