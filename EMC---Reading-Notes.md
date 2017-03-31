@@ -97,6 +97,11 @@ decltype(auto) f2() {
 
 ## Item 23: Understand std::move and std::forward. ##
 
+> First, don’t declare objects const if you want to be able to move from them. Move requests on const objects are
+> silently transformed into copy operations. Second, std::move not only doesn’t actually move anything, it doesn’t even guarantee that the object it’s casting will be eligible to be moved. The only thing you know for sure about the result of applying std::move to an object is that it’s an rvalue.
+
+
+
 ---
 Things to Remember:
 * `std::move` performs an unconditional cast to an rvalue. In and of itself, it doesn’t move anything.
