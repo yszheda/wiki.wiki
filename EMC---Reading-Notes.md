@@ -145,8 +145,23 @@ compiler optimization:
 
 ## Item 26: Avoid overloading on universal references. ##
 
-
 ---------
+
+
+## Item 27: Familiarize yourself with alternatives to overloading on universal references. ##
+
+### Use Tag dispatch ###
+
+```cpp
+   template<typename T>
+   void logAndAdd(T&& name)
+   {
+logAndAddImpl(
+std::forward<T>(name),
+std::is_integral<typename std::remove_reference<T>::type>()
+); }
+```
+
 
 # Lambda #
 
