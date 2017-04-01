@@ -137,6 +137,16 @@ class vector {                                     // C++ Standards
 
 ## Item 25: Use std::move on rvalue references, std::forward on universal references. ##
 
+---------
+compiler optimization:
+
+* https://en.wikipedia.org/wiki/Copy_elision
+* http://stackoverflow.com/questions/12953127/what-are-copy-elision-and-return-value-optimization
+
+## Item 26: Avoid overloading on universal references. ##
+
+
+---------
 
 # Lambda #
 
