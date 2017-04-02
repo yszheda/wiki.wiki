@@ -150,6 +150,8 @@ compiler optimization:
 
 ## Item 27: Familiarize yourself with alternatives to overloading on universal references. ##
 
+
+
 ### Use Tag dispatch ###
 
 ```cpp
@@ -161,6 +163,43 @@ std::forward<T>(name),
 std::is_integral<typename std::remove_reference<T>::type>()
 ); }
 ```
+
+### Constraining templates that take universal references ###
+
+`std::enable_if`:  SFINAE
+ 
+// TODO
+
+## Item 28: Understand reference collapsing. ##
+
+> When an lvalue is passed as an argument, T is deduced to be an lvalue reference. When an rvalue is passed, T is deduced to be a non-reference. 
+
+> If a reference to a reference arises in a context where this is permitted (e.g., during template instantiation), the references collapse to a single reference according to this rule:
+> **If either reference is an lvalue reference, the result is an lvalue reference. Otherwise (i.e., if both are rvalue references) the result is an rvalue reference.**
+
+Reference collapsing occurs in four contexts:
+* The first and most common is template instantiation.
+* The second is type generation for auto variables.
+* The third is the generation and use of typedefs and alias declarations.
+* The final context in which reference collapsing takes place is uses of decltype.
+
+## Item 29: Assume that move operations are not present, not cheap, and not used. ##
+
+
+> There are thus several scenarios in which C++11’s move semantics do you no good:
+> • No move operations: The object to be moved from fails to offer move operations. The move request therefore becomes a copy request.
+> • Move not faster: The object to be moved from has move operations that are no faster than its copy operations.
+> • Move not usable: The context in which the moving would take place requires a move operation that emits no exceptions, but that operation isn’t declared noexcept.
+> It’s worth mentioning, too, another scenario where move semantics offers no efficiency gain:
+> • Source object is lvalue: With very few exceptions (see e.g., Item 25) only rvalues may be used as the source of a move operation.
+
+`std::array`会线性move所有元素，而不是如`std::vector`一样只move buffer。
+
+`std::string`如果有small string optimization，copy可能比move更快。
+
+## Item 30: Familiarize yourself with perfect forwarding failure cases. ##
+
+
 
 
 # Lambda #
