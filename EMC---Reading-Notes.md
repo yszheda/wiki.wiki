@@ -199,7 +199,20 @@ Reference collapsing occurs in four contexts:
 
 ## Item 30: Familiarize yourself with perfect forwarding failure cases. ##
 
+variadic templates
+```cpp
+template<typename... Ts>
+void fwd(Ts&&... params) // accept any arguments
+{
+f(std::forward<Ts>(params)...); // forward them to f
+}
+```
 
+### Braced initializers ###
+
+### 0 or NULL as null pointers ###
+
+### Declaration-only integral static const data members ###
 
 
 # Lambda #
