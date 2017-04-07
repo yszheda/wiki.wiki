@@ -214,6 +214,9 @@ f(std::forward<Ts>(params)...); // forward them to f
 
 ### Declaration-only integral static const data members ###
 
+### Overloaded function names and template names ###
+
+### Bitfields ###
 
 # Lambda #
 
@@ -274,3 +277,39 @@ std::bind(
 ----
 * std::bind always copies its arguments, but callers can achieve the effect of having an argument stored by reference by applying std::ref to it.
 * all arguments passed to bind objects are passed by reference, because the function call operator for such objects uses perfect forwarding.
+
+
+
+## Item 42: Consider emplacement instead of insertion. ##
+
+* `emplace_back` uses perfect forwarding
+* **Insertion functions take objects to be inserted, while emplacement functions take constructor arguments for objects to be inserted. **This difference permits emplacement functions to avoid the creation and destruction of temporary objects that insertion functions can necessitate.
+
+```cpp
+void killWidget(Widget* pWidget);
+
+std::list<std::shared_ptr<Widget>> ptrs;
+ptrs.push_back(std::shared_ptr<Widget>(new Widget, killWidget));
+ptrs.push_back({ new Widget, killWidget });
+// leaks when exception
+ptrs.emplace_back(new Widget, killWidget);
+```
+
+A second noteworthy aspect of emplacement functions is their interaction with explicit constructors. 
+
+```cpp
+// copy initialization
+std::regex r1 = nullptr; // error! won't compile
+// direct initialization
+std::regex r2(nullptr); // compiles
+```
+
+Emplacement functions use direct initialization, which means they may use explicit constructors. Insertion functions employ copy initialization, so they can’t. 
+
+```cpp
+regexes.emplace_back(nullptr); // compiles. Direct init permits
+                               // use of explicit std::regex
+                               // ctor taking a pointer
+regexes.push_back(nullptr);    // error! copy init forbids
+                               // use of that ctor
+```
