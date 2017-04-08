@@ -1,0 +1,57 @@
+# `tcpdump` #
+
+* [man page 看例子](http://www.tcpdump.org/tcpdump_man.html)
+* [pcap-savefile](http://www.tcpdump.org/manpages/pcap-savefile.5.html)
+* [A Quick and Practical Reference for tcpdump](http://bencane.com/2014/10/13/quick-and-practical-reference-for-tcpdump/)
+
+# `ss` #
+
+[《篡权的ss》-linux命令五分钟系列之三十一](http://roclinux.cn/?p=2420)
+
+```
+$ ss -s
+Total: 295 (kernel 312)
+TCP:   48 (estab 1, closed 31, orphaned 0, synrecv 0, timewait 0/0), ports 13
+
+Transport Total     IP        IPv6
+*         312       -         -
+RAW       0         0         0
+UDP       2         2         0
+TCP       17        12        5
+INET      19        14        5
+FRAG      0         0         0
+```
+
+```
+$ ss -l
+Recv-Q Send-Q           Local Address:Port               Peer Address:Port
+0      128                         :::webcache                      :::*
+0      128                         :::http                         :::*
+0      128                         :::snapenetio                      :::*
+0      128                          *:snapenetio                       *:*
+0      50                           *:8531                          *:*
+0      9                           :::ftp                          :::*
+0      9                            *:ftp                           *:*
+0      128                          *:ddi-tcp-1                       *:*
+0      100                        ::1:smtp                         :::*
+0      100                  127.0.0.1:smtp                          *:*
+0      128                          *:8541                          *:*
+0      128                  127.0.0.1:entextxid                       *:*
+0      50                           *:12421                         *:*
+0      10                           *:amqp                          *:*
+0      128                          *:12521                         *:*
+0      50                           *:mysql                         *:*
+```
+
+```
+# sockets
+$ ss -l
+# TCP sockets
+$ ss -ta
+# UDP sockets
+$ ss -ua
+# RAW sockets
+$ ss -wa
+# UNIX sockets
+$ ss -xa
+```
