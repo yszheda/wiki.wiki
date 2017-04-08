@@ -279,6 +279,11 @@ std::bind(
 * all arguments passed to bind objects are passed by reference, because the function call operator for such objects uses perfect forwarding.
 
 
+# Tweaks #
+
+## Item 41: Consider pass by value for copyable parameters that are cheap to move and always copied. ##
+
+
 
 ## Item 42: Consider emplacement instead of insertion. ##
 
