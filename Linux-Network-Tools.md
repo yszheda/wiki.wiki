@@ -57,4 +57,5 @@ $ ss -xa
 ```
 
 ![](http://roclinux.cn/wp-content/uploads/2012/07/netstat_subsititute.jpg)
-![](http://roclinux.cn/?attachment_id=2434)
+
+![](http://roclinux.cn/wp-content/uploads/2012/07/iproute2.png)
