@@ -283,6 +283,36 @@ std::bind(
 
 ## Item 41: Consider pass by value for copyable parameters that are cheap to move and always copied. ##
 
+```cpp
+// Approach 1:
+// overload for lvalues and rvalues
+class Widget {
+    public:
+        void addName(const std::string& newName) { names.push_back(newName); }
+        void addName(std::string&& newName)
+        { names.push_back(std::move(newName)); }
+    private:
+        std::vector<std::string> names;
+};
+
+// Approach 2:
+// use universal reference
+class Widget {
+    public:
+        template<typename T>
+            void addName(T&& newName)
+            { names.push_back(std::forward<T>(newName)); }
+};
+
+// Approach 3:
+// pass by value
+class Widget {
+    public:
+        void addName(std::string newName)
+        { names.push_back(std::move(newName)); }
+};
+```
+
 
 
 ## Item 42: Consider emplacement instead of insertion. ##
