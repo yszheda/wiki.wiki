@@ -313,7 +313,25 @@ class Widget {
 };
 ```
 
-
+1. You should only consider using pass by value. source code和object code只有一份函数实现。
+2. Consider pass by value only for _copyable parameters_. 对于move-only types（如std::unique_ptr），只需要提供rvalue版本。
+3. Pass by value is worth considering only for parameters that are _cheap to move_.
+4. You should consider pass by value only for parameters that are _always copied_.
+```cpp
+class Widget {
+    public:
+        void addName(std::string newName)
+        {
+            if ((newName.length() >= minLen) &&
+                    (newName.length() <= maxLen))
+            {
+                names.push_back(std::move(newName));
+            }
+        }
+    private:
+        std::vector<std::string> names;
+};
+```
 
 ## Item 42: Consider emplacement instead of insertion. ##
 
