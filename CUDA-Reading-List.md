@@ -26,3 +26,8 @@ http://docs.nvidia.com/cuda/cuda-c-best-practices-guide
 * http://stackoverflow.com/questions/6481123/cuda-and-opengl-interop
 * http://www.nvidia.com/content/gtc/documents/1055_gtc09.pdf
 * http://www.seas.upenn.edu/~cis565/LECTURES/Lecture3.pdf
+
+* https://www.olcf.ornl.gov/wp-content/uploads/2013/02/GPU_Opt_Fund-CW1.pdf
+
+# Fermi Architecture #
+* https://cinwell.wordpress.com/2013/09/06/overview-of-gpu-architecture-fermi-based/
