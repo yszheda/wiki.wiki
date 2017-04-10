@@ -23,6 +23,9 @@ int *a(int);
 int (*a[10])(int);
 ```
 
+#### restrict ####
+* https://en.wikipedia.org/wiki/Restrict
+
 ### Character Constant ###
 In C, the type of a character constant like 'a' is actually an int, with size of 4. In C++, the type is char, with size of 1. 
 
