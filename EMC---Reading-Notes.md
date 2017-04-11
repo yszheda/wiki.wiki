@@ -278,6 +278,94 @@ std::bind(
 * std::bind always copies its arguments, but callers can achieve the effect of having an argument stored by reference by applying std::ref to it.
 * all arguments passed to bind objects are passed by reference, because the function call operator for such objects uses perfect forwarding.
 
+# The Concurrency API #
+
+## Item 35: Prefer task-based programming to thread-based. ##
+
+// TODO: oversubscription? context switch causes cache polluting?
+
+-----
+* • The std::thread API offers no direct way to get return values from asynchronously run functions, and if those functions throw, the program is terminated.
+* • Thread-based programming calls for manual management of thread exhaustion, oversubscription, load balancing, and adaptation to new platforms.
+* • Task-based programming via std::async with the default launch policy handles most of these issues for you.
+
+## Item 36: Specify std::launch::async if asynchronicity is essential. ##
+
+> * • The `std::launch::async` launch policy means that f must be run asynchronously, i.e., on a different thread.
+> * • The `std::launch::deferred` launch policy means that f may run only when get or wait is called on the future returned by std::async.2 That is, f’s execution is deferred until such a call is made. When get or wait is invoked, f will execute synchronously, i.e., the caller will block until f finishes running. If neither get nor wait is called, f will never run.
+
+```cpp
+template<typename F, typename... Ts>
+inline
+std::future<typename std::result_of<F(Ts...)>::type> reallyAsync(F&& f, Ts&&... params)
+{
+    // return future
+    // for asynchronous
+    // call to f(params...)
+    return std::async(std::launch::async,
+                      std::forward<F>(f),
+                      std::forward<Ts>(params)...);
+}
+```
+------
+> * • The default launch policy for std::async permits both asynchronous and synchronous task execution.
+> * • This flexibility leads to uncertainty when accessing thread_locals, implies that the task may never execute, and affects program logic for timeout-based wait calls.
+> * • Specify `std::launch::async` if asynchronous task execution is essential.
+
+## Item 37: Make std::threads unjoinable on all paths. ##
+
+> Unjoinable std::thread objects include:
+> * • Default-constructed std::threads. Such std::threads have no function to execute, hence don’t correspond to an underlying thread of execution.
+> * • std::thread objects that have been moved from. The result of a move is that the underlying thread of execution a std::thread used to correspond to (if any) now corresponds to a different std::thread.
+> * • std::threads that have been joined. After a join, the std::thread object no longer corresponds to the underlying thread of execution that has finished running.
+> * • std::threads that have been detached. A detach severs the connection between a std::thread object and the underlying thread of execution it corresponds to.
+
+// TODO: destruction of a joinable thread causes program termination, why?
+
+```cpp
+class ThreadRAII {
+    public:
+        enum class DtorAction { join, detach };
+
+        ThreadRAII(std::thread&& t, DtorAction a)
+            : action(a), t(std::move(t)) {}
+
+        ~ThreadRAII()
+        {
+            if (t.joinable()) {
+                if (action == DtorAction::join) {
+                    t.join();
+                } else {
+                    t.detach();
+                }
+            }
+        }
+
+        ThreadRAII(ThreadRAII&&) = default;
+        ThreadRAII& operator=(ThreadRAII&&) = default;
+
+        std::thread& get() { return t; }
+
+    private:
+        DtorAction action;
+        std::thread t;
+};
+```
+
+------
+* • Make std::threads unjoinable on all paths.
+* • join-on-destruction can lead to difficult-to-debug performance anomalies. • detach-on-destruction can lead to difficult-to-debug undefined behavior.
+* • Declare std::thread objects last in lists of data members.
+
+
+## Item 38: Be aware of varying thread handle destructor behavior. ##
+
+// TODO
+
+------
+* • Future destructors normally just destroy the future’s data members.
+* • The final future referring to a shared state for a non-deferred task launched via std::async blocks until the task completes.
+
 
 # Tweaks #
 
