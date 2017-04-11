@@ -4,6 +4,10 @@ https://google.github.io/styleguide/cppguide.html
 
 
 # Classes
+## Doing Work in Constructors
+Avoid virtual method calls in constructors, and avoid initialization that can fail if you can't signal an error.
+
+
 ## Copyable and Movable Types
 ## Structs vs. Classes
 ## Inheritance
@@ -16,3 +20,10 @@ A class is a pure interface if it meets the following requirements:
 * It may not have non-static data members.
 * It need not have any constructors defined. If a constructor is provided, it must take no arguments and it must be protected.
 * If it is a subclass, it may only be derived from classes that satisfy these conditions and are tagged with the Interface suffix.
+
+
+## Access Control
+## Declaration Order
+
+
+# Other C++ Features
