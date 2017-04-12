@@ -6,3 +6,8 @@
 ## variadic function `va_start`, `va_end`, `va_list`, `va_arg` ##
 * http://stackoverflow.com/questions/16337459/undefined-number-of-arguments-in-c#16337614
 * http://stackoverflow.com/questions/20901811/function-with-three-dots-argument
+
+# CRTP (curiously recurring template pattern) #
+* https://en.wikipedia.org/wiki/Curiously_recurring_template_pattern
+* [What is the curiously recurring template pattern (CRTP)?](http://stackoverflow.com/questions/4173254/what-is-the-curiously-recurring-template-pattern-crtp)
+* [Curiously Recurring Template Pattern (CRTP), AutoLists and C++](http://stackoverflow.com/questions/15149884/curiously-recurring-template-pattern-crtp-autolists-and-c)
