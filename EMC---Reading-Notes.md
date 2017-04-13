@@ -58,6 +58,49 @@ decltype(auto) f2() {
 
 ## Item 5: Prefer auto to explicit type declarations. ##
 
+The advantages of auto extend beyond the avoidance of uninitialized variables, verbose variable declarations, and the ability to directly hold closures. 
+
+// TODO
+```cpp
+std::unordered_map<std::string, int> m;
+for (const std::pair<std::string, int>& p : m)
+{
+    // do something with p
+}
+```
+the type of `std::pair` in the hash table (which is what a `std::unordered_map` is) isn’t `std::pair<std::string, int>`, it’s `std::pair <const std::string, int>`.
+类型转换的临时变量`p`
+
+## Item 6: Use the explicitly typed initializer idiom when auto deduces undesired types. ##
+operator[] for `std::vector<bool>` returns an object of type `std::vector<bool>::reference` (a class nested inside `std::vector<bool>`).
+
+```cpp
+   Widget w; ...
+   bool highPriority = features(w)[5];  // is w high priority?
+   ...
+   processWidget(w, highPriority);      // process w in accord
+                                        // with its priority
+```
+
+```cpp
+  auto highPriority = features(w)[5]; // is w high priority?
+
+  processWidget(w, highPriority);      // undefined behavior!
+```
+
+**proxy class**: a class that exists for the purpose of emulating and augmenting the behavior of some other type.
+* apparent to clients: `std::shared_ptr`, `std::unique_ptr`
+* “invisible”: `std::vector<bool>::reference`
+* As a general rule, “invisible” proxy classes don’t play well with `auto`.
+
+--------
+* • “Invisible” proxy types can cause auto to deduce the “wrong” type for an initializing expression.
+* • The explicitly typed initializer idiom forces auto to deduce the type you want it to have. (`std::static_cast`)
+
+
+# Moving to Modern C++ #
+
+
 # SmartPtr #
 
 * Prefer unique_ptr to auto_ptr:
