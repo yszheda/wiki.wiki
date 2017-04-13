@@ -12,6 +12,9 @@ Texture	Off	Yes	R	All threads + host	Host allocation
 
 # Host Memory
 ## Pinned memory
+* [CUDA Pinned memory](https://en.wikipedia.org/wiki/CUDA_Pinned_memory)
+* [Why is CUDA pinned memory so fast?](http://stackoverflow.com/questions/5736968/why-is-cuda-pinned-memory-so-fast)
+
 * Host memory that is essentially from virtual memory 
 * OS guarantees the page-locked memory will never be <del>paged<del>swapped out, which means it’s always in physical memory. 
 * Also called Page-locked memory
