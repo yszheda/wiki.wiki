@@ -176,6 +176,137 @@ Widget w7(std::move(w4));
 Widget w8{std::move(w4)};
 ```
 
+* Compilers’ determination to match braced initializers with constructors taking `std::initializer_list`s is so strong, it prevails even if the best-match `std::initializer_list` constructor can’t be called. 
+```cpp
+class Widget {
+   public:
+     Widget(int i, bool b);                   // as before
+     Widget(int i, double d);                 // as before
+
+     Widget(std::initializer_list<bool> il); // element type is now bool
+
+                                             // no implicit
+                                             // conversion funcs
+};
+
+Widget w{10, 5.0}; // error! requires narrowing conversions
+```
+
+* Only if there’s no way to convert the types of the arguments in a braced initializer to the type in a `std::initializer_list` do compilers fall back on normal overload resolution. 
+```cpp
+class Widget {
+    public:
+        Widget(int i, bool b);               // as before
+        Widget(int i, double d);             // as before
+
+        // std::initializer_list element type is now std::string
+        Widget(std::initializer_list<std::string> il);
+
+        // no implicit
+        // conversion funcs
+};
+
+// uses parens, still calls first ctor
+Widget w1(10, true);
+
+// uses braces, now calls first ctor
+Widget w2{10, true};
+
+// uses parens, still calls second ctor
+Widget w3(10, 5.0);
+
+// uses braces, now calls second ctor
+Widget w4{10, 5.0};
+```
+
+* Empty braces mean no arguments, not an empty `std::initializer_list`:
+```cpp
+class Widget {
+    public:
+        Widget();                               // default ctor
+
+        Widget(std::initializer_list<int> il);  // std::initializer
+                                                // _list ctor
+
+        // no implicit
+        // conversion funcs
+};
+
+// calls default ctor
+Widget w1;
+
+// also calls default ctor
+Widget w2{};
+
+// most vexing parse! declares a function!
+Widget w3();
+
+// calls std::initializer_list ctor with empty list
+Widget w4({});
+
+// ditto
+Widget w5{{}};
+
+```
+
+```cpp
+std::vector<int> v1(10, 20); // use non-std::initializer_list
+                             // ctor: create 10-element
+                             // std::vector, all elements have
+                             // value of 20
+
+std::vector<int> v2{10, 20}; // use std::initializer_list ctor:
+                             // create 2-element std::vector,
+                             // element values are 10 and 20
+```
+
+* `std::make_unique` and `std::make_shared` resolve the problem by internally using parentheses and by documenting this decision as part of their interfaces. ([Intuitive interface — Part I](https://akrzemi1.wordpress.com/2013/06/05/intuitive-interface-part-i/))
+
+## Item 8: Prefer nullptr to 0 and NULL. ##
+0和`NULL`是int，会导致编译器选择错误的重载函数。
+-------
+* • Prefer `nullptr` to 0 and `NULL`.
+* • Avoid overloading on integral and pointer types.
+
+## Item 9: Prefer alias declarations to typedefs. ##
+
+```cpp
+std::remove_const<T>::type          // yields T from const T
+
+std::remove_reference<T>::type      // yields T from T& and T&&
+
+std::add_lvalue_reference<T>::type  // yields T& from T
+
+std::remove_const<T>::type          // C++11: const T -> T
+std::remove_const_t<T>              // C++14 equivalent
+
+std::remove_reference<T>::type      // C++11: T&/T&& -> T
+std::remove_reference_t<T>          // C++14 equivalent
+
+std::add_lvalue_reference<T>::type  // C++11: T to T&
+std::add_lvalue_reference_t<T>      // C++14 equivalent
+```
+
+C++11 version:
+```cpp
+template <class T>
+using remove_const_t = typename remove_const<T>::type;
+
+template <class T>
+using remove_reference_t = typename remove_reference<T>::type;
+
+template <class T>
+using add_lvalue_reference_t = typename add_lvalue_reference<T>::type;
+```
+-------
+* • typedefs don’t support templatization, but alias declarations do.
+* • Alias templates avoid the “::type” suffix and, in templates, the “typename” prefix often required to refer to typedefs.
+* • C++14 offers alias templates for all the C++11 type traits transformations.
+
+## Item 10: Prefer scoped enums to unscoped enums. ##
+
+
+
 
 
 # SmartPtr #
