@@ -1,5 +1,4 @@
 = My Git Tips =
-%toc
 == Git Low-level Commands ==
 
 * Print SHA1 hash:
