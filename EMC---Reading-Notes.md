@@ -263,6 +263,7 @@ std::vector<int> v2{10, 20}; // use std::initializer_list ctor:
 * `std::make_unique` and `std::make_shared` resolve the problem by internally using parentheses and by documenting this decision as part of their interfaces. ([Intuitive interface — Part I](https://akrzemi1.wordpress.com/2013/06/05/intuitive-interface-part-i/))
 
 ## Item 8: Prefer nullptr to 0 and NULL. ##
+
 0和`NULL`是int，会导致编译器选择错误的重载函数。
 -------
 * • Prefer `nullptr` to 0 and `NULL`.
@@ -366,6 +367,21 @@ toUType(E enumerator) noexcept
 * • Scoped enums may always be forward-declared. Unscoped enums may be forward-declared only if their declaration specifies an underlying type.
 
 ## Item 11: Prefer deleted functions to private undefined ones. ##
+
+if you have a function template inside a class, and you can’t disable some instantiations by declaring them private (à la classic C++98 convention), because it’s not possible to give a member function template specialization a different access level from that of the main template. 
+-------
+* • Prefer deleted functions to private undefined ones.
+* • Any function may be deleted, including non-member functions and template instantiations.
+
+## Item 12: Declare overriding functions `override`. ##
+
+For overriding to occur, several requirements must be met:
+* The base class function must be virtual.
+* The base and derived function names must be identical (except in the case of destructors).
+* The parameter types of the base and derived functions must be identical. The constness of the base and derived functions must be identical.
+* The return types and exception specifications of the base and derived functions must be compatible.
+* The functions’ reference qualifiers must be identical.
+
 
 
 
