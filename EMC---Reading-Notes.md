@@ -101,6 +101,82 @@ operator[] for `std::vector<bool>` returns an object of type `std::vector<bool>:
 
 # Moving to Modern C++ #
 
+## Item 7: Distinguish between () and {} when creating objects. ##
+
+* `uniform initialization / braced initialization`
+
+* Braces can also be used to specify default initialization values for non-static data members.
+```cpp
+class Widget {
+    private:
+        int x{ 0 };     // fine, x's default value is 0
+        int y = 0;      // also fine
+        int z(0);       // error!
+};
+```
+
+* A novel feature of braced initialization is that it prohibits implicit narrowing conversions among built-in types. 
+```cpp
+double x, y, z;
+int sum1{ x + y + z }; // error! sum of doubles may not be expressible as int
+int sum2(x + y + z);   // okay (value of expression truncated to an int)
+int sum3 = x + y + z;  // ditto
+```
+
+* Another noteworthy characteristic of braced initialization is its immunity to C++’s most vexing parse.
+```cpp
+Widget w2(); // most vexing parse! declares a function named w2 that returns a Widget!
+Widget w3{}; // calls Widget ctor with no args
+```
+
+--------
+* If one or more constructors declare a parameter of type `std::initializer_list`, calls using the braced initialization syntax strongly prefer the overloads taking `std::initializer_list`s. 
+```cpp
+class Widget {
+    public:
+        Widget(int i, bool b);
+        Widget(int i, double d);
+        Widget(std::initializer_list<long double> il);
+
+        operator float() const;
+};
+
+// uses parens and, as before,
+// calls first ctor
+Widget w1(10, true);
+
+// uses braces, but now calls
+// std::initializer_list ctor
+// (10 and true convert to long double)
+Widget w2{10, true};
+
+// uses parens and, as before,
+// calls second ctor
+Widget w3(10, 5.0);
+
+// uses braces, but now calls
+// std::initializer_list ctor
+// (10 and 5.0 convert to long double)
+Widget w4{10, 5.0};
+
+// uses parens, calls copy ctor
+Widget w5(w4);
+
+// uses braces, calls
+// std::initializer_list ctor
+// (w4 converts to float, and float converts to long double)
+Widget w6{w4};
+
+// uses parens, calls move ctor
+Widget w7(std::move(w4));
+
+// uses braces, calls
+// std::initializer_list ctor
+// (for same reason as w6)
+Widget w8{std::move(w4)};
+```
+
+
 
 # SmartPtr #
 
