@@ -138,8 +138,10 @@ M  index.html
 }}}
 
 `git --include-untracked/-u`: stash the untracked files as well as the tracked ones. 
+
 e.g.
-{{{
+
+```
 $ git status -s
 M  index.html
  M lib/simplegit.rb
@@ -151,29 +153,29 @@ HEAD is now at 1b65b17 added the index file
 
 $ git status -s
 $
-}}}
+```
 
 Creating a Branch from a Stash:
-{{{
+```
 $ git stash branch <branch-name>
-}}}
+```
 
 == Reflog ==
 
-{{{
+```
 $ git reflog expire --expire=now --all
 $ git gc
-}}}
+```
 
 
 == Remote ==
 
-{{{
+```
 $ git remote -v
-}}}
+```
 
 Delete a remote branch
-{{{
+```
 $ git push origin --delete <branch name>
 # or
 $ git push origin :<branch name>
@@ -182,38 +184,39 @@ $ git push origin :<branch name>
 # error: dst refspec v2.0 matches more than one.
 # Therefore, you have to provide the specified ref like:
 $ git push origin :refs/heads/v2.0
-}}}
+```
 
 
 == Useful Tips ==
 
 - Delete tmp files
-{{{
+```
 $ git filter-branch --tree-filter 'rm -f *~' -- --all
-}}}
+```
 
 - Obtain a file from another branch
-{{{
+```
 $ git checkout <branch> -- <file name>
 # or (in case you want to rename the file)
 $ git show <branch>:<path of file> > <new file name>
-}}}
+```
 
 - Overview of what has been changed 
-{{{
+```
 $ git whatchanged --since="three days ago" --oneline
-}}}
-{{{
+```
+
+```
 $ git whatchanged ORIG_HEAD...HEAD
-}}}
+```
 
 - Search
-{{{
+```
 $ git grep
-}}}
+```
 
 - Control file tracing
-{{{
+```
 # [add Makefile changes I do not want published]
 $ git update-index --no-assume-unchanged Makefile
 $ git add -p Makefile
@@ -221,10 +224,10 @@ $ git add -p Makefile
 $ git commmit
 $ git update-index --assume-unchanged Makefile
 $ git push
-}}}
+```
 
 - If you want to commit the changes after deleting lots of files without using `git rm`:
-{{{
+```
 # easier `git` way
 $ git add -u
 # or more exactly
@@ -238,17 +241,17 @@ $ git rm $(git ls-files --deleted)
 # http://stackoverflow.com/questions/492558/removing-multiple-files-from-a-git-repo-that-have-already-been-deleted-from-disk
 # http://stackoverflow.com/questions/6090732/delete-files-from-git-index-when-they-are-already-deleted-from-fs
 # http://stackoverflow.com/questions/3169787/remove-all-deleted-files-from-changed-but-not-updated-in-git
-}}} 
+```
 
 - Change commit date(修复因系统时间出错而导致的提交时间问题，也可以用来刷Github的streak~XD):
-{{{
+```
 $ git commit --amend --date=<new date>
 # e.g.
 $ git commit --amend --date="$(date -R)"
-}}}
+```
 
 - Fix corrupt git index:
-{{{
+```
 # backup maybe...
 $ rm -f .git/index
 $ git reset
@@ -257,4 +260,4 @@ $ git read-tree
 
 # if the problem is with index for packfile, recover it using
 $ git index-pack
-}}}
+```
