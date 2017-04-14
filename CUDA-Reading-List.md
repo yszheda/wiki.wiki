@@ -16,7 +16,7 @@ http://docs.nvidia.com/cuda/cuda-c-best-practices-guide
 * http://stackoverflow.com/questions/14038589/what-is-the-canonical-way-to-check-for-errors-using-the-cuda-runtime-api
 * http://cuda.it168.com/a2011/1221/1292/000001292129.shtml
 
-# matrix mul #
+# matrix multiplication #
 * http://www.es.ele.tue.nl/~mwijtvliet/5KK73/?page=mmcuda
 * http://stackoverflow.com/questions/9244747/cuda-matrix-multiplication-write-to-wrong-memory-location
 * http://stackoverflow.com/questions/9250897/dynamic-matrix-multiplication-with-cuda
