@@ -304,6 +304,68 @@ using add_lvalue_reference_t = typename add_lvalue_reference<T>::type;
 * • C++14 offers alias templates for all the C++11 type traits transformations.
 
 ## Item 10: Prefer scoped enums to unscoped enums. ##
+1. scoped:
+```cpp
+enum Color { black, white, red }; // black, white, red are in same scope as Color
+auto white = false;               // error! white already declared in this scope
+```
+2. Scoped enumerators are much more strongly typed. 
+3. Scoped enums may be forward-declared, i.e., their names may be declared without specifying their enumerators (no recompilation if the definition is revised):
+```cpp
+enum Color;               // error!
+enum class Color;         // fine
+```
+
+> To make efficient use of memory, compilers often want to choose the smallest under‐ lying type for an enum that’s sufficient to represent its range of enumerator values. In some cases, compilers will optimize for speed instead of size, and in that case, they may not choose the smallest permissible underlying type, but they certainly want to be able to optimize for size. To make that possible, C++98 supports only enum definitions (where all enumerators are listed); enum declarations are not allowed. 
+
+```cpp
+using UserInfo =                 // type alias
+std::tuple<std::string,        // name
+    std::string,        // email
+    std::size_t> ;      // reputation
+
+// Unscoped enum
+enum UserInfoFields { uiName, uiEmail, uiReputation };
+UserInfo uInfo;
+auto val = std::get<uiEmail>(uInfo); // ah, get value of email field
+
+// Scoped enum: way #1
+enum class UserInfoFields { uiName, uiEmail, uiReputation };
+UserInfo uInfo;
+auto val = std::get<static_cast<std::size_t>(UserInfoFields::uiEmail)>(uInfo);
+
+// Scoped enum: way #2, C++11
+template<typename E>
+constexpr typename std::underlying_type<E>::type
+toUType(E enumerator) noexcept
+{
+    return
+        static_cast<typename
+        std::underlying_type<E>::type>(enumerator);
+}
+auto val = std::get<toUType(UserInfoFields::uiEmail)>(uInfo);
+
+// Scoped enum: way #2, C++14
+template<typename E> // C++14 constexpr std::underlying_type_t<E>
+toUType(E enumerator) noexcept
+{
+    return static_cast<std::underlying_type_t<E>>(enumerator);
+}
+
+// Scoped enum: way #2, C++14
+template<typename E> // C++14 constexpr auto
+toUType(E enumerator) noexcept
+{
+    return static_cast<std::underlying_type_t<E>>(enumerator);
+}
+```
+-------
+* • C++98-style enums are now known as unscoped enums.
+* • Enumerators of scoped enums are visible only within the enum. They convert to other types only with a cast.
+* • Both scoped and unscoped enums support specification of the underlying type. The default underlying type for scoped enums is `int`. Unscoped enums have no default underlying type.
+* • Scoped enums may always be forward-declared. Unscoped enums may be forward-declared only if their declaration specifies an underlying type.
+
+## Item 11: Prefer deleted functions to private undefined ones. ##
 
 
 
