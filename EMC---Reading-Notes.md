@@ -264,7 +264,8 @@ std::vector<int> v2{10, 20}; // use std::initializer_list ctor:
 
 ## Item 8: Prefer nullptr to 0 and NULL. ##
 
-0和`NULL`是int，会导致编译器选择错误的重载函数。
+* 0和`NULL`是int，会导致编译器选择错误的重载函数。
+
 -------
 * • Prefer `nullptr` to 0 and `NULL`.
 * • Avoid overloading on integral and pointer types.
@@ -382,11 +383,112 @@ For overriding to occur, several requirements must be met:
 * The return types and exception specifications of the base and derived functions must be compatible.
 * The functions’ reference qualifiers must be identical.
 
+```cpp
+class Widget {
+    public:
+        using DataType = std::vector<double>;
+
+        // for lvalue Widgets,
+        // return lvalue
+        DataType& data() & { return values; }
+
+        // for rvalue Widgets,
+        // return rvalue
+        DataType data() &&
+        { return std::move(values); }
+
+    private:
+        DataType values;
+};
+
+// calls lvalue overload for Widget::data, copy-constructs vals1
+auto vals1 = w.data();
+
+// calls rvalue overload for Widget::data, move-constructs vals2
+auto vals2 = makeWidget().data();
+```
+
+## Item 13: Prefer const_iterators to iterators. ##
+```cpp
+// in container, find first occurrence
+// of targetVal, then insert insertVal there
+//
+// It works in C++14, but not in C++11
+template<typename C, typename V>
+void findAndInsert(C& container,
+        const V& targetVal,
+        const V& insertVal)
+{
+    using std::cbegin;
+    using std::cend;
+
+    auto it = std::find(cbegin(container), // non-member cbegin
+                        cend(container),   // non-member cend
+                        targetVal);
+    container.insert(it, insertVal);
+}
+```
+
+```cpp
+// Implementation of non-member cbegin
+// 参数的const C&是确保const_iterator的关键！
+
+template <class C>
+auto cbegin(const C& container)->decltype(std::begin(container))
+{
+    return std::begin(container);
+}
+```
+-------
+* • Prefer const_iterators to iterators.
+* • In maximally generic code, prefer non-member versions of begin, end, rbegin, etc., over their member function counterparts.
+
+## Item 14: Declare functions noexcept if they won’t emit exceptions. ##
+
+But there’s an additional incentive to apply noexcept to functions that won’t produce exceptions: it permits compilers to generate better object code. 
+```cpp
+int f(int x) throw(); // no exceptions from f: C++98 style
+int f(int x) noexcept; // no exceptions from f: C++11 style
+```
+> If, at runtime, an exception leaves f, f’s exception specification is violated. With the C++98 exception specification, the call stack is unwound to f’s caller, and, after some actions not relevant here, program execution is terminated. With the C++11 exception specification, runtime behavior is slightly different: the stack is only possibly unwound before program execution is terminated.
+> The difference between unwinding the call stack and possibly unwinding it has a surprisingly large impact on code generation. In a noexcept function, optimizers need not keep the runtime stack in an unwindable state if an exception would propagate out of the function, nor must they ensure that objects in a noexcept function are destroyed in the inverse order of construction should an exception leave the function.
+
+`std::vector::push_back`, `std::vec tor::reserve`, `std::deque::insert`, etc. replace calls to copy operations in C++98 with calls to move operations in C++11 only if the move operations are known to not emit exceptions. （保证异常发生时容器的状态不受影响）
 
 
+> The fact of the matter is that most functions are exception-neutral. Such functions throw no exceptions themselves, but functions they call might emit one. When that happens, the exception-neutral function allows the emitted exception to pass through on its way to a handler further up the call chain. Exception-neutral functions are never noexcept, because they may emit such “just passing through” exceptions. Most functions, therefore, quite properly lack the noexcept designation.
+
+> A function with a wide contract has no preconditions. Such a function may be called regardless of the state of the pro‐ gram, and it imposes no constraints on the arguments that callers pass it. Functions with wide contracts never exhibit undefined behavior.
+> Functions without wide contracts have narrow contracts. For such functions, if a precondition is violated, results are undefined.
+
+-------
+* • noexcept is part of a function’s interface, and that means that callers may depend on it.
+* • noexcept functions are more optimizable than non-noexcept functions.
+* • noexcept is particularly valuable for the move operations, swap, memory deallocation functions, and destructors.
+* • Most functions are exception-neutral rather than noexcept.
+
+## Item 15: Use constexpr whenever possible. ##
+
+`constexpr` functions produce compile-time constants when they are called with compile-time constants. 
+* `constexpr` functions can be used in contexts that demand compile-time constants. If the values of the arguments you pass to a constexpr function in such a context are known during compilation, the result will be computed during compilation. If any of the arguments’ values is not known during compilation, your code will be rejected.
+* When a constexpr function is called with one or more values that are not known during compilation, it acts like a normal function, computing its result at runtime. This means you don’t need two functions to perform the same operation, one for compile-time constants and one for all other values. The `constexpr` function does it all.
+
+--------
+* • `constexpr` objects are `const` and are initialized with values known during compilation.
+* • `constexpr` functions can produce compile-time results when called with arguments whose values are known during compilation.
+* • `constexpr` objects and functions may be used in a wider range of contexts than non-constexpr objects and functions.
+* • `constexpr` is part of an object’s or function’s interface.
+
+## Item 16: Make const member functions thread safe. ##
+
+------
+* • Make const member functions thread safe unless you’re certain they’ll never be used in a concurrent context.
+* • Use of std::atomic variables may offer better performance than a mutex, but they’re suited for manipulation of only a single variable or memory location.
+
+## Item 17: Understand special member function generation. ##
 
 
-
+ 
 # SmartPtr #
 
 * Prefer unique_ptr to auto_ptr:
