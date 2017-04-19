@@ -5,3 +5,17 @@
 
 # Reload
 * https://superuser.com/questions/286985/reload-vimrc-in-vim-without-restart
+
+# cursor
+* http://stackoverflow.com/questions/5052079/move-cursor-to-its-last-position
+* http://vim.wikia.com/wiki/Jumping_to_previously_visited_locations
+
+# YCM: python crash
+* https://github.com/Homebrew/legacy-homebrew/issues/13654
+* https://github.com/Valloric/YouCompleteMe/issues/18
+* http://stackoverflow.com/questions/11148403/homebrew-macvim-with-python2-7-3-support-not-working/
+* http://bbs.pku.edu.cn/fox/bbs/bbstcon.php?board=Apple&threadid=15511527
+
+# HTML
+* http://stackoverflow.com/questions/6264012/vim-delete-html-tag-but-not-content
+* http://superuser.com/questions/182355/how-can-i-select-an-html-tags-content-in-vim
