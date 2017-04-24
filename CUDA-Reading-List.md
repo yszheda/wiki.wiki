@@ -11,6 +11,7 @@ http://docs.nvidia.com/cuda/cuda-c-best-practices-guide
 # memory #
 ## bank conflict ##
 * http://stackoverflow.com/questions/3843032/why-arent-there-bank-conflicts-in-global-memory-for-cuda-opencl
+* http://stackoverflow.com/questions/3841877/what-is-a-bank-conflict-doing-cuda-opencl-programming
 
 # error-checking #
 * http://stackoverflow.com/questions/14038589/what-is-the-canonical-way-to-check-for-errors-using-the-cuda-runtime-api
