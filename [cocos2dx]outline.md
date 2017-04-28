@@ -1,8 +1,11 @@
 # Theory #
 ## Edge detection
 * [wikipedia: Image gradient](https://en.wikipedia.org/wiki/Image_gradient)
-* [wikipedia: Sobel operator](https://en.wikipedia.org/wiki/Sobel_operator)
+* [Image derivatives](https://en.wikipedia.org/wiki/Image_derivatives)
 * [wikipedia: Color gradient](https://en.wikipedia.org/wiki/Color_gradient)
+* [wikipedia: Sobel operator](https://en.wikipedia.org/wiki/Sobel_operator)
+* [wikipedia: Canny edge detector](https://en.wikipedia.org/wiki/Canny_edge_detector)
+* [wikipedia: Discrete Laplace operator](https://en.wikipedia.org/wiki/Discrete_Laplace_operator)
 * [OpenCV: Sobel Derivatives](http://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/sobel_derivatives/sobel_derivatives.html)
 
 # game #
