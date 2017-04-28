@@ -7,6 +7,7 @@
 * [wikipedia: Canny edge detector](https://en.wikipedia.org/wiki/Canny_edge_detector)
 * [wikipedia: Discrete Laplace operator](https://en.wikipedia.org/wiki/Discrete_Laplace_operator)
 * [OpenCV: Sobel Derivatives](http://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/sobel_derivatives/sobel_derivatives.html)
+* [Sobel Edge Detector](http://homepages.inf.ed.ac.uk/rbf/HIPR2/sobel.htm)
 
 # game #
 * [Let it glow! - Dynamically adding outlines to characters](http://blogs.love2d.org/content/let-it-glow-dynamically-adding-outlines-characters)
