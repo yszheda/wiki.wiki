@@ -1,5 +1,5 @@
 # Theory #
-* [Sobel operator](https://en.wikipedia.org/wiki/Sobel_operator)
+* [wikipedia: Sobel operator](https://en.wikipedia.org/wiki/Sobel_operator)
 
 # game #
 * [Let it glow! - Dynamically adding outlines to characters](http://blogs.love2d.org/content/let-it-glow-dynamically-adding-outlines-characters)
