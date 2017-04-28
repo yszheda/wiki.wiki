@@ -6,8 +6,10 @@
 * [unity3d shader之Roberts Sobel Canny 三种边缘检测方法](http://www.it165.net/pro/html/201502/34424.html)
 * [cocos2d 游戏的描边实现](http://www.xiaomingjia.com/?p=346)
 * [cocos2d-x与着色器设计--入门篇(游云凌天原创)](http://blog.csdn.net/danjinxiangsi/article/details/43949955)
+* https://github.com/LingTian/shaderlearner/tree/shaderlearner/newmygame/Resources/shaders
 * [基于cocos2dx 2.x做的一些shader效果Demo](http://www.voidcn.com/blog/teng_ontheway/article/p-2474710.html)
 * http://stackoverflow.com/questions/11188314/opengl-glsl-cel-shading-and-outline-algorithm
+* https://gamedev.stackexchange.com/questions/68401/how-can-i-draw-outlines-around-3d-models
 
 ## Sobel Filter ##
 ### Example 1
