@@ -8,3 +8,4 @@
 
 # Others #
 * [cocos2dx shader -- Vol.2（blur, frost, bloom）](http://blog.csdn.net/adamwu1988/article/details/39181707)
+* https://alphamistral.github.io/
