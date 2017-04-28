@@ -2,6 +2,7 @@
 ## Edge detection
 * [wikipedia: Image gradient](https://en.wikipedia.org/wiki/Image_gradient)
 * [wikipedia: Sobel operator](https://en.wikipedia.org/wiki/Sobel_operator)
+* [wikipedia: Color gradient](https://en.wikipedia.org/wiki/Color_gradient)
 * [OpenCV: Sobel Derivatives](http://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/sobel_derivatives/sobel_derivatives.html)
 
 # game #
