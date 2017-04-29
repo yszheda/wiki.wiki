@@ -1,6 +1,11 @@
 http://docs.nvidia.com/cuda/cuda-c-best-practices-guide
 
 
+# nvidia devblogs reading list
+* https://devblogs.nvidia.com/parallelforall/tag/linear-algebra/
+* https://devblogs.nvidia.com/parallelforall/tag/parallel-programming/
+* https://devblogs.nvidia.com/parallelforall/tag/c11/
+
 # review #
 * http://stackoverflow.com/tags/cuda/info
 * http://stackoverflow.com/questions/1958320/interview-questions-on-cuda-programming
@@ -32,3 +37,6 @@ http://docs.nvidia.com/cuda/cuda-c-best-practices-guide
 
 # Fermi Architecture #
 * https://cinwell.wordpress.com/2013/09/06/overview-of-gpu-architecture-fermi-based/
+
+# cuDNN
+* [Optimizing Recurrent Neural Networks in cuDNN 5](https://devblogs.nvidia.com/parallelforall/optimizing-recurrent-neural-networks-cudnn-5/)
