@@ -4,6 +4,7 @@ http://docs.nvidia.com/cuda/cuda-c-best-practices-guide
 # nvidia devblogs reading list
 * https://devblogs.nvidia.com/parallelforall/tag/linear-algebra/
 * https://devblogs.nvidia.com/parallelforall/tag/parallel-programming/
+* https://github.com/parallel-forall/code-samples
 * https://devblogs.nvidia.com/parallelforall/tag/c11/
 
 # review #
