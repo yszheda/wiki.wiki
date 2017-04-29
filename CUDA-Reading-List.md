@@ -10,6 +10,9 @@ http://docs.nvidia.com/cuda/cuda-c-best-practices-guide
 * https://devblogs.nvidia.com/parallelforall/tag/c11/
 * https://github.com/klmr/cpp11-range/
 
+# thrust
+* https://github.com/thrust/thrust
+
 # review #
 * http://stackoverflow.com/tags/cuda/info
 * http://stackoverflow.com/questions/1958320/interview-questions-on-cuda-programming
