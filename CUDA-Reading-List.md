@@ -40,3 +40,6 @@ http://docs.nvidia.com/cuda/cuda-c-best-practices-guide
 
 # cuDNN
 * [Optimizing Recurrent Neural Networks in cuDNN 5](https://devblogs.nvidia.com/parallelforall/optimizing-recurrent-neural-networks-cudnn-5/)
+
+# restrict
+* [CUDA Pro Tip: Optimize for Pointer Aliasing](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-optimize-pointer-aliasing/)
