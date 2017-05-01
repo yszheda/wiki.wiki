@@ -8,7 +8,7 @@
 ### SA Cache
 * [Memory bank](https://en.wikipedia.org/wiki/Memory_bank)
 * [Interleaved memory](https://en.wikipedia.org/wiki/Interleaved_memory)
-
+* [記憶體系統](http://systw.net/note/af/sblog/more.php?id=135)
 
 ## Three (or Four) Cs (Cache Miss Terms)
 * Compulsory Misses:
