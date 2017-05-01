@@ -24,6 +24,8 @@ http://docs.nvidia.com/cuda/cuda-c-best-practices-guide
 ## bank conflict ##
 * http://stackoverflow.com/questions/3843032/why-arent-there-bank-conflicts-in-global-memory-for-cuda-opencl
 * http://stackoverflow.com/questions/3841877/what-is-a-bank-conflict-doing-cuda-opencl-programming
+* [CUDA SHARED MEMORY](http://www.cnblogs.com/1024incn/p/4605502.html)
+* [GPU 共享内存bank冲突(shared memory bank conflicts)](https://www.findhao.net/easycoding/1784)
 
 # error-checking #
 * http://stackoverflow.com/questions/14038589/what-is-the-canonical-way-to-check-for-errors-using-the-cuda-runtime-api
