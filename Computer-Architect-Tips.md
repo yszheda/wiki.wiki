@@ -120,7 +120,7 @@ else
 * * Allows for more efficient process creation.
 
 * Virtual memory can be implemented via:
-* * Demand paging 
+* * [Demand paging](https://en.wikipedia.org/wiki/Demand_paging)
 * * Demand segmentation
 
 * The concept of a virtual (or logical) address space that is bound to a separate physical address space is central to memory management
