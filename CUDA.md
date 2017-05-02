@@ -42,6 +42,7 @@
 * * Reading from write-combining memory from host is slow, which should in general be used for memory that the host only write to.
 
 * [Write combining](https://en.wikipedia.org/wiki/Write_combining)
+* [Write Combining Buffer对代码性能的影响](http://peg.hengtiansoft.com/article/write-combining-bufferdui-dai-ma-xing-neng-de-ying-xiang/)
 
 # Shared Memory Bank Conflict
 ## 32-Bit Strided Access
