@@ -41,6 +41,7 @@
 * * Write-combining memory is not snooped during transfers across bus, which can improve transfer performance by up to 40%
 * * Reading from write-combining memory from host is slow, which should in general be used for memory that the host only write to.
 
+* [Write combining](https://en.wikipedia.org/wiki/Write_combining)
 
 # Shared Memory Bank Conflict
 ## 32-Bit Strided Access
