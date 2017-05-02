@@ -17,25 +17,29 @@
 * [Why is CUDA pinned memory so fast?](http://stackoverflow.com/questions/5736968/why-is-cuda-pinned-memory-so-fast)
 
 * Host memory that is essentially from virtual memory 
-* OS guarantees the page-locked memory will never be <del>paged<del>swapped out, which means it’s always in physical memory. 
+* OS guarantees the page-locked memory will never be <del>paged</del> swapped out, which means it’s always in physical memory. 
 * Also called Page-locked memory
+
 ## Mapped memory
-* The page-locked host memory can be mapped into the address space of the device using flag cudaHostAllocMapped 
+* The page-locked host memory can be mapped into the address space of the device using flag `cudaHostAllocMapped`
 * Hardware may not support this function
-* * Using cudaGetDeviceProperties to check the canMapHostMemory property
+* * Using `cudaGetDeviceProperties` to check the canMapHostMemory property
+
 * Advantages:
 * * No explicit memory copy. 
 * * Can perform read/write concurrently
+
 * Disadvantages:
 * * GPU and CPU can write the same address simultaneously
 * * Atomic functions cannot guarantee for CPU concurrent writes
+
 ## Write-combining memory
 * Pinned memory is allocated as cacheable by default 
 * When allocated as write-combining memory, it frees up L1 and L2 cache resource usage.
+
 * Advantage and disadvantage
 * * Write-combining memory is not snooped during transfers across bus, which can improve transfer performance by up to 40%
 * * Reading from write-combining memory from host is slow, which should in general be used for memory that the host only write to.
-
 
 
 # Shared Memory Bank Conflict
