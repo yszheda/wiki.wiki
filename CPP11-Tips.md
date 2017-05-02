@@ -11,3 +11,6 @@
 * https://en.wikipedia.org/wiki/Curiously_recurring_template_pattern
 * [What is the curiously recurring template pattern (CRTP)?](http://stackoverflow.com/questions/4173254/what-is-the-curiously-recurring-template-pattern-crtp)
 * [Curiously Recurring Template Pattern (CRTP), AutoLists and C++](http://stackoverflow.com/questions/15149884/curiously-recurring-template-pattern-crtp-autolists-and-c)
+
+# STL
+* [What's New in the C++11 Standard Template Library?](https://www.quantstart.com/articles/Whats-New-in-the-C11-Standard-Template-Library)
