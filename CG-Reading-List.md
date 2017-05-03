@@ -1,3 +1,3 @@
-* https://fgiesen.wordpress.com/2011/07/01/a-trip-through-the-graphics-pipeline-2011-part-1/
+* [A TripThrough The Graphics Pipeline](https://fgiesen.wordpress.com/2011/07/09/a-trip-through-the-graphics-pipeline-2011-index/)
 * http://www.cnblogs.com/Joetao/articles/6104844.html
 * [RTR Resources](http://www.realtimerendering.com/)
