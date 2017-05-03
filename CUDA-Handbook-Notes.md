@@ -80,7 +80,42 @@ int __syncthreads_count( int p );
 * • Minimum spanning tree construction
 * • Computation of summed area tables
 
+## Overview
 
+prefix dependency
+
+Blelloch's two-pass algorithm
+
+```
+upsweep(a, N)
+for d from 0 to (lg N) - 1
+    in parallel for i from 0 to N - 1 by 2^(d+1)
+        a[i + 2^(d+1) - 1] += a[i + 2^(d-1)]
+```
+
+```
+downsweep(a, N)
+    a[N - 1] = 0
+    for d from (lg N) - 1 downto 0
+        in parallel for i from 0 to N - 1 by 2^(d+1)
+            t := a[i + 2^d - 1]
+            a[i + 2^d - 1] = a[i + 2^(d+1) - 1]
+            a[i + 2^(d+1) - 1] += t
+```
+
+## Scan and Circuit Design
+
+* Brent-Kung circuit
+* Sklansky (minimum-depth) circuit
+* Kogge-Stone circuit
+
+## CUDA Implementations
+
+### Scan-then-fan(recursive)
+
+### Reduce-then-scan(recursive) 
+
+### Two-level reduce-then-scan
 
 
 
