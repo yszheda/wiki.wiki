@@ -1,5 +1,14 @@
 # Table of Contents
-  * ***[[Tech]]***
-  * ***[[Classical Music|ClassicalMusic]]***
-  * ***[[C++|C++]]***
-*   * ***[[EMC++ Notes]]***
+* ***[[Tech Tools]]***
+* * ***[[Vim Tips]]***
+* * ***[[PracticalVim]]***
+
+* ***[[C++]]***
+* * ***[[EMC++ Reading Notes]]***
+* * ***[[EC++ Notes]]***
+* * ***[[ESTL Notes]]***
+* * ***[[CPP11 Tips]]***
+
+* ***[[Parallel Programming]]***
+
+* ***[[ClassicalMusic]]***
