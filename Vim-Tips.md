@@ -1,3 +1,7 @@
+# References
+* [Vim Reference](https://www.gitbook.com/book/learnbyexample/vim-reference/details)
+* [Vim resources](https://github.com/learnbyexample/scripting_course/blob/master/Vim_curated_resources.md)
+
 # Set off auto indentation
 * http://vim.wikia.com/wiki/Indenting_source_code#Methods_for_automatic_indentation
 * http://stackoverflow.com/questions/7053550/disable-all-auto-indentation-in-vim
