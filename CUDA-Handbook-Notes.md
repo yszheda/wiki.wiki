@@ -111,11 +111,26 @@ downsweep(a, N)
 
 ## CUDA Implementations
 
-### Scan-then-fan(recursive)
+### Scan-then-fan (recursive)
 
-### Reduce-then-scan(recursive) 
+// TODO
+
+### Reduce-then-scan (recursive)
+
+// TODO
 
 ### Two-level reduce-then-scan
+
+## Warp Scans
+warp scan modeled on the Kogge-Stone circuit (work-inefficient)
+
+// TODO
+
+## Stream Compaction
+
+// TODO
+
+# Chap. 14 N-Body
 
 
 
