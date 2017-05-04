@@ -3,4 +3,8 @@
 * http://www.deeplearningbook.org/
 
 # Courses
+* [Machine Learning course by Andrew Ng](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=MachineLearning)
 * [Machine Learning course - recorded at a live broadcast from Caltech](https://work.caltech.edu/telecourse.html)
+* [Unsupervised Feature Learning and Deep Learning Tutorial](http://ufldl.stanford.edu/wiki/index.php/UFLDL_Tutorial)
+* [UFLDL Recommended Readings](http://ufldl.stanford.edu/wiki/index.php/UFLDL_Recommended_Readings)
+* [Unsupervised Feature Learning and Deep Learning by Andrew Ng](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=ufldl)
