@@ -9,6 +9,7 @@
 * [Unsupervised Feature Learning and Deep Learning Tutorial](http://ufldl.stanford.edu/wiki/index.php/UFLDL_Tutorial)
 * [UFLDL Recommended Readings](http://ufldl.stanford.edu/wiki/index.php/UFLDL_Recommended_Readings)
 * [Unsupervised Feature Learning and Deep Learning by Andrew Ng](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=ufldl)
+* [CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.github.io/)
 
 # Paper
 * [Modeling Temporal Dependencies in High-Dimensional Sequences: Application to Polyphonic Music Generation and Transcription](http://www-etud.iro.umontreal.ca/~boulanni/icml2012)
