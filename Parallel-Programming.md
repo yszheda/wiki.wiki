@@ -74,29 +74,29 @@ The Critical-Section Problem: ensure that when one process is executing in its c
 
 ## Peterson’s Solution
 ```c
-	while (true) {
-               flag[i] = TRUE;
-               turn = j;
-               while ( flag[j] && turn == j);
-                     CRITICAL SECTION
-               flag[i] = FALSE;
-                       REMAINDER SECTION
-       }
+while (true) {
+    flag[i] = TRUE;
+    turn = j;
+    while ( flag[j] && turn == j);
+    // CRITICAL SECTION
+    flag[i] = FALSE;
+    // REMAINDER SECTION
+}
 ```
 
 ## Bakery Algorithm 
 ```c
 do { 
-	choosing[i] = true;
-	number[i] = max(number[0], number[1], …, number [n – 1])+1;
-	choosing[i] = false;
-	for (j = 0; j < n; j++) {
-		while (choosing[j]) ; 
-		while ((number[j] != 0)&&((number[j], j) < (number[i], i))) ;
-	}
-		critical section
-	number[i] = 0;
-		remainder section
+    choosing[i] = true;
+    number[i] = max(number[0], number[1], ..., number [n - 1]) + 1;
+    choosing[i] = false;
+    for (j = 0; j < n; j++) {
+        while (choosing[j]) ;
+        while ((number[j] != 0)&&((number[j], j) < (number[i], i))) ;
+    }
+    // critical section
+    number[i] = 0;
+    // remainder section
 } while (1);
 ```
 
@@ -108,63 +108,64 @@ Atomic = non-interruptible
 Either test memory word and set value or swap contents of two memory words.
 
 ```c
-         boolean TestAndSet (boolean *target)
-          {
-               boolean rv = *target;
-               *target = TRUE;
-               return rv:
-          }
+boolean TestAndSet (boolean *target)
+{
+    boolean rv = *target;
+    *target = TRUE;
+    return rv:
+}
 
-           while (true) {
-                     while ( TestAndSet (&lock ))
-                                 ;   /* do nothing
-                               //    critical section
-                     lock = FALSE;
-                               //      remainder section 
-           } 
+while (true) {
+    while ( TestAndSet (&lock )) ;   // do nothing
+    // critical section
+    lock = FALSE;
+    // remainder section 
+} 
 ```
 
 ```c
-        void Swap (boolean *a, boolean *b)
-        {
-                  boolean temp = *a;
-                  *a = *b;
-                  *b = temp:
-        }
+void Swap (boolean *a, boolean *b)
+{
+    boolean temp = *a;
+    *a = *b;
+    *b = temp:
+}
 
-          while (true)  {
-                    key = TRUE;
-                    while ( key == TRUE)
-                             Swap (&lock, &key );
-                                 //    critical section
-                     lock = FALSE;
-                                //      remainder section 
-           }
+while (true)  {
+    key = TRUE;
+    while (key == TRUE)
+        Swap(&lock, &key);
+    // critical section
+    lock = FALSE;
+    // remainder section 
+}
 ```
 
 ## Semaphore
 ### Semaphore Implementation
 ```c
-    wait (S){ 
-       value--;
-       if (value < 0) { 
-         add this process to waiting queue
-       block();  }
+wait (S){
+    value--;
+    if (value < 0) {
+        add this process to waiting queue;
+        block();
     }
-
-Signal (S){ 
-   value++;
-   if (value <= 0) { 
-      remove a process P from the waiting queue
-     wakeup(P);  }
 }
 
-Semaphore S;    //  initialized to 1
+Signal (S){
+    value++;
+    if (value <= 0) { 
+        remove a process P from the waiting queue;
+        wakeup(P);
+    }
+}
+
+Semaphore S;    // initialized to 1
 do{
-     wait (S);
-            Critical Section
-     signal (S);
-            remainder section;
+    wait (S);
+    // Critical Section
+    signal (S);
+    // remainder section;
 } while(1);
 ```
 
@@ -179,27 +180,27 @@ do{
 ```c
 // producer
 
-           while (true)  {
-                         //   produce an item
-                   wait (empty);
-                   wait (mutex);
-                         //  add the item to the  buffer
-                    signal (mutex);
-                    signal (full);
-           }
+while (true)  {
+    // produce an item
+    wait(empty);
+    wait(mutex);
+    // add the item to the buffer
+    signal(mutex);
+    signal(full);
+}
 ```
 
 ```c
 // consumer
 
-       while (true) {
-                wait (full);
-                wait (mutex);
-                         //  remove an item from  buffer
-                signal (mutex);
-                signal (empty);
-                         //  consume the removed item
-       }
+while (true) {
+    wait(full);
+    wait(mutex);
+    // remove an item from  buffer
+    signal(mutex);
+    signal(empty);
+    // consume the removed item
+}
 ```
 
 ### Readers and Writers Problem
@@ -212,31 +213,31 @@ Allow multiple readers to read at the same time.  Only one single writer can acc
 ```c
 // writer
 
-              while (true) {
-                        wait (wrt) ;
-                
-                             //    writing is performed
+while (true) {
+    wait (wrt) ;
 
-                        signal (wrt) ;
-             }
+    // writing is performed
+
+    signal (wrt) ;
+}
 ```
 
 ```c
 // reader
 
-              while (true) {
-                       wait (mutex) ;
-                       readcount ++ ;
-                       if (readercount == 1)  wait (wrt) ;
-                       signal (mutex)
-                
-                               // reading is performed
+while (true) {
+    wait(mutex);
+    readcount ++;
+    if (readercount == 1)  wait(wrt);
+    signal(mutex);
 
-                        wait (mutex) ;
-                        readcount  - - ;
-                        if (redacount  == 0)  signal (wrt) ;
-                        signal (mutex) ;
-              }
+    // reading is performed
+
+    wait(mutex);
+    readcount --;
+    if (redacount == 0)  signal(wrt);
+    signal(mutex);
+}
 ```
 
 ### Dining-Philosophers Problem
