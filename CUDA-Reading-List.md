@@ -27,6 +27,11 @@ http://docs.nvidia.com/cuda/cuda-c-best-practices-guide
 * [CUDA SHARED MEMORY](http://www.cnblogs.com/1024incn/p/4605502.html)
 * [GPU 共享内存bank冲突(shared memory bank conflicts)](https://www.findhao.net/easycoding/1784)
 
+# Examples
+## Gaussian Blur
+* [高斯滤波/高斯平滑/高斯模糊的实现及其快速算法(Gaussian Filter, Gaussian Smooth, Gaussian Blur, Fast implementation)](http://blog.csdn.net/mulinb/article/details/7328279)
+* [GPU Recursive Filtering](https://github.com/andmax/gpufilter)
+
 # error-checking #
 * http://stackoverflow.com/questions/14038589/what-is-the-canonical-way-to-check-for-errors-using-the-cuda-runtime-api
 * http://cuda.it168.com/a2011/1221/1292/000001292129.shtml
