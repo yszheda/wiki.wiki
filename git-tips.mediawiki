@@ -172,6 +172,15 @@ $
 $ git stash branch <branch-name>
 ```
 
+== Clean ==
+
+* http://stackoverflow.com/questions/61212/how-to-remove-local-untracked-files-from-the-current-git-working-tree
+
+```
+# clean untracked files and directories
+$ git clean -fd
+```
+
 == Reflog ==
 
 * 
