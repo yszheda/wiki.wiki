@@ -113,18 +113,162 @@ downsweep(a, N)
 
 ### Scan-then-fan (recursive)
 
-// TODO
+4N global memory operations: The initial scan performs one read and one write, and then the fan performs another read and write. 
 
 ### Reduce-then-scan (recursive)
 
-// TODO
+3N global memory operations: The initial reduction pass performs one read per element, and then the scan performs another read and a write. 
 
 ### Two-level reduce-then-scan
+
+// TODO
 
 ## Warp Scans
 warp scan modeled on the Kogge-Stone circuit (work-inefficient)
 
-// TODO
+```cpp
+template<class T>
+inline __device__ T
+scanWarp( volatile T *sPartials )
+{
+    const int tid = threadIdx.x;
+    const int lane = tid & 31;
+    if ( lane >=  1 ) sPartials[0] += sPartials[- 1];
+    if ( lane >=  2 ) sPartials[0] += sPartials[- 2];
+    if ( lane >=  4 ) sPartials[0] += sPartials[- 4];
+    if ( lane >=  8 ) sPartials[0] += sPartials[- 8];
+    if ( lane >= 16 ) sPartials[0] += sPartials[-16];
+    return sPartials[0];
+}
+```
+
+### ZERO PADDING
+
+去掉判断语句，但会增加shared memory大小
+
+### TEMPLATED FORMULATIONS
+
+```cpp
+template<bool bZeroPad>
+inline __device__ int
+scanSharedIndex( int tid )
+{
+    if ( bZeroPad ) {
+        const int warp = tid >> 5;
+        const int lane = tid & 31;
+        return 49 * warp + 16 + lane;
+    }
+    else {
+        return tid;
+    }
+}
+
+template<typename T, bool bZeroPad>
+inline __device__ __host__ int
+scanSharedMemory( int numThreads )
+{
+    if ( bZeroPad ) {
+        const int warpcount = numThreads>>5;
+        return (49 * warpcount + 16)*sizeof(T);
+    }
+    else {
+        return numThreads*sizeof(T);
+    }
+}
+
+template<class T, bool bZeroPadded>
+inline __device__ T
+scanWarp( volatile T *sPartials )
+{
+    T t = sPartials[0];
+    if ( bZeroPadded ) {
+        t += sPartials[- 1]; sPartials[0] = t;
+        t += sPartials[- 2]; sPartials[0] = t;
+        t += sPartials[- 4]; sPartials[0] = t;
+        t += sPartials[- 8]; sPartials[0] = t;
+        t += sPartials[-16]; sPartials[0] = t;
+    }
+    else {
+        const int tid = threadIdx.x;
+        const int lane = tid & 31;
+        if ( lane >=  1 ) { t += sPartials[- 1]; sPartials[0] = t; }
+        if ( lane >=  2 ) { t += sPartials[- 2]; sPartials[0] = t; }
+        if ( lane >=  4 ) { t += sPartials[- 4]; sPartials[0] = t; }
+        if ( lane >=  8 ) { t += sPartials[- 8]; sPartials[0] = t; }
+        if ( lane >= 16 ) { t += sPartials[-16]; sPartials[0] = t; }
+    }
+    return t;
+}
+```
+
+### WARP SHUFFLE
+
+```cpp
+// implemented in inline PTX, because the compiler does not emit efficient code to deal with the predicate returned by the shuffle instruction.
+__device__ __forceinline__
+int
+scanWarpShuffle_step(int partial, int offset)
+{
+    int result;
+    asm(
+            "{.reg .u32 r0;"
+            ".reg .pred p;"
+            "shfl.up.b32 r0|p, %1, %2, 0;"
+            "@p add.u32 r0, r0, %3;"
+            "mov.u32 %0, r0;}"
+            : "=r"(result) : "r"(partial), "r"(offset), "r"(partial));
+    return result;
+}
+
+// The template parameter is an integer, and typically the value 5 is passed because 5 is the base 2 logarithm of the warp size of 32.
+template <int levels>
+__device__ __forceinline__
+int
+scanWarpShuffle(int mysum)
+{
+    for(int i = 0; i < levels; ++i)
+        mysum = scanWarpShuffle_step(mysum, 1 << i);
+    return mysum;
+}
+```
+
+```cpp
+template <int logBlockSize>
+__device__ int
+scanBlockShuffle(int val, const unsigned int idx)
+{
+    const unsigned int lane   = idx & 31;
+    const unsigned int warpid = idx >> 5;
+    __shared__ int sPartials[32];
+
+    // Intra-warp scan in each warp
+    val = scanWarpShuffle<5>(val);
+
+    // Collect per-warp results
+    if (lane == 31) sPartials[warpid] = val;
+    __syncthreads();
+
+    // Use first warp to scan per-warp results
+    if (warpid == 0) {
+        int t = sPartials[lane];
+        t = scanWarpShuffle<logBlockSize-5>( t );
+        sPartials[lane] = t;
+    }
+    __syncthreads();
+
+    // Add scanned base sum for final result
+    if (warpid > 0) {
+        val += sPartials[warpid - 1];
+    }
+    return val;
+}
+```
+
+### INSTRUCTION COUNTS
+
+* Use `cuobjdump` to disassemble.
+* the `SSY/.S` instruction pairs push and pop the divergence stack
+* `__syncthreads()` compiles to `BAR.SYNC` instructions in SASS.
 
 ## Stream Compaction
 
