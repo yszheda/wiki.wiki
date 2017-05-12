@@ -509,3 +509,8 @@
 
 # unicode #
 * http://stackoverflow.com/questions/4987327/how-do-i-check-if-a-string-is-unicode-or-ascii
+
+# Profile
+* [The Python Profilers](https://docs.python.org/3.3/library/profile.html)
+* [How can you profile a python script?](http://stackoverflow.com/questions/582336/how-can-you-profile-a-python-script)
+* [Python Profile 工具性能分析](http://chenxiaoyu.org/2013/08/28/python-profile.html)
