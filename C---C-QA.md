@@ -190,3 +190,6 @@ class B
 4. Java has built-in garbage collection.
 5. C++ allows operator overloading.
 6. C++ allows multiple inheritance of classes.
+
+## C++ Exception ##
+* [!][C++ exception handling internals](https://monoinfinito.wordpress.com/series/exception-handling-in-c/)
