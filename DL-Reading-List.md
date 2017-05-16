@@ -2,6 +2,7 @@
 * [深度学习教程中文版](https://github.com/Syndrome777/DeepLearningTutorial)
 * http://www.deeplearningbook.org/
 * http://deeplearning.net/tutorial/contents.html
+* [SEE](https://see.stanford.edu)
 
 # Courses
 * [Machine Learning course by Andrew Ng](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=MachineLearning)
