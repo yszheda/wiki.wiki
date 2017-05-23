@@ -15,3 +15,6 @@
 # Paper
 * [Modeling Temporal Dependencies in High-Dimensional Sequences: Application to Polyphonic Music Generation and Transcription](http://www-etud.iro.umontreal.ca/~boulanni/icml2012)
 * [Modeling and generating sequences of polyphonic music with the RNN-RBM](http://deeplearning.net/tutorial/rnnrbm.html)
+
+# Books
+* [Sutton & Barto, Reinforcement Learning: An Introduction](http://incompleteideas.net/sutton/book/the-book.html)
