@@ -31,3 +31,31 @@ The NEON unit always operates in Flush-to-Zero mode, making it non-compliant wit
 * `--fpmode=ieee_full`
 
 
+## 2.8 Writing code to imply SIMD
+### Writing loops to imply SIMD
+
+```c
+for (...) { outbuffer[i].r = ...; }
+for (...) { outbuffer[i].g = ...; }
+for (...) { outbuffer[i].b = ...; }
+
+
+// Prefered way
+for (...) {
+    outbuffer[i].r = ...;
+    outbuffer[i].g = ...;
+    outbuffer[i].b = ...;
+}
+```
+
+### Tell the compiler where to unroll inner loops
+```c
+#pragma unroll (n)
+```
+
+### Write structures to imply SIMD
+* The NEON load instructions can load unaligned structures.
+* NEON structure load instructions require that all items in the structure are the same length. 
+
+
+
