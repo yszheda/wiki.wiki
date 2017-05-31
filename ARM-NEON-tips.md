@@ -58,4 +58,5 @@ for (...) {
 * NEON structure load instructions require that all items in the structure are the same length. 
 
 # NEON Instruction Set Architecture
-
+## 3.2 Instruction syntax
+* ` VHADD` can be used to calculate the mean of two inputs.
