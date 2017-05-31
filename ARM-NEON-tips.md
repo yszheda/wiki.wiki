@@ -96,3 +96,21 @@ int main (void)
     return 0;
 }
 ```
+
+
+# Chap.6 NEON Code Examples with Intrinsics
+## 6.2 Handling non-multiple array lengths
+### 6.2.3 Larger arrays
+> If it is possible to change the size of the input arrays, then increase the length of the array to the next multiple of the vector size using padding elements. This allows the NEON instruction to read and write beyond the end of the input array without corrupting adjacent storage. 
+### 6.2.4 Overlapping
+* Overlapping can be used only when the operation is idempotent. This means that the value must not change depending on how many times the operation is applied to the input data.
+* The overlapping method can be used only if the number of elements in the input array is more than the vector length.
+
+// TODO
+### 6.2.5 Single element processing
+### 6.2.6 Alignment
+### 6.2.7 Using ARM instructions
+* Storing to the same area of memory with both ARM and NEON instructions can reduce performance. This is because writes from the ARM pipeline are delayed until writes from the NEON pipeline have completed.
+* Avoid writing to the same area of memory, specifically the same cache line, from both ARM and NEON code.
+
+# Chap.7 NEON Code Examples with Mixed Operations
