@@ -1,3 +1,5 @@
+# Compiling NEON Instructions
+
 ## 2.1.10 Optimizing for vectorization
 
 * • Short, simple loops work best (even if it means multiple loops in your code).
@@ -18,9 +20,14 @@
 * NEON technology supports 64-bit integers only for certain operations, so avoid using long long variables where possible.
 * NEON technology includes a group of instructions that can perform **structured load and store** operations. These instructions can only be used for vectorized access to data structures where **all members are of the same size**.
 #### Floating-point vectorization
+Some floating-point operations are not vectorized by default because vectorizing can change the order of the operations. If the algorithm does not require this level of precision, use:
+
 * `armcc`: `--fpmode=fast`
 * `gcc`: `-ffast-math`
 
 The NEON unit always operates in Flush-to-Zero mode, making it non-compliant with IEEE 754.
+
+* `--fpmode=std`
+* `--fpmode=ieee_full`
 
 
