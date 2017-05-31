@@ -1,4 +1,4 @@
-# Compiling NEON Instructions
+# Chap.2 Compiling NEON Instructions
 
 ## 2.1.10 Optimizing for vectorization
 
@@ -57,6 +57,8 @@ for (...) {
 * The NEON load instructions can load unaligned structures.
 * NEON structure load instructions require that all items in the structure are the same length. 
 
-# NEON Instruction Set Architecture
+# Chap.3 NEON Instruction Set Architecture
 ## 3.2 Instruction syntax
 * ` VHADD` can be used to calculate the mean of two inputs.
+
+# Chap.4 NEON Intrinsics
