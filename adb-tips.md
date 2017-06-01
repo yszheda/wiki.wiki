@@ -1,0 +1,22 @@
+* http://gold.xitu.io/entry/5779d6e65bbb5000595763e8
+
+# info
+## ARM CPU
+* https://stackoverflow.com/questions/6630386/how-to-find-arm-processor-version-on-android-device
+
+# profile #
+* http://jingyan.baidu.com/article/ac6a9a5e7e5f352b653eacfa.html
+* https://testerhome.com/topics/3849
+* http://blog.gaoyuan.xyz/2013/11/22/android-app-profile-tools/
+* http://blog.chengyunfeng.com/?p=458
+* http://www.rudy-yuan.net/archives/59/
+
+# dumpsys #
+* http://stackoverflow.com/questions/11201659/whats-the-android-adb-shell-dumpsys-tool-and-what-are-its-benefits
+* http://qa.blog.163.com/blog/static/190147002201611833520773/
+* http://log4think.com/adb-shell-dumpsys-parameter-list/
+
+# logcat #
+* https://developer.android.com/studio/command-line/logcat.html
+* https://segmentfault.com/a/1190000000426049
+* http://www.cnblogs.com/imouto/archive/2012/12/11/filtering-adb-logcat-output.html
