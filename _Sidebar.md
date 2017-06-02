@@ -1,5 +1,5 @@
 # Table of Contents
-* ***[[Tech Tools]]***
+* Tech Tools
 * * ***[[Vim Tips]]***
 * * ***[[PracticalVim]]***
 
