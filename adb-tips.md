@@ -27,3 +27,6 @@
 # Problems
 ## adb push: Permission denied
 * http://www.cnblogs.com/zhanglanyun/archive/2012/01/03/2310968.html
+## chmod: bad mode
+* [ADB Shell giving bad mode when executing chmod (under su)](https://stackoverflow.com/questions/9285903/adb-shell-giving-bad-mode-when-executing-chmod-under-su)
+* [How to execute a file on /sdcard?](https://stackoverflow.com/questions/19106197/how-to-execute-a-file-on-sdcard)
