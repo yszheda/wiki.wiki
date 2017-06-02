@@ -22,12 +22,13 @@ include $(BUILD_SHARED_LIBRARY)
 
 # Build
 * [理解 Android Build 系统](https://www.ibm.com/developerworks/cn/opensource/os-cn-android-build/)
-
+* [Want to compile native Android binary I can run in terminal on the phone](https://stackoverflow.com/questions/10798357/want-to-compile-native-android-binary-i-can-run-in-terminal-on-the-phone)
 
 ## ndk-build
 * [Official Guide](https://developer.android.com/ndk/guides/ndk-build.html)
 * [Compiling and deploying NDK sample applications](https://www.packtpub.com/books/content/creating-compiling-and-deploying-native-projects-android-ndk)
 * [NDK build C++ only application](https://stackoverflow.com/questions/10266291/ndk-build-c-only-application)
+* [How to compile C into an executable binary file and run it in Android from Android Shell?](https://stackoverflow.com/questions/9868309/how-to-compile-c-into-an-executable-binary-file-and-run-it-in-android-from-andro)
 
 ### NEON
 * https://stackoverflow.com/questions/7679363/android-build-system-neon-and-non-neon-builds
