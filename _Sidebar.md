@@ -10,6 +10,8 @@
 * * ***[[CPP11 Tips]]***
 
 * ***[[Parallel Programming]]***
+* * ARM NEON
+* * * ***[[ARM NEON Programmer’s Guide Reading Notes]]***
 
 * cocos2d-x
 * * ***[[[cocos2dx]Debug]]***
