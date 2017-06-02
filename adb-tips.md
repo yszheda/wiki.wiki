@@ -23,3 +23,7 @@
 * https://developer.android.com/studio/command-line/logcat.html
 * https://segmentfault.com/a/1190000000426049
 * http://www.cnblogs.com/imouto/archive/2012/12/11/filtering-adb-logcat-output.html
+
+# Problems
+## adb push: Permission denied
+* http://www.cnblogs.com/zhanglanyun/archive/2012/01/03/2310968.html
