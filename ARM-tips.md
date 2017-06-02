@@ -6,3 +6,7 @@
 ## glibc
 * [Should `arm-none-eabi-gcc` include a `stdio.h`?](https://askubuntu.com/questions/502815/should-arm-none-eabi-gcc-include-a-stdio-h)
 * [fedora20 arm-linux-gcc 找不到stdio.h头文件](http://tieba.baidu.com/p/3266476379)
+## No such file or directory
+* [Trying to run a cross-compiled executable on target device fails with: No such file or directory](https://stackoverflow.com/questions/31929092/trying-to-run-a-cross-compiled-executable-on-target-device-fails-with-no-such-f)
+* [Cross Compile helloworld for ARM](https://stackoverflow.com/questions/16935168/cross-compile-helloworld-for-arm)
+* [“No such file or directory” error when executing a binary](https://stackoverflow.com/questions/2716702/no-such-file-or-directory-error-when-executing-a-binary)
