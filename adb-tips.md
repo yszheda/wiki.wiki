@@ -6,6 +6,7 @@
 
 # vendor key
 * https://stackoverflow.com/questions/32132434/set-adb-vendor-keys
+* https://stackoverflow.com/questions/26213954/how-to-solve-adb-device-unauthorized-in-android-adb-host-device
 
 # profile #
 * http://jingyan.baidu.com/article/ac6a9a5e7e5f352b653eacfa.html
