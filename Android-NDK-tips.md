@@ -20,14 +20,16 @@ include $(BUILD_STATIC_LIBRARY)
 include $(BUILD_SHARED_LIBRARY)
 ```
 
-
-# ndk-build
-* [Official Guide](https://developer.android.com/ndk/guides/ndk-build.html)
+# Build
 * [理解 Android Build 系统](https://www.ibm.com/developerworks/cn/opensource/os-cn-android-build/)
+
+
+## ndk-build
+* [Official Guide](https://developer.android.com/ndk/guides/ndk-build.html)
 * [Compiling and deploying NDK sample applications](https://www.packtpub.com/books/content/creating-compiling-and-deploying-native-projects-android-ndk)
 * [NDK build C++ only application](https://stackoverflow.com/questions/10266291/ndk-build-c-only-application)
 
-## NEON
+### NEON
 * https://stackoverflow.com/questions/7679363/android-build-system-neon-and-non-neon-builds
 * [USING NEON WITH NDK-BUILD](https://philwrightdev.wordpress.com/2014/09/04/using-neon-with-ndk-build/)
 
