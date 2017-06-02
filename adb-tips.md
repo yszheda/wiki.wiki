@@ -4,6 +4,9 @@
 ## ARM CPU
 * https://stackoverflow.com/questions/6630386/how-to-find-arm-processor-version-on-android-device
 
+# vendor key
+* https://stackoverflow.com/questions/32132434/set-adb-vendor-keys
+
 # profile #
 * http://jingyan.baidu.com/article/ac6a9a5e7e5f352b653eacfa.html
 * https://testerhome.com/topics/3849
