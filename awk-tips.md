@@ -1,0 +1,8 @@
+# avg of column
+
+```
+awk '{ sum += $2; n++; } END { if (n > 0) print sum / n }'
+```
+
+* https://stackoverflow.com/questions/19149731/use-awk-to-find-average-of-a-column
+* https://stackoverflow.com/questions/30352241/awk-average-of-n-data-in-each-column
