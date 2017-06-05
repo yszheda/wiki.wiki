@@ -14,3 +14,7 @@
 * [Topic: Cannot find /lib/ld-linux.so.3 while cross-compiling to ARM](https://forum.lazarus.freepascal.org/index.php?topic=15108.0)
 ## uses VFP register arguments, output does not
 * [libOpenCL.so uses VFP register arguments, output does not](https://stackoverflow.com/questions/22989766/libopencl-so-uses-vfp-register-arguments-output-does-not)
+
+# debug
+* [gdbserver man](https://sourceware.org/gdb/onlinedocs/gdb/gdbserver-man.html)
+* [gdbserver-remote-debug-測試](http://kezeodsnx.pixnet.net/blog/post/31901130-gdbserver-remote-debug-%E6%B8%AC%E8%A9%A6)
