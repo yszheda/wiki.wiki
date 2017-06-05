@@ -31,3 +31,5 @@
 ## chmod: bad mode
 * [ADB Shell giving bad mode when executing chmod (under su)](https://stackoverflow.com/questions/9285903/adb-shell-giving-bad-mode-when-executing-chmod-under-su)
 * [How to execute a file on /sdcard?](https://stackoverflow.com/questions/19106197/how-to-execute-a-file-on-sdcard)
+## error: more than one device and emulator
+* [How to use ADB Shell when Multiple Devices are connected? Fails with “error: more than one device and emulator”](https://stackoverflow.com/questions/14654718/how-to-use-adb-shell-when-multiple-devices-are-connected-fails-with-error-mor)
