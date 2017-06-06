@@ -32,6 +32,9 @@
 * [SystemTap for Android](https://sourceware.org/systemtap/wiki/SystemTapOnAndroidARM)
 * [移植安装SystemTap到Android的板子上](https://my.oschina.net/mopidick/blog/160787)
 * [Profiling Android apps with Flamegraphs](https://blog.rhye.org/post/android-profiling-flamegraphs/)
+* [Android Java和Native Memory Flame Graph](http://blog.csdn.net/oujunli/article/details/49340217)
+## Perf
+* [Using Perf on Android](https://wiki.linaro.org/LMG/Engineering/UsingPerfOnAndroid)
 ## time measuring
 * [VIP: How to measure program execution time in ARM Cortex-A8 processor?](https://stackoverflow.com/questions/3247373/how-to-measure-program-execution-time-in-arm-cortex-a8-processor)
 * [Measuring CPU(Cortex-A8) clock cycles](https://groups.google.com/forum/#!topic/beagleboard/TRdPAhf0M_Y)
