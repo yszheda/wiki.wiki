@@ -24,8 +24,10 @@
 * [使用adb+gdb调试android native代码](http://www.jianshu.com/p/fdd538ea2e6b)
 * [gdb 远程调试android进程](http://blog.csdn.net/xinfuqizao/article/details/7955346)
 * [Android Debug Bridge 技术实现原理](http://www.cnblogs.com/vus520/archive/2012/09/18/2690281.html)
+* [Android使用gdb调试native程序](http://blog.csdn.net/oujunli/article/details/9718173)
 ## strace
 * [android 调试利器之 strace](http://blog.csdn.net/sylin/article/details/8168797)
+
 
 # profile
 ## SystemTap
