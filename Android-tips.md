@@ -1,5 +1,10 @@
 # cpu
+```
+adb shell getprop ro.product.cpu.abi
+```
+
 * https://stackoverflow.com/questions/10920747/android-cpu-arm-architectures
+* [How do I know if an Android device is running on ARMv7 or ARMv6?](https://www.quora.com/How-do-I-know-if-an-Android-device-is-running-on-ARMv7-or-ARMv6)
 * [How to See What Kind of Processor You Have (ARM, ARM64, or x86)](https://android.gadgethacks.com/how-to/android-basics-see-what-kind-processor-you-have-arm-arm64-x86-0168051/)
 
 ## number of cpu cores
