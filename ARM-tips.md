@@ -24,3 +24,4 @@
 * [VIP: How to measure program execution time in ARM Cortex-A8 processor?](https://stackoverflow.com/questions/3247373/how-to-measure-program-execution-time-in-arm-cortex-a8-processor)
 * https://stackoverflow.com/questions/9795132/measure-executing-time-on-arm-cortex-a8-using-hardware-counter
 * [Cortex-A7 instruction cycle timings](http://hardwarebug.org/2014/05/15/cortex-a7-instruction-cycle-timings/)
+* https://stackoverflow.com/questions/38355831/measuring-clock-cycle-count-on-cortex-m7
