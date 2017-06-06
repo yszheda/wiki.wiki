@@ -25,6 +25,14 @@
 * [gdb 远程调试android进程](http://blog.csdn.net/xinfuqizao/article/details/7955346)
 * [Android Debug Bridge 技术实现原理](http://www.cnblogs.com/vus520/archive/2012/09/18/2690281.html)
 * [Android使用gdb调试native程序](http://blog.csdn.net/oujunli/article/details/9718173)
+### registers
+
+```
+# Display NEON registers also
+info all-registers
+```
+* [How to print register values in gdb?](https://stackoverflow.com/questions/5429137/how-to-print-register-values-in-gdb)
+
 ## strace
 * [android 调试利器之 strace](http://blog.csdn.net/sylin/article/details/8168797)
 
