@@ -21,6 +21,8 @@
 * [Command Line Programming and Debugging with GDB](https://mcuoneclipse.com/2015/03/25/command-line-programming-and-debugging-with-gdb/)
 * [android gdb 调试实例演示(有源代码篇）](http://sunzeduo.blog.51cto.com/2758509/1388555)
 * [使用adb+gdb调试android native代码](http://www.jianshu.com/p/fdd538ea2e6b)
+* [gdb 远程调试android进程](http://blog.csdn.net/xinfuqizao/article/details/7955346)
+* [Android Debug Bridge 技术实现原理](http://www.cnblogs.com/vus520/archive/2012/09/18/2690281.html)
 
 # time measuring
 * [VIP: How to measure program execution time in ARM Cortex-A8 processor?](https://stackoverflow.com/questions/3247373/how-to-measure-program-execution-time-in-arm-cortex-a8-processor)
