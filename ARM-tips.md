@@ -19,3 +19,6 @@
 * [gdbserver man](https://sourceware.org/gdb/onlinedocs/gdb/gdbserver-man.html)
 * [gdbserver-remote-debug-測試](http://kezeodsnx.pixnet.net/blog/post/31901130-gdbserver-remote-debug-%E6%B8%AC%E8%A9%A6)
 * [Command Line Programming and Debugging with GDB](https://mcuoneclipse.com/2015/03/25/command-line-programming-and-debugging-with-gdb/)
+
+# time measuring
+* [VIP: How to measure program execution time in ARM Cortex-A8 processor?](https://stackoverflow.com/questions/3247373/how-to-measure-program-execution-time-in-arm-cortex-a8-processor)
