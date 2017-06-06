@@ -22,3 +22,6 @@
 
 ## rgb yuv
 * [Fastest YUV420P to RGBA conversion on iOS using the CPU](https://stackoverflow.com/questions/11267693/fastest-yuv420p-to-rgba-conversion-on-ios-using-the-cpu/11271701#11271701)
+* [YUV转RGB（NV21-ARGB）的Neon优化代码](http://blog.csdn.net/jxt1234and2010/article/details/46620001)
+* [neon指令进行yuv420到rgb24转换效率](http://blog.csdn.net/alien75/article/details/7377179)
+* [ARM平台YUV转RGB888](http://blog.csdn.net/novawl/article/details/5606777)
