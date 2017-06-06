@@ -16,6 +16,7 @@
 * [libOpenCL.so uses VFP register arguments, output does not](https://stackoverflow.com/questions/22989766/libopencl-so-uses-vfp-register-arguments-output-does-not)
 
 # debug
+## gdb
 * [gdbserver man](https://sourceware.org/gdb/onlinedocs/gdb/gdbserver-man.html)
 * [gdbserver-remote-debug-測試](http://kezeodsnx.pixnet.net/blog/post/31901130-gdbserver-remote-debug-%E6%B8%AC%E8%A9%A6)
 * [Command Line Programming and Debugging with GDB](https://mcuoneclipse.com/2015/03/25/command-line-programming-and-debugging-with-gdb/)
@@ -23,6 +24,8 @@
 * [使用adb+gdb调试android native代码](http://www.jianshu.com/p/fdd538ea2e6b)
 * [gdb 远程调试android进程](http://blog.csdn.net/xinfuqizao/article/details/7955346)
 * [Android Debug Bridge 技术实现原理](http://www.cnblogs.com/vus520/archive/2012/09/18/2690281.html)
+## strace
+* [android 调试利器之 strace](http://blog.csdn.net/sylin/article/details/8168797)
 
 # time measuring
 * [VIP: How to measure program execution time in ARM Cortex-A8 processor?](https://stackoverflow.com/questions/3247373/how-to-measure-program-execution-time-in-arm-cortex-a8-processor)
