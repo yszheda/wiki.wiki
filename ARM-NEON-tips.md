@@ -10,3 +10,4 @@
 
 # timing
 * [Neon instruction timing/latency](https://community.arm.com/tools/f/discussions/757/neon-instruction-timing-latency)
+* https://stackoverflow.com/questions/24093457/regarding-arm-instruction-timing
