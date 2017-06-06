@@ -27,7 +27,12 @@
 ## strace
 * [android 调试利器之 strace](http://blog.csdn.net/sylin/article/details/8168797)
 
-# time measuring
+# profile
+## SystemTap
+* [SystemTap for Android](https://sourceware.org/systemtap/wiki/SystemTapOnAndroidARM)
+* [移植安装SystemTap到Android的板子上](https://my.oschina.net/mopidick/blog/160787)
+* [Profiling Android apps with Flamegraphs](https://blog.rhye.org/post/android-profiling-flamegraphs/)
+## time measuring
 * [VIP: How to measure program execution time in ARM Cortex-A8 processor?](https://stackoverflow.com/questions/3247373/how-to-measure-program-execution-time-in-arm-cortex-a8-processor)
 * [Measuring CPU(Cortex-A8) clock cycles](https://groups.google.com/forum/#!topic/beagleboard/TRdPAhf0M_Y)
 * https://stackoverflow.com/questions/9795132/measure-executing-time-on-arm-cortex-a8-using-hardware-counter
