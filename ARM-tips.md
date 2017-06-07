@@ -4,6 +4,7 @@
 * [arm-none-linux-gnueabi交叉工具链安装 ,介绍，区别总结](http://blog.csdn.net/cbbbc/article/details/46708437)
 * [Cross compiling for ARM with Ubuntu 16.04 LTS](http://jensd.be/800/linux/cross-compiling-for-arm-with-ubuntu-16-04-lts)
 * [[VIP]Want to compile native Android binary I can run in terminal on the phone](https://stackoverflow.com/questions/10798357/want-to-compile-native-android-binary-i-can-run-in-terminal-on-the-phone)
+* [arm交叉编译器gnueabi、none-eabi、arm-eabi、gnueabihf、gnueabi区别](http://xilongpei.elastos.org/2014/11/19/arm/)
 
 ```
 $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt/android-toolchain
