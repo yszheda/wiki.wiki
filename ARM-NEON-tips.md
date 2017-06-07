@@ -16,6 +16,9 @@
 * [Neon instruction timing/latency](https://community.arm.com/tools/f/discussions/757/neon-instruction-timing-latency)
 * https://stackoverflow.com/questions/24093457/regarding-arm-instruction-timing
 
+# Tools
+* http://szeged.github.io/nevada/
+
 # References
 * https://community.arm.com/tags/neon
 * [An Introduction to ARM NEON](http://peterdn.com/post/an-introduction-to-ARM-NEON.aspx)
