@@ -19,6 +19,8 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 * [“No such file or directory” error when executing a binary](https://stackoverflow.com/questions/2716702/no-such-file-or-directory-error-when-executing-a-binary)
 * [“No such file or directory” when executing a cross-compiled program on a Raspberry Pi](https://unix.stackexchange.com/questions/101429/no-such-file-or-directory-when-executing-a-cross-compiled-program-on-a-raspber)
 * [Topic: Cannot find /lib/ld-linux.so.3 while cross-compiling to ARM](https://forum.lazarus.freepascal.org/index.php?topic=15108.0)
+* [Error during Cross-compiling C code with Dynamic libraries](https://stackoverflow.com/questions/14939101/error-during-cross-compiling-c-code-with-dynamic-libraries)
+* [gcc arm executable “no such file orr directory”, wrong dynamic lib](https://stackoverflow.com/questions/20717838/gcc-arm-executable-no-such-file-orr-directory-wrong-dynamic-lib)
 * [ubuntu解决arm-linux-gcc no such file的问题 （64-bit vs. 32-bit）](http://www.cnblogs.com/jycboy/p/4926538.html)
 * [“No such file or directory” when running app on linux arm target](https://stackoverflow.com/questions/20500264/no-such-file-or-directory-when-running-app-on-linux-arm-target)
 * [problems cross compiling..](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=98129)
