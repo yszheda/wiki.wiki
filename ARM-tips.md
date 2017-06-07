@@ -49,6 +49,8 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 * [gdb 远程调试android进程](http://blog.csdn.net/xinfuqizao/article/details/7955346)
 * [Android Debug Bridge 技术实现原理](http://www.cnblogs.com/vus520/archive/2012/09/18/2690281.html)
 * [Android使用gdb调试native程序](http://blog.csdn.net/oujunli/article/details/9718173)
+* [[VIP] Android debugging with remote GDB](https://github.com/mapbox/mapbox-gl-native/wiki/Android-debugging-with-remote-GDB)
+
 ### registers
 
 ```
