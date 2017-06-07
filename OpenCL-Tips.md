@@ -10,3 +10,4 @@
 * https://en.wikipedia.org/wiki/Mali_(GPU)
 * https://www.arm.com/zh/products/multimedia/mali-gpu/ultra-low-power/mali-400.php
 * https://stackoverflow.com/questions/26795921/does-android-support-opencl
+* https://stackoverflow.com/questions/9005352/how-to-use-opencl-on-android
