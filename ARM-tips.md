@@ -29,6 +29,9 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 * [“No such file or directory” when running app on linux arm target](https://stackoverflow.com/questions/20500264/no-such-file-or-directory-when-running-app-on-linux-arm-target)
 * [problems cross compiling..](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=98129)
 * [進行arm 開發時遇到的各種狀況](http://yodalee.blogspot.sg/2016/10/archlinux-arm.html)
+* [Segfault in /system/bin/linker with binary compiled for Android](https://stackoverflow.com/questions/29709338/segfault-in-system-bin-linker-with-binary-compiled-for-android)
+* [Android动态连接器linker与静态连接器ld](http://blog.csdn.net/tankai19880619/article/details/8934734)
+* [Ubuntu Touch on Nexus 7: Why No ld-linux.so*?](https://askubuntu.com/questions/364188/ubuntu-touch-on-nexus-7-why-no-ld-linux-so)
 
 ## uses VFP register arguments, output does not
 * [libOpenCL.so uses VFP register arguments, output does not](https://stackoverflow.com/questions/22989766/libopencl-so-uses-vfp-register-arguments-output-does-not)
