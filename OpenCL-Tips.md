@@ -1,3 +1,6 @@
+# References
+* [[VIP] OpenCL Resources](https://github.com/KhronosGroup/Khronosdotorg/blob/master/api/opencl/resources.md)
+
 # Install
 * [Getting Started with OpenCL on Android](http://arrayfire.com/getting-started-with-opencl-on-android/)
 * [OpenCL library no provided](https://github.com/arrayfire/androidcl/issues/1)
