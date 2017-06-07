@@ -34,6 +34,20 @@
 ## error: more than one device and emulator
 * [How to use ADB Shell when Multiple Devices are connected? Fails with “error: more than one device and emulator”](https://stackoverflow.com/questions/14654718/how-to-use-adb-shell-when-multiple-devices-are-connected-fails-with-error-mor)
 ## insufficient permissions for device
+1. `lsusb` find the vendor id.
+2. create `/etc/udev/rules.d/51-android.rules`:
+```
+SUBSYSTEM=="usb", ATTR{idVendor}=="0bb4", MODE="0666", GROUP="plugdev" 
+```
+3. `chmod a+r /etc/udev/rules.d/51-android.rules`
+4. `udevadm control --reload-rules`
+5. 
+```
+adb kill-server
+adb start-server
+```
+
+* https://developer.android.com/studio/run/device.html
 * https://stackoverflow.com/questions/5510284/adb-devices-command-not-working
 * ['Insufficient permissions' error on `adb push` command on 12.04](https://askubuntu.com/questions/246913/insufficient-permissions-error-on-adb-push-command-on-12-04/349191)
 * [Android adb shell 无法启动:insufficient permissions for device 解决方案](http://www.cppblog.com/kongque/archive/2014/02/06/143247.html)
