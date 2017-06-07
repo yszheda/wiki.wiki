@@ -8,3 +8,4 @@
 * [Android Devices With OpenCL support](https://docs.google.com/spreadsheets/d/1Mpzfl2NmLUVSAjIph77-FOsJeuyD9Xjha89r5iHw1hI/edit#gid=0)
 * [OpenCL on Mobile Devices](https://arrayfire.com/opencl-on-mobile-devices/)
 * https://en.wikipedia.org/wiki/Mali_(GPU)
+* https://www.arm.com/zh/products/multimedia/mali-gpu/ultra-low-power/mali-400.php
