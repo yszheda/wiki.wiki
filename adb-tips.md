@@ -51,3 +51,16 @@ adb start-server
 * https://stackoverflow.com/questions/5510284/adb-devices-command-not-working
 * ['Insufficient permissions' error on `adb push` command on 12.04](https://askubuntu.com/questions/246913/insufficient-permissions-error-on-adb-push-command-on-12-04/349191)
 * [Android adb shell 无法启动:insufficient permissions for device 解决方案](http://www.cppblog.com/kongque/archive/2014/02/06/143247.html)
+* [Debian wiki: How To Identify A Device USB](https://wiki.debian.org/HowToIdentifyADevice/USB)
+
+## Read-only file system
+
+```
+su
+mount -o rw,remount /system
+# do stuff
+mount -o ro,remount /system
+```
+
+* https://stackoverflow.com/questions/6066030/read-only-file-system-on-android
+* [adb push 失败提示 ‘Read-only file system’](http://www.jianshu.com/p/eca9a8ad4996)
