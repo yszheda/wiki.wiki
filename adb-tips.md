@@ -33,3 +33,7 @@
 * [How to execute a file on /sdcard?](https://stackoverflow.com/questions/19106197/how-to-execute-a-file-on-sdcard)
 ## error: more than one device and emulator
 * [How to use ADB Shell when Multiple Devices are connected? Fails with “error: more than one device and emulator”](https://stackoverflow.com/questions/14654718/how-to-use-adb-shell-when-multiple-devices-are-connected-fails-with-error-mor)
+## insufficient permissions for device
+* https://stackoverflow.com/questions/5510284/adb-devices-command-not-working
+* ['Insufficient permissions' error on `adb push` command on 12.04](https://askubuntu.com/questions/246913/insufficient-permissions-error-on-adb-push-command-on-12-04/349191)
+* [Android adb shell 无法启动:insufficient permissions for device 解决方案](http://www.cppblog.com/kongque/archive/2014/02/06/143247.html)
