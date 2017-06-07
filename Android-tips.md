@@ -1,4 +1,7 @@
-# cpu
+# Hardware specs
+* https://android.stackexchange.com/questions/6372/how-to-get-hardware-specs-of-android-device
+
+# CPU
 ```
 adb shell getprop ro.product.cpu.abi
 ```
@@ -14,3 +17,11 @@ cat /sys/devices/system/cpu/possible
 ```
 
 * https://stackoverflow.com/questions/30119604/how-to-get-the-number-of-cores-of-an-android-device
+
+# GPU
+
+```
+adb shell dumpsys
+```
+
+* https://stackoverflow.com/questions/15804365/is-there-any-way-to-get-gpu-information
