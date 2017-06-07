@@ -32,6 +32,8 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 * [Segfault in /system/bin/linker with binary compiled for Android](https://stackoverflow.com/questions/29709338/segfault-in-system-bin-linker-with-binary-compiled-for-android)
 * [Android动态连接器linker与静态连接器ld](http://blog.csdn.net/tankai19880619/article/details/8934734)
 * [Ubuntu Touch on Nexus 7: Why No ld-linux.so*?](https://askubuntu.com/questions/364188/ubuntu-touch-on-nexus-7-why-no-ld-linux-so)
+* [Dynamic Linker 實驗](https://embedded2015.hackpad.com/ep/pad/static/0vf5zEJheJz)
+* [what to do with missing libgcc_s.a](https://stackoverflow.com/questions/18803559/what-to-do-with-missing-libgcc-s-a)
 
 ## uses VFP register arguments, output does not
 * [libOpenCL.so uses VFP register arguments, output does not](https://stackoverflow.com/questions/22989766/libopencl-so-uses-vfp-register-arguments-output-does-not)
