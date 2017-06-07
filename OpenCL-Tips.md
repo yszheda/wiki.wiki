@@ -2,3 +2,8 @@
 * [Getting Started with OpenCL on Android](http://arrayfire.com/getting-started-with-opencl-on-android/)
 * [OpenCL library no provided](https://github.com/arrayfire/androidcl/issues/1)
 * [OpenCL on arm linux](http://krblogs.com/post/64565799647/opencl-on-arm-linux)
+
+# Support
+* [Mali-400 GPU's OpenCL support](https://community.arm.com/graphics/f/discussions/3481/mali-400-gpu-s-opencl-support?pi69=75)
+* [Android Devices With OpenCL support](https://docs.google.com/spreadsheets/d/1Mpzfl2NmLUVSAjIph77-FOsJeuyD9Xjha89r5iHw1hI/edit#gid=0)
+* [OpenCL on Mobile Devices](https://arrayfire.com/opencl-on-mobile-devices/)
