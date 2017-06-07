@@ -29,6 +29,7 @@ include $(BUILD_SHARED_LIBRARY)
 * [Compiling and deploying NDK sample applications](https://www.packtpub.com/books/content/creating-compiling-and-deploying-native-projects-android-ndk)
 * [NDK build C++ only application](https://stackoverflow.com/questions/10266291/ndk-build-c-only-application)
 * [How to compile C into an executable binary file and run it in Android from Android Shell?](https://stackoverflow.com/questions/9868309/how-to-compile-c-into-an-executable-binary-file-and-run-it-in-android-from-andro)
+* [How to incorporate existing make file with Android NDK](https://stackoverflow.com/questions/17352005/how-to-incorporate-existing-make-file-with-android-ndk)
 
 ### NEON
 * https://stackoverflow.com/questions/7679363/android-build-system-neon-and-non-neon-builds
