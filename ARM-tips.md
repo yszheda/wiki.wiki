@@ -25,8 +25,10 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 * [“No such file or directory” but it exists](https://stackoverflow.com/questions/3949161/no-such-file-or-directory-but-it-exists)
 * [How do you cross compile ELF executables for Android?](https://stackoverflow.com/questions/8610103/how-do-you-cross-compile-elf-executables-for-android)
 * [ubuntu解决arm-linux-gcc no such file的问题 （64-bit vs. 32-bit）](http://www.cnblogs.com/jycboy/p/4926538.html)
+* [“No such file or directory” as error for wrong architecture [duplicate]](https://unix.stackexchange.com/questions/330356/no-such-file-or-directory-as-error-for-wrong-architecture)
 * [“No such file or directory” when running app on linux arm target](https://stackoverflow.com/questions/20500264/no-such-file-or-directory-when-running-app-on-linux-arm-target)
 * [problems cross compiling..](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=98129)
+* [進行arm 開發時遇到的各種狀況](http://yodalee.blogspot.sg/2016/10/archlinux-arm.html)
 
 ## uses VFP register arguments, output does not
 * [libOpenCL.so uses VFP register arguments, output does not](https://stackoverflow.com/questions/22989766/libopencl-so-uses-vfp-register-arguments-output-does-not)
