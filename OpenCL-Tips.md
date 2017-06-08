@@ -1,5 +1,7 @@
 # References
 * [[VIP] OpenCL Resources](https://github.com/KhronosGroup/Khronosdotorg/blob/master/api/opencl/resources.md)
+* [Offline Compiler for OpenGL ES shaders and OpenCL kernels](https://developer.arm.com/products/software-development-tools/graphics-development-tools/mali-offline-compiler)
+* https://community.arm.com/graphics/f/discussions/3305/is-there-an-opencl-performance-guide-for-mali
 
 # Install
 * [Getting Started with OpenCL on Android](http://arrayfire.com/getting-started-with-opencl-on-android/)
