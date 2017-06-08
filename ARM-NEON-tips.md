@@ -1,13 +1,20 @@
+
+# intrinsics
+* [How to use the multiply and accumulate intrinsics in ARM Cortex-a8?](https://stackoverflow.com/questions/3240440/how-to-use-the-multiply-and-accumulate-intrinsics-in-arm-cortex-a8)
+* https://stackoverflow.com/questions/5717011/neon-optimization-using-intrinsics
+
+# assembly
+* [ARM GCC Inline Assembler Cookbook](http://www.ethernut.de/en/documents/arm-inline-asm.html)
+* [gcc: 6.45.2 Extended Asm - Assembler Instructions with C Expression Operands](https://gcc.gnu.org/onlinedocs/gcc/Extended-Asm.html)
+* [GCC内嵌汇编](https://dirtysalt.github.io/gcc-asm.html)
+* [GCC-Inline-Assembly-HOWTO](https://www.ibiblio.org/gferg/ldp/GCC-Inline-Assembly-HOWTO.html)
+
 # optimization
 * [ARM-NEON memory hazards](http://hardwarebug.org/2008/12/31/arm-neon-memory-hazards/)
 * [Maximum optimization of element wise multiplication via ARM NEON assembly](https://stackoverflow.com/questions/12777483/maximum-optimization-of-element-wise-multiplication-via-arm-neon-assembly)
 * [ARM NEON Optimization no faster than C++ Pointer Implementation](https://stackoverflow.com/questions/37353984/arm-neon-optimization-no-faster-than-c-pointer-implementation)
 * [[VIP!] C++ Tips for code optimization on ARM devices](https://stackoverflow.com/questions/10800372/c-tips-for-code-optimization-on-arm-devices)
 * [Looking for a low impact c++ profiler](https://stackoverflow.com/questions/10433971/looking-for-a-low-impact-c-profiler)
-
-# intrinsics
-* [How to use the multiply and accumulate intrinsics in ARM Cortex-a8?](https://stackoverflow.com/questions/3240440/how-to-use-the-multiply-and-accumulate-intrinsics-in-arm-cortex-a8)
-* https://stackoverflow.com/questions/5717011/neon-optimization-using-intrinsics
 
 # VFP vs. NEON
 * [ARM Cortex-A8: Whats the difference between VFP and NEON](https://stackoverflow.com/questions/4097034/arm-cortex-a8-whats-the-difference-between-vfp-and-neon)
