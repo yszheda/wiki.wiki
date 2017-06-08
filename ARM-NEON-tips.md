@@ -9,6 +9,10 @@
 * [GCC内嵌汇编](https://dirtysalt.github.io/gcc-asm.html)
 * [GCC-Inline-Assembly-HOWTO](https://www.ibiblio.org/gferg/ldp/GCC-Inline-Assembly-HOWTO.html)
 
+## junk at end of line, first unrecognized character is
+* [cross compile (arm-none-eabi-as) arm assembly error “junk at end of line /” or undefined symbol](https://stackoverflow.com/questions/3975278/cross-compile-arm-none-eabi-as-arm-assembly-error-junk-at-end-of-line-or-u)
+* https://stackoverflow.com/questions/31375991/how-to-address-errors-from-gcc-cross-compiler-for-arm7-target
+
 # optimization
 * [ARM-NEON memory hazards](http://hardwarebug.org/2008/12/31/arm-neon-memory-hazards/)
 * [Maximum optimization of element wise multiplication via ARM NEON assembly](https://stackoverflow.com/questions/12777483/maximum-optimization-of-element-wise-multiplication-via-arm-neon-assembly)
