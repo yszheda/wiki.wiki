@@ -23,13 +23,17 @@
 # VFP vs. NEON
 * [ARM Cortex-A8: Whats the difference between VFP and NEON](https://stackoverflow.com/questions/4097034/arm-cortex-a8-whats-the-difference-between-vfp-and-neon)
 
-# timing
+# performance measure
+* https://stackoverflow.com/questions/6383826/how-to-measure-arm-performance
+## timing
+* [ARM: 3.4.1. Instruction timing tables](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.ddi0409g/BCGEBCEI.html)
 * [Neon instruction timing/latency](https://community.arm.com/tools/f/discussions/757/neon-instruction-timing-latency)
 * https://stackoverflow.com/questions/24093457/regarding-arm-instruction-timing
 * https://stackoverflow.com/questions/32719767/cycles-per-instruction-in-delay-loop-on-arm/32720724
 
 # Tools
 * http://szeged.github.io/nevada/
+* http://pulsar.webshaker.net/ccc/index.php
 
 # References
 * https://community.arm.com/tags/neon
