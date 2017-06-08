@@ -20,3 +20,5 @@
 # Trouble-shooting
 ## OpenCL error:Unknown error \n Retrieving OpenCL platforms failed. \n Failed to create OpenCL context.
 * https://community.arm.com/graphics/f/discussions/6358/sdk-samples-running-on-cpu-instead-of-gpu
+* [[SOLVED] Mali OpenCL SDK sample code won't run](https://forum.odroid.com/viewtopic.php?f=99&t=6653)
+* [OpenCL on Ubuntu?](https://forum.odroid.com/viewtopic.php?f=95&t=5559)
