@@ -14,3 +14,7 @@
 * https://www.arm.com/zh/products/multimedia/mali-gpu/ultra-low-power/mali-400.php
 * https://stackoverflow.com/questions/26795921/does-android-support-opencl
 * https://stackoverflow.com/questions/9005352/how-to-use-opencl-on-android
+
+# Trouble-shooting
+## OpenCL error:Unknown error \n Retrieving OpenCL platforms failed. \n Failed to create OpenCL context.
+* https://community.arm.com/graphics/f/discussions/6358/sdk-samples-running-on-cpu-instead-of-gpu
