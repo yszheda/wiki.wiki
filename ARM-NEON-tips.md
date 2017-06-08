@@ -26,6 +26,7 @@
 # timing
 * [Neon instruction timing/latency](https://community.arm.com/tools/f/discussions/757/neon-instruction-timing-latency)
 * https://stackoverflow.com/questions/24093457/regarding-arm-instruction-timing
+* https://stackoverflow.com/questions/32719767/cycles-per-instruction-in-delay-loop-on-arm/32720724
 
 # Tools
 * http://szeged.github.io/nevada/
