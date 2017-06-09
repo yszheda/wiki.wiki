@@ -32,6 +32,14 @@
 * https://stackoverflow.com/questions/24093457/regarding-arm-instruction-timing
 * https://stackoverflow.com/questions/32719767/cycles-per-instruction-in-delay-loop-on-arm/32720724
 
+* get clock cycle:
+* * [[VIP]Compute clock cycle count on ARM Cortex-a8 BeagleBone Black](https://stackoverflow.com/questions/34081183/compute-clock-cycle-count-on-arm-cortex-a8-beaglebone-black/34139020#34139020)
+* * [[VIP]How to measure program execution time in ARM Cortex-A8 processor?](https://stackoverflow.com/questions/3247373/how-to-measure-program-execution-time-in-arm-cortex-a8-processor)
+* * [[SOLVED] Cortex-A9 cycle counter access](https://archlinuxarm.org/forum/viewtopic.php?f=23&t=3291)
+* * Build Kernel Module
+* * * [How do you create a loadable kernel module for Android?](https://stackoverflow.com/questions/6282669/how-do-you-create-a-loadable-kernel-module-for-android)
+* * * [Android-Build-Kernel-Modules-HOWTO.txt](https://github.com/marco-pratesi/android/blob/master/HOWTOs/Android-Build-Kernel-Modules-HOWTO.txt)
+
 # Tools
 * http://szeged.github.io/nevada/
 * http://pulsar.webshaker.net/ccc/index.php
