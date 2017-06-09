@@ -46,3 +46,8 @@ adb shell dumpsys
 ## Static linking against glibc, can't use --gc-sections
 * https://github.com/longsleep/build-pine64-image/issues/9
 * [编译busybox-1.26](http://tianwaifeixian.leanote.com/post/%E7%BC%96%E8%AF%91busybox-1.26)
+
+# Tools
+* [Android Tools](http://elinux.org/Android_Tools)
+* https://stackoverflow.com/questions/12166917/android-how-to-strace-an-app-using-adb-shell-am-start
+* [Android学习系列(29)--App调试的几个命令实践](http://www.cnblogs.com/qianxudetianxia/archive/2012/05/14/2497073.html)
