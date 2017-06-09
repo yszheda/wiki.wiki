@@ -30,4 +30,19 @@ adb shell dumpsys
 * [Busybox FAQ](https://www.busybox.net/FAQ.html)
 * [为Android加入busybox工具(三篇)](http://blog.csdn.net/chuekup/article/details/8471900)
 * [busybox1.9编译错误问题解决方法](http://blog.csdn.net/crazyervip/article/details/2046864)
+## warnings as errors
 * [Ignoring "set but not used [-Wunused-but-set-variable]" error in Wireshark](https://ask.wireshark.org/questions/34365/ignoring-set-but-not-used-wunused-but-set-variable-error-in-wireshark)
+## static cannot use -fsanitize=address
+* [Google wiki: AddressSanitizer](https://github.com/google/sanitizers/wiki/AddressSanitizer)
+* [Clang 5 documentation: AddressSanitizer](https://clang.llvm.org/docs/AddressSanitizer.html)
+* [gcc: 3.11 Program Instrumentation Options](https://gcc.gnu.org/onlinedocs/gcc/Instrumentation-Options.html)
+* [利用Address Sanitizer工具检查内存访问错误](https://wizardforcel.gitbooks.io/100-gcc-tips/content/address-sanitizer.html)
+* [Address-Sanitizer(ASAN): 一個 C/C++ 記憶體偵錯的工具](https://tech.mozilla.com.tw/posts/4282/address-sanitizerasan-%E4%B8%80%E5%80%8B-cc-%E8%A8%98%E6%86%B6%E9%AB%94%E5%81%B5%E9%8C%AF%E7%9A%84%E5%B7%A5%E5%85%B7)
+## -llsan not found
+## modutils-24.c query_module undefined
+* https://dev.openwrt.org/ticket/7460
+* https://dev.openwrt.org/ticket/8933#no2
+* [编译busybox-1.3.2的时候遇到的错误解决办法](http://blog.csdn.net/qiaoliang328/article/details/4724507)
+## Static linking against glibc, can't use --gc-sections
+* https://github.com/longsleep/build-pine64-image/issues/9
+* [编译busybox-1.26](http://tianwaifeixian.leanote.com/post/%E7%BC%96%E8%AF%91busybox-1.26)
