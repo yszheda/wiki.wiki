@@ -39,6 +39,9 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 ## uses VFP register arguments, output does not
 * [libOpenCL.so uses VFP register arguments, output does not](https://stackoverflow.com/questions/22989766/libopencl-so-uses-vfp-register-arguments-output-does-not)
 
+# Linux kernel
+* https://stackoverflow.com/questions/38287313/error-when-compiling-linux-kernel-3-2-for-arm
+
 # debug
 ## gdb
 * [gdbserver man](https://sourceware.org/gdb/onlinedocs/gdb/gdbserver-man.html)
