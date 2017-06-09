@@ -4,6 +4,8 @@
 * * ***[[PracticalVim]]***
 * * ***[[strace]]***
 * * ***[[git tips]]***
+* * ***[[Linux Network Tools]]***
+* * ***[[Docker]]***
 
 * ***[[C++]]***
 * * ***[[EMC++ Reading Notes]]***
@@ -19,6 +21,11 @@
 * * * ***[[ARM NEON Programmer’s Guide Reading Notes]]***
 * * * ***[[ARM NEON tips]]***
 * * * ***[[ARM tips]]***
+* * ***[[CUDA]]***
+* * * ***[[CUDA Handbook Notes]]***
+* * * ***[[CUDA Reading List]]***
+* * OpenCL
+* * * ***[[OpenCL Tips]]***
 
 * Android
 * * ***[[adb tips]]***
