@@ -311,3 +311,10 @@ $ git index-pack
 === git error: RPC failed; curl 56 GnuTLS ===
 * https://stackoverflow.com/questions/38378914/git-error-rpc-failed-curl-56-gnutls
 * [Rebuilding git with `openssl` instead of `gnutls`](http://devopscube.com/gnutls-handshake-failed-aws-codecommit/)
+
+Error in `dpkg-buildpackage`:  failed to sign
+
+```
+dpkg-buildpackage -uc -us
+```
+* https://serverfault.com/questions/191785/how-can-i-properly-sign-a-package-i-modified-and-recompiled
