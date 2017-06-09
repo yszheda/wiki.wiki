@@ -17,6 +17,11 @@
 * https://stackoverflow.com/questions/26795921/does-android-support-opencl
 * https://stackoverflow.com/questions/9005352/how-to-use-opencl-on-android
 
+* [ARM Mali T764 的Linux下OpenCL 的binary哪里找？](https://community.arm.com/cn/f/discussions/4781/arm-mali-t764-linux-opencl-binary)
+* [哪里找Mali-T764的OpenCL在Linux下的binary](http://developer.t-firefly.com/thread-798-1-1.html)
+* [How to enable Opencl support on hikey960?](https://discuss.96boards.org/t/how-to-enable-opencl-support-on-hikey960/2027)
+* https://bbs.alpha-star.org/%E8%BD%AF%E4%BB%B6%E4%BA%A4%E6%B5%81
+
 # Trouble-shooting
 ## OpenCL error:Unknown error \n Retrieving OpenCL platforms failed. \n Failed to create OpenCL context.
 * https://community.arm.com/graphics/f/discussions/6358/sdk-samples-running-on-cpu-instead-of-gpu
