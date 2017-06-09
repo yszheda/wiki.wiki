@@ -13,6 +13,13 @@
 * * ARM NEON
 * * * ***[[ARM NEON Programmer’s Guide Reading Notes]]***
 * * * ***[[ARM NEON tips]]***
+* * * ***[[ARM tips]]***
+
+* Android
+* * ***[[adb tips]]***
+* * ***[[Android NDK tips]]***
+* * ***[[Android tips]]***
+
 
 * cocos2d-x
 * * ***[[[cocos2dx]Debug]]***
