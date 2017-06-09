@@ -11,7 +11,7 @@
 * * ***[[CPP11 Tips]]***
 
 * Lua
-* ***[[[Lua]debug]]***
+* * ***[[[Lua]debug]]***
 
 * ***[[Parallel Programming]]***
 * * ARM NEON
