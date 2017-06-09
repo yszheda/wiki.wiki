@@ -3,6 +3,7 @@
 * * ***[[Vim Tips]]***
 * * ***[[PracticalVim]]***
 * * ***[[strace]]***
+* * ***[[git tips]]***
 
 * ***[[C++]]***
 * * ***[[EMC++ Reading Notes]]***
