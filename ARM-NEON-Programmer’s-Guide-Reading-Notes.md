@@ -98,6 +98,15 @@ int main (void)
 }
 ```
 
+# Chap. 5 Optimizing NEON Code
+## 5.2 Scheduling
+### 5.2.1 NEON instruction scheduling
+### 5.2.2 Mixed ARM and NEON instruction sequences
+### 5.2.3 Passing data between ARM general-purpose registers and NEON registers
+> Use the `VMOV` instruction to pass data from NEON registers to ARM registers. However, this is slow especially on Cortex-A8. 
+### 5.2.4 Dual issue for NEON instructions
+### 5.2.6 Optimizations by variable spreading
+### 5.2.7 Optimizations when using lengthening instructions
 
 # Chap.6 NEON Code Examples with Intrinsics
 ## 6.2 Handling non-multiple array lengths
