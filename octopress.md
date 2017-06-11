@@ -1,4 +1,5 @@
-
+# image caption #
+* http://blog.zerosharp.com/image-captions-for-octopress/
 
 # 3.0 #
 * http://octopress.org/2015/01/15/octopress-3.0-is-coming/
@@ -65,3 +66,18 @@
 * https://github.com/imathis/octopress/issues/267
 * https://github.com/jekyll/jekyll/issues/960
 * http://jokry.com/2012/03/08/octopress/
+## Liquid Exception: invalid byte sequence in UTF-8 in atom.xml
+* https://groups.google.com/forum/#!topic/octopress/wnMsjO16pfU
+* http://tokkonopapa.github.io/blog/2013/08/04/liquid-exception-error/
+* http://ishowshao.com/blog/2014/05/23/liquid-exception-invalid-byte-sequence-in-utf-8-in-atom-dot-xml/
+* http://never.doubting.me/2013/04/18/2013-04-18-setup-octopress-on-github-step-by-step/
+* https://gist.github.com/RickCogley/4571479
+## plugins/pygments_code.rb:14:in `highlight': undefined method `[]' for nil:NilClass
+delete `.pygments-cache`
+
+* https://github.com/imathis/octopress/issues/1427
+## Error in building yajl-ruby 1.2.1
+Use Ruby 2.3.3 instead of 2.4.
+
+* https://stackoverflow.com/questions/13548007/failing-to-install-ruby-gem-yajl-ruby
+* https://stackoverflow.com/questions/42477107/error-to-bundle-install-yajl-ruby
