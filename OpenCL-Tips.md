@@ -12,6 +12,7 @@
 # Support
 * [Embedded OpenCL Hardware](http://www.soa-world.de/echelon/2014/10/embedded-opencl-hardware.html)
 * https://www.khronos.org/conformance/adopters/conformant-products#opencl
+* [How to enable OpenCL on Nexus 5](https://maxlv.net/how-to-enable-opencl-on-nexus-5/)
 
 ## ARM Mali
 * [Mali-400 GPU's OpenCL support](https://community.arm.com/graphics/f/discussions/3481/mali-400-gpu-s-opencl-support?pi69=75)
@@ -38,6 +39,11 @@
 * https://developer.qualcomm.com/software/adreno-gpu-sdk/tools
 * https://developer.qualcomm.com/forum/qdn-forums/mobile-technologies/mobile-gaming-graphics-optimization-adreno/27201
 * https://developer.qualcomm.com/forum/qdn-forums/software/adreno-gpu-sdk/29883
+
+* https://developer.qualcomm.com/blog/start-cooking-heterogeneous-computing-tools-qdn
+* https://developer.qualcomm.com/blog/matrix-multiply-adreno-gpus-part-1-opencl-optimization
+* https://developer.qualcomm.com/blog/matrix-multiply-adreno-gpus-part-2-host-code-and-kernel
+* https://developer.qualcomm.com/blog/better-opencl-performance-qualcomm-adreno-gpu-memory-optimization
 
 # Trouble-shooting
 ## OpenCL error:Unknown error \n Retrieving OpenCL platforms failed. \n Failed to create OpenCL context.
