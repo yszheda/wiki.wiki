@@ -32,9 +32,14 @@
 
 * [ARM嵌入式系统上OpenCL测试](http://blog.sina.com.cn/s/blog_d733e5170102wva6.html)
 
+
 ### Devboards
 * https://community.arm.com/graphics/f/discussions/6275/mali-gpu-opencl-board
 * https://community.arm.com/graphics/f/discussions/2273/mali-gpu-development-boards
+* https://community.arm.com/graphics/f/discussions/4657/board-with-full-opencl-support
+* https://community.arm.com/graphics/m/videos-files/256
+* https://community.arm.com/graphics/f/discussions/4319/opencl-mali-t7xx-user-space-driver
+* https://community.arm.com/graphics/f/discussions/5738/opencl-threads-on-mali-t628
 
 ### Firefly-RK3399
 * http://wiki.t-firefly.com/index.php/Firefly-RK3399
