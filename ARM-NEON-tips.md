@@ -56,3 +56,10 @@
 * [YUV转RGB（NV21-ARGB）的Neon优化代码](http://blog.csdn.net/jxt1234and2010/article/details/46620001)
 * [neon指令进行yuv420到rgb24转换效率](http://blog.csdn.net/alien75/article/details/7377179)
 * [ARM平台YUV转RGB888](http://blog.csdn.net/novawl/article/details/5606777)
+
+* [YUV / RGB 格式及快速转换算法](http://general.blog.51cto.com/927298/294891)
+* [[转]RGB与YUV转换](http://www.cppblog.com/shaker/archive/2010/03/26/110607.html)
+
+* https://github.com/opencv/opencv/blob/1304ad1e128ee002b1e158bca0355dea737d1760/3rdparty/libwebp/dsp/yuv.c
+* https://github.com/opencv/opencv/blob/1304ad1e128ee002b1e158bca0355dea737d1760/3rdparty/libwebp/dsp/dsp.h
+* https://github.com/opencv/opencv/blob/1304ad1e128ee002b1e158bca0355dea737d1760/3rdparty/libwebp/dsp/upsampling_neon.c
