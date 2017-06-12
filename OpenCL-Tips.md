@@ -11,6 +11,7 @@
 
 # Support
 * [Embedded OpenCL Hardware](http://www.soa-world.de/echelon/2014/10/embedded-opencl-hardware.html)
+* https://www.khronos.org/conformance/adopters/conformant-products#opencl
 
 ## ARM Mali
 * [Mali-400 GPU's OpenCL support](https://community.arm.com/graphics/f/discussions/3481/mali-400-gpu-s-opencl-support?pi69=75)
@@ -27,6 +28,8 @@
 * [哪里找Mali-T764的OpenCL在Linux下的binary](http://developer.t-firefly.com/thread-798-1-1.html)
 * [How to enable Opencl support on hikey960?](https://discuss.96boards.org/t/how-to-enable-opencl-support-on-hikey960/2027)
 * https://bbs.alpha-star.org/%E8%BD%AF%E4%BB%B6%E4%BA%A4%E6%B5%81
+
+* [ARM嵌入式系统上OpenCL测试](http://blog.sina.com.cn/s/blog_d733e5170102wva6.html)
 
 ### Firefly-RK3399
 * http://wiki.t-firefly.com/index.php/Firefly-RK3399
