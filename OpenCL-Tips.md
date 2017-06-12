@@ -2,6 +2,7 @@
 * [[VIP] OpenCL Resources](https://github.com/KhronosGroup/Khronosdotorg/blob/master/api/opencl/resources.md)
 * [Offline Compiler for OpenGL ES shaders and OpenCL kernels](https://developer.arm.com/products/software-development-tools/graphics-development-tools/mali-offline-compiler)
 * https://community.arm.com/graphics/f/discussions/3305/is-there-an-opencl-performance-guide-for-mali
+* https://www.gitbook.com/book/chenxiaowei/heterogeneous-computing-with-opencl2-0/details
 
 # Install
 * [Getting Started with OpenCL on Android](http://arrayfire.com/getting-started-with-opencl-on-android/)
@@ -9,6 +10,9 @@
 * [OpenCL on arm linux](http://krblogs.com/post/64565799647/opencl-on-arm-linux)
 
 # Support
+* [Embedded OpenCL Hardware](http://www.soa-world.de/echelon/2014/10/embedded-opencl-hardware.html)
+
+## ARM Mali
 * [Mali-400 GPU's OpenCL support](https://community.arm.com/graphics/f/discussions/3481/mali-400-gpu-s-opencl-support?pi69=75)
 * [Android Devices With OpenCL support](https://docs.google.com/spreadsheets/d/1Mpzfl2NmLUVSAjIph77-FOsJeuyD9Xjha89r5iHw1hI/edit#gid=0)
 * [OpenCL on Mobile Devices](https://arrayfire.com/opencl-on-mobile-devices/)
@@ -17,10 +21,20 @@
 * https://stackoverflow.com/questions/26795921/does-android-support-opencl
 * https://stackoverflow.com/questions/9005352/how-to-use-opencl-on-android
 
+* https://developer.arm.com/products/software/mali-drivers/user-space
+
 * [ARM Mali T764 的Linux下OpenCL 的binary哪里找？](https://community.arm.com/cn/f/discussions/4781/arm-mali-t764-linux-opencl-binary)
 * [哪里找Mali-T764的OpenCL在Linux下的binary](http://developer.t-firefly.com/thread-798-1-1.html)
 * [How to enable Opencl support on hikey960?](https://discuss.96boards.org/t/how-to-enable-opencl-support-on-hikey960/2027)
 * https://bbs.alpha-star.org/%E8%BD%AF%E4%BB%B6%E4%BA%A4%E6%B5%81
+
+### Firefly-RK3399
+* http://wiki.t-firefly.com/index.php/Firefly-RK3399
+
+## Adreno GPU
+* https://developer.qualcomm.com/software/adreno-gpu-sdk/tools
+* https://developer.qualcomm.com/forum/qdn-forums/mobile-technologies/mobile-gaming-graphics-optimization-adreno/27201
+* https://developer.qualcomm.com/forum/qdn-forums/software/adreno-gpu-sdk/29883
 
 # Trouble-shooting
 ## OpenCL error:Unknown error \n Retrieving OpenCL platforms failed. \n Failed to create OpenCL context.
