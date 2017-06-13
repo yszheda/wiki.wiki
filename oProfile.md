@@ -3,7 +3,7 @@ http://oprofile.sourceforge.net
 # Install
 * [ubuntu 安装OProfile](http://sunnyshineboy.blog.163.com/blog/static/20281511820121127962274/)
 * https://unix.stackexchange.com/questions/160517/configuration-error-iberty-library-not-found
-* [交叉编译OProfile到Android步骤](http://ljgabc.github.io/2015/02/11/2015-02-11-%E4%BA%A4%E5%8F%89%E7%BC%96%E8%AF%91OProfile%E5%88%B0Android%E6%AD%A5%E9%AA%A4/)
+* [[可用] 交叉编译OProfile到Android步骤](http://ljgabc.github.io/2015/02/11/2015-02-11-%E4%BA%A4%E5%8F%89%E7%BC%96%E8%AF%91OProfile%E5%88%B0Android%E6%AD%A5%E9%AA%A4/)
 * [移植OProfile到Android](http://ljgabc.github.io/2014/01/18/2014-01-18-%E7%A7%BB%E6%A4%8DOProfile%E5%88%B0Android/)
 * [Linux 在海思3516上移植Oprofile](http://www.cnblogs.com/lovesaber/archive/2012/01/07/2315999.html)
 * [Android 5.1 上运行Oprofile 虚拟机与nexus](http://blog.csdn.net/lqc1992/article/details/48948325)
