@@ -18,6 +18,12 @@ http://oprofile.sourceforge.net
 ## C compiler cannot create executables
 * https://stackoverflow.com/questions/8941143/configure-failing-with-android-ndk-standalone-toolchain
 
+## ld: error: cannot open crtbegin_dynamic.o
+* [Android imx6平台 iw移植笔记](http://www.lai18.com/content/2050675.html)
+* https://github.com/tensorflow/tensorflow/issues/9016
+* [Android下libdvbpsi的使用](http://blog.csdn.net/coroutines/article/details/8131625)
+* [HOWTO Cross compiling on Android](https://gist.github.com/Tydus/11109634)
+
 # References
 
 * [oProfile的安装与使用](http://www.lenky.info/archives/2012/03/1371)
