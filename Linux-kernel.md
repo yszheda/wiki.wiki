@@ -1,0 +1,1 @@
+* [Building a Linux kernel module without the exact kernel headers](https://glandium.org/blog/?p=2664)
