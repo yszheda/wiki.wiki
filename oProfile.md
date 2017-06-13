@@ -4,6 +4,7 @@ http://oprofile.sourceforge.net
 * [ubuntu 安装OProfile](http://sunnyshineboy.blog.163.com/blog/static/20281511820121127962274/)
 * https://unix.stackexchange.com/questions/160517/configuration-error-iberty-library-not-found
 * [交叉编译OProfile到Android步骤](http://ljgabc.github.io/2015/02/11/2015-02-11-%E4%BA%A4%E5%8F%89%E7%BC%96%E8%AF%91OProfile%E5%88%B0Android%E6%AD%A5%E9%AA%A4/)
+* [移植OProfile到Android](http://ljgabc.github.io/2014/01/18/2014-01-18-%E7%A7%BB%E6%A4%8DOProfile%E5%88%B0Android/)
 * [Linux 在海思3516上移植Oprofile](http://www.cnblogs.com/lovesaber/archive/2012/01/07/2315999.html)
 * [Android 5.1 上运行Oprofile 虚拟机与nexus](http://blog.csdn.net/lqc1992/article/details/48948325)
 * [Android性能测试工具--Oprofile](http://blog.csdn.net/louieuser/article/details/6152175)
@@ -23,6 +24,7 @@ http://oprofile.sourceforge.net
 * [使用 OProfile 进行性能分析](http://hutaow.com/blog/2013/12/29/performance-analysis-with-oprofile/)
 * [Linux下运行OProfile进行系统性能分析](http://blog.csdn.net/nanjianhui/article/details/6454812)
 * [Oprofile分析（android oprofile性能分析）](http://www.cnblogs.com/wenrenhua08/p/3934300.html)
+* [Oprofile-1.0.0使用方法](http://ljgabc.github.io/2015/03/16/2015-03-16-Oprofile-1-0-0%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95/)
 
 * [[-] ARM 的 Oprofile](https://blog.richliu.com/2009/12/12/820/arm-%E7%9A%84-oprofile)
 * [Xilinx: 如何使用oprofile对软件做profiling](https://forums.xilinx.com/t5/%E5%B5%8C%E5%85%A5%E5%BC%8F%E5%B7%A5%E5%85%B7%E4%B8%8EIP/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8oprofile%E5%AF%B9%E8%BD%AF%E4%BB%B6%E5%81%9Aprofiling/td-p/397453)
