@@ -6,6 +6,7 @@ http://oprofile.sourceforge.net
 * [交叉编译OProfile到Android步骤](http://ljgabc.github.io/2015/02/11/2015-02-11-%E4%BA%A4%E5%8F%89%E7%BC%96%E8%AF%91OProfile%E5%88%B0Android%E6%AD%A5%E9%AA%A4/)
 * [Linux 在海思3516上移植Oprofile](http://www.cnblogs.com/lovesaber/archive/2012/01/07/2315999.html)
 * [Android 5.1 上运行Oprofile 虚拟机与nexus](http://blog.csdn.net/lqc1992/article/details/48948325)
+* [Android性能测试工具--Oprofile](http://blog.csdn.net/louieuser/article/details/6152175)
 
 ## popt
 * http://www.linuxfromscratch.org/blfs/view/8.0/general/popt.html
