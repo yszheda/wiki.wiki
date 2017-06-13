@@ -10,7 +10,7 @@ http://oprofile.sourceforge.net
 * [oProfile的安装与使用](http://www.lenky.info/archives/2012/03/1371)
 * [使用 OProfile 进行性能分析](http://hutaow.com/blog/2013/12/29/performance-analysis-with-oprofile/)
 * [Linux下运行OProfile进行系统性能分析](http://blog.csdn.net/nanjianhui/article/details/6454812)
-
+* [Oprofile分析（android oprofile性能分析）](http://www.cnblogs.com/wenrenhua08/p/3934300.html)
 
 * [[-] ARM 的 Oprofile](https://blog.richliu.com/2009/12/12/820/arm-%E7%9A%84-oprofile)
 * [Xilinx: 如何使用oprofile对软件做profiling](https://forums.xilinx.com/t5/%E5%B5%8C%E5%85%A5%E5%BC%8F%E5%B7%A5%E5%85%B7%E4%B8%8EIP/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8oprofile%E5%AF%B9%E8%BD%AF%E4%BB%B6%E5%81%9Aprofiling/td-p/397453)
