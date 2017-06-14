@@ -24,6 +24,12 @@ http://oprofile.sourceforge.net
 * [Android下libdvbpsi的使用](http://blog.csdn.net/coroutines/article/details/8131625)
 * [HOWTO Cross compiling on Android](https://gist.github.com/Tydus/11109634)
 
+## liberty library not found
+* [[patch]: native binutils build on arm](http://lists.uclibc.org/pipermail/uclibc/2006-August/036947.html)
+* https://dev.openwrt.org/browser/trunk/toolchain/binutils/patches/2.20/112-arm-uclibc-gas-needs-libm.patch?rev=20594
+* https://github.com/openembedded/openembedded/blob/master/recipes/binutils/binutils-2.19.51/binutils-uclibc-gas-needs-libm.patch
+* https://sourceware.org/bugzilla/show_bug.cgi?id=6768
+
 # References
 
 * [oProfile的安装与使用](http://www.lenky.info/archives/2012/03/1371)
