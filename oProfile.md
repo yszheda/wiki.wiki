@@ -10,7 +10,7 @@ http://oprofile.sourceforge.net
 * [Android性能测试工具--Oprofile](http://blog.csdn.net/louieuser/article/details/6152175)
 
 ```
-./configure --with-kernel-support --target=arm-linux-androideabi --host=arm-linux-androideabi --with-kernel=/opt/android-hikey-linaro-4.4-headers/ CFLAGS="-I/opt/popt/include -I/opt/binutils/include -fPIC"  CXXFLAGS="-fPIC -I/opt/popt/include -I/opt/binutils/include" SYSROOT="/opt/android-toolchain/sysroot/usr/lib" LDFLAGS="-L/opt/popt/lib -L/opt/binutils/lib -static -lm" APP_STL="stlport_static"
+./configure --with-kernel-support --target=arm-linux-androideabi --host=arm-linux-androideabi --with-kernel=/opt/android-hikey-linaro-4.4-headers/ CFLAGS="-I/opt/popt/include -I/opt/binutils/include -I/opt/android-ndk-r14b/sources/cxx-stl/system/include -fPIC"  CXXFLAGS="-fPIC -I/opt/popt/include -I/opt/binutils/include -I/opt/android-ndk-r14b/sources/cxx-stl/system/include" SYSROOT="/opt/android-toolchain/sysroot/usr/lib" LDFLAGS="-L/opt/popt/lib -L/opt/binutils/lib -static -lm" APP_STL="stlport_static"
 ```
 
 ## popt
