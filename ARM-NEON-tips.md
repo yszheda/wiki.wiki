@@ -57,6 +57,11 @@
 * [An Introduction to ARM NEON](http://peterdn.com/post/an-introduction-to-ARM-NEON.aspx)
 
 ## rgb yuv
+### 原理
+* https://en.wikipedia.org/wiki/YUV
+* [[转载]图像中YUV420格式解析](http://blog.sciencenet.cn/blog-347232-508778.html)
+* [Planar YUV420 data layout](https://stackoverflow.com/questions/27822017/planar-yuv420-data-layout)
+### Implementation
 * [Fastest YUV420P to RGBA conversion on iOS using the CPU](https://stackoverflow.com/questions/11267693/fastest-yuv420p-to-rgba-conversion-on-ios-using-the-cpu/11271701#11271701)
 * [Github andrechen/yuv2rgb](https://github.com/andrechen/yuv2rgb)
 * [YUV转RGB（NV21-ARGB）的Neon优化代码](http://blog.csdn.net/jxt1234and2010/article/details/46620001)
