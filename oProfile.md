@@ -34,7 +34,15 @@ http://oprofile.sourceforge.net
 Cross compile [zlib](http://www.zlib.net/) and install
 
 ## error: Unable to find clock_gettime function; required by ocount
+// TODO
 
+## iostream: No such file or directory
+```
+APP_STL:=stlport_static
+```
+
+* https://stackoverflow.com/questions/9130429/android-ndk-build-iostream-no-such-file-or-directory
+* https://stackoverflow.com/questions/22604519/iostream-no-such-file-or-directory-in-android-ndk-environment
 
 # References
 
