@@ -61,6 +61,7 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 info all-registers
 ```
 * [How to print register values in gdb?](https://stackoverflow.com/questions/5429137/how-to-print-register-values-in-gdb)
+* [Debugging NEON registers](https://groups.google.com/forum/#!topic/beagleboard/Sw6Cvh4QYkI)
 
 ## strace
 * [android 调试利器之 strace](http://blog.csdn.net/sylin/article/details/8168797)
