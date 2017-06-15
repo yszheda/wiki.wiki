@@ -56,6 +56,18 @@ APP_STL:=stlport_static
 * http://bylnote.blogspot.sg/2014/04/cross-compile-oprofile-for-arm-linux.html
 * https://sourceforge.net/p/oprofile/bugs/245/
 
+##  iostream: No such file or directory
+```
+APP_STL                 := stlport_static
+APP_STL=c++_static
+APP_STL := gnustl_static
+```
+
+* https://developer.android.com/ndk/guides/cpp-support.html?hl=zh-cn
+* https://developer.android.com/ndk/guides/standalone_toolchain.html?hl=zh-cn
+* https://stackoverflow.com/questions/4893403/cant-include-c-headers-like-vector-in-android-ndk
+* [在Android JNI环境下使用C++的几个问题与解决](http://www.xuebuyuan.com/648317.html)
+
 # References
 
 * [IBM: 用 OProfile 彻底了解性能](https://www.ibm.com/developerworks/cn/linux/l-oprof/)
