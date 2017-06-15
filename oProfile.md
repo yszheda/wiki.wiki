@@ -30,6 +30,12 @@ http://oprofile.sourceforge.net
 * https://github.com/openembedded/openembedded/blob/master/recipes/binutils/binutils-2.19.51/binutils-uclibc-gas-needs-libm.patch
 * https://sourceware.org/bugzilla/show_bug.cgi?id=6768
 
+## error: libz library not found; required by libbfd
+Cross compile [zlib](http://www.zlib.net/) and install
+
+## error: Unable to find clock_gettime function; required by ocount
+
+
 # References
 
 * [oProfile的安装与使用](http://www.lenky.info/archives/2012/03/1371)
