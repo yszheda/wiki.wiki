@@ -47,6 +47,13 @@ adb shell dumpsys
 * https://github.com/longsleep/build-pine64-image/issues/9
 * [编译busybox-1.26](http://tianwaifeixian.leanote.com/post/%E7%BC%96%E8%AF%91busybox-1.26)
 
+# SDK
+* https://hub.docker.com/r/chibatching/docker-android-sdk/~/dockerfile/
+## ConstraintLayout
+* https://stackoverflow.com/questions/39252102/how-to-install-android-constraint-layout-tools-outside-of-android-studio-by-usin
+* https://stackoverflow.com/questions/38930654/unable-to-find-and-use-android-constraintlayout-as-before
+* [Android Studio 2.2 NDK/JNI配置](http://www.jianshu.com/p/b667baf10306)
+
 # Tools
 * [Android Tools](http://elinux.org/Android_Tools)
 * https://stackoverflow.com/questions/12166917/android-how-to-strace-an-app-using-adb-shell-am-start
