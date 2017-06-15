@@ -1,3 +1,8 @@
+# reorder op
+* https://stackoverflow.com/questions/2616274/how-do-i-reorder-vector-data-using-arm-neon-intrinsics
+* https://community.arm.com/processors/b/blog/posts/coding-for-neon---part-5-rearranging-vectors
+* [How to shuffle bits and Check high bit value using Neon Intrinsics?](https://community.arm.com/tools/f/discussions/560/how-to-shuffle-bits-and-check-high-bit-value-using-neon-intrinsics)
+* https://stackoverflow.com/questions/37106500/neon-sse-and-interleaving-loads-vs-shuffles
 
 # intrinsics
 * [How to use the multiply and accumulate intrinsics in ARM Cortex-a8?](https://stackoverflow.com/questions/3240440/how-to-use-the-multiply-and-accumulate-intrinsics-in-arm-cortex-a8)
