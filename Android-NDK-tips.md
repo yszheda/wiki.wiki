@@ -5,6 +5,7 @@
 ```
 $NDK_ROOT/build/tools/make_standalone_toolchain.py --arch=arm --force --stl=libc++ --force -v --install-dir=/opt
 /android-toolchain
+/opt/android-ndk-r14b/build/tools/make_standalone_toolchain.py --arch=arm --force --stl=gnustl --force -v --install-dir=/opt/android-toolchain
 ```
 
 # Android.mk / Makefile
