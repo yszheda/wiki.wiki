@@ -9,6 +9,10 @@ http://oprofile.sourceforge.net
 * [Android 5.1 上运行Oprofile 虚拟机与nexus](http://blog.csdn.net/lqc1992/article/details/48948325)
 * [Android性能测试工具--Oprofile](http://blog.csdn.net/louieuser/article/details/6152175)
 
+```
+./configure --with-kernel-support --target=arm-linux-androideabi --host=arm-linux-androideabi --with-kernel=/opt/android-hikey-linaro-4.4-headers/ CFLAGS="-I/opt/popt/include -I/opt/binutils/include -fPIC"  CXXFLAGS="-fPIC -I/opt/popt/include -I/opt/binutils/include" SYSROOT="/opt/android-toolchain/sysroot/usr/lib" LDFLAGS="-L/opt/popt/lib -L/opt/binutils/lib -static -lm" APP_STL="stlport_static"
+```
+
 ## popt
 * http://www.linuxfromscratch.org/blfs/view/8.0/general/popt.html
 
