@@ -52,8 +52,13 @@ APP_STL:=stlport_static
 * https://stackoverflow.com/questions/9130429/android-ndk-build-iostream-no-such-file-or-directory
 * https://stackoverflow.com/questions/22604519/iostream-no-such-file-or-directory-in-android-ndk-environment
 
+##  error: 'AT_BASE_PLATFORM' undeclared (first use in this function)
+* http://bylnote.blogspot.sg/2014/04/cross-compile-oprofile-for-arm-linux.html
+* https://sourceforge.net/p/oprofile/bugs/245/
+
 # References
 
+* [IBM: 用 OProfile 彻底了解性能](https://www.ibm.com/developerworks/cn/linux/l-oprof/)
 * [oProfile的安装与使用](http://www.lenky.info/archives/2012/03/1371)
 * [使用 OProfile 进行性能分析](http://hutaow.com/blog/2013/12/29/performance-analysis-with-oprofile/)
 * [Linux下运行OProfile进行系统性能分析](http://blog.csdn.net/nanjianhui/article/details/6454812)
