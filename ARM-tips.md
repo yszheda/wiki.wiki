@@ -13,6 +13,10 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 ## glibc
 * [Should `arm-none-eabi-gcc` include a `stdio.h`?](https://askubuntu.com/questions/502815/should-arm-none-eabi-gcc-include-a-stdio-h)
 * [fedora20 arm-linux-gcc 找不到stdio.h头文件](http://tieba.baidu.com/p/3266476379)
+* [如何編譯ARM Cross Compiler ToolChain](https://victoryuembeddedlinux.blogspot.sg/2010/08/arm-cross-compiler-toolchain.html)
+* [Cross compiling GLIBC for my ARM SoC](https://unix.stackexchange.com/questions/163765/cross-compiling-glibc-for-my-arm-soc)
+* [GLIBC库交叉编译](http://hezhao2000.blog.163.com/blog/static/1224363672012101253110848/)
+* [How to build GNU cross-compilers](https://rtime.felk.cvut.cz/hw/index.php/How_to_build_GNU_cross-compilers#Glibc)
 
 ## No such file or directory
 * [Trying to run a cross-compiled executable on target device fails with: No such file or directory](https://stackoverflow.com/questions/31929092/trying-to-run-a-cross-compiled-executable-on-target-device-fails-with-no-such-f)
