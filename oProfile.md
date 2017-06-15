@@ -14,6 +14,10 @@ http://oprofile.sourceforge.net
 ```
 
 ## popt
+```
+./configure --with-kernel-support --target=arm-linux-android --host=arm-linux-android  --enable-install-libfd  --prefix=/opt/pop
+```
+
 * http://www.linuxfromscratch.org/blfs/view/8.0/general/popt.html
 
 ## androideabi
