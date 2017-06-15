@@ -69,3 +69,5 @@
 * https://github.com/opencv/opencv/blob/1304ad1e128ee002b1e158bca0355dea737d1760/3rdparty/libwebp/dsp/yuv.c
 * https://github.com/opencv/opencv/blob/1304ad1e128ee002b1e158bca0355dea737d1760/3rdparty/libwebp/dsp/dsp.h
 * https://github.com/opencv/opencv/blob/1304ad1e128ee002b1e158bca0355dea737d1760/3rdparty/libwebp/dsp/upsampling_neon.c
+
+* [OpenCV4Android › YUV colorspace conversion using NEON intrinsics](https://groups.google.com/forum/#!msg/android-opencv/SYwlgTfBO0c/iPH7t22OZGEJ)
