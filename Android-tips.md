@@ -88,6 +88,8 @@ SystemClock.currentThreadTimeMillis()
 * [手把手教你使用Systrace（一）](https://zhuanlan.zhihu.com/p/27331842)
 ## shinyprofiler
 * https://code.google.com/archive/p/shinyprofiler/
+## perf
+* https://wiki.linaro.org/LMG/Engineering/UsingPerfOnAndroid
 
 # AndroidManifest.xml
 * [Android应用程序的debug属性](http://blog.csdn.net/hudashi/article/details/8698142)
