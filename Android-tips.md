@@ -79,7 +79,7 @@ SystemClock.currentThreadTimeMillis()
 * [Simpleperf介绍](http://www.jianshu.com/p/90f4afbdd2ae)
 * [另一个Android性能剖析工具——simpleperf](https://zhuanlan.zhihu.com/p/25277481)
 * [Profile 工具系列之四：simpleperf](http://blog.csdn.net/zsl_oo7/article/details/72799628)
-### cpu-cycles are not supported
+### Event type 'cpu-cycles' is not supported by the kernel
 * https://stackoverflow.com/questions/42114783/simpleperf-cpu-cycles-not-supported-in-android-devices
 ## Systrace
 * [手把手教你使用Systrace（一）](https://zhuanlan.zhihu.com/p/27331842)
