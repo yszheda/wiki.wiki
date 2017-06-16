@@ -72,6 +72,9 @@ info all-registers
 
 
 # profile
+* https://en.wikipedia.org/wiki/List_of_performance_analysis_tools
+## gprof
+* [[!]Tutorial: Using GNU Profiling (gprof) with ARM Cortex-M](https://mcuoneclipse.com/2015/08/23/tutorial-using-gnu-profiling-gprof-with-arm-cortex-m/)
 ## SystemTap
 * [SystemTap for Android](https://sourceware.org/systemtap/wiki/SystemTapOnAndroidARM)
 * [移植安装SystemTap到Android的板子上](https://my.oschina.net/mopidick/blog/160787)
