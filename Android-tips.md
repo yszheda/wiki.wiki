@@ -85,6 +85,8 @@ SystemClock.currentThreadTimeMillis()
 * https://stackoverflow.com/questions/42114783/simpleperf-cpu-cycles-not-supported-in-android-devices
 ## Systrace
 * [手把手教你使用Systrace（一）](https://zhuanlan.zhihu.com/p/27331842)
+## shinyprofiler
+* https://code.google.com/archive/p/shinyprofiler/
 
 # AndroidManifest.xml
 * [Android应用程序的debug属性](http://blog.csdn.net/hudashi/article/details/8698142)
