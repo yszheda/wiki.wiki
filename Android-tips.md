@@ -64,5 +64,15 @@ adb shell dumpsys
 * [Android 5.0 运行Linux C++程序?](https://www.zhihu.com/question/30575223)
 
 # Profile
+* [有什么比较好用的android ndk c/c++性能分析工具吗？](https://github.com/android-cn/android-discuss/issues/282)
+## ndk-perf / fplutil
 * [Profiling native NDK code in Android](https://www.virag.si/2015/08/profiling-native-ndk-code-in-android/)
 * https://google.github.io/fplutil/android_ndk_perf.html
+* [用profiler工具对android ndk程序进行性能分析](http://blog.csdn.net/loushuai/article/details/41550069)
+## simpleperf
+* [Introduction of simpleperf](https://chromium.googlesource.com/android_ndk/+/next/simpleperf/README.md)
+* [Simpleperf介绍](http://www.jianshu.com/p/90f4afbdd2ae)
+* [另一个Android性能剖析工具——simpleperf](https://zhuanlan.zhihu.com/p/25277481)
+* [Profile 工具系列之四：simpleperf](http://blog.csdn.net/zsl_oo7/article/details/72799628)
+## Systrace
+* [手把手教你使用Systrace（一）](https://zhuanlan.zhihu.com/p/27331842)
