@@ -65,6 +65,11 @@ adb shell dumpsys
 
 # Profile
 * [有什么比较好用的android ndk c/c++性能分析工具吗？](https://github.com/android-cn/android-discuss/issues/282)
+## Time Measurement
+```
+SystemClock.currentThreadTimeMillis()
+```
+* [如何正确地统计函数执行时间](https://zhuanlan.zhihu.com/p/22817626)
 ## ndk-perf / fplutil
 * [Profiling native NDK code in Android](https://www.virag.si/2015/08/profiling-native-ndk-code-in-android/)
 * https://google.github.io/fplutil/android_ndk_perf.html
