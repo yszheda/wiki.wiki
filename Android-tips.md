@@ -62,3 +62,7 @@ adb shell dumpsys
 # Cross compile
 ## error: only position independent executables (PIE) are supported.
 * [Android 5.0 运行Linux C++程序?](https://www.zhihu.com/question/30575223)
+
+# Profile
+* [Profiling native NDK code in Android](https://www.virag.si/2015/08/profiling-native-ndk-code-in-android/)
+* https://google.github.io/fplutil/android_ndk_perf.html
