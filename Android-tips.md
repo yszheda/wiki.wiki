@@ -70,6 +70,8 @@ adb shell dumpsys
 SystemClock.currentThreadTimeMillis()
 ```
 * [如何正确地统计函数执行时间](https://zhuanlan.zhihu.com/p/22817626)
+## android-ndk-profiler
+* [Android 平台用 Gprof 给 Cocos2d-x 做性能分析](http://leenjewel.github.io/blog/2015/04/17/android-ping-tai-yong-gprof-gei-cocos2d-x-zuo-xing-neng-fen-xi/)
 ## ndk-perf / fplutil
 * [Profiling native NDK code in Android](https://www.virag.si/2015/08/profiling-native-ndk-code-in-android/)
 * https://google.github.io/fplutil/android_ndk_perf.html
