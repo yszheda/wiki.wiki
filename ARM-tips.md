@@ -73,6 +73,7 @@ info all-registers
 
 # profile
 * https://en.wikipedia.org/wiki/List_of_performance_analysis_tools
+* [linux 平台性能分析工具](http://blog.csdn.net/onlyForCloud/article/details/46430667)
 ## gprof
 * [[!]Tutorial: Using GNU Profiling (gprof) with ARM Cortex-M](https://mcuoneclipse.com/2015/08/23/tutorial-using-gnu-profiling-gprof-with-arm-cortex-m/)
 ## SystemTap
