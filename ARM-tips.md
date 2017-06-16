@@ -48,6 +48,19 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 
 # debug
 ## gdb
+
+* On device:
+```
+$ gdbserver localhost:6000 <prog> <arg>
+```
+
+* On host:
+```
+$ adb forward tcp:6000 tcp:6000
+$ gdb <prog>
+(gdb) target remote :6000
+```
+
 * [gdbserver man](https://sourceware.org/gdb/onlinedocs/gdb/gdbserver-man.html)
 * [gdbserver-remote-debug-測試](http://kezeodsnx.pixnet.net/blog/post/31901130-gdbserver-remote-debug-%E6%B8%AC%E8%A9%A6)
 * [Command Line Programming and Debugging with GDB](https://mcuoneclipse.com/2015/03/25/command-line-programming-and-debugging-with-gdb/)
