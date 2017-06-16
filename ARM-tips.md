@@ -102,3 +102,7 @@ info all-registers
 * https://stackoverflow.com/questions/9795132/measure-executing-time-on-arm-cortex-a8-using-hardware-counter
 * [Cortex-A7 instruction cycle timings](http://hardwarebug.org/2014/05/15/cortex-a7-instruction-cycle-timings/)
 * https://stackoverflow.com/questions/38355831/measuring-clock-cycle-count-on-cortex-m7
+
+PMU
+
+* [How to Use Performance Monitor Unit(PMU) of 64-bit ARMv8-A in Linux](http://zhiyisun.github.io/2016/03/02/How-to-Use-Performance-Monitor-Unit-(PMU)-of-64-bit-ARMv8-A-in-Linux.html)
