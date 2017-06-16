@@ -76,3 +76,6 @@ adb shell dumpsys
 * [Profile 工具系列之四：simpleperf](http://blog.csdn.net/zsl_oo7/article/details/72799628)
 ## Systrace
 * [手把手教你使用Systrace（一）](https://zhuanlan.zhihu.com/p/27331842)
+
+# AndroidManifest.xml
+* [Android应用程序的debug属性](http://blog.csdn.net/hudashi/article/details/8698142)
