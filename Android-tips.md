@@ -66,6 +66,9 @@ adb shell dumpsys
 # Profile
 * [有什么比较好用的android ndk c/c++性能分析工具吗？](https://github.com/android-cn/android-discuss/issues/282)
 * https://stackoverflow.com/questions/7704704/android-is-there-any-tool-for-profiling-native-code
+* [Android性能调优工具TraceView介绍](http://blog.csdn.net/wulong710/article/details/41895517)
+* [Performance Tuning On Android](http://blog.venmo.com/hf2t3h4x98p5e13z82pl8j66ngcmry/performance-tuning-on-android)
+* [Android性能优化典范 - 第1季](http://hukai.me/android-performance-patterns/)
 ## Time Measurement
 ```
 SystemClock.currentThreadTimeMillis()
