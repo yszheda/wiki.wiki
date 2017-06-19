@@ -55,6 +55,7 @@
 # References
 * https://community.arm.com/tags/neon
 * [An Introduction to ARM NEON](http://peterdn.com/post/an-introduction-to-ARM-NEON.aspx)
+* https://stackoverflow.com/questions/2851421/is-there-a-good-reference-for-arm-neon-intrinsics
 
 ## rgb yuv
 ### 原理
