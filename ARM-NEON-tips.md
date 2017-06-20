@@ -40,6 +40,7 @@
 * https://stackoverflow.com/questions/32719767/cycles-per-instruction-in-delay-loop-on-arm/32720724
 
 * get clock cycle:
+* * https://stackoverflow.com/questions/44437204/how-to-profile-number-of-cycles-stalled-between-two-instructions-in-arm-neon
 * * [[VIP]Compute clock cycle count on ARM Cortex-a8 BeagleBone Black](https://stackoverflow.com/questions/34081183/compute-clock-cycle-count-on-arm-cortex-a8-beaglebone-black/34139020#34139020)
 * * [[VIP]How to measure program execution time in ARM Cortex-A8 processor?](https://stackoverflow.com/questions/3247373/how-to-measure-program-execution-time-in-arm-cortex-a8-processor)
 * * [[SOLVED] Cortex-A9 cycle counter access](https://archlinuxarm.org/forum/viewtopic.php?f=23&t=3291)
@@ -60,6 +61,7 @@
 * https://community.arm.com/tags/neon
 * [An Introduction to ARM NEON](http://peterdn.com/post/an-introduction-to-ARM-NEON.aspx)
 * https://stackoverflow.com/questions/2851421/is-there-a-good-reference-for-arm-neon-intrinsics
+* https://stackoverflow.com/questions/28547697/coding-for-arm-neon-how-to-start
 
 ## rgb yuv
 ### 原理
