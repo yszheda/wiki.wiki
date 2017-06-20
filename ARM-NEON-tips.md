@@ -52,6 +52,10 @@
 * http://szeged.github.io/nevada/
 * http://pulsar.webshaker.net/ccc/index.php
 
+# OpenCL
+* [OpenCL with ARM NEON (without Mali GPU) available?](https://stackoverflow.com/questions/37152212/opencl-with-arm-neon-without-mali-gpu-available)
+* [is it possible to execute OpenCL code on ARM CPU (Cortex-a7) using the Mali OpenCL SDK?](https://stackoverflow.com/questions/25263497/is-it-possible-to-execute-opencl-code-on-arm-cpu-cortex-a7-using-the-mali-open)
+
 # References
 * https://community.arm.com/tags/neon
 * [An Introduction to ARM NEON](http://peterdn.com/post/an-introduction-to-ARM-NEON.aspx)
