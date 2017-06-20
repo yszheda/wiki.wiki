@@ -193,3 +193,9 @@ class B
 
 ## C++ Exception ##
 * [!][C++ exception handling internals](https://monoinfinito.wordpress.com/series/exception-handling-in-c/)
+
+
+# getopt #
+* [C++ version of the GNU getopt function](http://www.math.utah.edu/docs/info/libg++_39.html)
+* https://stackoverflow.com/questions/4007112/c-and-command-line-options
+* https://coderwall.com/p/y3xnxg/using-getopt-vs-boost-in-c-to-handle-arguments
