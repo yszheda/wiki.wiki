@@ -13,5 +13,15 @@
 * [What is the curiously recurring template pattern (CRTP)?](http://stackoverflow.com/questions/4173254/what-is-the-curiously-recurring-template-pattern-crtp)
 * [Curiously Recurring Template Pattern (CRTP), AutoLists and C++](http://stackoverflow.com/questions/15149884/curiously-recurring-template-pattern-crtp-autolists-and-c)
 
+# SFINAE
+* https://stackoverflow.com/questions/12726954/how-can-i-partially-specialize-a-class-template-for-all-enums
+* https://stackoverflow.com/questions/1619993/template-specialization-for-enum
+* [Template SFINAE & type-traits](http://shaharmike.com/cpp/sfinae/)
+## enum & template
+* https://stackoverflow.com/questions/1528374/how-can-i-extend-a-lexical-cast-to-support-enumerated-types/1528436#1528436
+* https://stackoverflow.com/questions/4238710/specializing-template-for-enum
+* https://stackoverflow.com/questions/4543720/is-it-possible-to-specialize-a-template-using-a-member-enum
+* https://stackoverflow.com/questions/22721201/specializations-only-for-c-template-function-with-enum-non-type-template-param
+
 # STL
 * [What's New in the C++11 Standard Template Library?](https://www.quantstart.com/articles/Whats-New-in-the-C11-Standard-Template-Library)
