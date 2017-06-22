@@ -60,6 +60,9 @@ adb shell dumpsys
 * https://stackoverflow.com/questions/39375314/android-apk-installation-install-failed-policy-rejected-permission
 * [Android Studio 生成签名的APK](http://blog.csdn.net/renfufei/article/details/50085091)
 
+# Lint
+* https://stackoverflow.com/questions/36860021/gradle-build-execution-failed-for-task-applint
+
 # Tools
 * [Android Tools](http://elinux.org/Android_Tools)
 * https://stackoverflow.com/questions/12166917/android-how-to-strace-an-app-using-adb-shell-am-start
