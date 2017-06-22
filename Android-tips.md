@@ -58,7 +58,7 @@ adb shell dumpsys
 * https://stackoverflow.com/questions/17466227/build-unsigned-apk-with-gradle
 ## apk installation INSTALL_FAILED_POLICY_REJECTED_PERMISSION
 * https://stackoverflow.com/questions/39375314/android-apk-installation-install-failed-policy-rejected-permission
-
+* [Android Studio 生成签名的APK](http://blog.csdn.net/renfufei/article/details/50085091)
 
 # Tools
 * [Android Tools](http://elinux.org/Android_Tools)
