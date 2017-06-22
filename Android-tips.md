@@ -54,6 +54,9 @@ adb shell dumpsys
 * https://stackoverflow.com/questions/38930654/unable-to-find-and-use-android-constraintlayout-as-before
 * [Android Studio 2.2 NDK/JNI配置](http://www.jianshu.com/p/b667baf10306)
 
+# Gradle
+* https://stackoverflow.com/questions/17466227/build-unsigned-apk-with-gradle
+
 # Tools
 * [Android Tools](http://elinux.org/Android_Tools)
 * https://stackoverflow.com/questions/12166917/android-how-to-strace-an-app-using-adb-shell-am-start
