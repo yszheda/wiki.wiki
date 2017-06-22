@@ -1,0 +1,34 @@
+* [Android性能专项测试](https://www.kancloud.cn/digest/itfootballprefermanc/100904)
+* [Android性能优化典范 - 第1季](http://hukai.me/android-performance-patterns/)
+* [GPU Monitor](https://developer.android.com/studio/profile/am-gpu.html)
+
+# Profile
+* [有什么比较好用的android ndk c/c++性能分析工具吗？](https://github.com/android-cn/android-discuss/issues/282)
+* https://stackoverflow.com/questions/7704704/android-is-there-any-tool-for-profiling-native-code
+* [Android性能调优工具TraceView介绍](http://blog.csdn.net/wulong710/article/details/41895517)
+* [Performance Tuning On Android](http://blog.venmo.com/hf2t3h4x98p5e13z82pl8j66ngcmry/performance-tuning-on-android)
+* [Android性能优化典范 - 第1季](http://hukai.me/android-performance-patterns/)
+## Time Measurement
+```
+SystemClock.currentThreadTimeMillis()
+```
+* [如何正确地统计函数执行时间](https://zhuanlan.zhihu.com/p/22817626)
+## android-ndk-profiler
+* [Android 平台用 Gprof 给 Cocos2d-x 做性能分析](http://leenjewel.github.io/blog/2015/04/17/android-ping-tai-yong-gprof-gei-cocos2d-x-zuo-xing-neng-fen-xi/)
+## ndk-perf / fplutil
+* [Profiling native NDK code in Android](https://www.virag.si/2015/08/profiling-native-ndk-code-in-android/)
+* https://google.github.io/fplutil/android_ndk_perf.html
+* [用profiler工具对android ndk程序进行性能分析](http://blog.csdn.net/loushuai/article/details/41550069)
+## simpleperf
+* [Introduction of simpleperf](https://chromium.googlesource.com/android_ndk/+/next/simpleperf/README.md)
+* [Simpleperf介绍](http://www.jianshu.com/p/90f4afbdd2ae)
+* [另一个Android性能剖析工具——simpleperf](https://zhuanlan.zhihu.com/p/25277481)
+* [Profile 工具系列之四：simpleperf](http://blog.csdn.net/zsl_oo7/article/details/72799628)
+### Event type 'cpu-cycles' is not supported by the kernel
+* https://stackoverflow.com/questions/42114783/simpleperf-cpu-cycles-not-supported-in-android-devices
+## Systrace
+* [手把手教你使用Systrace（一）](https://zhuanlan.zhihu.com/p/27331842)
+## shinyprofiler
+* https://code.google.com/archive/p/shinyprofiler/
+## perf
+* https://wiki.linaro.org/LMG/Engineering/UsingPerfOnAndroid
