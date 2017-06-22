@@ -1,3 +1,6 @@
+# References
+* [Android官方培训课程中文版](http://hukai.me/android-training-course-in-chinese/index.html)
+
 # Hardware specs
 * https://android.stackexchange.com/questions/6372/how-to-get-hardware-specs-of-android-device
 
