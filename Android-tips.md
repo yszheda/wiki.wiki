@@ -56,6 +56,9 @@ adb shell dumpsys
 
 # Gradle
 * https://stackoverflow.com/questions/17466227/build-unsigned-apk-with-gradle
+## apk installation INSTALL_FAILED_POLICY_REJECTED_PERMISSION
+* https://stackoverflow.com/questions/39375314/android-apk-installation-install-failed-policy-rejected-permission
+
 
 # Tools
 * [Android Tools](http://elinux.org/Android_Tools)
