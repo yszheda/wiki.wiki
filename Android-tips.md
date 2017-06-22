@@ -55,6 +55,7 @@ adb shell dumpsys
 * [Android Studio 2.2 NDK/JNI配置](http://www.jianshu.com/p/b667baf10306)
 
 # Gradle
+* https://guides.gradle.org/using-an-existing-gradle-build/
 * https://stackoverflow.com/questions/17466227/build-unsigned-apk-with-gradle
 ## apk installation INSTALL_FAILED_POLICY_REJECTED_PERMISSION
 * https://stackoverflow.com/questions/39375314/android-apk-installation-install-failed-policy-rejected-permission
