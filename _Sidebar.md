@@ -3,6 +3,7 @@
 * * ***[[Vim Tips]]***
 * * ***[[PracticalVim]]***
 * * ***[[strace]]***
+* * ***[[perf]]***
 * * ***[[git tips]]***
 * * ***[[Linux Network Tools]]***
 * * ***[[Docker]]***
@@ -27,6 +28,7 @@
 * * OpenCL
 * * * ***[[OpenCL Tips]]***
 * * ***[[TBB]]***
+* * ***[[RenderScript]]***
 
 * Android
 * * ***[[adb tips]]***
