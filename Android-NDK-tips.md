@@ -66,3 +66,8 @@ ndk-build NDK_PROJECT_PATH=<proj>
 * https://stackoverflow.com/questions/14156596/ndk-cant-find-the-application-directory
 * [Android问题集锦之四十：Android NDK: Could not find application project directory](http://blog.csdn.net/lincyang/article/details/45971655)
 
+# `ndk-stack`
+
+```
+adb logcat | ./ndk-stack -sym ~/<path>/obj/local/armeabi
+```
