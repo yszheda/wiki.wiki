@@ -15,6 +15,7 @@
 * [人脸识别在Android端的实现](http://blog.ybbz.site/2016/09/03/face-recognition-with-android/)
 * [[問題] Android 如何把 RGBA_8888的格式轉成 YUV](https://www.ptt.cc/bbs/AndroidDev/M.1384615407.A.060.html)
 * [android如何使用图像作为 Allocation 脚本](http://www.itstrike.cn/Question/43b7220d-b09a-4dea-bd09-d457e5de33e1.html)
+* [用 Renderscript 实现高效率的图片模糊效果](http://blog.chengyunfeng.com/?p=596)
 
 # Trouble-shooting
 * https://stackoverflow.com/questions/25082537/android-cant-load-supportv8-renderscript-in-api-17
