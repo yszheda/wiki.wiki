@@ -13,3 +13,4 @@
 * [ScriptC_“name” is not being generated after making a .rs file (in Android Studio with Gradle)](https://stackoverflow.com/questions/24939576/scriptc-name-is-not-being-generated-after-making-a-rs-file-in-android-studio)
 * [Android Renderscript with Gradle](https://stackoverflow.com/questions/21836164/android-renderscript-with-gradle/21842839)
 * [Can't find ScriptC_saturation in BasicRenderScript Sample](https://stackoverflow.com/questions/21854017/cant-find-scriptc-saturation-in-basicrenderscript-sample)
+* [Error with renderscript on android studio 0.2.2](https://stackoverflow.com/questions/17916831/error-with-renderscript-on-android-studio-0-2-2)
