@@ -199,3 +199,9 @@ class B
 * [C++ version of the GNU getopt function](http://www.math.utah.edu/docs/info/libg++_39.html)
 * https://stackoverflow.com/questions/4007112/c-and-command-line-options
 * https://coderwall.com/p/y3xnxg/using-getopt-vs-boost-in-c-to-handle-arguments
+
+
+# enum to string
+* https://stackoverflow.com/questions/5093460/how-to-convert-an-enum-type-variable-to-a-string
+* https://stackoverflow.com/questions/21456262/enum-to-string-in-c11
+* https://stackoverflow.com/questions/28828957/enum-to-string-in-modern-c-and-future-c17-c20
