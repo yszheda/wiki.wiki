@@ -16,3 +16,5 @@
 * [Error with renderscript on android studio 0.2.2](https://stackoverflow.com/questions/17916831/error-with-renderscript-on-android-studio-0-2-2)
 ## non fatal RS error, rsForEach called with null out allocations
 * [rsForEach called with null out allocation](https://stackoverflow.com/questions/24282044/rsforeach-called-with-null-out-allocation)
+## Unable to load BLAS lib, ONLY BNNM will be supported
+* https://stackoverflow.com/questions/39902119/renderscripts-allocation-output-returns-a-black-bitmap
