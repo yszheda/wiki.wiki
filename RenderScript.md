@@ -1,6 +1,9 @@
 * https://developer.android.com/guide/topics/renderscript/compute.html
 * https://stuff.mit.edu/afs/sipb/project/android/docs/guide/topics/renderscript/compute.html
 
+# NDK
+* [NDK中使用RenderScript](http://blog.csdn.net/oDongFangZhiZi/article/details/71439552)
+
 # Examples
 * https://github.com/googlesamples/android-BasicRenderScript
 * https://github.com/AlphaBoom/BlurDemo
