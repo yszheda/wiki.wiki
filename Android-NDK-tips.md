@@ -40,6 +40,8 @@ include $(BUILD_SHARED_LIBRARY)
 ### NEON
 * https://stackoverflow.com/questions/7679363/android-build-system-neon-and-non-neon-builds
 * [USING NEON WITH NDK-BUILD](https://philwrightdev.wordpress.com/2014/09/04/using-neon-with-ndk-build/)
+### c++11
+* https://stackoverflow.com/questions/15616254/enable-c11-support-on-android
 
 # Trouble Shooting
 ## cannot find `-lrt`
