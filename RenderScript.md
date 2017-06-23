@@ -6,6 +6,9 @@
 * https://github.com/AlphaBoom/BlurDemo
 * [Android : Simple and fast image processing with RenderScript](https://medium.com/@qhutch/android-simple-and-fast-image-processing-with-renderscript-2fa8316273e1)
 * [Levels in Renderscript](https://android-developers.googleblog.com/2012/01/levels-in-renderscript.html)
+## convolution
+* https://github.com/mharkus/Image-Processing-Renderscript-Compute/blob/master/src/com/mlst/imageprocessing/rs/convolution.rs
+* https://stackoverflow.com/questions/10090583/how-to-write-a-convolution-multiplication-in-android-renderscript
 
 # Trouble-shooting
 * https://stackoverflow.com/questions/25082537/android-cant-load-supportv8-renderscript-in-api-17
