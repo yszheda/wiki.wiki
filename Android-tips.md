@@ -29,6 +29,11 @@ adb shell dumpsys
 
 * https://stackoverflow.com/questions/15804365/is-there-any-way-to-get-gpu-information
 
+## GPU monitor
+* https://stackoverflow.com/questions/10512706/how-do-i-check-gpu-usage-of-android-device
+* https://stackoverflow.com/questions/32882946/gpu-monitoring-doesnt-work-in-android-studio-1-4
+
+
 # Busybox
 * [Busybox FAQ](https://www.busybox.net/FAQ.html)
 * [为Android加入busybox工具(三篇)](http://blog.csdn.net/chuekup/article/details/8471900)
