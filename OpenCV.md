@@ -12,3 +12,6 @@
 * http://answers.opencv.org/question/63283/opencv30-compile-issues-undefined-references/
 * http://answers.opencv.org/question/18608/android-ndk-many-undefined-references/
 * https://stackoverflow.com/questions/34664456/how-do-i-support-c11-in-opencv-3-android-ndk
+
+# convolution
+* [OpenCV - Gaussian Blur](https://www.tutorialspoint.com/opencv/opencv_gaussian_blur.htm)
