@@ -9,9 +9,22 @@
 * https://stackoverflow.com/questions/40948953/building-opencv-for-android-and-using-it-with-the-ndk
 * [gist: build-android-opencv.sh](https://gist.github.com/tzutalin/f07f5633fd599001101006561689062b)
 ## undefined reference
+`Application.mk`:
+```
+APP_STL := gnustl_static
+```
+
+* [Building native OpenCV using Android NDK gives “undefined reference to 'cv::String::deallocate()'”](https://stackoverflow.com/questions/38509157/building-native-opencv-using-android-ndk-gives-undefined-reference-to-cvstri)
+* https://stackoverflow.com/questions/38104404/android-mk-include-opencv-directory-for-native-c-compliation-with-ndk
+* https://stackoverflow.com/questions/34740413/using-native-opencv-3-0-0-in-android-studio-1-5-with-gradle-experimental-0-4-0
+* [Android Studio，NDK，OpenCV若干问题总结](http://blog.sina.com.cn/s/blog_6a740b360102vf9w.html)
+* [Android Studio中通过CMake使用NDK并编译自定义库和添加预编译库](http://www.jianshu.com/p/4e3c0c20c244)
 * http://answers.opencv.org/question/63283/opencv30-compile-issues-undefined-references/
 * http://answers.opencv.org/question/18608/android-ndk-many-undefined-references/
 * https://stackoverflow.com/questions/34664456/how-do-i-support-c11-in-opencv-3-android-ndk
+* https://stackoverflow.com/questions/14649710/opencv-with-android-ndk-undefined-references
+
+* https://stackoverflow.com/questions/41556894/android-mk-and-application-mk-to-build-opencv-3-2
 
 # convolution
 * [OpenCV - Gaussian Blur](https://www.tutorialspoint.com/opencv/opencv_gaussian_blur.htm)
