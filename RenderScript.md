@@ -22,6 +22,15 @@
 * [用 Renderscript 实现高效率的图片模糊效果](http://blog.chengyunfeng.com/?p=596)
 * https://stackoverflow.com/questions/43623817/android-yuv-nv12-to-rgb-conversion-with-renderscript
 * https://stackoverflow.com/questions/13509360/converting-camera-yuv-data-to-argb-with-renderscript
+* [Android : Preview frame, converted from YCbCr_420_SP (NV21) format to RGB render correct picture but in green](http://www.it1me.com/it-answers?id=28798728&ttl=Android+%3A+Preview+frame%2C+converted+from+YCbCr_420_SP+(NV21)+format+to+RGB+render+correct+picture+but+in+green)
+
+```
+sp<ScriptIntrinsicYuvToRGB>
+```
+
+* http://mobilepearls.com/labs/native-android-api/ndk/docs/renderscript/classandroid_1_1RSC_1_1ScriptIntrinsicYuvToRGB.html
+* https://android-developers.googleblog.com/2013/08/renderscript-intrinsics.html
+* Example: https://github.com/yigalomer/Yuv2RgbRenderScript/blob/master/src/com/example/yuv2rgbrenderscript/RenderScriptHelper.java
 
 # Trouble-shooting
 * https://stackoverflow.com/questions/25082537/android-cant-load-supportv8-renderscript-in-api-17
