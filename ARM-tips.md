@@ -40,6 +40,10 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 * [Dynamic Linker 實驗](https://embedded2015.hackpad.com/ep/pad/static/0vf5zEJheJz)
 * [what to do with missing libgcc_s.a](https://stackoverflow.com/questions/18803559/what-to-do-with-missing-libgcc-s-a)
 
+## selected processor does not support ARM mode
+* https://stackoverflow.com/questions/18216055/error-selected-processor-does-not-support-arm-mode
+* [STM32Cube - project does not build (Selected processor does not support Thumb mode)](https://stackoverflow.com/questions/30419416/stm32cube-project-does-not-build-selected-processor-does-not-support-thumb-mo)
+
 ## uses VFP register arguments, output does not
 * [libOpenCL.so uses VFP register arguments, output does not](https://stackoverflow.com/questions/22989766/libopencl-so-uses-vfp-register-arguments-output-does-not)
 
