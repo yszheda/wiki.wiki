@@ -28,3 +28,11 @@ APP_STL := gnustl_static
 
 # convolution
 * [OpenCV - Gaussian Blur](https://www.tutorialspoint.com/opencv/opencv_gaussian_blur.htm)
+* http://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/filter_2d/filter_2d.html
+* [filter2D demo](https://github.com/opencv/opencv/blob/master/samples/cpp/tutorial_code/ImgTrans/filter2D_demo.cpp)
+
+# IO
+* http://docs.opencv.org/2.4/modules/highgui/doc/reading_and_writing_images_and_video.html
+
+# split
+* http://answers.opencv.org/question/59529/how-do-i-separate-the-channels-of-an-rgb-image-and-save-each-one-using-the-249-version-of-opencv/
