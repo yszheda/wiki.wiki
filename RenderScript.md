@@ -12,6 +12,10 @@
 ## convolution
 * https://github.com/mharkus/Image-Processing-Renderscript-Compute/blob/master/src/com/mlst/imageprocessing/rs/convolution.rs
 * https://stackoverflow.com/questions/10090583/how-to-write-a-convolution-multiplication-in-android-renderscript
+* [How to write a convolution multiplication in Android Renderscript?](http://techqa.info/programming/question/10090583/how-to-write-a-convolution-multiplication-in-android-renderscript)
+* [Sharpen and blur bitmap, convolution using ScriptIntrinsicConvolve3x3](http://android-er.blogspot.sg/2015/02/sharpen-and-blur-bitmap-convolution.html)
+## blur
+* [Android ProTips: Blur Images Efficiently using Renderscript](https://medium.com/google-developer-experts/android-protips-blur-images-efficiently-using-renderscript-631d5ccb16fd)
 ## yuv2rgb
 * [ScriptIntrinsicYuvToRGB Document](https://developer.android.com/reference/android/support/v8/renderscript/ScriptIntrinsicYuvToRGB.html)
 * https://stackoverflow.com/questions/41154500/scriptintrinsicyuvtorgb-or-yuv420-allocation-is-broken
