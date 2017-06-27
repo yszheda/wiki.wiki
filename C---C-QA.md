@@ -200,8 +200,24 @@ class B
 * https://stackoverflow.com/questions/4007112/c-and-command-line-options
 * https://coderwall.com/p/y3xnxg/using-getopt-vs-boost-in-c-to-handle-arguments
 
+# Problem-shooting
 
-# enum to string
+## enum to string
 * https://stackoverflow.com/questions/5093460/how-to-convert-an-enum-type-variable-to-a-string
 * https://stackoverflow.com/questions/21456262/enum-to-string-in-c11
 * https://stackoverflow.com/questions/28828957/enum-to-string-in-modern-c-and-future-c17-c20
+
+## Initialize vector from c array
+```
+int a[];
+int *ptr;
+int cnt;
+vector v1(a, std::end(a));
+vector v2(ptr, ptr+cnt);
+vector v3;
+v3.assign(a, std::end(a));
+```
+
+* https://stackoverflow.com/questions/2434196/how-to-initialize-stdvector-from-c-style-array
+* https://stackoverflow.com/questions/26909429/stdbegin-and-stdend-not-working-with-pointers-and-reference-why
+* https://stackoverflow.com/questions/22957205/how-do-you-declare-a-pointer-to-a-c11-stdarray
