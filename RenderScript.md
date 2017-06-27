@@ -14,6 +14,12 @@
 * https://stackoverflow.com/questions/10090583/how-to-write-a-convolution-multiplication-in-android-renderscript
 * [How to write a convolution multiplication in Android Renderscript?](http://techqa.info/programming/question/10090583/how-to-write-a-convolution-multiplication-in-android-renderscript)
 * [Sharpen and blur bitmap, convolution using ScriptIntrinsicConvolve3x3](http://android-er.blogspot.sg/2015/02/sharpen-and-blur-bitmap-convolution.html)
+* [ScriptIntrincisConvolve3x3: Output-Allocation float4 instead of U8_4?](https://stackoverflow.com/questions/31771281/scriptintrincisconvolve3x3-output-allocation-float4-instead-of-u8-4)
+* [android::RSC::ScriptIntrinsicConvolve3x3 Class Reference](http://mobilepearls.com/labs/native-android-api/ndk/docs/renderscript/classandroid_1_1RSC_1_1ScriptIntrinsicConvolve3x3.html)
+* [Java Code Examples for android.renderscript.ScriptIntrinsicConvolve3x3](http://www.programcreek.com/java-api-examples/index.php?api=android.renderscript.ScriptIntrinsicConvolve3x3)
+* [android.renderscript.ScriptIntrinsicConvolve3x3](http://programtalk.com/java-api-usage-examples/android.renderscript.ScriptIntrinsicConvolve3x3/)
+* https://github.com/EE202B/RenderScriptOps/blob/master/app/libs/rsKernels_jni/jni/rsConv.h
+* https://github.com/thenewcircle/renderscriptimaging/blob/master/app/src/main/java/com/example/android/renderscriptimaging/image/ImageFilter.java
 ## blur
 * [Android ProTips: Blur Images Efficiently using Renderscript](https://medium.com/google-developer-experts/android-protips-blur-images-efficiently-using-renderscript-631d5ccb16fd)
 ## yuv2rgb
