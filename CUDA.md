@@ -51,4 +51,7 @@ extern __shared__ float shared[];
 float data = shared[BaseIndex + s * tid];
 ```
 
-
+# Assembly
+## FMAD
+* [FMAD on CUDA](https://codeyarns.com/2012/05/12/fmad-on-cuda/)
+* https://stackoverflow.com/questions/12011708/fmad-false-gives-good-performance
