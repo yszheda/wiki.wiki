@@ -26,10 +26,11 @@ APP_STL := gnustl_static
 
 * https://stackoverflow.com/questions/41556894/android-mk-and-application-mk-to-build-opencv-3-2
 
-# convolution
+# convolution / filter2D
 * [OpenCV - Gaussian Blur](https://www.tutorialspoint.com/opencv/opencv_gaussian_blur.htm)
 * http://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/filter_2d/filter_2d.html
 * [filter2D demo](https://github.com/opencv/opencv/blob/master/samples/cpp/tutorial_code/ImgTrans/filter2D_demo.cpp)
+* https://stackoverflow.com/questions/13981699/opencv-how-does-the-filter2d-method-actually-work
 
 # IO
 * http://docs.opencv.org/2.4/modules/highgui/doc/reading_and_writing_images_and_video.html
