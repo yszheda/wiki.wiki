@@ -90,3 +90,12 @@ adb shell dumpsys
 # The file name must end with .xml or .png
 * https://stackoverflow.com/questions/6726722/ppm-images-in-android
 * [Android: Using SVG in res leads to error: “The file name must end with .xml or .png”](https://stackoverflow.com/questions/30533861/android-using-svg-in-res-leads-to-error-the-file-name-must-end-with-xml-or)
+
+# Launch or kill APP
+```
+adb shell am start -n com.package.name/com.package.name.ActivityName
+adb shell am kill com.package.name/com.package.name.ActivityName
+```
+
+* https://stackoverflow.com/questions/4567904/how-to-start-an-application-using-android-adb-tools
+* https://stackoverflow.com/questions/3117095/stopping-an-android-app-from-console
