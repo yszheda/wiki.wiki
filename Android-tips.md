@@ -86,3 +86,7 @@ adb shell dumpsys
 
 # OpenCV
 * [Android 使用OpenCV的三种方式(Android Studio)](http://blog.csdn.net/sbsujjbcy/article/details/49520791)
+
+# The file name must end with .xml or .png
+* https://stackoverflow.com/questions/6726722/ppm-images-in-android
+* [Android: Using SVG in res leads to error: “The file name must end with .xml or .png”](https://stackoverflow.com/questions/30533861/android-using-svg-in-res-leads-to-error-the-file-name-must-end-with-xml-or)
