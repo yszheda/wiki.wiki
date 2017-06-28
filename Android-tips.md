@@ -133,5 +133,9 @@ adb shell am kill com.package.name/com.package.name.ActivityName
 ## Sanitizer
 * https://github.com/google/sanitizers/wiki/AddressSanitizerOnAndroid
 ### library "libclang_rt.asan-arm-android.so" not found
+Run `asan_device_setup` script from NDK.
+
 * https://github.com/google/sanitizers/issues/732
 * https://github.com/google/sanitizers/issues/620
+* [address-sanitizer maillist › Issue 324 in address-sanitizer: Asan support for Chrome on Android](https://groups.google.com/forum/#!topic/address-sanitizer/XruJQjh0WHI)
+* http://www.chromium.org/developers/testing/addresssanitizer
