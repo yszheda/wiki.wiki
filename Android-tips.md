@@ -87,7 +87,8 @@ adb shell dumpsys
 * [Openblas编译Android NDK库的步骤](http://www.dongcoder.com/detail-112306.html)
 * [[笔记]如何在android中使用mxnet的10M以内的小型CNN做图像识别](http://tieba.baidu.com/p/4505020289)
 * https://github.com/xianyi/OpenBLAS/wiki/How-to-build-OpenBLAS-for-Android
-
+* [Building for Android doesn't generate shared lib (.so)](https://github.com/xianyi/OpenBLAS/issues/1173)
+* https://stackoverflow.com/questions/37099605/undefined-reference-to-cblas-sgemm
 
 # AndroidManifest.xml
 * [Android应用程序的debug属性](http://blog.csdn.net/hudashi/article/details/8698142)
