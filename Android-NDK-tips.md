@@ -67,6 +67,7 @@ ndk-build NDK_PROJECT_PATH=<proj>
 
 * https://stackoverflow.com/questions/14156596/ndk-cant-find-the-application-directory
 * [Android问题集锦之四十：Android NDK: Could not find application project directory](http://blog.csdn.net/lincyang/article/details/45971655)
+* https://stackoverflow.com/questions/25868989/build-android-shared-lib-using-ndk-build-without-have-jni-folder
 
 ## uses VFP register arguments, output does not
 When using `armeabi-v7a-hard`:
@@ -75,7 +76,38 @@ LOCAL_CFLAGS += -mhard-float -D_NDK_MATH_NO_SOFTFP=1
 LOCAL_LDFLAGS += -Wl,--no-warn-mismatch -lm_hard
 ```
 
+* https://github.com/xianyi/OpenBLAS/wiki/How-to-build-OpenBLAS-for-Android
 * [OpenBLAS issue: Android fails to run basic example compiled with openblas (in emulator)](https://github.com/xianyi/OpenBLAS/issues/787)
+* https://stackoverflow.com/questions/19256461/android-ndk-eabi-how-to-make-ndk-know-to-use-hard-fp
+* https://github.com/sh1r0/caffe-android-lib/issues/108
+
+## link third-party static library
+Use pre-compiled static library in `Android.mk`:
+
+```
+LOCAL_PATH := $(call my-dir)/..
+
+include $(CLEAR_VARS)
+
+LOCAL_MODULE := openblas
+# ld: fatal error: jni/../jni/../: pread failed
+# LOCAL_SRC_FILES += $(LOCAL_PATH)/lib/libopenblas.a
+LOCAL_SRC_FILES := $(LOCAL_PATH)/lib/libopenblas.a
+LOCAL_EXPORT_C_INCLUDES := $(LOCAL_PATH)/include
+
+include $(PREBUILT_STATIC_LIBRARY)
+```
+
+```
+LOCAL_C_INCLUDES += $(LOCAL_PATH)/include
+LOCAL_STATIC_LIBRARIES := openblas
+```
+
+* https://stackoverflow.com/questions/5463518/android-ndk-link-using-a-pre-compiled-static-library
+* https://stackoverflow.com/questions/18983037/include-prebuilt-static-library
+* https://stackoverflow.com/questions/10106965/how-to-link-any-library-in-ndk-application
+
+
 
 # `ndk-stack`
 
