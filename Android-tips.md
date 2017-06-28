@@ -132,3 +132,6 @@ adb shell am kill com.package.name/com.package.name.ActivityName
 * http://www.andreasen.org/LeakTracer/
 ## Sanitizer
 * https://github.com/google/sanitizers/wiki/AddressSanitizerOnAndroid
+### library "libclang_rt.asan-arm-android.so" not found
+* https://github.com/google/sanitizers/issues/732
+* https://github.com/google/sanitizers/issues/620
