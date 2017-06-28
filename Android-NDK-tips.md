@@ -68,6 +68,15 @@ ndk-build NDK_PROJECT_PATH=<proj>
 * https://stackoverflow.com/questions/14156596/ndk-cant-find-the-application-directory
 * [Android问题集锦之四十：Android NDK: Could not find application project directory](http://blog.csdn.net/lincyang/article/details/45971655)
 
+## uses VFP register arguments, output does not
+When using `armeabi-v7a-hard`:
+```
+LOCAL_CFLAGS += -mhard-float -D_NDK_MATH_NO_SOFTFP=1
+LOCAL_LDFLAGS += -Wl,--no-warn-mismatch -lm_hard
+```
+
+* [OpenBLAS issue: Android fails to run basic example compiled with openblas (in emulator)](https://github.com/xianyi/OpenBLAS/issues/787)
+
 # `ndk-stack`
 
 ```
