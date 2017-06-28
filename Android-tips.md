@@ -80,12 +80,19 @@ adb shell dumpsys
 # Cross compile
 ## error: only position independent executables (PIE) are supported.
 * [Android 5.0 运行Linux C++程序?](https://www.zhihu.com/question/30575223)
+## Lib
+### OpenCV
+* [Android 使用OpenCV的三种方式(Android Studio)](http://blog.csdn.net/sbsujjbcy/article/details/49520791)
+### OpenBLAS
+* [Openblas编译Android NDK库的步骤](http://www.dongcoder.com/detail-112306.html)
+* [[笔记]如何在android中使用mxnet的10M以内的小型CNN做图像识别](http://tieba.baidu.com/p/4505020289)
+* https://github.com/xianyi/OpenBLAS/wiki/How-to-build-OpenBLAS-for-Android
+
 
 # AndroidManifest.xml
 * [Android应用程序的debug属性](http://blog.csdn.net/hudashi/article/details/8698142)
 
-# OpenCV
-* [Android 使用OpenCV的三种方式(Android Studio)](http://blog.csdn.net/sbsujjbcy/article/details/49520791)
+
 
 # The file name must end with .xml or .png
 * https://stackoverflow.com/questions/6726722/ppm-images-in-android
