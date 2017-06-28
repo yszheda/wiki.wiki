@@ -90,6 +90,13 @@ adb shell dumpsys
 * [Building for Android doesn't generate shared lib (.so)](https://github.com/xianyi/OpenBLAS/issues/1173)
 * https://stackoverflow.com/questions/37099605/undefined-reference-to-cblas-sgemm
 
+# Android.mk
+* [Android.mk relative or absolute paths?](https://stackoverflow.com/questions/19720421/android-mk-relative-or-absolute-paths)
+* http://android.mk/
+* [Read environment variable in make file](https://stackoverflow.com/questions/16853224/read-environment-variable-in-make-file)
+* [How to print a var using echo o print in a NDK-build Android.mk file to debug compilation?](https://stackoverflow.com/questions/9499038/how-to-print-a-var-using-echo-o-print-in-a-ndk-build-android-mk-file-to-debug-co)
+
+
 # AndroidManifest.xml
 * [Android应用程序的debug属性](http://blog.csdn.net/hudashi/article/details/8698142)
 
