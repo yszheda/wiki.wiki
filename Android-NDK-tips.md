@@ -108,6 +108,12 @@ LOCAL_STATIC_LIBRARIES := openblas
 * https://stackoverflow.com/questions/10106965/how-to-link-any-library-in-ndk-application
 * [Android NDK: Link static library to your JNI library](http://blog.marcingil.com/android-ndk-link-static-library-to-your-jni-library/)
 
+## fatal error: :pread failed:Is a directory
+
+* [fatal error:jni:pread failed:Is a directory](https://tieba.baidu.com/p/3254458316)
+* https://stackoverflow.com/questions/37866942/how-to-fix-the-ndk-build-error-pread-failed-is-a-directory
+
+
 
 # `ndk-stack`
 
