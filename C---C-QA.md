@@ -221,3 +221,8 @@ v3.assign(a, std::end(a));
 * https://stackoverflow.com/questions/2434196/how-to-initialize-stdvector-from-c-style-array
 * https://stackoverflow.com/questions/26909429/stdbegin-and-stdend-not-working-with-pointers-and-reference-why
 * https://stackoverflow.com/questions/22957205/how-do-you-declare-a-pointer-to-a-c11-stdarray
+
+## redefinition of default argument
+* https://stackoverflow.com/questions/6210450/the-compiler-is-complaining-about-my-default-parameters
+* https://stackoverflow.com/questions/38559323/redefinition-of-default-argument
+* https://stackoverflow.com/questions/35940684/error-redefinition-of-default-parameter
