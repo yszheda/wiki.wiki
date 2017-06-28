@@ -106,7 +106,7 @@ LOCAL_STATIC_LIBRARIES := openblas
 * https://stackoverflow.com/questions/5463518/android-ndk-link-using-a-pre-compiled-static-library
 * https://stackoverflow.com/questions/18983037/include-prebuilt-static-library
 * https://stackoverflow.com/questions/10106965/how-to-link-any-library-in-ndk-application
-
+* [Android NDK: Link static library to your JNI library](http://blog.marcingil.com/android-ndk-link-static-library-to-your-jni-library/)
 
 
 # `ndk-stack`
