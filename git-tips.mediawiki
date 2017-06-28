@@ -229,7 +229,11 @@ $ git push origin :refs/heads/v2.0
 
 8. `rm -rf path_to_submodule`.
 
-* https://stackoverflow.com/questions/1260748/how-do-i-remove-a-submodule
+* https://stackoverflow.com/questions/1260748/how-do-i-remove-a-submodule\
+
+== filter-branch ==
+
+* https://stackoverflow.com/questions/307828/completely-remove-file-from-all-git-repository-commit-history
 
 == Useful Tips ==
 
