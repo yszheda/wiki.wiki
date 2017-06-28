@@ -114,3 +114,20 @@ adb shell am kill com.package.name/com.package.name.ActivityName
 
 * https://stackoverflow.com/questions/4567904/how-to-start-an-application-using-android-adb-tools
 * https://stackoverflow.com/questions/3117095/stopping-an-android-app-from-console
+
+
+# Memory check
+* [Memory leaks in Android — identify, treat and avoid](https://medium.com/freenet-engineering/memory-leaks-in-android-identify-treat-and-avoid-d0b1233acc8)
+## Valgrind
+* http://valgrind.org/docs/manual/dist.readme-android.html
+* https://source.android.com/devices/tech/debug/valgrind
+* https://stackoverflow.com/questions/15131126/building-valgrind-for-android
+* [Android valgrind build fails](https://stackoverflow.com/questions/16450650/android-valgrind-build-fails/19255251#19255251)
+* [Can't run a Java Android program with Valgrind](https://stackoverflow.com/questions/13531496/cant-run-a-java-android-program-with-valgrind/19235439#19235439)
+* [使用Valgrind找出Android中Native程序内存泄露问题](http://blog.csdn.net/roland_sun/article/details/46049485)
+### C compiler cannot create executables
+* https://stackoverflow.com/questions/25488975/install-valgrind-for-android-c-compiler-doesnt-work
+## LeakTracer
+* http://www.andreasen.org/LeakTracer/
+## Sanitizer
+* https://github.com/google/sanitizers/wiki/AddressSanitizerOnAndroid
