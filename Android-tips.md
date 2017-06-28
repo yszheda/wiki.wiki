@@ -128,6 +128,15 @@ adb shell am kill com.package.name/com.package.name.ActivityName
 * [使用Valgrind找出Android中Native程序内存泄露问题](http://blog.csdn.net/roland_sun/article/details/46049485)
 ### C compiler cannot create executables
 * https://stackoverflow.com/questions/25488975/install-valgrind-for-android-c-compiler-doesnt-work
+### crtbegin_dynamic.o not found
+Use full path as sysroot (`CPPFLAGS="--sysroot=/opt/android-ndk-r14b/platforms/android-21/arch-ar
+m64" CFLAGS="--sysroot=/opt/android-ndk-r14b/platforms/android-21/arch-arm64"` instead of `CPPFLAGS="--sysroot=$NDKROOT/platforms/android-21/arch-arm64" CFLAGS="
+--sysroot=$NDKROOT/platforms/android-21/arch-arm64"`)
+
+* [Getting “cannot open crtbegin_dynamic.o: No such file or directory” With standalone Toolchain](https://stackoverflow.com/questions/14565820/getting-cannot-open-crtbegin-dynamic-o-no-such-file-or-directory-with-standal)
+* [crtbegin_so.o missing for android toolchain (custom build)](https://stackoverflow.com/questions/6881164/crtbegin-so-o-missing-for-android-toolchain-custom-build)
+* [Cannot find crtbegin_dynamic.o](https://github.com/buffer51/android-gfortran/issues/8)
+
 ## LeakTracer
 * http://www.andreasen.org/LeakTracer/
 ## Sanitizer
