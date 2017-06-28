@@ -122,6 +122,7 @@ adb shell am kill com.package.name/com.package.name.ActivityName
 * http://valgrind.org/docs/manual/dist.readme-android.html
 * https://source.android.com/devices/tech/debug/valgrind
 * https://stackoverflow.com/questions/15131126/building-valgrind-for-android
+* https://github.com/xperroni/Valdroid
 * [Android valgrind build fails](https://stackoverflow.com/questions/16450650/android-valgrind-build-fails/19255251#19255251)
 * [Can't run a Java Android program with Valgrind](https://stackoverflow.com/questions/13531496/cant-run-a-java-android-program-with-valgrind/19235439#19235439)
 * [使用Valgrind找出Android中Native程序内存泄露问题](http://blog.csdn.net/roland_sun/article/details/46049485)
