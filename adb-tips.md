@@ -20,6 +20,8 @@
 * http://qa.blog.163.com/blog/static/190147002201611833520773/
 * http://log4think.com/adb-shell-dumpsys-parameter-list/
 * https://stackoverflow.com/questions/11201659/whats-the-android-adb-shell-dumpsys-tool-and-what-are-its-benefits
+## activity
+* [使用adb shell dumpsys检测Android的Activity任务栈](http://blog.iderzheng.com/debug-activity-task-stack-with-adb-shell-dumpsys/)
 
 # logcat #
 * https://developer.android.com/studio/command-line/logcat.html
