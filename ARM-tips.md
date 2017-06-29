@@ -110,3 +110,7 @@ info all-registers
 PMU
 
 * [How to Use Performance Monitor Unit(PMU) of 64-bit ARMv8-A in Linux](http://zhiyisun.github.io/2016/03/02/How-to-Use-Performance-Monitor-Unit-(PMU)-of-64-bit-ARMv8-A-in-Linux.html)
+
+
+# ASIMD
+* https://stackoverflow.com/questions/35903370/aarch64-running-arm-and-asimd-instructions-in-parallel
