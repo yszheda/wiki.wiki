@@ -22,6 +22,8 @@
 * https://stackoverflow.com/questions/11201659/whats-the-android-adb-shell-dumpsys-tool-and-what-are-its-benefits
 ## activity
 * [使用adb shell dumpsys检测Android的Activity任务栈](http://blog.iderzheng.com/debug-activity-task-stack-with-adb-shell-dumpsys/)
+* https://stackoverflow.com/questions/13380590/is-it-possible-to-start-activity-through-adb-shell
+* [Andoird开发调试时不修改Manifest直接启动任意Activity的方法](http://www.jianshu.com/p/54fd9627860a)
 
 # logcat #
 * https://developer.android.com/studio/command-line/logcat.html
