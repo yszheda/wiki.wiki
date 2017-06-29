@@ -26,6 +26,7 @@
 * [Andoird开发调试时不修改Manifest直接启动任意Activity的方法](http://www.jianshu.com/p/54fd9627860a)
 * [Android 用 adb shell啟動 Activity](http://fytsai.blogspot.sg/2013/04/android-adb-activity.html)
 * [如何透過 adb command line 指令啟動 Android App](https://kkboxsqa.wordpress.com/2014/08/20/%E5%A6%82%E4%BD%95%E9%80%8F%E9%81%8E-adb-command-line-%E6%8C%87%E4%BB%A4%E5%95%9F%E5%8B%95-android-app/)
+* https://stackoverflow.com/questions/20230285/error-activity-class-does-not-exist-when-launching-android-app-with-adb-shell
 
 # logcat #
 * https://developer.android.com/studio/command-line/logcat.html
