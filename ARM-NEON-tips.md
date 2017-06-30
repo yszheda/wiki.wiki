@@ -36,6 +36,7 @@ Use `BRK` to set break point in assembly code. See the documents of `BRK`:
 * [Looking for a low impact c++ profiler](https://stackoverflow.com/questions/10433971/looking-for-a-low-impact-c-profiler)
 ## dual issue
 * [ARM and NEON can work in parallel?](https://stackoverflow.com/questions/12277484/arm-and-neon-can-work-in-parallel/12285295#12285295)
+* [[VIP!] 从一个复数点积算法看NEON的汇编优化](https://community.arm.com/cn/b/blog/posts/neon-assemble-optimization-2013)
 
 # VFP vs. NEON
 * [ARM Cortex-A8: Whats the difference between VFP and NEON](https://stackoverflow.com/questions/4097034/arm-cortex-a8-whats-the-difference-between-vfp-and-neon)
@@ -72,6 +73,7 @@ Use `BRK` to set break point in assembly code. See the documents of `BRK`:
 * [An Introduction to ARM NEON](http://peterdn.com/post/an-introduction-to-ARM-NEON.aspx)
 * https://stackoverflow.com/questions/2851421/is-there-a-good-reference-for-arm-neon-intrinsics
 * https://stackoverflow.com/questions/28547697/coding-for-arm-neon-how-to-start
+* [关于Android NDK的10个技巧](https://community.arm.com/cn/b/blog/posts/android-ndk-10)
 
 # Samples
 ## Gaussian Blur
