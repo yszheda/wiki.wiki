@@ -1,4 +1,29 @@
+
+
 <!-- toc -->
+
+- [check NEON support](#check-neon-support)
+- [reorder op](#reorder-op)
+- [intrinsics](#intrinsics)
+- [assembly](#assembly)
+  * [junk at end of line, first unrecognized character is](#junk-at-end-of-line-first-unrecognized-character-is)
+- [debug](#debug)
+- [optimization](#optimization)
+  * [dual issue](#dual-issue)
+- [VFP vs. NEON](#vfp-vs-neon)
+- [performance measure](#performance-measure)
+  * [timing](#timing)
+- [Tools](#tools)
+- [OpenCL](#opencl)
+- [References](#references)
+- [Samples](#samples)
+  * [Gaussian Blur](#gaussian-blur)
+  * [rgb yuv](#rgb-yuv)
+    + [原理](#%E5%8E%9F%E7%90%86)
+    + [Implementation](#implementation)
+      - [OpenCV](#opencv)
+
+<!-- tocstop -->
 
 # check NEON support
 * https://stackoverflow.com/questions/26701262/how-to-check-the-existence-of-neon-on-arm
