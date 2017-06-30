@@ -1,3 +1,5 @@
+<!-- toc -->
+
 # check NEON support
 * https://stackoverflow.com/questions/26701262/how-to-check-the-existence-of-neon-on-arm
 
