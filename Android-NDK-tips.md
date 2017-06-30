@@ -31,6 +31,12 @@ include $(BUILD_STATIC_LIBRARY)
 include $(BUILD_SHARED_LIBRARY)
 ```
 
+# print in native code
+* https://stackoverflow.com/questions/32553876/where-is-android-ndk-printf-output
+* https://stackoverflow.com/questions/12159316/logging-values-of-variables-in-android-native-ndk
+* https://stackoverflow.com/questions/19548055/jni-java-from-c-print-to-output
+* https://stackoverflow.com/questions/10274920/how-to-get-printf-messages-written-in-ndk-application
+
 # Build
 * [理解 Android Build 系统](https://www.ibm.com/developerworks/cn/opensource/os-cn-android-build/)
 * [Want to compile native Android binary I can run in terminal on the phone](https://stackoverflow.com/questions/10798357/want-to-compile-native-android-binary-i-can-run-in-terminal-on-the-phone)
