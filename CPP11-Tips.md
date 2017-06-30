@@ -25,3 +25,10 @@
 
 # STL
 * [What's New in the C++11 Standard Template Library?](https://www.quantstart.com/articles/Whats-New-in-the-C11-Standard-Template-Library)
+
+# smart ptr
+* [GotW #91 Solution: Smart Pointer Parameters](https://herbsutter.com/2013/06/05/gotw-91-solution-smart-pointer-parameters/)
+* https://stackoverflow.com/questions/11277249/how-to-pass-stdunique-ptr-around
+* https://stackoverflow.com/questions/9699333/passing-unique-ptr-to-functions
+* https://stackoverflow.com/questions/31135178/c-array-of-char-using-unique-ptr
+* https://stackoverflow.com/questions/37875781/unique-ptr-to-char-conversion
