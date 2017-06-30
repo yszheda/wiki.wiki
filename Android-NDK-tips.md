@@ -8,6 +8,11 @@ $NDK_ROOT/build/tools/make_standalone_toolchain.py --arch=arm --force --stl=libc
 /opt/android-ndk-r14b/build/tools/make_standalone_toolchain.py --arch=arm --force --stl=gnustl --force -v --install-dir=/opt/android-toolchain
 ```
 
+## STL
+* https://stackoverflow.com/questions/15516275/what-s-the-difference-between-gnustl-and-stlport-in-android-ndk-development
+* [Android NDK支持STL的一些注意事项](http://www.cppblog.com/kongque/archive/2011/06/29/149781.html)
+* [Android NDK中对STL的两种支持gnustl和stlport有什么区别？](https://www.zhihu.com/question/20845153)
+
 # Android.mk / Makefile
 * [Official Guide](https://developer.android.com/ndk/guides/android_mk.html)
 
