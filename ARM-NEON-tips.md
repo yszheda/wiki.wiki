@@ -18,6 +18,16 @@
 * [cross compile (arm-none-eabi-as) arm assembly error “junk at end of line /” or undefined symbol](https://stackoverflow.com/questions/3975278/cross-compile-arm-none-eabi-as-arm-assembly-error-junk-at-end-of-line-or-u)
 * https://stackoverflow.com/questions/31375991/how-to-address-errors-from-gcc-cross-compiler-for-arm7-target
 
+# debug
+
+* [VIP: Debugging an ARM assembly (Neon extension)](https://stackoverflow.com/questions/29934786/debugging-an-arm-assembly-neon-extension)
+* https://stackoverflow.com/questions/9830732/arm-neon-debugging-for-android-ndk
+
+Use `BRK` to set break point in assembly code. See the documents of `BRK`:
+* http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0802a/BRK.html
+* http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0801c/pge1427897654274.html
+
+
 # optimization
 * [ARM-NEON memory hazards](http://hardwarebug.org/2008/12/31/arm-neon-memory-hazards/)
 * [Maximum optimization of element wise multiplication via ARM NEON assembly](https://stackoverflow.com/questions/12777483/maximum-optimization-of-element-wise-multiplication-via-arm-neon-assembly)
@@ -62,6 +72,10 @@
 * [An Introduction to ARM NEON](http://peterdn.com/post/an-introduction-to-ARM-NEON.aspx)
 * https://stackoverflow.com/questions/2851421/is-there-a-good-reference-for-arm-neon-intrinsics
 * https://stackoverflow.com/questions/28547697/coding-for-arm-neon-how-to-start
+
+# Samples
+## Gaussian Blur
+* https://stackoverflow.com/questions/17486025/fast-gaussian-blur-image-filter-with-arm-neon
 
 ## rgb yuv
 ### 原理
