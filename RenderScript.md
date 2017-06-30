@@ -4,6 +4,10 @@
 # NDK
 * [NDK中使用RenderScript](http://blog.csdn.net/oDongFangZhiZi/article/details/71439552)
 
+# CNNdroid
+* https://github.com/ENCP/CNNdroid
+* [CNNdroid+Caffe使用攻略](http://blog.csdn.net/qq_24328101/article/details/58606686)
+
 # Examples
 * https://github.com/googlesamples/android-BasicRenderScript
 * https://github.com/AlphaBoom/BlurDemo
