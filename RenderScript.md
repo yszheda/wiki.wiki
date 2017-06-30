@@ -4,6 +4,11 @@
 # NDK
 * [NDK中使用RenderScript](http://blog.csdn.net/oDongFangZhiZi/article/details/71439552)
 
+# floating point
+`rs_fp_relaxed`
+
+* https://stackoverflow.com/questions/26275703/how-to-programmatically-set-pragma-in-renderscript
+
 # CNNdroid
 * https://github.com/ENCP/CNNdroid
 * [CNNdroid+Caffe使用攻略](http://blog.csdn.net/qq_24328101/article/details/58606686)
