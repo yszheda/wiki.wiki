@@ -12,6 +12,9 @@
 * [Unsupervised Feature Learning and Deep Learning by Andrew Ng](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=ufldl)
 * [CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.github.io/)
 
+
+* https://adeshpande3.github.io/adeshpande3.github.io/A-Beginner's-Guide-To-Understanding-Convolutional-Neural-Networks/
+
 # Paper
 * [Modeling Temporal Dependencies in High-Dimensional Sequences: Application to Polyphonic Music Generation and Transcription](http://www-etud.iro.umontreal.ca/~boulanni/icml2012)
 * [Modeling and generating sequences of polyphonic music with the RNN-RBM](http://deeplearning.net/tutorial/rnnrbm.html)
