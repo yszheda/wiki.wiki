@@ -90,6 +90,11 @@ adb shell dumpsys
 * https://github.com/xianyi/OpenBLAS/wiki/How-to-build-OpenBLAS-for-Android
 * [Building for Android doesn't generate shared lib (.so)](https://github.com/xianyi/OpenBLAS/issues/1173)
 * https://stackoverflow.com/questions/37099605/undefined-reference-to-cblas-sgemm
+## Relocations in generic ELF (EM: 40)
+* https://stackoverflow.com/questions/23185341/relocations-in-generic-elf-em-40
+* https://stackoverflow.com/questions/8168950/cross-compiling-c-project-relocations-in-generic-elf-em-3
+* https://stackoverflow.com/questions/41859579/how-to-resolve-relocations-in-generic-elf-during-ndk-build
+
 
 # Android.mk
 * [Android.mk relative or absolute paths?](https://stackoverflow.com/questions/19720421/android-mk-relative-or-absolute-paths)
