@@ -34,6 +34,7 @@
 * * ***[[adb tips]]***
 * * ***[[Android NDK tips]]***
 * * ***[[Android tips]]***
+* * ***[[Android Performance]]***
 
 * Game
 * * ***[[A star]]***
