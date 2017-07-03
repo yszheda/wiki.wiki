@@ -70,6 +70,7 @@ Use `BRK` to set break point in assembly code. See the documents of `BRK`:
 ## dual issue
 * [ARM and NEON can work in parallel?](https://stackoverflow.com/questions/12277484/arm-and-neon-can-work-in-parallel/12285295#12285295)
 * [[VIP!] 从一个复数点积算法看NEON的汇编优化](https://community.arm.com/cn/b/blog/posts/neon-assemble-optimization-2013)
+* https://stackoverflow.com/questions/31766844/neon-and-arm-assembly-optimization
 
 # VFP vs. NEON
 * [ARM Cortex-A8: Whats the difference between VFP and NEON](https://stackoverflow.com/questions/4097034/arm-cortex-a8-whats-the-difference-between-vfp-and-neon)
@@ -112,7 +113,7 @@ Use `BRK` to set break point in assembly code. See the documents of `BRK`:
 ## Gaussian Blur
 * https://stackoverflow.com/questions/17486025/fast-gaussian-blur-image-filter-with-arm-neon
 
-## rgb yuv
+## rgb <-> yuv
 ### 原理
 * https://en.wikipedia.org/wiki/YUV
 * [[转载]图像中YUV420格式解析](http://blog.sciencenet.cn/blog-347232-508778.html)
@@ -133,6 +134,8 @@ Use `BRK` to set break point in assembly code. See the documents of `BRK`:
 * https://github.com/opencv/opencv/blob/1304ad1e128ee002b1e158bca0355dea737d1760/3rdparty/libwebp/dsp/upsampling_neon.c
 
 * [OpenCV4Android › YUV colorspace conversion using NEON intrinsics](https://groups.google.com/forum/#!msg/android-opencv/SYwlgTfBO0c/iPH7t22OZGEJ)
+
+* [neon优化的yuv420转rgb24汇编代码，iOS/Android可用](http://www.mingjianhua.com/post/neon%E4%BC%98%E5%8C%96%E7%9A%84yuv420%E8%BD%ACrgb24%E6%B1%87%E7%BC%96%E4%BB%A3%E7%A0%81.html)
 
 #### OpenCV
 ```cpp
