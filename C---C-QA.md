@@ -27,6 +27,7 @@ int (*a[10])(int);
 * https://en.wikipedia.org/wiki/Restrict
 * [Restricted Pointers in C](http://www.lysator.liu.se/c/restrict.html)
 * [restrict类型资格符](http://zh.cppreference.com/w/c/language/restrict)
+* [Array declaration](http://en.cppreference.com/w/c/language/array)
 
 ### Character Constant ###
 In C, the type of a character constant like 'a' is actually an int, with size of 4. In C++, the type is char, with size of 1. 
