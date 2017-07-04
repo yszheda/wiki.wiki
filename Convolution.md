@@ -4,3 +4,9 @@
 
 
 * [The fastest convolutions in Theano with meta-optimization](https://benanne.github.io/2014/12/09/theano-metaopt.html)
+
+* [CUDA并行算法系列之FFT快速卷积](http://www.cnblogs.com/5long/p/algorithms-on-cuda-fft-convolution.html)
+
+* [OpenBLAS矩阵乘法源码结构分析](http://blog.csdn.net/zzk1995/article/details/70991878)
+
+* https://github.com/chrischoy/CUDA-FFT-Convolution
