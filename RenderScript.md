@@ -29,6 +29,9 @@
 * [android.renderscript.ScriptIntrinsicConvolve3x3](http://programtalk.com/java-api-usage-examples/android.renderscript.ScriptIntrinsicConvolve3x3/)
 * https://github.com/EE202B/RenderScriptOps/blob/master/app/libs/rsKernels_jni/jni/rsConv.h
 * https://github.com/thenewcircle/renderscriptimaging/blob/master/app/src/main/java/com/example/android/renderscriptimaging/image/ImageFilter.java
+## FFT
+* https://stackoverflow.com/questions/31195653/android-fourier-transform-realtime-renderscript
+* https://github.com/nesl/renderScriptFFT
 ## blur
 * [Android ProTips: Blur Images Efficiently using Renderscript](https://medium.com/google-developer-experts/android-protips-blur-images-efficiently-using-renderscript-631d5ccb16fd)
 ## yuv2rgb
