@@ -12,8 +12,15 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 
 ## invalid -march= option: `armv7-a'
 
-* Update the compiler.
+* Compiler is tooold. Update the compiler.
 * https://answers.launchpad.net/gcc-arm-embedded/+question/221190
+
+## GLIBCXX_3.4.20 not found
+
+* The device uses a older libc. Use an older host cross-compiler instead.
+* [解决在Ubuntu上出现GLIBCXX_3.4.20 not found问题](https://zcwlwen.online/2017/02/05/%E8%A7%A3%E5%86%B3%E5%9C%A8Ubuntu%E4%B8%8A%E5%87%BA%E7%8E%B0GLIBCXX-3-4-not-found%E9%97%AE%E9%A2%98/)
+* [关于libstdc++.so.6: version `GLIBCXX_3.4.20' not found问题解决](http://www.jianshu.com/p/28a0c98027a8)
+* https://github.com/ContinuumIO/anaconda-issues/issues/483
 
 ## glibc
 * [Should `arm-none-eabi-gcc` include a `stdio.h`?](https://askubuntu.com/questions/502815/should-arm-none-eabi-gcc-include-a-stdio-h)
