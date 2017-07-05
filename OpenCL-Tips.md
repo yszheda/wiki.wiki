@@ -41,6 +41,15 @@
 * https://community.arm.com/graphics/f/discussions/4319/opencl-mali-t7xx-user-space-driver
 * https://community.arm.com/graphics/f/discussions/5738/opencl-threads-on-mali-t628
 
+### Firefly-RK3288
+* [Firefly rk3288 OpenCL](http://dev.t-firefly.com/thread-2925-1-1.html)
+* [Mali kernel driver TX011-SW-99002-r5p1-00rel0 for firefly](http://bbs.t-firefly.com/forum.php?mod=viewthread&tid=321&highlight=mali)
+* [【ubuntu】RK3288 OpenCL开发问题请教](http://dev.t-firefly.com/forum.php?mod=viewthread&tid=12082&highlight=OpenCL)
+* [关于在Ubuntu上跑OpenCL SDK的问题](http://dev.t-firefly.com/forum.php?mod=viewthread&tid=11357&highlight=OpenCL)
+* [哪里找Mali-T764的OpenCL在Linux下的binary](http://dev.t-firefly.com/forum.php?mod=viewthread&tid=798&highlight=OpenCL)
+* [Mali-T764的OpenCL在Linux下的binary](http://dev.t-firefly.com/forum.php?mod=viewthread&tid=9710&highlight=OpenCL)
+* [求教，rk3288开发板上的linux系统，如何才能支持opencl](http://dev.t-firefly.com/forum.php?mod=viewthread&tid=10132&highlight=OpenCL)
+
 ### Firefly-RK3399
 * http://wiki.t-firefly.com/index.php/Firefly-RK3399
 
