@@ -10,6 +10,11 @@
 $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt/android-toolchain
 ```
 
+## invalid -march= option: `armv7-a'
+
+* Update the compiler.
+* https://answers.launchpad.net/gcc-arm-embedded/+question/221190
+
 ## glibc
 * [Should `arm-none-eabi-gcc` include a `stdio.h`?](https://askubuntu.com/questions/502815/should-arm-none-eabi-gcc-include-a-stdio-h)
 * [fedora20 arm-linux-gcc 找不到stdio.h头文件](http://tieba.baidu.com/p/3266476379)
