@@ -59,6 +59,10 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 ## uses VFP register arguments, output does not
 * [libOpenCL.so uses VFP register arguments, output does not](https://stackoverflow.com/questions/22989766/libopencl-so-uses-vfp-register-arguments-output-does-not)
 
+# ARM version
+* https://unix.stackexchange.com/questions/136407/is-my-linux-arm-32-or-64-bit
+* https://stackoverflow.com/questions/29166619/differences-between-arm-versions-armv7-only
+
 # Linux kernel
 * https://stackoverflow.com/questions/38287313/error-when-compiling-linux-kernel-3-2-for-arm
 
