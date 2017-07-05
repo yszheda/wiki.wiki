@@ -195,11 +195,26 @@ class B
 ## C++ Exception ##
 * [!][C++ exception handling internals](https://monoinfinito.wordpress.com/series/exception-handling-in-c/)
 
+### Debug
+In `gdb`:
+```
+(gdb) catch throw
+```
+
+* https://stackoverflow.com/questions/16989137/how-to-debug-c-runtime-errors
+* [Find Where a C++ Exception is Thrown](http://www.digitalpeer.com/blog/find-where-a-cpp-exception-is-thrown)
 
 # getopt #
 * [C++ version of the GNU getopt function](http://www.math.utah.edu/docs/info/libg++_39.html)
 * https://stackoverflow.com/questions/4007112/c-and-command-line-options
 * https://coderwall.com/p/y3xnxg/using-getopt-vs-boost-in-c-to-handle-arguments
+
+## popcount
+* https://stackoverflow.com/questions/14682641/count-number-of-1s-in-binary-format-of-decimal-number
+* [popcount.cc](https://gist.github.com/lichray/5846992)
+* [GCC has `__builtin_popcount`](https://gcc.gnu.org/onlinedocs/gcc-4.1.1/gcc/Other-Builtins.html)
+* [ARM POPCOUNT](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0081b/CHDJJGAJ.html)
+* https://stackoverflow.com/questions/15736602/fastest-way-to-count-number-of-1s-in-a-register-arm-assembly
 
 # Problem-shooting
 
