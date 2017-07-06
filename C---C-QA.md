@@ -216,6 +216,23 @@ In `gdb`:
 * [ARM POPCOUNT](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0081b/CHDJJGAJ.html)
 * https://stackoverflow.com/questions/15736602/fastest-way-to-count-number-of-1s-in-a-register-arm-assembly
 
+## random
+```cpp
+#include <random>
+#include <iostream>
+
+int main() {
+    std::random_device rd;
+    std::mt19937 mt(rd());
+    std::uniform_real_distribution<double> dist(1.0, 10.0);
+
+    for (int i=0; i<16; ++i)
+        std::cout << dist(mt) << "\n";
+}
+```
+
+* https://stackoverflow.com/questions/19665818/generate-random-numbers-using-c11-random-library
+
 # Problem-shooting
 
 ## enum to string
