@@ -14,3 +14,6 @@
 ```
 (gdb) catch throw
 ```
+
+# debug shared library
+* [gdb: how to set breakpoints on future shared libraries with a --command flag](https://stackoverflow.com/questions/100444/gdb-how-to-set-breakpoints-on-future-shared-libraries-with-a-command-flag)
