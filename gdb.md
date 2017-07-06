@@ -9,3 +9,8 @@
 
 # conditional breakpoint
 * https://stackoverflow.com/questions/4183871/how-do-i-set-a-conditional-breakpoint-in-gdb-when-char-x-points-to-a-string-wh
+
+# catch exception
+```
+(gdb) catch throw
+```
