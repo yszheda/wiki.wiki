@@ -242,3 +242,8 @@ v3.assign(a, std::end(a));
 * https://stackoverflow.com/questions/6210450/the-compiler-is-complaining-about-my-default-parameters
 * https://stackoverflow.com/questions/38559323/redefinition-of-default-argument
 * https://stackoverflow.com/questions/35940684/error-redefinition-of-default-parameter
+
+## Floating point exception
+* https://stackoverflow.com/questions/3615476/floating-point-exception
+* https://stackoverflow.com/questions/1081250/why-is-this-a-floating-point-exception
+* [GCC版本问题引发的floating point exception](http://fhqdddddd.blog.163.com/blog/static/18699154201002683914623/)
