@@ -3,6 +3,7 @@
 * * ***[[Vim Tips]]***
 * * ***[[PracticalVim]]***
 * * ***[[strace]]***
+* * ***[[gdb]]***
 * * ***[[perf]]***
 * * ***[[git tips]]***
 * * ***[[Linux Network Tools]]***
