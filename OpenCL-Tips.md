@@ -13,6 +13,7 @@
 * [Embedded OpenCL Hardware](http://www.soa-world.de/echelon/2014/10/embedded-opencl-hardware.html)
 * https://www.khronos.org/conformance/adopters/conformant-products#opencl
 * [How to enable OpenCL on Nexus 5](https://maxlv.net/how-to-enable-opencl-on-nexus-5/)
+* [Is Mali OpenCL SDK will support Android?](https://community.arm.com/graphics/f/discussions/2705/is-mali-opencl-sdk-will-support-android)
 
 ## ARM Mali
 * [Mali-400 GPU's OpenCL support](https://community.arm.com/graphics/f/discussions/3481/mali-400-gpu-s-opencl-support?pi69=75)
