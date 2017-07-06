@@ -217,6 +217,10 @@ In `gdb`:
 * [GCC has `__builtin_popcount`](https://gcc.gnu.org/onlinedocs/gcc-4.1.1/gcc/Other-Builtins.html)
 * [ARM POPCOUNT](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0081b/CHDJJGAJ.html)
 * https://stackoverflow.com/questions/15736602/fastest-way-to-count-number-of-1s-in-a-register-arm-assembly
+* [Bug 36041 - Speed up builtin_popcountll](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=36041)
+* [glibc的几个有用的处理二进制位的内置函数](http://www.cnblogs.com/nysanier/archive/2011/04/19/2020778.html)
+* https://stackoverflow.com/questions/13774145/i-want-both-implementations-of-builtin-popcountll
+* https://en.wikichip.org/wiki/population_count
 
 ## bit number of type
 ```cpp
@@ -271,7 +275,7 @@ int main() {
 }
 ```
 
-```
+```cpp
 #include <random>
 #include <iostream>
  
@@ -300,7 +304,7 @@ int main()
 * https://stackoverflow.com/questions/28828957/enum-to-string-in-modern-c-and-future-c17-c20
 
 ## Initialize vector from c array
-```
+```cpp
 int a[];
 int *ptr;
 int cnt;
