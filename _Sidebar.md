@@ -4,11 +4,14 @@
 * * ***[[PracticalVim]]***
 * * ***[[strace]]***
 * * ***[[gdb]]***
-* * ***[[perf]]***
 * * ***[[git tips]]***
 * * ***[[Linux Network Tips]]***
 * * ***[[Linux Network Tools]]***
 * * ***[[Docker]]***
+
+* Performance
+* * ***[[perf]]***
+* * ***[[oProfile]]***
 
 * ***[[C++]]***
 * * ***[[EMC++ Reading Notes]]***
