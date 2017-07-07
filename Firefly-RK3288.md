@@ -26,3 +26,5 @@ CONFIG_BACKLIGHT_LCD_SUPPORT=y
 * [Firefly rk3288 OpenCL](http://dev.t-firefly.com/thread-2925-1-1.html)
 * [Mali kernel driver TX011-SW-99002-r5p1-00rel0 for firefly](http://bbs.t-firefly.com/forum.php?mod=viewthread&tid=321&highlight=mali)
 
+# Android
+* [关于5.1系统如何ROOT(免授权)](http://dev.t-firefly.com/forum.php?mod=viewthread&tid=9810)
