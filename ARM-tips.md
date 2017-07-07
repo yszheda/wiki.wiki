@@ -54,6 +54,10 @@ $ readelf -a <executable file> | grep interpreter
       [Requesting program interpreter: /lib/ld-linux-armhf.so.3]
 ```
 
+* [Please explain exec() function and its family](https://stackoverflow.com/questions/4204915/please-explain-exec-function-and-its-family)
+* [source code for execve() and fork() [closed]](https://stackoverflow.com/questions/4689189/source-code-for-execve-and-fork)
+* [source code for execve()](https://stackoverflow.com/questions/4689724/source-code-for-execve)
+
 * [“No such file or directory” error when executing a binary](https://stackoverflow.com/questions/2716702/no-such-file-or-directory-error-when-executing-a-binary)
 * [Trying to run a cross-compiled executable on target device fails with: No such file or directory](https://stackoverflow.com/questions/31929092/trying-to-run-a-cross-compiled-executable-on-target-device-fails-with-no-such-f)
 * [Cross Compile helloworld for ARM](https://stackoverflow.com/questions/16935168/cross-compile-helloworld-for-arm)
