@@ -1,3 +1,7 @@
+# References
+* http://www.veryarm.com/
+* [22个ARM常用概念](http://www.veryarm.com/475.html)
+
 # cross compile
 * https://community.arm.com/cn/f/discussions/5443/eclipse-neon
 * http://fedoraforum.org/forum/showthread.php?t=313869
