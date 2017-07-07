@@ -1,10 +1,16 @@
 # cross compile
 * https://community.arm.com/cn/f/discussions/5443/eclipse-neon
 * http://fedoraforum.org/forum/showthread.php?t=313869
-* [arm-none-linux-gnueabi交叉工具链安装 ,介绍，区别总结](http://blog.csdn.net/cbbbc/article/details/46708437)
 * [Cross compiling for ARM with Ubuntu 16.04 LTS](http://jensd.be/800/linux/cross-compiling-for-arm-with-ubuntu-16-04-lts)
 * [[VIP]Want to compile native Android binary I can run in terminal on the phone](https://stackoverflow.com/questions/10798357/want-to-compile-native-android-binary-i-can-run-in-terminal-on-the-phone)
+
+## EABI
+
+* [arm-none-linux-gnueabi交叉工具链安装 ,介绍，区别总结](http://blog.csdn.net/cbbbc/article/details/46708437)
 * [arm交叉编译器gnueabi、none-eabi、arm-eabi、gnueabihf、gnueabi区别](http://xilongpei.elastos.org/2014/11/19/arm/)
+* [arm交叉编译器gnueabi、none-eabi、arm-eabi、gnueabihf、gnueabi区别](http://www.veryarm.com/296.html)
+* [交叉编译器 arm-linux-gnueabi 和 arm-linux-gnueabihf 的区别](http://www.cnblogs.com/xiaotlili/p/3306100.html)
+* [armel和armhf区别选择](http://www.veryarm.com/872.html)
 
 ```
 $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt/android-toolchain
