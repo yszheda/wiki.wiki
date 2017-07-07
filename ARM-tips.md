@@ -10,6 +10,8 @@
 $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt/android-toolchain
 ```
 
+## Assembler Error: register stride must be 1 or 2
+
 ## invalid -march= option: `armv7-a'
 
 * Compiler is tooold. Update the compiler.
