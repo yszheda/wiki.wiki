@@ -53,6 +53,7 @@
 * * * ***[[[cocos2dx]ETC]]***
 * * * ***[[[cocos2dx]shader]]***
 * * * ***[[[cocos2dx]outline]]***
+* * * ***[[[cocos2dx]优化]]***
 
 
 * ***[[ClassicalMusic]]***
