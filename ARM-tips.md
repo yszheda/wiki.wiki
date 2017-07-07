@@ -24,7 +24,7 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 
 ## invalid -march= option: `armv7-a'
 
-* **Compiler is tooold. Update the compiler.**
+**Compiler is tooold. Update the compiler.**
 * https://answers.launchpad.net/gcc-arm-embedded/+question/221190
 
 ## GLIBCXX_3.4.20 not found
@@ -48,11 +48,15 @@ strings /usr/lib/arm-linux-gnueabihf/libstdc++.so.6.0.19 | grep GLIBCXX
 
 ## No such file or directory
 
+**没有找到interpreter，`exec`系统调用失败。检查方式：**
+```
+$ readelf -a <executable file> | grep interpreter
+      [Requesting program interpreter: /lib/ld-linux-armhf.so.3]
+```
 
-
+* [“No such file or directory” error when executing a binary](https://stackoverflow.com/questions/2716702/no-such-file-or-directory-error-when-executing-a-binary)
 * [Trying to run a cross-compiled executable on target device fails with: No such file or directory](https://stackoverflow.com/questions/31929092/trying-to-run-a-cross-compiled-executable-on-target-device-fails-with-no-such-f)
 * [Cross Compile helloworld for ARM](https://stackoverflow.com/questions/16935168/cross-compile-helloworld-for-arm)
-* [“No such file or directory” error when executing a binary](https://stackoverflow.com/questions/2716702/no-such-file-or-directory-error-when-executing-a-binary)
 * [“No such file or directory” when executing a cross-compiled program on a Raspberry Pi](https://unix.stackexchange.com/questions/101429/no-such-file-or-directory-when-executing-a-cross-compiled-program-on-a-raspber)
 * [Topic: Cannot find /lib/ld-linux.so.3 while cross-compiling to ARM](https://forum.lazarus.freepascal.org/index.php?topic=15108.0)
 * [Error during Cross-compiling C code with Dynamic libraries](https://stackoverflow.com/questions/14939101/error-during-cross-compiling-c-code-with-dynamic-libraries)
