@@ -354,3 +354,10 @@ v3.assign(a, std::end(a));
 * https://stackoverflow.com/questions/3615476/floating-point-exception
 * https://stackoverflow.com/questions/1081250/why-is-this-a-floating-point-exception
 * [GCC版本问题引发的floating point exception](http://fhqdddddd.blog.163.com/blog/static/18699154201002683914623/)
+
+## no known conversion from 'const char ' to 'std::string &'
+* Use a new `typename` to deduce 'const char '
+* https://stackoverflow.com/questions/12061842/template-variable-as-string-instead-of-const-char
+
+* https://stackoverflow.com/questions/21449126/c-automatic-implicit-conversion-from-const-char-to-string
+* https://stackoverflow.com/questions/5992953/c-cannot-convert-const-char-to-stdstring
