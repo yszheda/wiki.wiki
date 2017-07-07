@@ -70,6 +70,8 @@
 * [[SOLVED] Mali OpenCL SDK sample code won't run](https://forum.odroid.com/viewtopic.php?f=99&t=6653)
 * [OpenCL on Ubuntu?](https://forum.odroid.com/viewtopic.php?f=95&t=5559)
 ## OpenCL error: CL_OUT_OF_HOST_MEMORY
+* User-space driver cannot communicate with kernel-space driver. Update user-space driver.
+
 * https://stackoverflow.com/questions/38028748/in-opencl-clgetdeviceids-return-error-cl-out-of-host-memory
 * https://community.arm.com/graphics/f/discussions/2564/opencl-driver-issue-with-samsung-chromebook
 * [CL_OUT_OF_HOST_MEMORY almost in every function which makes correct handling of out of mem contidions](https://devtalk.nvidia.com/default/topic/411963/cl_out_of_host_memory-almost-in-every-function-which-makes-correct-handling-of-out-of-mem-contidions/)
