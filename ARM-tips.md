@@ -24,12 +24,16 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 
 ## invalid -march= option: `armv7-a'
 
-* Compiler is tooold. Update the compiler.
+* **Compiler is tooold. Update the compiler.**
 * https://answers.launchpad.net/gcc-arm-embedded/+question/221190
 
 ## GLIBCXX_3.4.20 not found
 
-* The device uses a older libc. Use an older host cross-compiler instead.
+**The device uses a older libc. Use an older host cross-compiler instead. 查看设备glibc版本，找到`libstdc++.so`后执行：**
+```
+strings /usr/lib/arm-linux-gnueabihf/libstdc++.so.6.0.19 | grep GLIBCXX
+```
+
 * [解决在Ubuntu上出现GLIBCXX_3.4.20 not found问题](https://zcwlwen.online/2017/02/05/%E8%A7%A3%E5%86%B3%E5%9C%A8Ubuntu%E4%B8%8A%E5%87%BA%E7%8E%B0GLIBCXX-3-4-not-found%E9%97%AE%E9%A2%98/)
 * [关于libstdc++.so.6: version `GLIBCXX_3.4.20' not found问题解决](http://www.jianshu.com/p/28a0c98027a8)
 * https://github.com/ContinuumIO/anaconda-issues/issues/483
@@ -43,6 +47,9 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 * [How to build GNU cross-compilers](https://rtime.felk.cvut.cz/hw/index.php/How_to_build_GNU_cross-compilers#Glibc)
 
 ## No such file or directory
+
+
+
 * [Trying to run a cross-compiled executable on target device fails with: No such file or directory](https://stackoverflow.com/questions/31929092/trying-to-run-a-cross-compiled-executable-on-target-device-fails-with-no-such-f)
 * [Cross Compile helloworld for ARM](https://stackoverflow.com/questions/16935168/cross-compile-helloworld-for-arm)
 * [“No such file or directory” error when executing a binary](https://stackoverflow.com/questions/2716702/no-such-file-or-directory-error-when-executing-a-binary)
@@ -69,6 +76,8 @@ $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt
 * [STM32Cube - project does not build (Selected processor does not support Thumb mode)](https://stackoverflow.com/questions/30419416/stm32cube-project-does-not-build-selected-processor-does-not-support-thumb-mo)
 
 ## uses VFP register arguments, output does not
+**编译单元有的是用hardfp的EABI，有的不是（如soft、softfp），导致传参方式不一致（hardfp使用VFP寄存器传参）。改用同样EABI的交叉编译器和`-mfloat-abi`来编译这些编译单元即可。**
+
 * [libOpenCL.so uses VFP register arguments, output does not](https://stackoverflow.com/questions/22989766/libopencl-so-uses-vfp-register-arguments-output-does-not)
 
 # ARM version
