@@ -88,6 +88,8 @@ $ readelf -a <executable file> | grep interpreter
 
 * [libOpenCL.so uses VFP register arguments, output does not](https://stackoverflow.com/questions/22989766/libopencl-so-uses-vfp-register-arguments-output-does-not)
 
+* [ArmHardFloatPort VfpComparison](https://wiki.debian.org/ArmHardFloatPort/VfpComparison)
+
 # ARM version
 * https://unix.stackexchange.com/questions/136407/is-my-linux-arm-32-or-64-bit
 * https://stackoverflow.com/questions/29166619/differences-between-arm-versions-armv7-only
