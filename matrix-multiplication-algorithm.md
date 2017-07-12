@@ -1,3 +1,8 @@
 * https://en.wikipedia.org/wiki/Matrix_multiplication
 * https://en.wikipedia.org/wiki/Strassen_algorithm
 * https://en.wikipedia.org/wiki/Cache-oblivious_algorithm
+
+# BLAS
+* https://stackoverflow.com/questions/1303182/how-does-blas-get-such-extreme-performance
+* https://www.quora.com/What-algorithm-does-BLAS-use-for-matrix-multiplication-Of-all-the-considerations-e-g-cache-popular-instruction-sets-Big-O-etc-which-one-turned-out-to-be-the-primary-bottleneck
+* [GEMM: From Pure C to SSE Optimized Micro Kernels](http://apfel.mathematik.uni-ulm.de/~lehn/sghpc/gemm/)
