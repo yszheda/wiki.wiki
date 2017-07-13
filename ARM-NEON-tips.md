@@ -33,6 +33,7 @@
 
 # ARM64
 * [Getting to know ARM64 NEON](https://neondsp.wordpress.com/2013/12/01/getting-to-know-arm64-neon/)
+* [AARCH64 ARMV8 NEON的变动](https://my.oschina.net/rinehart/blog/354523)
 
 # reorder op
 * https://stackoverflow.com/questions/2616274/how-do-i-reorder-vector-data-using-arm-neon-intrinsics
