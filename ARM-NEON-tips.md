@@ -31,6 +31,9 @@
 > * On Android NDK use  #include <cpu-features.h> with (android_getCpuFamily() == ANDROID_CPU_FAMILY_ARM) && (android_getCpuFeatures() & ANDROID_CPU_ARM_FEATURE_NEON). Note this is for 32 bit ARM. ARM 64 bit has different flags but the idea is the same. See the sources/docs.
 > * On Linux, if available use #include <sys/auxv.h> and  #include <asm/hwcap.h> with getauxval(AT_HWCAP) & HWCAP_NEON.
 
+# ARM64
+* [Getting to know ARM64 NEON](https://neondsp.wordpress.com/2013/12/01/getting-to-know-arm64-neon/)
+
 # reorder op
 * https://stackoverflow.com/questions/2616274/how-do-i-reorder-vector-data-using-arm-neon-intrinsics
 * https://community.arm.com/processors/b/blog/posts/coding-for-neon---part-5-rearranging-vectors
