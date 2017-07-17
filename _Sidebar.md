@@ -15,6 +15,7 @@
 * * ***[[Capistrano]]***
 * * ***[[Chef]]***
 * * ***[[Fabric]]***
+* * ***[[vagrant]]***
 
 * Performance
 * * ***[[perf]]***
