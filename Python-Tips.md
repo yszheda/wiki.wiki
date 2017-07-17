@@ -514,3 +514,6 @@
 * [The Python Profilers](https://docs.python.org/3.3/library/profile.html)
 * [How can you profile a python script?](http://stackoverflow.com/questions/582336/how-can-you-profile-a-python-script)
 * [Python Profile 工具性能分析](http://chenxiaoyu.org/2013/08/28/python-profile.html)
+
+# virtual env
+* [开源包管理系统和环境管理系统 Conda](http://kuanghy.github.io/2016/03/18/conda)
