@@ -1,13 +1,20 @@
 # Table of Contents
-* Tech Tools
+* Vim
 * * ***[[Vim Tips]]***
 * * ***[[PracticalVim]]***
+
+* Tech Tools
 * * ***[[strace]]***
 * * ***[[gdb]]***
 * * ***[[git tips]]***
 * * ***[[Linux Network Tips]]***
 * * ***[[Linux Network Tools]]***
 * * ***[[Docker]]***
+* * ***[[puppet]]***
+* * ***[[Ansible]]***
+* * ***[[Capistrano]]***
+* * ***[[Chef]]***
+* * ***[[Fabric]]***
 
 * Performance
 * * ***[[perf]]***
