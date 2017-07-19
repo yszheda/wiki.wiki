@@ -63,6 +63,34 @@ key: |
 * [How to copy files with ansible relatively to the role?](https://stackoverflow.com/questions/35487756/how-to-copy-files-with-ansible-relatively-to-the-role)
 * [Copy multiple files with Ansible](https://stackoverflow.com/questions/36696952/copy-multiple-files-with-ansible)
 
+# `run_once`
+* http://docs.ansible.com/ansible/playbooks_delegation.html#run-once
+* https://stackoverflow.com/questions/22070232/how-to-get-an-ansible-check-to-run-only-once-in-a-playbook
+
+# Condition
+* http://docs.ansible.com/ansible/playbooks_conditionals.html
+## Check file/dir stat
+```
+tasks:
+  - name: Check that the somefile.conf exists
+    stat:
+      path: /etc/file.txt
+    register: stat_result
+
+  - name: Create the file, if it doesnt exist already
+    file:
+      path: /etc/file.txt
+      state: touch
+    when: stat_result.stat.exists == False
+```
+
+* http://docs.ansible.com/ansible/stat_module.html
+* https://stackoverflow.com/questions/35021384/how-can-i-run-a-ansible-task-only-if-a-file-or-directory-does-not-exist
+* https://stackoverflow.com/questions/35654286/how-check-a-file-exists-in-ansible
+* [Ansible - Only if a file exists or does not exist](https://raymii.org/s/tutorials/Ansible_-_Only_if_a_file_exists_or_does_not_exist.html)
+## Multiple conditions
+* https://stackoverflow.com/questions/33857134/checking-for-multiple-conditions-using-when-on-single-task-in-ansible
+
 # Examples
 * https://github.com/ansible/ansible-examples
 * https://github.com/geerlingguy/ansible-vagrant-examples
