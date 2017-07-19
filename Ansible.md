@@ -20,3 +20,4 @@
 * http://docs.ansible.com/ansible/apt_repository_module.html
 * [Introduction to Ansible APT Package and Repository](http://www.mydailytutorials.com/introduction-ansible-apt-package-repository/)
 * [How to install a list of packages with Ansible](http://www.randomhacks.co.uk/how-to-install-a-list-of-packages-with-ansible/)
+* https://stackoverflow.com/questions/41535838/how-to-run-apt-update-and-upgrade-via-ansible-shell
