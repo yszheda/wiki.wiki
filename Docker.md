@@ -103,6 +103,7 @@
 # ssh #
 * http://stackoverflow.com/questions/18136389/using-ssh-keys-inside-docker-container
 * https://hub.docker.com/r/pocesar/docker-git-deploy/~/dockerfile/
+* [Dockerize an SSH service](https://docs.docker.com/engine/examples/running_ssh_service/)
 
 # octopress #
 * http://stackoverflow.com/questions/32560047/dockerization-of-octopress-with-alpine-linux
