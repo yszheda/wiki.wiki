@@ -66,3 +66,15 @@ key: |
 # Examples
 * https://github.com/ansible/ansible-examples
 * https://github.com/geerlingguy/ansible-vagrant-examples
+* https://github.com/yukimemi/ansible-playbook
+
+# Trouble-shooting
+## Failed to connect to the host via ssh
+```
+# wrong
+# 172.17.0.2 ansible_connection=ssh ansible_port=32768 ansible_ssh_pass=pass ansible_ssh_user=root
+# correct
+localhost:32768 ansible_connection=ssh ansible_ssh_pass=pass ansible_user=root
+```
+* https://stackoverflow.com/questions/37213551/ansible-ssh-connection-fail
+* http://docs.ansible.com/ansible/intro_inventory.html
