@@ -10,3 +10,13 @@
 
 * [Testing Ansible playbooks on localhost](https://medium.com/xeneta/testing-ansible-playbooks-on-localhost-58f9fddc4f8b)
 * [Running ansible playbook in localhost](http://ansible.pickle.io/post/86598332429/running-ansible-playbook-in-localhost)
+
+# `with_items`
+* [ansible with_items single or multiple module call](https://serverfault.com/questions/830382/ansible-with-items-single-or-multiple-module-call)
+* [Ansible shell and with_items](https://stackoverflow.com/questions/39787609/ansible-shell-and-with-items/39789117#39789117)
+
+# APT
+* http://docs.ansible.com/ansible/apt_module.html
+* http://docs.ansible.com/ansible/apt_repository_module.html
+* [Introduction to Ansible APT Package and Repository](http://www.mydailytutorials.com/introduction-ansible-apt-package-repository/)
+* [How to install a list of packages with Ansible](http://www.randomhacks.co.uk/how-to-install-a-list-of-packages-with-ansible/)
