@@ -40,3 +40,7 @@ key: |
 
 * https://stackoverflow.com/questions/24851575/ansible-how-to-pass-multiple-commands
 * https://stackoverflow.com/questions/40230184/how-to-do-multiline-shell-script-in-ansible
+
+# Examples
+* https://github.com/ansible/ansible-examples
+* https://github.com/geerlingguy/ansible-vagrant-examples
