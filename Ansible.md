@@ -21,3 +21,22 @@
 * [Introduction to Ansible APT Package and Repository](http://www.mydailytutorials.com/introduction-ansible-apt-package-repository/)
 * [How to install a list of packages with Ansible](http://www.randomhacks.co.uk/how-to-install-a-list-of-packages-with-ansible/)
 * https://stackoverflow.com/questions/41535838/how-to-run-apt-update-and-upgrade-via-ansible-shell
+
+# Multiple commands
+```
+- command: "{{ item }} chdir=/src/package/"
+  with_items:
+  - ./configure
+  - /usr/bin/make
+  - /usr/bin/make install 
+```
+
+```
+key: |
+  This text
+  has multiple
+  lines
+```
+
+* https://stackoverflow.com/questions/24851575/ansible-how-to-pass-multiple-commands
+* https://stackoverflow.com/questions/40230184/how-to-do-multiline-shell-script-in-ansible
