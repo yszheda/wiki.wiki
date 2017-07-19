@@ -41,6 +41,28 @@ key: |
 * https://stackoverflow.com/questions/24851575/ansible-how-to-pass-multiple-commands
 * https://stackoverflow.com/questions/40230184/how-to-do-multiline-shell-script-in-ansible
 
+# copy
+```
+- copy:
+    src: "{{ role_path }}/files/foo.conf"
+    dest: /etc/foo.conf
+```
+
+```
+- name: Your copy task
+  copy: src={{ item.src }} dest={{ item.dest }}
+  with_items:
+    - { src: 'containerizers', dest: '/etc/mesos/containerizers' }
+    - { src: 'another_file', dest: '/etc/somewhere' }
+    - { src: 'dynamic', dest: '{{ var_path }}' }
+  # more files here
+```
+
+* http://docs.ansible.com/ansible/copy_module.html
+* [How to Copy Files and Directories in Ansible Using Copy and Fetch Modules](http://www.mydailytutorials.com/how-to-copy-files-and-directories-in-ansible-using-copy-and-fetch-modules/)
+* [How to copy files with ansible relatively to the role?](https://stackoverflow.com/questions/35487756/how-to-copy-files-with-ansible-relatively-to-the-role)
+* [Copy multiple files with Ansible](https://stackoverflow.com/questions/36696952/copy-multiple-files-with-ansible)
+
 # Examples
 * https://github.com/ansible/ansible-examples
 * https://github.com/geerlingguy/ansible-vagrant-examples
