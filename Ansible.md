@@ -90,6 +90,24 @@ tasks:
 * [Ansible - Only if a file exists or does not exist](https://raymii.org/s/tutorials/Ansible_-_Only_if_a_file_exists_or_does_not_exist.html)
 ## Multiple conditions
 * https://stackoverflow.com/questions/33857134/checking-for-multiple-conditions-using-when-on-single-task-in-ansible
+## Check process
+```
+- name: Check if Apache is running
+  shell: ps aux | grep apache2 | grep -v grep
+  ignore_errors: yes
+  changed_when: false
+  register: service_apache_status
+
+- name: Report status of Apache
+  fail:
+    msg: |
+      Service apache2 is not running.
+      Return code from `grep`:
+      {{ service_apache_status.rc }}
+  when: service_apache_status.rc != 0
+```
+* https://superuser.com/questions/1084129/ansible-task-to-confirm-if-a-process-is-running
+* https://serverfault.com/questions/736820/ansible-playbook-ensure-a-process-is-running-on-any-one-node-of-a-cluster
 
 # Examples
 * https://github.com/ansible/ansible-examples
