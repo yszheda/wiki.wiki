@@ -5,3 +5,5 @@
 
 * [Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix)
 * [海森矩阵](https://zh.wikipedia.org/wiki/%E6%B5%B7%E6%A3%AE%E7%9F%A9%E9%98%B5)
+
+* [Linear Algebra: Foundations to Frontiers](http://www.ulaff.net/)
