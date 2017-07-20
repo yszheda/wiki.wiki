@@ -44,6 +44,7 @@
 * * * ***[[OpenCL Tips]]***
 * * ***[[TBB]]***
 * * ***[[RenderScript]]***
+* * ***[[matrix multiplication algorithm]]***
 
 * Android
 * * ***[[adb tips]]***
