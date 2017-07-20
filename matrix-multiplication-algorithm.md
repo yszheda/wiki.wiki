@@ -2,6 +2,9 @@
 * https://en.wikipedia.org/wiki/Strassen_algorithm
 * https://en.wikipedia.org/wiki/Cache-oblivious_algorithm
 
+* https://github.com/flame/how-to-optimize-gemm
+* [BLISlab: A Sandbox for Optimizing GEMM](https://github.com/flame/blislab)
+
 # BLAS
 * https://stackoverflow.com/questions/1303182/how-does-blas-get-such-extreme-performance
 * https://www.quora.com/What-algorithm-does-BLAS-use-for-matrix-multiplication-Of-all-the-considerations-e-g-cache-popular-instruction-sets-Big-O-etc-which-one-turned-out-to-be-the-primary-bottleneck
