@@ -1,4 +1,5 @@
 # Android
+* [OpenCV and Android NDK integration in Android Studio](https://medium.com/@siantlords/opencv-and-android-ndk-integration-in-android-studio-883a810189e2)
 * [Android 使用OpenCV的三种方式(Android Studio)](http://blog.csdn.net/sbsujjbcy/article/details/49520791)
 * [OpenCV4Android释疑: 透析Android以JNI调OpenCV的三种方式(让OpenCVManager永不困扰)](http://blog.csdn.net/yanzi1225627/article/details/27863615)
 * [OpenCV在Android环境下的使用方法](http://blog.shiqichan.com/android-development-with-opencv/)
@@ -8,6 +9,12 @@
 * [Build OpenCV for Android with CUDA](http://eevee.cc/2017/05/05/build-ocv-for-android-with-cuda/)
 * https://stackoverflow.com/questions/40948953/building-opencv-for-android-and-using-it-with-the-ndk
 * [gist: build-android-opencv.sh](https://gist.github.com/tzutalin/f07f5633fd599001101006561689062b)
+
+* [Android 接入 OpenCV库的三种方式](https://www.idaima.com/article/11176)
+* [在Android Studio上进行OpenCV 3.1开发](http://johnhany.net/2016/01/opencv-3-development-in-android-studio/)
+* [Android Studio上Native方式使用OpenCV](http://cxuef.github.io/android/Android-Studio%E4%B8%8ANative%E6%96%B9%E5%BC%8F%E4%BD%BF%E7%94%A8OpenCV/)
+
+
 ## undefined reference
 `Application.mk`:
 ```
