@@ -13,7 +13,7 @@
 * [Android 接入 OpenCV库的三种方式](https://www.idaima.com/article/11176)
 * [在Android Studio上进行OpenCV 3.1开发](http://johnhany.net/2016/01/opencv-3-development-in-android-studio/)
 * [Android Studio上Native方式使用OpenCV](http://cxuef.github.io/android/Android-Studio%E4%B8%8ANative%E6%96%B9%E5%BC%8F%E4%BD%BF%E7%94%A8OpenCV/)
-
+* https://stackoverflow.com/questions/22516593/use-ndk-in-android-studio-opencv
 
 ## undefined reference
 `Application.mk`:
