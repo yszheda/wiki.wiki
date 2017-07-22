@@ -28,3 +28,24 @@ int main () {
 
 # `std::next_permutation`
 * http://www.cplusplus.com/reference/algorithm/next_permutation/
+
+# `std::numeric_limits`
+```cpp
+// numeric_limits example
+#include <iostream>     // std::cout
+#include <limits>       // std::numeric_limits
+
+int main () {
+  std::cout << std::boolalpha;
+  std::cout << "Minimum value for int: " << std::numeric_limits<int>::min() << '\n';
+  std::cout << "Maximum value for int: " << std::numeric_limits<int>::max() << '\n';
+  std::cout << "int is signed: " << std::numeric_limits<int>::is_signed << '\n';
+  std::cout << "Non-sign bits in int: " << std::numeric_limits<int>::digits << '\n';
+  std::cout << "int has infinity: " << std::numeric_limits<int>::has_infinity << '\n';
+  return 0;
+}
+```
+* http://www.cplusplus.com/reference/limits/numeric_limits/
+* [C++如何取得int型的最大最小值](http://www.cnblogs.com/alex4814/archive/2011/09/12/2174173.html)
+* https://stackoverflow.com/questions/1732011/c-max-integer
+* https://stackoverflow.com/questions/1855459/maximum-value-of-int
