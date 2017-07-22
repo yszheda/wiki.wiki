@@ -21,10 +21,13 @@ Meyers很喜欢举的例子，smart pointer的创建需要保证原子性，但�
 # Designs and Declarations #
 
 ## Item 18: Make interfaces easy to use correctly and hard to use incorrectly ##
-* Ways to facilitate correct use include consistency in interfaces and behavioral compatibility with built- in types.
+### Things to Remember
+* Good interfaces are easy to use correctly and hard to use incorrectly. You should strive for these characteristics in all your interfaces.
+* Ways to facilitate correct use include consistency in interfaces and behavioral compatibility with built-in types.
 * Ways to prevent errors include creating new types, restricting operations on types, constraining object values, and eliminating client resource management responsibilities.
+* `tr1::shared_ptr` supports custom deleters. This prevents the cross-DLL problem, can be used to automatically unlock mutexes (see Item 14), etc.
 
-shared_ptr可以调用各自DLL的deleter，从而解决cross DLL问题。
+“cross-DLL problem”: its default deleter uses delete from the same DLL where the `tr1::shared_ptr` is created.
 
 ## Item 19: Treat class design as type design ##
 
@@ -176,6 +179,63 @@ virtual void onResize() { // derived onResize impl;
 ```
 
 ##  Item 28: Avoid returning "handles" to object internals. ##
+
+References, pointers, and iterators are all handles (ways to get at other objects), and returning a handle to an object’s internals always runs the risk of compromising an object’s encapsulation.
+
+We generally think of an object’s “internals” as its data members, but member functions not accessible to the general public (i.e., that are protected or private) are part of an object’s internals, too. As such, it’s important not to return handles to them. This means you should never have a member function return a pointer to a less accessible member function. If you do, the effective access level will be that of the more accessible function, because clients will be able to get a pointer to the less accessible function, then call that function through the pointer.
+
+E.g. 私有成员`pData`可由`upperLeft`/`lowerRight`传引用后在外部改变，破坏封装和const成员函数。
+
+```cpp
+class Point { // class for representing points
+    public:
+        Point(int x, int y);
+        void setX(int newVal);
+        void setY(int newVal);
+};
+
+struct RectData {   // Point data for a Rectangle
+    Point ulhc;     // ulhc = "upper left-hand corner"
+    Point lrhc;     // lrhc = "lower right-hand corner"
+};
+
+class Rectangle {
+    public:
+        // ...
+        Point& upperLeft() const { return pData->ulhc; }
+        Point& lowerRight() const { return pData->lrhc; }
+    private:
+        std::tr1::shared_ptr<RectData> pData; // see Item13 for info on tr1::shared_ptr
+};
+```
+
+采用`const`引用作为返回可保证`const`成员函数特性，但可能会引发dangling handles问题。
+
+```cpp
+class Rectangle {
+    public:
+        // omited
+        const Point& upperLeft() const { return pData->ulhc; }
+        const Point& lowerRight() const { return pData->lrhc; }
+        // omited
+};
+
+class GUIObject { ... };
+
+// returns a rectangle by value; see Item3 for why return type is const
+const Rectangle boundingBox(const GUIObject& obj);
+
+GUIObject *pgo;
+// make pgo point to some GUIObject
+// omited
+//
+// get a ptr to the upper left point of its bounding box
+// dangling handle!
+// boundingBox(*pgo)是一个临时对象
+// 它被销毁后之前调用upperLeft()所返回的成员引用也被销毁
+// pUpperLeft是dangling的！
+const Point *pUpperLeft = &(boundingBox(*pgo).upperLeft());
+```
 
 ##  Item 29: Strive for exception-safe code. ##
 值得再看
