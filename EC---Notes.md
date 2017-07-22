@@ -1,3 +1,6 @@
+## Item 4: Make sure that objects are initialized before they're used
+> To avoid reader confusion, as well as the possibility of some truly obscure behavioral bugs, always list members in the initialization list in the same order as they're declared in the class.
+
 ##  Item 15: Provide access to raw resources in resource-managing classes. ##
 ## Item 16: Use the same form in corresponding uses of new and delete. ##
 > When you employ a new expression (i.e., dynamic creation of an object via a use of
