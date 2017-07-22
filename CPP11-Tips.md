@@ -23,6 +23,16 @@
 * https://stackoverflow.com/questions/4543720/is-it-possible-to-specialize-a-template-using-a-member-enum
 * https://stackoverflow.com/questions/22721201/specializations-only-for-c-template-function-with-enum-non-type-template-param
 
+# lambda
+## recursive
+cannot use `auto`
+```
+error: use of ‘get_factorial’ before deduction of ‘auto’
+```
+
+* https://stackoverflow.com/questions/14531993/can-lambda-functions-be-recursive
+* https://stackoverflow.com/questions/2067988/recursive-lambda-functions-in-c11
+
 # STL
 * [What's New in the C++11 Standard Template Library?](https://www.quantstart.com/articles/Whats-New-in-the-C11-Standard-Template-Library)
 
