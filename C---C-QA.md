@@ -294,6 +294,7 @@ int main()
 
 * https://stackoverflow.com/questions/19665818/generate-random-numbers-using-c11-random-library
 * http://en.cppreference.com/w/cpp/numeric/random/uniform_int_distribution
+* http://en.cppreference.com/w/cpp/numeric/random
 * https://stackoverflow.com/questions/5008804/generating-random-integer-from-a-range
 
 # time measure
