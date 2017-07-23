@@ -361,3 +361,15 @@ v3.assign(a, std::end(a));
 
 * https://stackoverflow.com/questions/21449126/c-automatic-implicit-conversion-from-const-char-to-string
 * https://stackoverflow.com/questions/5992953/c-cannot-convert-const-char-to-stdstring
+
+## message for `cassert`
+```c
+assert(a == b && "A is not equal to B");
+assert(("A must be equal to B", a == b));
+```
+
+* https://stackoverflow.com/questions/3767869/adding-message-to-assert
+* https://stackoverflow.com/questions/3692954/add-custom-messages-in-assert
+* https://stackoverflow.com/questions/43011737/is-it-better-to-include-cassert-or-assert-h
+* https://stackoverflow.com/questions/18210270/what-is-the-difference-between-assert-and-static-assert
+* [Assert and Constexpr in C++11](http://ericniebler.com/2014/09/27/assert-and-constexpr-in-cxx11/)
