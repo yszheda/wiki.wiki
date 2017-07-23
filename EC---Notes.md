@@ -238,8 +238,9 @@ const Point *pUpperLeft = &(boundingBox(*pgo).upperLeft());
 ```
 
 ##  Item 29: Strive for exception-safe code. ##
-值得再看
-
+When an exception is thrown, exception-safe functions:
+* Leak no resources.
+* Don’t allow data structures to become corrupted.
 
 ## Item 31: Minimize compilation dependencies between files. ##
 
