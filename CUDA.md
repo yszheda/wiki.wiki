@@ -55,3 +55,7 @@ float data = shared[BaseIndex + s * tid];
 ## FMAD
 * [FMAD on CUDA](https://codeyarns.com/2012/05/12/fmad-on-cuda/)
 * https://stackoverflow.com/questions/12011708/fmad-false-gives-good-performance
+
+# context switch
+* https://stackoverflow.com/questions/24254975/measure-the-overhead-of-context-switching-in-gpu
+* https://stackoverflow.com/questions/6605581/what-is-the-context-switching-mechanism-in-gpu
