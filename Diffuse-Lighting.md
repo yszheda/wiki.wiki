@@ -2,3 +2,7 @@
 * https://en.wikipedia.org/wiki/Heightmap
 * https://stackoverflow.com/questions/5281261/generating-a-normal-map-from-a-height-map
 * https://stackoverflow.com/questions/30302195/is-it-possible-generate-normal-map-from-heightmap-texture-from-math-point-of-vie
+
+# self-shadowing
+* https://en.wikipedia.org/wiki/Self-shadowing
+* [Real-Time Heightmap Self-Shadowing Using the Strider Technique](http://archive.gamedev.net/archive/reference/articles/article2125.html)
