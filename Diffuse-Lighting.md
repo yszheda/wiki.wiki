@@ -3,6 +3,7 @@
 * https://stackoverflow.com/questions/5281261/generating-a-normal-map-from-a-height-map
 * https://stackoverflow.com/questions/30302195/is-it-possible-generate-normal-map-from-heightmap-texture-from-math-point-of-vie
 * [Lighting and Shadows](http://vterrain.org/Performance/lighting.html)
+* [Fast way to calculate heightmap normals](https://www.gamedev.net/forums/topic/163625-fast-way-to-calculate-heightmap-normals/)
 
 # self-shadowing
 * https://en.wikipedia.org/wiki/Self-shadowing
