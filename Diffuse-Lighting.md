@@ -6,3 +6,5 @@
 # self-shadowing
 * https://en.wikipedia.org/wiki/Self-shadowing
 * [Real-Time Heightmap Self-Shadowing Using the Strider Technique](http://archive.gamedev.net/archive/reference/articles/article2125.html)
+* [Fast Computation of Terrain Shadow Maps](https://www.gamedev.net/articles/programming/graphics/fast-computation-of-terrain-shadow-maps-r1817/)
+* [地形阴影贴图快速计算](http://dev.gameres.com/program/visual/3d/roam/sceneshadow.htm)
