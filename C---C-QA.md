@@ -375,6 +375,15 @@ assert(("A must be equal to B", a == b));
 * https://stackoverflow.com/questions/18210270/what-is-the-difference-between-assert-and-static-assert
 * [Assert and Constexpr in C++11](http://ericniebler.com/2014/09/27/assert-and-constexpr-in-cxx11/)
 
+## pass 1D array as parameter
+```cpp
+template<size_t n> double f(double (&c)[n]);
+```
+
+* https://stackoverflow.com/questions/16505376/how-to-pass-array-to-function-template-with-reference
+* https://stackoverflow.com/questions/10128159/pass-an-array-as-template-type
+* https://stackoverflow.com/questions/1745942/c-template-parameter-in-array-dimension
+
 ## pass 2D array as parameter
 ```cpp
 template <size_t rows, size_t cols>
