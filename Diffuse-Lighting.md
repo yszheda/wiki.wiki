@@ -5,6 +5,7 @@
 * [Is it possible generate normal map from heightmap texture from math point of view?](https://stackoverflow.com/questions/30302195/is-it-possible-generate-normal-map-from-heightmap-texture-from-math-point-of-vie)
 * [Lighting and Shadows](http://vterrain.org/Performance/lighting.html)
 * [Fast way to calculate heightmap normals](https://www.gamedev.net/forums/topic/163625-fast-way-to-calculate-heightmap-normals/)
+* [Workshop 2 - Diffuse Lighting](http://www.conitec.net/shaders/shader_work2.htm)
 * [Tutorial 2: Bitmap Height Maps](http://www.rastertek.com/dx11ter02.html)
 
 # self-shadowing
