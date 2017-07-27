@@ -374,3 +374,20 @@ assert(("A must be equal to B", a == b));
 * https://stackoverflow.com/questions/43011737/is-it-better-to-include-cassert-or-assert-h
 * https://stackoverflow.com/questions/18210270/what-is-the-difference-between-assert-and-static-assert
 * [Assert and Constexpr in C++11](http://ericniebler.com/2014/09/27/assert-and-constexpr-in-cxx11/)
+
+## pass 2D array as parameter
+```cpp
+template <size_t rows, size_t cols>
+void process_2d_array_template(int (&array)[rows][cols])
+{
+    std::cout << __func__ << std::endl;
+    for (size_t i = 0; i < rows; ++i)
+    {
+        std::cout << i << ": ";
+        for (size_t j = 0; j < cols; ++j)
+            std::cout << array[i][j] << '\t';
+        std::cout << std::endl;
+    }
+}
+```
+* https://stackoverflow.com/questions/8767166/passing-a-2d-array-to-a-c-function
