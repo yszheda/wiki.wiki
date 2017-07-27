@@ -22,3 +22,4 @@
 * [位图文件（BMP）格式以及Linux下C程序实现](http://www.cnblogs.com/shengansong/archive/2011/09/23/2186409.html)
 * [Bitmap loader C++](https://stackoverflow.com/questions/18067139/bitmap-loader-c)
 * [sample code for generate a bitmap image at x86_64 GNU/Linux](https://gist.github.com/guohai/5848088)
+* [what is the difference between bisizeimage , bisize and bfsize?](https://stackoverflow.com/questions/25713117/what-is-the-difference-between-bisizeimage-bisize-and-bfsize)
