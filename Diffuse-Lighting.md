@@ -18,3 +18,6 @@
 * [Tutorial 2: Height Maps](http://www.rastertek.com/tertut02.html)
 * https://stackoverflow.com/questions/16408498/reading-in-a-bmp-heightmap
 * [BITMAPFILEHEADER、BITMAPINFOHEADER及BMP结构详解](http://www.cnblogs.com/lzlsky/archive/2012/08/16/2641698.html)
+* https://zh.wikipedia.org/wiki/BMP
+* [位图文件（BMP）格式以及Linux下C程序实现](http://www.cnblogs.com/shengansong/archive/2011/09/23/2186409.html)
+* [Bitmap loader C++](https://stackoverflow.com/questions/18067139/bitmap-loader-c)
