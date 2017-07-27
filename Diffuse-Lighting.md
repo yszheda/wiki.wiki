@@ -24,3 +24,6 @@
 * [Bitmap loader C++](https://stackoverflow.com/questions/18067139/bitmap-loader-c)
 * [sample code for generate a bitmap image at x86_64 GNU/Linux](https://gist.github.com/guohai/5848088)
 * [what is the difference between bisizeimage , bisize and bfsize?](https://stackoverflow.com/questions/25713117/what-is-the-difference-between-bisizeimage-bisize-and-bfsize)
+* [Creating and writing to a bitmap](http://www.cplusplus.com/forum/general/6500/)
+* [对BITMAPFILEHEADER中bfOffBits的理解](http://blog.csdn.net/q408384053/article/details/7037593)
+* [Read And Write Bitmap](http://www.dreamincode.net/forums/topic/26419-read-and-write-bitmap/)
