@@ -12,3 +12,9 @@
 * [Real-Time Heightmap Self-Shadowing Using the Strider Technique](http://archive.gamedev.net/archive/reference/articles/article2125.html)
 * [Fast Computation of Terrain Shadow Maps](https://www.gamedev.net/articles/programming/graphics/fast-computation-of-terrain-shadow-maps-r1817/)
 * [地形阴影贴图快速计算](http://dev.gameres.com/program/visual/3d/roam/sceneshadow.htm)
+
+# BMP
+* https://stackoverflow.com/questions/19650129/using-a-bmp-as-heightmap-how-to-access-pixel-color-to-set-up-heights
+* [Tutorial 2: Height Maps](http://www.rastertek.com/tertut02.html)
+* https://stackoverflow.com/questions/16408498/reading-in-a-bmp-heightmap
+* [BITMAPFILEHEADER、BITMAPINFOHEADER及BMP结构详解](http://www.cnblogs.com/lzlsky/archive/2012/08/16/2641698.html)
