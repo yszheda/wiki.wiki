@@ -76,17 +76,18 @@ class A
 
 - _mutable_ variable: can be changed inside a const object
 
-## Size of empty class ##
+## Empty Class
+### Size of empty class
 * http://stackoverflow.com/questions/621616/c-what-is-the-size-of-an-object-of-an-empty-class
 * http://www.geeksforgeeks.org/why-is-the-size-of-an-empty-class-not-zero-in-c/
+### Empty base optimization
+* http://en.cppreference.com/w/cpp/language/ebo
 
-## Pointer vs Reference ##
+## Pointer vs Reference
 
-- A reference must always be initialized because the object it refers to already exists; a pointer can be initialized at any time.
-
-- Once a reference is initialized to an object, it cannot be changed to refer to another object; a pointer can be pointed to another object at any time.
-
-- There is no NULL references.
+* A reference must always be initialized because the object it refers to already exists; a pointer can be initialized at any time.
+* Once a reference is initialized to an object, it cannot be changed to refer to another object; a pointer can be pointed to another object at any time.
+* There is no NULL references.
 
 
 ## Polymorphism & Virtual Functions ##
