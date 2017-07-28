@@ -1,8 +1,8 @@
 # C++/C QA #
 
-## C ##
-### Pointer ###
-```
+## C
+### Pointer
+```c
 // an integer
 int a;
 // a pointer to an integer
@@ -23,16 +23,16 @@ int *a(int);
 int (*a[10])(int);
 ```
 
-#### restrict ####
+### restrict
 * https://en.wikipedia.org/wiki/Restrict
 * [Restricted Pointers in C](http://www.lysator.liu.se/c/restrict.html)
 * [restrict类型资格符](http://zh.cppreference.com/w/c/language/restrict)
 * [Array declaration](http://en.cppreference.com/w/c/language/array)
 
-### Character Constant ###
+### Character Constant
 In C, the type of a character constant like 'a' is actually an int, with size of 4. In C++, the type is char, with size of 1. 
 
-### References ###
+### References
 http://david.tribble.com/text/cdiffs.htm
 
 ## Const ##
@@ -42,7 +42,7 @@ http://david.tribble.com/text/cdiffs.htm
 
 - In C++, a const doesn't necessarily create storage, while in C a const always creates storage.
 
-```
+```c
 // pointer to const
 const int* p;
 int const* p;
@@ -92,13 +92,13 @@ class A
 
 ## Polymorphism & Virtual Functions ##
 
-- The virtual mechanism doesn't work with the constructor and destructor.
-If you call a virtual function inside a constructor, only the local version of the function is used.
-If you call a virtual function inside a destructor, only the local version of the function is used.
+* The virtual mechanism doesn't work with the constructor and destructor.
+* * If you call a virtual function inside a constructor, only the local version of the function is used.
+* * If you call a virtual function inside a destructor, only the local version of the function is used.
 
 
-## Operator Overloading ##
-### Cannot be overloadded ###
+## Operator Overloading
+### Cannot be overloadded
 - . (Member Access or Dot operator)
 
 - ?: (Ternary or Conditional Operator )
@@ -111,9 +111,9 @@ If you call a virtual function inside a destructor, only the local version of th
 
 - typeid (Object type Operator)
 
-### Assignment ###
+### Assignment
 Check self-assignment!
-```
+```cpp
 class Byte
 {
 	unsigned char b;
@@ -136,7 +136,7 @@ public:
 - prefix ++/-- : unary
 
 - postfix ++/-- : binary
-```
+```cpp
 class Byte
 {
 	unsigned char b;
@@ -168,7 +168,7 @@ public:
 }
 ```
 
-### Operator Conversion ###
+### Operator Conversion
 No return type!
 ```
 class A {};
