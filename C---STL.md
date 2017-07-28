@@ -49,3 +49,14 @@ int main () {
 * [C++如何取得int型的最大最小值](http://www.cnblogs.com/alex4814/archive/2011/09/12/2174173.html)
 * https://stackoverflow.com/questions/1732011/c-max-integer
 * https://stackoverflow.com/questions/1855459/maximum-value-of-int
+
+# `std::clamp`
+```cpp
+template<class T>
+const T& clamp(const T& x, const T& upper, const T& lower) {
+    return min(upper, max(x, lower));
+}
+```
+
+* http://en.cppreference.com/w/cpp/algorithm/clamp
+* https://stackoverflow.com/questions/21656574/does-anyone-happen-to-know-why-there-is-no-clamp-function-in-math-h
