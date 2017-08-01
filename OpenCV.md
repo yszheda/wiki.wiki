@@ -1,3 +1,8 @@
+# Time Measurement
+* [Opencv计算算法运行时间](https://loopvoid.github.io/2017/02/23/Opencv%E8%AE%A1%E7%AE%97%E7%AE%97%E6%B3%95%E8%BF%90%E8%A1%8C%E6%97%B6%E9%97%B4/)
+* [OpenCV深入学习(3)--opencv中测量运行时间的函数](http://blog.csdn.net/ljbkiss/article/details/7378392)
+* [opencv测量程序运行时间](http://blog.csdn.net/xiatiandefeng9073/article/details/8314712)
+
 # Android
 * [OpenCV and Android NDK integration in Android Studio](https://medium.com/@siantlords/opencv-and-android-ndk-integration-in-android-studio-883a810189e2)
 * [Android 使用OpenCV的三种方式(Android Studio)](http://blog.csdn.net/sbsujjbcy/article/details/49520791)
