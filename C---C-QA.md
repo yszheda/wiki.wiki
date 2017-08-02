@@ -401,3 +401,12 @@ void process_2d_array_template(int (&array)[rows][cols])
 }
 ```
 * https://stackoverflow.com/questions/8767166/passing-a-2d-array-to-a-c-function
+
+## VS Error: C2064
+```cpp
+std::forward<decltype(func)>(func)(std::forward<Args>(args)...);
+```
+
+Error when `func` is declared as `extern "C"`
+
+* https://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=ZH-CN&k=k(C2064)&rd=true
