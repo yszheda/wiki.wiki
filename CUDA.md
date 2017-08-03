@@ -76,3 +76,4 @@ unset CUDA_INJECTION64_PATH
 ```
 
 * [JCuda Debugging](http://www.jcuda.org/debugging/Debugging.html#Troubleshooting)
+* https://stackoverflow.com/questions/19323560/internal-memcheck-error-memcheck-failed-initialization-as-profiler-is-attached
