@@ -82,3 +82,7 @@ unset CUDA_INJECTION64_PATH
 ```
 nvprof --events all --metrics all <your application>
 ```
+
+# Trouble-shooting
+## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
+* https://stackoverflow.com/questions/6153035/cuda-fails-when-freeing-memory-after-kernel-execution-error
