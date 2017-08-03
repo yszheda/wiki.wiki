@@ -59,3 +59,20 @@ float data = shared[BaseIndex + s * tid];
 # context switch
 * https://stackoverflow.com/questions/24254975/measure-the-overhead-of-context-switching-in-gpu
 * https://stackoverflow.com/questions/6605581/what-is-the-context-switching-mechanism-in-gpu
+
+# `cuda-memcheck`
+## nvprof and Nsight Visual Studio Edition are not being run simultaneously
+
+```
+    Internal Memcheck Error: Memcheck failed initialization
+    as some other tools is currently attached. Please make 
+    sure that nvprof and Nsight Visual Studio Edition are 
+    not being run simultaneously
+```
+
+```
+unset CUDA_INJECTION32_PATH
+unset CUDA_INJECTION64_PATH
+```
+
+* [JCuda Debugging](http://www.jcuda.org/debugging/Debugging.html#Troubleshooting)
