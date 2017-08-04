@@ -13,3 +13,19 @@
 * [Change Bar Graph Legend Color?](https://www.mathworks.com/matlabcentral/answers/137221-change-bar-graph-legend-color)
 * [How to add a legend for bar and line plot on one figure?](https://www.mathworks.com/matlabcentral/answers/245797-how-to-add-a-legend-for-bar-and-line-plot-on-one-figure)
 * [Legend in a bar plot in Matlab](https://stackoverflow.com/questions/14697525/legend-in-a-bar-plot-in-matlab)
+
+## annotations
+* [15.2.3 Plot Annotations](https://www.gnu.org/software/octave/doc/interpreter/Plot-Annotations.html)
+
+# IO
+```
+load <file>
+```
+
+* [14.1.3 Simple File I/O](https://www.gnu.org/software/octave/doc/interpreter/Simple-File-I_002fO.html)
+
+# Statistical
+
+* [26.2 Basic Statistical Functions](https://www.gnu.org/software/octave/doc/v4.0.3/Basic-Statistical-Functions.html)
+* [26.1 Descriptive Statistics](https://www.gnu.org/software/octave/doc/v4.0.3/Descriptive-Statistics.html)
+* [prctile](https://cn.mathworks.com/help/stats/prctile.html)
