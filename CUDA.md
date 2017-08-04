@@ -44,6 +44,13 @@
 * [Write combining](https://en.wikipedia.org/wiki/Write_combining)
 * [Write Combining Buffer对代码性能的影响](http://peg.hengtiansoft.com/article/write-combining-bufferdui-dai-ma-xing-neng-de-ying-xiang/)
 
+## Unified Memory
+* [Unified Memory for CUDA Beginners](https://devblogs.nvidia.com/parallelforall/unified-memory-cuda-beginners/)
+
+> Pascal GPUs such as the NVIDIA Titan X and the NVIDIA Tesla P100 are the first GPUs to include the Page Migration Engine, which is hardware support for Unified Memory page faulting and migration
+
+
+
 # Shared Memory Bank Conflict
 ## 32-Bit Strided Access
 ```c
