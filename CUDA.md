@@ -101,6 +101,9 @@ unset CUDA_INJECTION64_PATH
 nvprof --events all --metrics all <your application>
 ```
 
+# `NSight`
+* https://stackoverflow.com/questions/16272368/cuda-perfomance-profiling-with-nvidia-nsight-in-vs2010-nvreport-report-file
+
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
 * https://stackoverflow.com/questions/6153035/cuda-fails-when-freeing-memory-after-kernel-execution-error
