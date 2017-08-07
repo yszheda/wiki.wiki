@@ -101,6 +101,12 @@ unset CUDA_INJECTION64_PATH
 nvprof --events all --metrics all <your application>
 ```
 
+# `nvcc`
+* [NVCC compilation options for generating the best code (using JIT)](https://stackoverflow.com/questions/23949928/nvcc-compilation-options-for-generating-the-best-code-using-jit)
+## The 'compute_20', 'sm_20', and 'sm_21' architectures are deprecated, and may be removed in a future release
+* https://devtalk.nvidia.com/default/topic/995286/nvcc-compiler-warning-compute_20-/?offset=6
+* https://stackoverflow.com/questions/42382987/nvcc-warning-in-cuda-8-0
+
 # `NSight`
 * https://stackoverflow.com/questions/16272368/cuda-perfomance-profiling-with-nvidia-nsight-in-vs2010-nvreport-report-file
 
