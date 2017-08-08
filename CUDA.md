@@ -23,6 +23,8 @@
 * https://en.wikipedia.org/wiki/CUDA_Pinned_memory
 * [Why is CUDA pinned memory so fast?](https://stackoverflow.com/questions/5736968/why-is-cuda-pinned-memory-so-fast)
 * [Advantages/Disadvantages of using pinned memory](https://devtalk.nvidia.com/default/topic/767368/advantages-disadvantages-of-using-pinned-memory-/)
+* [Is CUDA pinned memory zero-copy?](https://stackoverflow.com/questions/21611252/is-cuda-pinned-memory-zero-copy)
+* [When to use cudaHostRegister() and cudaHostAlloc()? What is the meaning of “Pinned or page-locked” memory? Which are the equivalent in OpenCL?](https://stackoverflow.com/questions/39454465/when-to-use-cudahostregister-and-cudahostalloc-what-is-the-meaning-of-pinn)
 
 ## Mapped memory
 * The page-locked host memory can be mapped into the address space of the device using flag `cudaHostAllocMapped`
