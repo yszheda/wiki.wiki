@@ -1,0 +1,220 @@
+* http://tldp.org/LDP/Bash-Beginners-Guide/html/index.html
+* http://www.tldp.org/LDP/abs/html/special-chars.html
+
+# echo line break #
+* http://stackoverflow.com/questions/3005963/how-can-i-have-a-newline-in-a-string-in-sh
+* http://stackoverflow.com/questions/9139401/trying-to-embed-newline-in-a-variable-in-bash
+
+# add header/tailer #
+* http://stackoverflow.com/questions/17698700/shell-script-to-add-header-to-a-file
+* http://www.theunixschool.com/2011/03/different-ways-to-add-header-and.html
+* http://stackoverflow.com/questions/5980153/insert-header-to-a-file
+* http://askubuntu.com/questions/151674/how-do-i-insert-a-line-at-the-top-of-a-text-file-using-the-command-line
+* http://stackoverflow.com/questions/21852630/using-awk-to-put-a-header-in-a-text-file
+* http://unix.stackexchange.com/questions/53600/how-to-add-header-and-footer-to-the-flat-file
+* http://www.unix.com/shell-programming-and-scripting/100424-insert-header-huge-data-file-without-using-intermediate-file.html
+* http://stackoverflow.com/questions/487894/how-can-i-add-a-line-to-a-file-in-a-shell-script
+
+# read input #
+* http://stackoverflow.com/questions/226703/how-do-i-prompt-for-input-in-a-linux-shell-script
+* http://stackoverflow.com/questions/2654009/how-to-make-bash-script-ask-for-a-password
+* http://stackoverflow.com/questions/226703/how-do-i-prompt-for-input-in-a-linux-shell-script
+
+# shell var in sed #
+* http://stackoverflow.com/questions/7006910/shell-variables-in-sed-script
+
+# shell var in awk #
+* http://stackoverflow.com/questions/19075671/how-to-use-shell-variables-in-awk-script
+
+# find only show filename #
+* http://stackoverflow.com/questions/9202495/have-find-print-just-the-filenames-not-full-paths
+* http://stackoverflow.com/questions/5456120/how-to-only-get-file-name-with-linux-find
+
+# grep only show filename #
+* http://stackoverflow.com/questions/5456120/how-to-only-get-file-name-with-linux-find
+* http://stackoverflow.com/questions/27161454/silver-searcher-how-to-return-filename-without-path
+* http://stackoverflow.com/questions/18713316/search-for-files-file-names-using-silver-searcher
+
+# find empty files #
+* http://www.cyberciti.biz/faq/unix-linux-find-all-empty-files/
+* http://stackoverflow.com/questions/9964823/how-to-check-if-a-file-is-empty-in-bash-shell
+
+# array #
+* http://www.thegeekstuff.com/2010/06/bash-array-tutorial/
+* http://snailwarrior.blog.51cto.com/680306/154704
+* http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_10_02.html
+* http://wiki.bash-hackers.org/syntax/arrays
+## associative array ##
+* http://www.artificialworlds.net/blog/2012/10/17/bash-associative-array-examples/
+* http://unix.stackexchange.com/questions/91943/is-there-a-way-to-list-all-indexes-ids-keys-on-a-bash-associative-array-vari
+* http://linuxpoison.blogspot.sg/2012/07/bash-script-create-use-associative.html
+* http://stackoverflow.com/questions/3112687/how-to-iterate-over-associative-array-in-bash
+* http://stackoverflow.com/questions/13648410/how-can-i-get-unique-values-from-an-array-in-linux-bash
+## has element ##
+* http://stackoverflow.com/questions/14366390/bash-if-condition-check-if-element-is-present-in-array
+* http://stackoverflow.com/questions/3685970/check-if-an-array-contains-a-value
+
+# working dir #
+* http://stackoverflow.com/questions/3349105/how-to-set-current-working-directory-to-the-directory-of-the-script
+
+# `pushd / `popd` #
+* http://superuser.com/questions/231881/push-pop-current-directory
+* http://unix.stackexchange.com/questions/77077/how-do-i-use-pushd-and-popd-commands
+
+# `ls` #
+* http://stackoverflow.com/questions/3667329/listing-only-directories-in-unix
+* http://unix.stackexchange.com/questions/1645/is-there-any-option-with-ls-command-that-i-see-only-the-directories
+* http://stackoverflow.com/questions/14352290/listing-only-directories-using-ls-in-bash-an-examination
+
+# default var #
+* http://stackoverflow.com/questions/2013547/assigning-default-values-to-shell-variables-with-a-single-command-in-bash
+* http://www.cyberciti.biz/faq/bash-ksh-if-variable-is-not-defined-set-default-variable/
+
+# calculation #
+* http://unix.stackexchange.com/questions/40786/how-to-do-integer-float-calculations-in-bash-or-other-languages-frameworks
+* http://stackoverflow.com/questions/3279932/bash-multiplying-decimal-to-int
+* http://stackoverflow.com/questions/27218141/multiplication-with-expr-in-shell-script
+* https://nixshell.wordpress.com/2007/01/29/simple-maths-in-the-unix-shell/
+* http://stackoverflow.com/questions/11039876/multiplication-on-command-line-terminal-unix
+## round ##
+* http://askubuntu.com/questions/179898/how-to-round-decimals-using-bc-in-bash
+* http://stackoverflow.com/questions/2394988/get-ceiling-integer-from-number-in-linux-bash
+* http://www.unix.com/shell-programming-and-scripting/122398-how-get-ceiling-value-floating-numbers.html
+## printf ##
+* http://stackoverflow.com/questions/8078167/bizarre-issue-with-printf-in-bash-script09-and-08-are-invalid-numbers-07
+* http://unix.stackexchange.com/questions/170700/how-to-use-printf-to-show-the-results-of-a-calculation
+* http://stackoverflow.com/questions/6400249/shell-printf-invalid-number-error
+* http://stackoverflow.com/questions/12845997/unexplicable-error-in-bash-printf-command-inside-a-script-returns-invalid-numb
+* http://unix.stackexchange.com/questions/24822/printf-white-space-character-in-bash-script
+## comp ##
+* http://www.unix.com/shell-programming-and-scripting/83530-how-use-not-equal-if-statement.html
+* http://stackoverflow.com/questions/15471264/how-to-check-if-is-not-equal-to-zero-in-unix-shell-scripting
+* http://stackoverflow.com/questions/8654051/how-to-compare-two-floating-point-numbers-in-a-bash-script
+* http://stackoverflow.com/questions/2424770/floating-point-comparison-in-shell-script
+## char ##
+* http://unix.stackexchange.com/questions/83038/remove-last-character-from-line
+* http://unix.stackexchange.com/questions/144298/delete-the-last-character-of-a-string-using-string-manipulation-in-shell-script
+## is number ##
+* http://stackoverflow.com/questions/806906/how-do-i-test-if-a-variable-is-a-number-in-bash
+## to array ##
+* http://stackoverflow.com/questions/9293887/in-bash-how-do-i-convert-a-space-delimited-string-into-an-array
+* http://stackoverflow.com/questions/15575976/bash-script-to-convert-a-string-with-space-delimited-tokens-to-an-array
+
+# `find` #
+* http://stackoverflow.com/questions/4595078/how-to-check-return-value-of-find-statment-in-shell-script
+* http://unix.stackexchange.com/questions/192439/find-result-used-in-if-statement
+* http://unix.stackexchange.com/questions/46541/how-can-i-use-bashs-if-test-and-find-commands-together
+* http://unix.stackexchange.com/questions/137101/find-no-such-file-or-directory-while-using-find-on-the-current-directory
+* http://unix.stackexchange.com/questions/115863/delete-files-and-directories-by-their-names-no-such-file-or-directory
+* http://unix.stackexchange.com/questions/180613/bash-find-get-directory-of-found-file
+## depth ##
+http://stackoverflow.com/questions/4509624/how-to-limit-depth-for-recursive-file-list
+
+# `dirname` #
+* http://stackoverflow.com/questions/242538/unix-shell-script-find-out-which-directory-the-script-file-resides
+* http://stackoverflow.com/questions/6121091/get-file-directory-path-from-filepath
+* http://stackoverflow.com/questions/59895/can-a-bash-script-tell-what-directory-its-stored-in
+* http://stackoverflow.com/questions/3915040/bash-fish-command-to-print-absolute-path-to-a-file
+
+# `basename` #
+* http://stackoverflow.com/questions/23162299/how-to-get-the-last-part-of-dirname-in-bash
+
+# xml #
+* http://unix.stackexchange.com/questions/159206/making-a-shell-script-to-write-to-xml-file
+* http://stackoverflow.com/questions/23925525/create-xml-file-using-shell-script
+* http://www.cnblogs.com/Mainz/archive/2012/09/22/2697955.html
+
+# string #
+* http://stackoverflow.com/questions/8467424/echo-new-line-in-bash-prints-literal-n
+* http://unix.stackexchange.com/questions/67898/using-the-not-equal-operator-for-string-comparison
+* http://stackoverflow.com/questions/5080988/how-to-extract-string-following-a-pattern-with-grep-regex-or-perl
+* http://unix.stackexchange.com/questions/32569/removing-all-spaces-tabs-newlines-etc-from-a-variable
+## multi line ##
+* http://unix.stackexchange.com/questions/163898/how-to-assign-a-string-value-to-a-variable-over-multiple-lines-while-indented
+* http://stackoverflow.com/questions/9533679/how-to-insert-a-text-at-the-beginning-of-a-file
+* http://stackoverflow.com/questions/10849297/compare-a-string-in-unix
+* http://stackoverflow.com/questions/20536112/how-to-insert-a-new-line-in-linux-shell-script
+## regex ##
+* http://stackoverflow.com/questions/19737675/shell-script-how-to-extract-string-using-regular-expressions
+## substr ##
+* http://unix.stackexchange.com/questions/114754/extract-only-the-substring-after-double-quotes-grep
+* http://stackoverflow.com/questions/16675179/how-to-use-sed-to-extract-substring
+* http://stackoverflow.com/questions/15365871/code-for-parsing-a-key-value-in-in-file-from-shell-script
+* http://stackoverflow.com/questions/3320416/how-to-extract-a-value-from-a-string-using-regex-and-a-shell
+* http://stackoverflow.com/questions/20237966/extract-substring-using-regex-shell
+* http://unix.stackexchange.com/questions/193223/regular-expression-to-extract-information-in-shell-script
+## occurrences ##
+* http://stackoverflow.com/questions/16679369/count-occurrences-of-char-in-string-using-bash
+* http://stackoverflow.com/questions/8629410/unix-count-occurrences-of-character-per-line-field
+* http://stackoverflow.com/questions/1603566/count-occurrences-of-a-char-in-plain-text-file
+* http://stackoverflow.com/questions/11832358/shell-script-to-count-the-occurrence-of-a-word-in-a-file
+* http://stackoverflow.com/questions/16367598/grep-shell-scripting-how-do-i-count-the-number-of-occurrences-of-each-substring
+## remove line break ##
+* http://stackoverflow.com/questions/2103030/remove-line-breaks-in-bourne-shell-from-variable
+## split ##
+* http://stackoverflow.com/questions/19771965/split-bash-string-by-newline-characters
+* http://stackoverflow.com/questions/10586153/split-string-into-an-array-in-bash
+## to number ##
+* http://stackoverflow.com/questions/11268437/how-to-convert-string-to-integer-in-unix
+
+# function #
+* http://stackoverflow.com/questions/3236871/how-to-return-a-string-value-from-a-bash-function
+* http://stackoverflow.com/questions/8742783/returning-value-from-called-function-in-shell-script
+* http://stackoverflow.com/questions/19262313/using-functions-in-bash
+
+# local var #
+* http://www.tldp.org/LDP/abs/html/localvar.html
+
+# return #
+* http://unix.stackexchange.com/questions/82113/how-to-return-the-exit-code-error-return-reading-numeric-argument-required
+
+# stderr #
+* http://www.perlmonks.org/?node=How%20can%20I%20capture%20STDERR%20from%20an%20external%20command%3F
+
+# condition #
+* http://stackoverflow.com/questions/4111475/how-to-do-a-logical-or-operation-in-shell-scripting
+* http://www.cyberciti.biz/faq/comparing-numbers-in-bash-shell/
+
+# bracket / parentheses #
+* http://stackoverflow.com/questions/2188199/how-to-use-double-or-single-bracket-parentheses-curly-braces
+* http://stackoverflow.com/questions/669452/is-preferable-over-in-bash-scripts
+
+# The parameter list is too long. #
+* http://blog.csdn.net/GoodStudy2009/article/details/14133355
+
+# add header #
+* http://unix.stackexchange.com/questions/226206/how-to-add-a-header-and-or-footer-to-a-sed-or-awk-stream
+* http://unix.stackexchange.com/questions/113898/how-to-merge-two-files-based-on-the-matching-of-two-columns
+* http://stackoverflow.com/questions/17698700/shell-script-to-add-header-to-a-file
+* http://www.unix.com/unix-for-dummies-questions-and-answers/74435-adding-header-existing-file.html
+* http://stackoverflow.com/questions/12902497/unix-linux-add-a-header-to-a-tab-delimited-file
+* http://superuser.com/questions/228878/how-can-i-concatenate-two-files-in-unix
+
+# compare files #
+* http://stackoverflow.com/questions/22100384/awk-to-compare-two-files
+* http://stackoverflow.com/questions/12854289/exclude-some-patterns-or-binary-files-using-sed-awk
+* http://www.heapoverflow.me/question-using-awk-to-find-differences-in-two-files-using-specific-field-36103682
+* http://www.commandlinefu.com/commands/view/6872/exclude-a-column-with-awk
+
+# redirect output to array #
+* http://stackoverflow.com/questions/1753366/redirect-output-to-a-bash-array
+
+# parallel #
+* http://stackoverflow.com/questions/3004811/how-do-you-run-multiple-programs-in-parallel-from-a-bash-script
+* http://unethicalblogger.com/2010/11/11/gnu-parallel-changed-my-life.html
+* http://stackoverflow.com/questions/11087256/parallel-processing-or-threading-in-shell-scripting
+* [*]https://www.codeword.xyz/2015/09/02/three-ways-to-script-processes-in-parallel/
+* https://www.gnu.org/software/parallel/parallel_tutorial.html
+* http://stackoverflow.com/questions/30315532/parallel-shell-execution-and-parameters
+
+# loop through alphabet #
+* http://stackoverflow.com/questions/7300070/bash-script-looping-through-alphabet
+
+# find latest dir #
+* http://stackoverflow.com/questions/5504414/unix-command-to-find-most-recent-directory-created
+* http://unix.stackexchange.com/questions/136976/get-the-latest-directory-not-the-latest-file
+
+# abs path of script file #
+* http://stackoverflow.com/questions/3915040/bash-fish-command-to-print-absolute-path-to-a-file
+* http://stackoverflow.com/questions/59895/can-a-bash-script-tell-which-directory-it-is-stored-in
+* http://stackoverflow.com/questions/4774054/reliable-way-for-a-bash-script-to-get-the-full-path-to-itself
