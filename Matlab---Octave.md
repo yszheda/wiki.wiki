@@ -24,6 +24,12 @@ load <file>
 
 * [14.1.3 Simple File I/O](https://www.gnu.org/software/octave/doc/interpreter/Simple-File-I_002fO.html)
 
+```
+print -deps foo.eps
+```
+
+* [15.2.9 Printing and Saving Plots](https://www.gnu.org/software/octave/doc/interpreter/Printing-and-Saving-Plots.html)
+
 # Statistical
 
 * [26.2 Basic Statistical Functions](https://www.gnu.org/software/octave/doc/v4.0.3/Basic-Statistical-Functions.html)
