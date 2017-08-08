@@ -9,6 +9,7 @@
 * * ***[[git tips]]***
 * * ***[[Linux Network Tips]]***
 * * ***[[Linux Network Tools]]***
+* * ***[[Matlab Octave]]***
 
 * ***[[DevOps]]***
 * * ***[[Docker]]***
