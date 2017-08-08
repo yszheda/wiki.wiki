@@ -94,6 +94,53 @@ float data = shared[BaseIndex + s * tid];
 * https://stackoverflow.com/questions/24254975/measure-the-overhead-of-context-switching-in-gpu
 * https://stackoverflow.com/questions/6605581/what-is-the-context-switching-mechanism-in-gpu
 
+# error handling
+```c
+#define CHECK(call) { \
+ cudaError_t err; \
+ if ( (err = (call)) != cudaSuccess) { \
+ fprintf(stderr, "Got error %s at %s:%d\n", cudaGetErrorString(err), \
+ __FILE__, __LINE__); \
+ exit(1); \
+ } \
+}
+```
+
+```c
+template< typename T >
+void check(T result, char const *const func, const char *const file, int const line)
+{
+    if (result)
+    {
+        fprintf(stderr, "CUDA error at %s:%d code=%d(%s) \"%s\" \n",
+                file, line, static_cast<unsigned int>(result), _cudaGetErrorEnum(result), func);
+        DEVICE_RESET
+        // Make sure we call CUDA Device Reset before exiting
+        exit(EXIT_FAILURE);
+    }
+}
+
+#ifdef __DRIVER_TYPES_H__
+// This will output the proper CUDA error strings in the event that a CUDA host call returns an error
+#define checkCudaErrors(val)           check ( (val), #val, __FILE__, __LINE__ )
+
+// This will output the proper error string when calling cudaGetLastError
+#define getLastCudaError(msg)      __getLastCudaError (msg, __FILE__, __LINE__)
+
+inline void __getLastCudaError(const char *errorMessage, const char *file, const int line)
+{
+    cudaError_t err = cudaGetLastError();
+
+    if (cudaSuccess != err)
+    {
+        fprintf(stderr, "%s(%i) : getLastCudaError() CUDA error : %s : (%d) %s.\n",
+                file, line, errorMessage, (int)err, cudaGetErrorString(err));
+        DEVICE_RESET
+        exit(EXIT_FAILURE);
+    }
+}
+#endif
+```
 
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
