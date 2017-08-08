@@ -37,7 +37,10 @@
 * * GPU and CPU can write the same address simultaneously
 * * Atomic functions cannot guarantee for CPU concurrent writes
 
+-----
+
 * [(cuda) Zero-copy memory and Unified Virtual Addressing (UVA)](http://sett.com/gpgpu/cuda-zero-copy-memory-and-unified-virtual-addressing-uva)
+* [CPU memory access latency of data allocated with malloc() vs. cudaHostAlloc() on Tegra TK1](https://stackoverflow.com/questions/27972491/cpu-memory-access-latency-of-data-allocated-with-malloc-vs-cudahostalloc-on)
 
 ## Write-combining memory
 * Pinned memory is allocated as cacheable by default 
