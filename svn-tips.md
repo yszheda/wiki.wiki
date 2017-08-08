@@ -51,12 +51,27 @@
 * http://stackoverflow.com/questions/3903037/commit-failed-error-when-committing-new-version-to-svn-repository
 
 # ignore #
-* http://stackoverflow.com/questions/86049/how-do-i-ignore-files-in-subversion
+
+```
+svn propset svn:ignore "*.jpg" .
+```
+
+```
+svn propset svn:ignore -RF /root/svn-ignore.txt .
+```
+
+* https://stackoverflow.com/questions/17298668/svn-ignore-like-gitignore
+* [How do I ignore files in Subversion?](https://stackoverflow.com/questions/86049/how-do-i-ignore-files-in-subversion)
+* https://tortoisesvn.net/docs/release/TortoiseSVN_en/tsvn-dug-ignore.html
+
 * http://stackoverflow.com/questions/2733430/how-to-do-svn-ignore-on-a-single-file
 * http://superchlorine.com/2013/08/getting-svn-to-ignore-files-and-directories/
 * http://svnbook.red-bean.com/en/1.1/ch07s02.html
 * http://stackoverflow.com/questions/13865354/ignore-multiple-specific-files-with-svn
 * http://blog.bogojoker.com/2008/07/command-line-svnignore-a-file/
+* https://stackoverflow.com/questions/12913232/tortoise-svn-how-to-ignore-bin-contents-from-commit
+
+* [SVN 忽略获取和提交obj、bin文件夹](http://www.cnblogs.com/kissdodog/p/5419936.html)
 
 # reset #
 * https://mybravenewworld.wordpress.com/2007/11/13/subversion-how-to-revert-a-bad-commit/
