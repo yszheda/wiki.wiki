@@ -5,3 +5,4 @@
 * [Using Doxygen for source documentation](https://sites.google.com/site/axusdev/tutorials/usingdoxygenforsourcedocumentation)
 * [Doxygen alternative for C++](https://stackoverflow.com/questions/2323074/doxygen-alternative-for-c)
 * [Documenting C++ APIs with Doxygen](https://visualstudiomagazine.com/articles/2013/04/01/documenting-c-apis-with-doxygen.aspx)
+* [doxygen 使用简介（C,C++为代码作注释）](http://www.cnblogs.com/wishma/archive/2008/07/24/1250339.html)
