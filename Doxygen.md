@@ -4,3 +4,4 @@
 * [Doxygen C++注释规范及生成帮助文档配置步骤](http://blog.sina.com.cn/s/blog_6294abe701012pee.html)
 * [Using Doxygen for source documentation](https://sites.google.com/site/axusdev/tutorials/usingdoxygenforsourcedocumentation)
 * [Doxygen alternative for C++](https://stackoverflow.com/questions/2323074/doxygen-alternative-for-c)
+* [Documenting C++ APIs with Doxygen](https://visualstudiomagazine.com/articles/2013/04/01/documenting-c-apis-with-doxygen.aspx)
