@@ -218,3 +218,6 @@ http://stackoverflow.com/questions/4509624/how-to-limit-depth-for-recursive-file
 * http://stackoverflow.com/questions/3915040/bash-fish-command-to-print-absolute-path-to-a-file
 * http://stackoverflow.com/questions/59895/can-a-bash-script-tell-which-directory-it-is-stored-in
 * http://stackoverflow.com/questions/4774054/reliable-way-for-a-bash-script-to-get-the-full-path-to-itself
+
+# history
+* [Unlimited Bash History](https://stackoverflow.com/questions/9457233/unlimited-bash-history)
