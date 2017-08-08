@@ -60,3 +60,7 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 
 * http://en.cppreference.com/w/cpp/algorithm/clamp
 * https://stackoverflow.com/questions/21656574/does-anyone-happen-to-know-why-there-is-no-clamp-function-in-math-h
+
+# `std::remove_const`
+* [std::remove_cv, std::remove_const, std::remove_volatile](http://en.cppreference.com/w/cpp/types/remove_cv)
+* https://stackoverflow.com/questions/15887144/stdremove-const-with-const-references
