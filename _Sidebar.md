@@ -6,10 +6,14 @@
 * Tech Tools
 * * ***[[strace]]***
 * * ***[[gdb]]***
+* * ***[[ssh]]***
 * * ***[[git tips]]***
+* * ***[[svn tips]]***
 * * ***[[Linux Network Tips]]***
 * * ***[[Linux Network Tools]]***
 * * ***[[Matlab Octave]]***
+* * ***[[XeLaTeX]]***
+* * ***[[Visual Studio]]***
 
 * ***[[DevOps]]***
 * * ***[[Docker]]***
@@ -32,6 +36,8 @@
 
 * Lua
 * * ***[[[Lua]debug]]***
+
+* ***[[Python Tips]]***
 
 * ***[[Parallel Programming]]***
 * * ARM NEON
