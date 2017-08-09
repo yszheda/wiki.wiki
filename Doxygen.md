@@ -13,3 +13,7 @@ RECURSIVE              = YES
 ```
 
 * https://stackoverflow.com/questions/4409232/doxygen-wont-find-headers-in-subdir
+
+# 中文乱码
+* [让Doxygen输出中文注释不乱码](http://www.cnblogs.com/mumuliang/archive/2011/03/18/1987740.html)
+* [Doxygen详细介绍（三）（Doxygen注释风格）](http://ticktick.blog.51cto.com/823160/188674)
