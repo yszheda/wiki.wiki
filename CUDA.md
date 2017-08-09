@@ -79,6 +79,17 @@ Use Unified Memory prefetching to move the data to the GPU after initializing it
 * [Does CudaMallocManaged allocate memory on the device?](https://stackoverflow.com/questions/36778089/does-cudamallocmanaged-allocate-memory-on-the-device)
 * [Is “cudaMallocManaged” slower than “cudaMalloc”?](https://stackoverflow.com/questions/21986542/is-cudamallocmanaged-slower-than-cudamalloc)
 
+-----
+
+> * Issues related to “transfer/execution overlap”:
+> * * Pages from managed allocations touched by CPU migrated back to GPU before any kernel launch
+> * * * Consequence: there is no kernel execution/data transfer overlap in that stream 
+> * * * Overlap possible with UM but just like before it requires multiple kernels in separate streams
+> * * * * Enabled by the fact that a managed allocation can be specific to a stream
+> * * * * Allows one to control which allocations are synchronized on specific kernel launches, enables concurrency
+
+如果有足够的active warp，Unified Memory可以overlap data transfer和kernel execution。
+
 
 # memcpy
 * [Does cuda memcpy from host to host perform synchronization?](https://stackoverflow.com/questions/22430446/does-cuda-memcpy-from-host-to-host-perform-synchronization)
