@@ -33,6 +33,13 @@ print -deps foo.eps
 
 # User Interactive Operations
 * [MATLAB:交互式命令](http://blog.sina.com.cn/s/blog_4d66c6ca0100jgdp.html)
+## output
+* https://stackoverflow.com/questions/22010495/how-to-print-a-string-in-matlab
+* https://cn.mathworks.com/help/matlab/ref/disp.html
+* [matlab中 fprintf 和disp的用法](http://www.cnblogs.com/jameskun77/p/3223931.html)
+* https://stackoverflow.com/questions/5895118/matlab-display-messages
+* [Displaying text in the command window when running a program](https://cn.mathworks.com/matlabcentral/answers/5344-displaying-text-in-the-command-window-when-running-a-program)
+* [How do I print (output) in Matlab?](https://dspguru.com/dsp/faqs/matlab/print-output-matlab/)
 ## `input`
 
 ```
