@@ -22,6 +22,7 @@
 load <file>
 ```
 
+* https://cn.mathworks.com/help/matlab/ref/load.html
 * [14.1.3 Simple File I/O](https://www.gnu.org/software/octave/doc/interpreter/Simple-File-I_002fO.html)
 
 ```
@@ -29,6 +30,29 @@ print -deps foo.eps
 ```
 
 * [15.2.9 Printing and Saving Plots](https://www.gnu.org/software/octave/doc/interpreter/Printing-and-Saving-Plots.html)
+
+# User Interactive Operations
+* [MATLAB:交互式命令](http://blog.sina.com.cn/s/blog_4d66c6ca0100jgdp.html)
+## `input`
+
+```
+prompt = 'Do you want more? Y/N [Y]: ';
+str = input(prompt,'s');
+if isempty(str)
+    str = 'Y';
+end
+```
+
+* https://cn.mathworks.com/help/matlab/ref/input.html
+* [how do i code this - ask for input but default to preset value if required.](https://cn.mathworks.com/matlabcentral/newsreader/view_thread/42767)
+
+# escape characters
+
+E.g. escape "'":
+
+```
+xlabel_name = input('Please enter xlabel (default is ''samples''):', 's');
+```
 
 # Statistical
 
