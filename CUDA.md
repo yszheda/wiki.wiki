@@ -117,6 +117,11 @@ float data = shared[BaseIndex + s * tid];
 * https://stackoverflow.com/questions/24254975/measure-the-overhead-of-context-switching-in-gpu
 * https://stackoverflow.com/questions/6605581/what-is-the-context-switching-mechanism-in-gpu
 
+# Math API
+## `__umul24`
+* https://stackoverflow.com/questions/5544355/cuda-umul24-function-useful-or-not
+* [__umul24](http://datamining.xmu.edu.cn/documentation/cuda4.1/group__CUDA__MATH__INTRINSIC__INT_g2b1446551e854d164e3d4aae25f94a3f.html)
+
 # error handling
 ```c
 #define CHECK(call) { \
