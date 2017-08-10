@@ -2,3 +2,5 @@
 
 # Morphology
 * [Eroding and Dilating](http://docs.opencv.org/2.4/doc/tutorials/imgproc/erosion_dilatation/erosion_dilatation.html)
+* [Grayscale Morphology](http://www.leptonica.com/grayscale-morphology.html)
+* [android-opencv-ocr: graymorphlow.c](https://github.com/thorikawa/android-opencv-ocr/blob/master/mobile/jni/com_googlecode_leptonica_android/src/src/graymorphlow.c)
