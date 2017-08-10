@@ -1,0 +1,1 @@
+* [图像分析：二值图像连通域标记](http://www.cnblogs.com/ronny/p/img_aly_01.html)
