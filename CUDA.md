@@ -9,7 +9,10 @@
 | Constant   |  Off      | Yes                 |   R    |  All threads + host   |   Host allocation|
 | Texture    |  Off      | Yes                 |   R    |  All threads + host   |   Host allocation|
 
+-----
+
 * [CUDA and pointers to pointers](https://codeofhonour.blogspot.jp/2014/10/cuda-and-pointers-to-pointers.html)
+* [Texture Memory in CUDA | What is Texture Memory in CUDA programming](https://cuda-programming.blogspot.jp/2013/02/texture-memory-in-cuda-what-is-texture.html)
 
 ## Texture Memory
 * [cudaChannelFormatDesc () in CUDA | How to use cudaChannelFormatDesc in CUDA](https://cuda-programming.blogspot.jp/2013/02/cudachannelformatdesc-in-cuda-how-to.html)
