@@ -1,0 +1,10 @@
+# NPP
+* [NVIDIA NPP](http://www.cnblogs.com/hlwfirst/articles/5003576.html)
+* https://stackoverflow.com/questions/12422498/arent-npp-functions-completely-optimized
+* [NPP Dilate and Erode functions' examples](https://devtalk.nvidia.com/default/topic/488237/npp-dilate-and-erode-functions-39-examples/)
+* [Morphological Operations with CUDA](https://devtalk.nvidia.com/default/topic/457951/morphological-operations-with-cuda/?offset=5)
+
+# cuFFT
+
+## spRadix kernel1Mem
+* https://stackoverflow.com/questions/35488348/cuda-cufft-api-behavior-in-concurrent-streams
