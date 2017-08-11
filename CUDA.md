@@ -56,8 +56,11 @@
 * * Write-combining memory is not snooped during transfers across bus, which can improve transfer performance by up to 40%
 * * Reading from write-combining memory from host is slow, which should in general be used for memory that the host only write to.
 
+-----
+
 * [Write combining](https://en.wikipedia.org/wiki/Write_combining)
 * [Write Combining Buffer对代码性能的影响](http://peg.hengtiansoft.com/article/write-combining-bufferdui-dai-ma-xing-neng-de-ying-xiang/)
+* [Write Combined Memory How it enhences performance?](https://devtalk.nvidia.com/default/topic/462781/write-combined-memory-how-it-enhences-performance-/)
 
 ## Unified Memory
 * [Unified Memory for CUDA Beginners](https://devblogs.nvidia.com/parallelforall/unified-memory-cuda-beginners/)
