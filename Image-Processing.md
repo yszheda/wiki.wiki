@@ -6,3 +6,7 @@
 * [android-opencv-ocr: graymorphlow.c](https://github.com/thorikawa/android-opencv-ocr/blob/master/mobile/jni/com_googlecode_leptonica_android/src/src/graymorphlow.c)
 * [OpenCV学习笔记——图像的腐蚀与膨胀](https://www.bbsmax.com/A/VGzlM1pOJb/)
 * [source code documents from Leptonica](http://misc.voidlinux.de/html/graymorph_8c.html)
+## CUDA
+* https://github.com/VictorD/LTU-CUDA/blob/master/windows/ltucudaTest/test.cpp
+* https://github.com/mompes/CUDA-dilation-and-erosion-filters
+* https://github.com/VictorD/LTU-CUDA/blob/master/matlabMex/src/lcuda/morphology.cu
