@@ -9,7 +9,7 @@
 | Constant   |  Off      | Yes                 |   R    |  All threads + host   |   Host allocation|
 | Texture    |  Off      | Yes                 |   R    |  All threads + host   |   Host allocation|
 
-
+* [CUDA and pointers to pointers](https://codeofhonour.blogspot.jp/2014/10/cuda-and-pointers-to-pointers.html)
 
 # Host Memory
 ## Pinned memory
@@ -26,6 +26,8 @@
 * [Is CUDA pinned memory zero-copy?](https://stackoverflow.com/questions/21611252/is-cuda-pinned-memory-zero-copy)
 * [When to use cudaHostRegister() and cudaHostAlloc()? What is the meaning of “Pinned or page-locked” memory? Which are the equivalent in OpenCL?](https://stackoverflow.com/questions/39454465/when-to-use-cudahostregister-and-cudahostalloc-what-is-the-meaning-of-pinn)
 * [cuda的Pinned Memory（分页锁定内存）](http://blog.csdn.net/zhangpinghao/article/details/21046435)
+
+* [Is cudaHostRegister equivalent to mlock() system call?](https://stackoverflow.com/questions/10648849/is-cudahostregister-equivalent-to-mlock-system-call)
 
 ## Mapped memory
 * The page-locked host memory can be mapped into the address space of the device using flag `cudaHostAllocMapped`
@@ -47,6 +49,7 @@
 * [Pinned memory slows CPU computation](https://devtalk.nvidia.com/default/topic/908507/pinned-memory-slows-cpu-computation/)
 * [Does CUDA mapped memory take up GPU RAM?](https://stackoverflow.com/questions/25060433/does-cuda-mapped-memory-take-up-gpu-ram)
 * Use [`cudaMemGetInfo`](https://www.cs.cmu.edu/afs/cs/academic/class/15668-s11/www/cuda-doc/html/group__CUDART__MEMORY_gd5d6772f4b2f3355078ecd6059e6aa74.html) to query device memory.
+* [Default Pinned Memory Vs Zero-Copy Memory](https://stackoverflow.com/questions/5209214/default-pinned-memory-vs-zero-copy-memory)
 
 ## Write-combining memory
 * Pinned memory is allocated as cacheable by default 
@@ -61,6 +64,8 @@
 * [Write combining](https://en.wikipedia.org/wiki/Write_combining)
 * [Write Combining Buffer对代码性能的影响](http://peg.hengtiansoft.com/article/write-combining-bufferdui-dai-ma-xing-neng-de-ying-xiang/)
 * [Write Combined Memory How it enhences performance?](https://devtalk.nvidia.com/default/topic/462781/write-combined-memory-how-it-enhences-performance-/)
+* [Write-Combining memory can slow down your application?](https://devtalk.nvidia.com/default/topic/456724/write-combining-memory-can-slow-down-your-application-/)
+* [When should I prefer write-combined CUDA-allocated mapped host memory?](https://stackoverflow.com/questions/35977061/when-should-i-prefer-write-combined-cuda-allocated-mapped-host-memory)
 
 ## Unified Memory
 * [Unified Memory for CUDA Beginners](https://devblogs.nvidia.com/parallelforall/unified-memory-cuda-beginners/)
@@ -105,6 +110,10 @@ Use Unified Memory prefetching to move the data to the GPU after initializing it
 
 如果有足够的active warp，Unified Memory可以overlap data transfer和kernel execution。
 
+# CUDA Array
+* [CUDA Array in CUDA | How to use CUDA Array in CUDA](https://cuda-programming.blogspot.jp/2013/02/cuda-array-in-cuda-how-to-use-cuda.html)
+* [[!] cudaArray vs. device pointer](https://stackoverflow.com/questions/14450029/cudaarray-vs-device-pointer)
+* [cudaMallocPitch and cudaMemcpy2D](https://stackoverflow.com/questions/35771430/cudamallocpitch-and-cudamemcpy2d)
 
 # memcpy
 * [Does cuda memcpy from host to host perform synchronization?](https://stackoverflow.com/questions/22430446/does-cuda-memcpy-from-host-to-host-perform-synchronization)
@@ -183,6 +192,8 @@ inline void __getLastCudaError(const char *errorMessage, const char *file, const
 }
 #endif
 ```
+
+* [CUDA编程中的错误处理](http://notes.maxwi.com/2017/03/29/cuda-error-handle/)
 
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
