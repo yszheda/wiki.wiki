@@ -180,11 +180,6 @@ inline void __getLastCudaError(const char *errorMessage, const char *file, const
 #endif
 ```
 
-# cuFFT
-
-## spRadix kernel1Mem
-* https://stackoverflow.com/questions/35488348/cuda-cufft-api-behavior-in-concurrent-streams
-
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
 * https://stackoverflow.com/questions/6153035/cuda-fails-when-freeing-memory-after-kernel-execution-error
