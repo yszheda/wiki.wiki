@@ -9,4 +9,4 @@
 ## CUDA
 * https://github.com/VictorD/LTU-CUDA/blob/master/windows/ltucudaTest/test.cpp
 * https://github.com/mompes/CUDA-dilation-and-erosion-filters
-* https://github.com/VictorD/LTU-CUDA/blob/master/matlabMex/src/lcuda/morphology.cu
+* https://github.com/etotheipi/CUDA-Image-Processing
