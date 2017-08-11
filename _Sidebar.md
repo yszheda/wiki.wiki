@@ -48,6 +48,7 @@
 * * * ***[[CUDA Handbook Notes]]***
 * * * ***[[CUDA Reading List]]***
 * * * ***[[CUDA Tools]]***
+* * * ***[[CUDA Library]]***
 * * * ***[[NVLink]]***
 * * OpenCL
 * * * ***[[OpenCL Tips]]***
