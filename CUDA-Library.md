@@ -9,3 +9,8 @@
 
 ## spRadix kernel1Mem
 * https://stackoverflow.com/questions/35488348/cuda-cufft-api-behavior-in-concurrent-streams
+
+## Error Handling
+* [CUFFT error handling](https://devtalk.nvidia.com/default/topic/542160/cufft-error-handling/)
+* https://stackoverflow.com/questions/16267149/cufft-error-handling
+* https://stackoverflow.com/questions/20847021/cufft-how-to-calculate-the-fft-when-the-input-is-a-pitched-array
