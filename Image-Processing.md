@@ -1,6 +1,11 @@
 * [图像分析：二值图像连通域标记](http://www.cnblogs.com/ronny/p/img_aly_01.html)
 
 # Morphology
+
+> The Sel (structuring element) is a 2-dimensional pattern of hits, all relative to an origin that is often referred to as the center of the Sel.
+> Opening and closing have the property called idempotence.
+
+
 * [Eroding and Dilating](http://docs.opencv.org/2.4/doc/tutorials/imgproc/erosion_dilatation/erosion_dilatation.html)
 * [Grayscale Morphology](http://www.leptonica.com/grayscale-morphology.html)
 * [android-opencv-ocr: graymorphlow.c](https://github.com/thorikawa/android-opencv-ocr/blob/master/mobile/jni/com_googlecode_leptonica_android/src/src/graymorphlow.c)
