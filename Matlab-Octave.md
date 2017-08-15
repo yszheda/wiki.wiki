@@ -27,9 +27,13 @@ load <file>
 
 ```
 print -deps foo.eps
+% colorful eps
+print -depsc test.eps
+print -color -depsc test.eps
 ```
 
 * [15.2.9 Printing and Saving Plots](https://www.gnu.org/software/octave/doc/interpreter/Printing-and-Saving-Plots.html)
+* [How to save plots as colorful .eps in octave](https://stackoverflow.com/questions/20598761/how-to-save-plots-as-colorful-eps-in-octave/20607246)
 
 # User Interactive Operations
 * [MATLAB:交互式命令](http://blog.sina.com.cn/s/blog_4d66c6ca0100jgdp.html)
