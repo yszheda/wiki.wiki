@@ -6,6 +6,10 @@
 * [nppiErode_8u_C1R from NPP library](https://devtalk.nvidia.com/default/topic/486980/nppierode_8u_c1r-from-npp-library/)
 
 # cuFFT
+## cufftPlan2d
+* [4.1: cufftPlan2d(): X & Y params reversed?](https://devtalk.nvidia.com/default/topic/508501/4-1-cufftplan2d-x-38-y-params-reversed-/)
+* [cufftPlan2d exception](https://stackoverflow.com/questions/19424113/cufftplan2d-exception)
+* https://stackoverflow.com/questions/5529212/cuda-cufftplan2d-plan-size-question
 
 ## spRadix kernel1Mem
 * https://stackoverflow.com/questions/35488348/cuda-cufft-api-behavior-in-concurrent-streams
