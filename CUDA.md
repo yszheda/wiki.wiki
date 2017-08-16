@@ -218,3 +218,5 @@ inline void __getLastCudaError(const char *errorMessage, const char *file, const
 * https://stackoverflow.com/questions/34340527/cuda-invalid-argument-error-when-starting-kernel
 
 block size超过限制大小
+
+* https://stackoverflow.com/questions/13994799/cuda-invalid-argument-error-on-second-kernel
