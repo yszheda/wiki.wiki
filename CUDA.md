@@ -201,6 +201,16 @@ inline void __getLastCudaError(const char *errorMessage, const char *file, const
 
 * [CUDA编程中的错误处理](http://notes.maxwi.com/2017/03/29/cuda-error-handle/)
 
+# vectorization
+* [CUDA Pro Tip: Increase Performance with Vectorized Memory Access](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-increase-performance-with-vectorized-memory-access/)
+
+> In almost all cases vectorized loads are preferable to scalar loads. Note however that using vectorized loads increases register pressure and reduces overall parallelism. So if you have a kernel that is already register limited or has very low parallelism, you may want to stick to scalar loads. Also, as discussed earlier, if your pointer is not aligned or your data type size in bytes is not a power of two you cannot use vectorized loads.
+
+* [How can I load the 128 bit data the fastest and with compatibility both GPU (CUDA C++) and with CPU (C++)?](https://stackoverflow.com/questions/12046797/how-can-i-load-the-128-bit-data-the-fastest-and-with-compatibility-both-gpu-cud)
+* [Efficiency of CUDA vector types (float2, float3, float4)](https://stackoverflow.com/questions/26676806/efficiency-of-cuda-vector-types-float2-float3-float4)
+* [Are there advantages to using the CUDA vector types?](https://stackoverflow.com/questions/12340384/are-there-advantages-to-using-the-cuda-vector-types)
+* [Why are CUDA vector types (int4, float4) faster?](https://stackoverflow.com/questions/31447619/why-are-cuda-vector-types-int4-float4-faster)
+
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
 * https://stackoverflow.com/questions/6153035/cuda-fails-when-freeing-memory-after-kernel-execution-error
