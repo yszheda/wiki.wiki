@@ -210,6 +210,8 @@ inline void __getLastCudaError(const char *errorMessage, const char *file, const
 * [Efficiency of CUDA vector types (float2, float3, float4)](https://stackoverflow.com/questions/26676806/efficiency-of-cuda-vector-types-float2-float3-float4)
 * [Are there advantages to using the CUDA vector types?](https://stackoverflow.com/questions/12340384/are-there-advantages-to-using-the-cuda-vector-types)
 * [Why are CUDA vector types (int4, float4) faster?](https://stackoverflow.com/questions/31447619/why-are-cuda-vector-types-int4-float4-faster)
+* [Vector operations in cuda?](https://devtalk.nvidia.com/default/topic/370615/vector-operations-in-cuda-/)
+* [How to properly cast a global memory array using the uint4 vector in CUDA to increase memory throughput?](https://stackoverflow.com/questions/13102205/how-to-properly-cast-a-global-memory-array-using-the-uint4-vector-in-cuda-to-inc)
 
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
@@ -220,3 +222,6 @@ inline void __getLastCudaError(const char *errorMessage, const char *file, const
 block size超过限制大小
 
 * https://stackoverflow.com/questions/13994799/cuda-invalid-argument-error-on-second-kernel
+
+## misaligned address
+* https://stackoverflow.com/questions/37323053/misaligned-address-in-cuda
