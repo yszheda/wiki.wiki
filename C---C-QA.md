@@ -410,3 +410,7 @@ std::forward<decltype(func)>(func)(std::forward<Args>(args)...);
 Error when `func` is declared as `extern "C"`
 
 * https://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=ZH-CN&k=k(C2064)&rd=true
+
+## template function in extern "C" function
+* [Calling function template specialization using C calling conventions](https://stackoverflow.com/questions/5589381/calling-function-template-specialization-using-c-calling-conventions)
+* [How to make a function with C-linkage from template?](https://stackoverflow.com/questions/26174510/how-to-make-a-function-with-c-linkage-from-template)
