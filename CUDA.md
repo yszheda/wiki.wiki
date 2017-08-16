@@ -214,3 +214,7 @@ inline void __getLastCudaError(const char *errorMessage, const char *file, const
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
 * https://stackoverflow.com/questions/6153035/cuda-fails-when-freeing-memory-after-kernel-execution-error
+## “invalid argument” error when starting kernel
+* https://stackoverflow.com/questions/34340527/cuda-invalid-argument-error-when-starting-kernel
+
+block size超过限制大小
