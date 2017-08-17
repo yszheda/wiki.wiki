@@ -1,4 +1,12 @@
 # Time Measurement
+```cpp
+e1 = cv2.getTickCount()
+# your code execution
+e2 = cv2.getTickCount()
+time = (e2 - e1)/ cv2.getTickFrequency()
+```
+
+* [OpenCV: Performance Measurement and Improvement Techniques](http://docs.opencv.org/trunk/dc/d71/tutorial_py_optimization.html)
 * [Opencv计算算法运行时间](https://loopvoid.github.io/2017/02/23/Opencv%E8%AE%A1%E7%AE%97%E7%AE%97%E6%B3%95%E8%BF%90%E8%A1%8C%E6%97%B6%E9%97%B4/)
 * [OpenCV深入学习(3)--opencv中测量运行时间的函数](http://blog.csdn.net/ljbkiss/article/details/7378392)
 * [opencv测量程序运行时间](http://blog.csdn.net/xiatiandefeng9073/article/details/8314712)
@@ -49,3 +57,7 @@ APP_STL := gnustl_static
 
 # split
 * http://answers.opencv.org/question/59529/how-do-i-separate-the-channels-of-an-rgb-image-and-save-each-one-using-the-249-version-of-opencv/
+
+# threshold
+* http://docs.opencv.org/2.4/modules/imgproc/doc/miscellaneous_transformations.html?#threshold
+* [OpenCV二值化cvThreshold和自适应二值化cvAdaptiveThreshold及Otsu](http://blog.csdn.net/lsh_2013/article/details/44853393)
