@@ -1,3 +1,7 @@
+# Tutorial
+* http://www.yolinux.com/TUTORIALS/LinuxTutorialPosixThreads.html
+* [pthreads in C – a minimal working example](http://timmurphy.org/2010/05/04/pthreads-in-c-a-minimal-working-example/)
+
 # C++11 thread
 * [C++11 std::threads vs posix threads](https://stackoverflow.com/questions/13134186/c11-stdthreads-vs-posix-threads)
 * [Will pthreads become obsolete once std:thread makes into C++Ox [closed]](https://stackoverflow.com/questions/1273572/will-pthreads-become-obsolete-once-stdthread-makes-into-cox)
@@ -9,3 +13,11 @@
 * [Can we use pthread library for opencv C++ programming?](https://stackoverflow.com/questions/35058463/can-we-use-pthread-library-for-opencv-c-programming)
 * [Multithreading with opencv and pthreads](https://stackoverflow.com/questions/28123781/multithreading-with-opencv-and-pthreads)
 * [How to use the OpenCV parallel_for_ to parallelize your code](http://docs.opencv.org/trunk/d7/dff/tutorial_how_to_use_OpenCV_parallel_for_.html)
+
+# argument
+* [passing struct to pthread as an argument](https://stackoverflow.com/questions/20196121/passing-struct-to-pthread-as-an-argument)
+* [pthread passing object as argument to pthread_create](https://stackoverflow.com/questions/15716903/pthread-passing-object-as-argument-to-pthread-create)
+* [Passing Array as argument to a new thread in C](https://stackoverflow.com/questions/22003083/passing-array-as-argument-to-a-new-thread-in-c)
+* [How to pass multiple parameters to a thread in C](https://stackoverflow.com/questions/8223742/how-to-pass-multiple-parameters-to-a-thread-in-c)
+* [Passing multiple arguments to threaded function from pthread_create](https://stackoverflow.com/questions/16230542/passing-multiple-arguments-to-threaded-function-from-pthread-create)
+* [Pthread template argument error](https://stackoverflow.com/questions/11646185/pthread-template-argument-error)
