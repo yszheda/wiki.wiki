@@ -50,3 +50,11 @@ error: use of ‘get_factorial’ before deduction of ‘auto’
 * [C++11 multithreading tutorial](https://solarianprogrammer.com/2011/12/16/cpp-11-thread-tutorial/)
 * http://thispointer.com/category/c/c-11/c11-threads/
 * [Multi-Threaded Programming: C++11](http://www.bogotobogo.com/cplusplus/multithreaded4_cplusplus11.php)
+
+* [What does std::thread.join() do?](https://stackoverflow.com/questions/15148057/what-does-stdthread-join-do)
+* [C++并发实战2：thread::join和thread::detach](http://blog.csdn.net/liuxuejiang158blog/article/details/17068723)
+* [(Not) using std::thread](https://akrzemi1.wordpress.com/2012/11/14/not-using-stdthread/)
+
+* [std::async function template](http://www.stdthread.co.uk/doc/headers/future/async.html)
+* http://zh.cppreference.com/w/cpp/thread/async
+* [（原创）用C++11的std::async代替线程的创建](http://www.cnblogs.com/qicosmos/p/3534211.html)
