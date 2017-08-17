@@ -55,6 +55,7 @@
 * * ***[[TBB]]***
 * * ***[[RenderScript]]***
 * * ***[[matrix multiplication algorithm]]***
+* * ***[[pthread]]***
 
 * Android
 * * ***[[adb tips]]***
