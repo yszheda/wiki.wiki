@@ -43,3 +43,9 @@ error: use of ‘get_factorial’ before deduction of ‘auto’
 * https://stackoverflow.com/questions/9699333/passing-unique-ptr-to-functions
 * https://stackoverflow.com/questions/31135178/c-array-of-char-using-unique-ptr
 * https://stackoverflow.com/questions/37875781/unique-ptr-to-char-conversion
+
+# thread
+* https://github.com/forhappy/Cplusplus-Concurrency-In-Practice
+* [std::thread::join](http://en.cppreference.com/w/cpp/thread/thread/join)
+* [C++11 multithreading tutorial](https://solarianprogrammer.com/2011/12/16/cpp-11-thread-tutorial/)
+* http://thispointer.com/category/c/c-11/c11-threads/
