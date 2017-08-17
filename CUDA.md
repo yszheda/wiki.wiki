@@ -225,3 +225,12 @@ block size超过限制大小
 
 ## misaligned address
 * https://stackoverflow.com/questions/37323053/misaligned-address-in-cuda
+
+## error : argument of type "cudaStream_t" is incompatible with parameter of type "size_t"
+```
+// correct
+kernel<<< blocks, threads, bytes, streamID >>>();
+// wrong
+kernel<<< blocks, threads, streamID >>>();
+```
+* [Calling Cuda Kernel as arguement to another function Passing Kernel As arguement](https://devtalk.nvidia.com/default/topic/517279/calling-cuda-kernel-as-arguement-to-another-function-passing-kernel-as-arguement/)
