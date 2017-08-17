@@ -49,3 +49,4 @@ error: use of ‘get_factorial’ before deduction of ‘auto’
 * [std::thread::join](http://en.cppreference.com/w/cpp/thread/thread/join)
 * [C++11 multithreading tutorial](https://solarianprogrammer.com/2011/12/16/cpp-11-thread-tutorial/)
 * http://thispointer.com/category/c/c-11/c11-threads/
+* [Multi-Threaded Programming: C++11](http://www.bogotobogo.com/cplusplus/multithreaded4_cplusplus11.php)
