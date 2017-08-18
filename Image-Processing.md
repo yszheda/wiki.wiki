@@ -15,3 +15,6 @@
 * https://github.com/VictorD/LTU-CUDA/blob/master/windows/ltucudaTest/test.cpp
 * https://github.com/mompes/CUDA-dilation-and-erosion-filters
 * https://github.com/etotheipi/CUDA-Image-Processing
+
+# connect components
+* [Find connected components in a graph [closed]](https://stackoverflow.com/questions/21078445/find-connected-components-in-a-graph)
