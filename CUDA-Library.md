@@ -4,6 +4,8 @@
 * [NPP Dilate and Erode functions' examples](https://devtalk.nvidia.com/default/topic/488237/npp-dilate-and-erode-functions-39-examples/)
 * [Morphological Operations with CUDA](https://devtalk.nvidia.com/default/topic/457951/morphological-operations-with-cuda/?offset=5)
 * [nppiErode_8u_C1R from NPP library](https://devtalk.nvidia.com/default/topic/486980/nppierode_8u_c1r-from-npp-library/)
+## stream
+* [Cuda, two streams created by a NPP function](https://stackoverflow.com/questions/39202436/cuda-two-streams-created-by-a-npp-function)
 
 # cuFFT
 ## cufftPlan2d
