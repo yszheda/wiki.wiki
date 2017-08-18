@@ -151,6 +151,9 @@ float data = shared[BaseIndex + s * tid];
 * https://stackoverflow.com/questions/5544355/cuda-umul24-function-useful-or-not
 * [__umul24](http://datamining.xmu.edu.cn/documentation/cuda4.1/group__CUDA__MATH__INTRINSIC__INT_g2b1446551e854d164e3d4aae25f94a3f.html)
 
+# CUDA Stream
+* [Is there a maximum number of streams in CUDA?](https://stackoverflow.com/questions/3565793/is-there-a-maximum-number-of-streams-in-cuda)
+
 # error handling
 ```c
 #define CHECK(call) { \
@@ -234,3 +237,6 @@ kernel<<< blocks, threads, bytes, streamID >>>();
 kernel<<< blocks, threads, streamID >>>();
 ```
 * [Calling Cuda Kernel as arguement to another function Passing Kernel As arguement](https://devtalk.nvidia.com/default/topic/517279/calling-cuda-kernel-as-arguement-to-another-function-passing-kernel-as-arguement/)
+
+## clamp
+* https://stackoverflow.com/questions/5883358/clamping-short-to-unsigned-char
