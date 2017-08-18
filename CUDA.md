@@ -238,5 +238,11 @@ kernel<<< blocks, threads, streamID >>>();
 ```
 * [Calling Cuda Kernel as arguement to another function Passing Kernel As arguement](https://devtalk.nvidia.com/default/topic/517279/calling-cuda-kernel-as-arguement-to-another-function-passing-kernel-as-arguement/)
 
+## cudaErrorInvalidValue
+memcpy: 非法地址
+
+* [cudaMemcpy returns invalid value](https://devtalk.nvidia.com/default/topic/817979/cudamemcpy-returns-invalid-value/)
+* https://stackoverflow.com/questions/3079880/cuda-cudamemcpy-returns-cudaerrorinvalidvalue-for-device-array
+
 ## clamp
 * https://stackoverflow.com/questions/5883358/clamping-short-to-unsigned-char
