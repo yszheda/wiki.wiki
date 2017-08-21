@@ -4,6 +4,7 @@
 * * ***[[PracticalVim]]***
 
 * Tech Tools
+* * ***[[Bash]]***
 * * ***[[strace]]***
 * * ***[[gdb]]***
 * * ***[[ssh]]***
