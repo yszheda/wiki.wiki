@@ -208,6 +208,80 @@ inline void __getLastCudaError(const char *errorMessage, const char *file, const
 
 * [CUDA编程中的错误处理](http://notes.maxwi.com/2017/03/29/cuda-error-handle/)
 
+* [How to debug kernel throwing an exception?](https://devtalk.nvidia.com/default/topic/545591/how-to-debug-kernel-throwing-an-exception-/)
+* [Error handling in CUDA kernels](https://devtalk.nvidia.com/default/topic/495403/error-handling-in-cuda-kernels/)
+```cpp
+// Macro to catch CUDA errors in kernel launches
+#define CHECK_LAUNCH_ERROR()                                          \
+do {                                                                  \
+    /* Check synchronous errors, i.e. pre-launch */                   \
+    cudaError_t err = cudaGetLastError();                             \
+    if (cudaSuccess != err) {                                         \
+        fprintf (stderr, "Cuda error in file '%s' in line %i : %s.\n",\
+                 __FILE__, __LINE__, cudaGetErrorString(err) );       \
+        exit(EXIT_FAILURE);                                           \
+    }                                                                 \
+    /* Check asynchronous errors, i.e. kernel failed (ULF) */         \
+    err = cudaThreadSynchronize();                                    \
+    if (cudaSuccess != err) {                                         \
+        fprintf (stderr, "Cuda error in file '%s' in line %i : %s.\n",\
+                 __FILE__, __LINE__, cudaGetErrorString( err) );      \
+        exit(EXIT_FAILURE);                                           \
+    }                                                                 \
+} while (0)
+```
+
+* [How to do error checking in CUDA](https://codeyarns.com/2011/03/02/how-to-do-error-checking-in-cuda/)
+
+```cpp
+// Define this to turn on error checking
+#define CUDA_ERROR_CHECK
+
+#define CudaSafeCall( err ) __cudaSafeCall( err, __FILE__, __LINE__ )
+#define CudaCheckError()    __cudaCheckError( __FILE__, __LINE__ )
+
+inline void __cudaSafeCall( cudaError err, const char *file, const int line )
+{
+#ifdef CUDA_ERROR_CHECK
+    if ( cudaSuccess != err )
+    {
+        fprintf( stderr, "cudaSafeCall() failed at %s:%i : %s\n",
+                 file, line, cudaGetErrorString( err ) );
+        exit( -1 );
+    }
+#endif
+
+    return;
+}
+
+inline void __cudaCheckError( const char *file, const int line )
+{
+#ifdef CUDA_ERROR_CHECK
+    cudaError err = cudaGetLastError();
+    if ( cudaSuccess != err )
+    {
+        fprintf( stderr, "cudaCheckError() failed at %s:%i : %s\n",
+                 file, line, cudaGetErrorString( err ) );
+        exit( -1 );
+    }
+
+    // More careful checking. However, this will affect performance.
+    // Comment away if needed.
+    err = cudaDeviceSynchronize();
+    if( cudaSuccess != err )
+    {
+        fprintf( stderr, "cudaCheckError() with sync failed at %s:%i : %s\n",
+                 file, line, cudaGetErrorString( err ) );
+        exit( -1 );
+    }
+#endif
+
+    return;
+}
+```
+
+* [CUDA::Minimal and Error Handling](http://blogs.perl.org/users/david_mertens/2011/07/cudaminimal-and-error-handling.html)
+
 # vectorization
 * [CUDA Pro Tip: Increase Performance with Vectorized Memory Access](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-increase-performance-with-vectorized-memory-access/)
 
