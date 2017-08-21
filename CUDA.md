@@ -154,6 +154,10 @@ float data = shared[BaseIndex + s * tid];
 # CUDA Stream
 * [Is there a maximum number of streams in CUDA?](https://stackoverflow.com/questions/3565793/is-there-a-maximum-number-of-streams-in-cuda)
 
+* [Does CPU waits for DEVICE to let it finish its kernel execution…?](https://stackoverflow.com/questions/12639552/does-cpu-waits-for-device-to-let-it-finish-its-kernel-execution)
+* [cudaStreamWaitEvent does not seem to wait](https://stackoverflow.com/questions/15501699/cudastreamwaitevent-does-not-seem-to-wait)
+* [Wait for event in subsequent stream](https://stackoverflow.com/questions/27146253/wait-for-event-in-subsequent-stream)
+
 # error handling
 ```c
 #define CHECK(call) { \
