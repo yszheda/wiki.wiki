@@ -370,3 +370,12 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 
 * [CUDA: Template Kernels](https://codeyarns.com/2011/03/14/cuda-template-kernels/)
 * [CUDA: Device Function in Header File](https://codeyarns.com/2011/03/15/cuda-device-function-in-header-file/)
+
+# extern "C"
+* [how solve [extern "C" template]?](https://devtalk.nvidia.com/default/topic/404006/how-solve-extern-quot-c-quot-template-/)
+* [How to make CUDA object file with C linkage?](https://stackoverflow.com/questions/13992446/how-to-make-cuda-object-file-with-c-linkage)
+* [Is extern “C” no longer needed anymore in cuda? [closed]](https://stackoverflow.com/questions/27756187/is-extern-c-no-longer-needed-anymore-in-cuda)
+* [Compiling C and CUDA code Problems linking CUDA code and C code](https://devtalk.nvidia.com/default/topic/506228/compiling-c-and-cuda-code-problems-linking-cuda-code-and-c-code/)
+* [CUDA学习笔记2](http://blog.sina.com.cn/s/blog_675662490100i86b.html)
+* [CUDA ，extern "C" --NVCC编译器的问题， whole program compilation与separate compilation](http://blog.sina.com.cn/s/blog_98740ded0101joow.html)
+* [Noob Q: How to extern c function?](https://devtalk.nvidia.com/default/topic/381962/cuda-programming-and-performance/noob-q-how-to-extern-c-function-/)
