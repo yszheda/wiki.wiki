@@ -334,3 +334,34 @@ memcpy: 非法地址
 
 * [template cuda kernel function cannot be called in another template function on vs2013](https://devtalk.nvidia.com/default/topic/890246/template-cuda-kernel-function-cannot-be-called-in-another-template-function-on-vs2013/?offset=8)
 * [Unresolved externals in CUDA expression template library under Visual Studio 2010](https://devtalk.nvidia.com/default/topic/536793/unresolved-externals-in-cuda-expression-template-library-under-visual-studio-2010/)
+
+* [calling templated CUDA kernels from a .cpp file](https://stackoverflow.com/questions/19387009/calling-templated-cuda-kernels-from-a-cpp-file)
+
+```cpp
+// kernel.cu
+template <class T>
+__global__ void kernel_axpy(T* x, T* y, int len) { ... }
+
+void axpy(float* x, float* y, int len){ kernel_axpy<<<...>>>(x,y,len); }
+void axpy(double* x, double* y, int len){ kernel_axpy<<<...>>>(x,y,len); }
+
+// axpy.h
+
+extern void axpy(float* x, float* y, int len);
+extern void axpy(double* x, double* y, int len);
+
+template <class T> void cpp_axpy(T* x, T* y, int len) { std::cerr<<"Not implemented.\n"<<std::endl; }
+template <> void cpp_axpy<float>(float* x, float* y, int len) { axpy(x,y,len); }
+template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len); }
+
+// main.cpp
+
+#include "axpy.h"
+
+...
+{
+    axpy(xx,yy,length);
+    cpp_axpy<double>(xxx,yyy,lll);
+}
+...
+```
