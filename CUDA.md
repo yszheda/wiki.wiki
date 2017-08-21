@@ -147,6 +147,8 @@ float data = shared[BaseIndex + s * tid];
 * https://stackoverflow.com/questions/6605581/what-is-the-context-switching-mechanism-in-gpu
 
 # Math API
+* [Integer min/max in CUDA](https://stackoverflow.com/questions/29978155/integer-min-max-in-cuda)
+
 ## `__umul24`
 * https://stackoverflow.com/questions/5544355/cuda-umul24-function-useful-or-not
 * [__umul24](http://datamining.xmu.edu.cn/documentation/cuda4.1/group__CUDA__MATH__INTRINSIC__INT_g2b1446551e854d164e3d4aae25f94a3f.html)
