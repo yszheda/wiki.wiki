@@ -324,3 +324,13 @@ memcpy: 非法地址
 
 ## clamp
 * https://stackoverflow.com/questions/5883358/clamping-short-to-unsigned-char
+
+## Template
+
+* [CUDA C++: Using a template function which calls a template kernel](https://stackoverflow.com/questions/31705764/cuda-c-using-a-template-function-which-calls-a-template-kernel)
+* [Problem when calling template CUDA kernel](https://stackoverflow.com/questions/6342220/problem-when-calling-template-cuda-kernel)
+* [How to run templatized global function cuda templates](https://devtalk.nvidia.com/default/topic/368554/how-to-run-templatized-global-function-cuda-templates/)
+* [forcing template compilation in CUDA C](https://devtalk.nvidia.com/default/topic/490971/forcing-template-compilation-in-cuda-c/)
+
+* [template cuda kernel function cannot be called in another template function on vs2013](https://devtalk.nvidia.com/default/topic/890246/template-cuda-kernel-function-cannot-be-called-in-another-template-function-on-vs2013/?offset=8)
+* [Unresolved externals in CUDA expression template library under Visual Studio 2010](https://devtalk.nvidia.com/default/topic/536793/unresolved-externals-in-cuda-expression-template-library-under-visual-studio-2010/)
