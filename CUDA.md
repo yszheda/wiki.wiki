@@ -367,3 +367,6 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 }
 ...
 ```
+
+* [CUDA: Template Kernels](https://codeyarns.com/2011/03/14/cuda-template-kernels/)
+* [CUDA: Device Function in Header File](https://codeyarns.com/2011/03/15/cuda-device-function-in-header-file/)
