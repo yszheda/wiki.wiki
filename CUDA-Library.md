@@ -24,3 +24,79 @@
 ## Half Precision FP16
 * [Unexpectedly low performance of cuFFT with half floating point (FP16)](https://devtalk.nvidia.com/default/topic/1014402/unexpectedly-low-performance-of-cufft-with-half-floating-point-fp16-/)
 * [[!] Half precision cuFFT Transforms](https://devtalk.nvidia.com/default/topic/974803/half-precision-cufft-transforms/)
+
+## Error Handling
+```cpp
+// cuFFT API errors
+static const char *_cudaGetErrorEnum(cufftResult error)
+{
+    switch (error)
+    {
+        case CUFFT_SUCCESS:
+            return "CUFFT_SUCCESS";
+
+        case CUFFT_INVALID_PLAN:
+            return "CUFFT_INVALID_PLAN";
+
+        case CUFFT_ALLOC_FAILED:
+            return "CUFFT_ALLOC_FAILED";
+
+        case CUFFT_INVALID_TYPE:
+            return "CUFFT_INVALID_TYPE";
+
+        case CUFFT_INVALID_VALUE:
+            return "CUFFT_INVALID_VALUE";
+
+        case CUFFT_INTERNAL_ERROR:
+            return "CUFFT_INTERNAL_ERROR";
+
+        case CUFFT_EXEC_FAILED:
+            return "CUFFT_EXEC_FAILED";
+
+        case CUFFT_SETUP_FAILED:
+            return "CUFFT_SETUP_FAILED";
+
+        case CUFFT_INVALID_SIZE:
+            return "CUFFT_INVALID_SIZE";
+
+        case CUFFT_UNALIGNED_DATA:
+            return "CUFFT_UNALIGNED_DATA";
+
+        case CUFFT_INCOMPLETE_PARAMETER_LIST:
+            return "CUFFT_INCOMPLETE_PARAMETER_LIST";
+
+        case CUFFT_INVALID_DEVICE:
+            return "CUFFT_INVALID_DEVICE";
+
+        case CUFFT_PARSE_ERROR:
+            return "CUFFT_PARSE_ERROR";
+
+        case CUFFT_NO_WORKSPACE:
+            return "CUFFT_NO_WORKSPACE";
+
+        case CUFFT_NOT_IMPLEMENTED:
+            return "CUFFT_NOT_IMPLEMENTED";
+
+        case CUFFT_LICENSE_ERROR:
+            return "CUFFT_LICENSE_ERROR";
+
+        case CUFFT_NOT_SUPPORTED:
+            return "CUFFT_NOT_SUPPORTED";
+    }
+
+    return "<unknown>";
+}
+
+#define CUFFT_SAFE_CALL(call) { \
+    cufftResult_t err; \
+    if ((err = (call)) != CUFFT_SUCCESS) { \
+        fprintf(stderr, "Got error %d:%s at %s:%d\n", err, _cudaGetErrorEnum(err), \
+                __FILE__, __LINE__); \
+        exit(1); \
+    } \
+}
+```
+
+* [Error String for cufft?](https://devtalk.nvidia.com/default/topic/490138/error-string-for-cufft-/)
+* https://stackoverflow.com/questions/16267149/cufft-error-handling
+* [CUFFT error handling](https://devtalk.nvidia.com/default/topic/542160/cufft-error-handling/)
