@@ -64,3 +64,7 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 # `std::remove_const`
 * [std::remove_cv, std::remove_const, std::remove_volatile](http://en.cppreference.com/w/cpp/types/remove_cv)
 * https://stackoverflow.com/questions/15887144/stdremove-const-with-const-references
+
+# `std::ceil`
+* http://www.cplusplus.com/reference/cmath/ceil/
+* [Does casting `std::floor()` and `std::ceil()` to integer type always give the correct result?](https://stackoverflow.com/questions/34996987/does-casting-stdfloor-and-stdceil-to-integer-type-always-give-the-co)
