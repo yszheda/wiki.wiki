@@ -148,6 +148,9 @@ float data = shared[BaseIndex + s * tid];
 
 # Math API
 * [Integer min/max in CUDA](https://stackoverflow.com/questions/29978155/integer-min-max-in-cuda)
+## sqrt
+* [sqrt(), sqrtf() and use_fast_math](https://devtalk.nvidia.com/default/topic/817571/sqrt-sqrtf-and-use_fast_math/)
+* [Performance of sqrt in CUDA](http://supercomputingblog.com/cuda/performance-of-sqrt-in-cuda/)
 
 ## `__umul24`
 * https://stackoverflow.com/questions/5544355/cuda-umul24-function-useful-or-not
