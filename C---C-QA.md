@@ -415,3 +415,6 @@ Error when `func` is declared as `extern "C"`
 * [Calling function template specialization using C calling conventions](https://stackoverflow.com/questions/5589381/calling-function-template-specialization-using-c-calling-conventions)
 * [How to make a function with C-linkage from template?](https://stackoverflow.com/questions/26174510/how-to-make-a-function-with-c-linkage-from-template)
 * [Why can't templates be within extern “C” blocks?](https://stackoverflow.com/questions/4877705/why-cant-templates-be-within-extern-c-blocks)
+
+## linkage specification is not allowed (extern "c")
+* https://stackoverflow.com/questions/20139642/c2732-linkage-specification-error
