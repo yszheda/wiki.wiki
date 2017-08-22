@@ -284,6 +284,53 @@ inline void __cudaCheckError( const char *file, const int line )
 
 * [CUDA::Minimal and Error Handling](http://blogs.perl.org/users/david_mertens/2011/07/cudaminimal-and-error-handling.html)
 
+# Timer
+```cpp
+#ifndef __GPU_TIMER_H__
+#define __GPU_TIMER_H__
+
+struct GpuTimer
+{
+      cudaEvent_t start;
+      cudaEvent_t stop;
+
+      GpuTimer()
+      {
+            cudaEventCreate(&start);
+            cudaEventCreate(&stop);
+      }
+
+      ~GpuTimer()
+      {
+            cudaEventDestroy(start);
+            cudaEventDestroy(stop);
+      }
+
+      void Start()
+      {
+            cudaEventRecord(start, 0);
+      }
+
+      void Stop()
+      {
+            cudaEventRecord(stop, 0);
+      }
+
+      float Elapsed()
+      {
+            float elapsed;
+            cudaEventSynchronize(stop);
+            cudaEventElapsedTime(&elapsed, start, stop);
+            return elapsed;
+      }
+};
+
+#endif  /* __GPU_TIMER_H__ */
+```
+
+* https://stackoverflow.com/questions/7876624/timing-cuda-operations
+* https://github.com/thrust/thrust/blob/master/examples/include/timer.h
+
 # vectorization
 * [CUDA Pro Tip: Increase Performance with Vectorized Memory Access](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-increase-performance-with-vectorized-memory-access/)
 
