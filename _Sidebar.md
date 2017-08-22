@@ -48,6 +48,7 @@
 * * * ***[[ARM tips]]***
 * * ***[[CUDA]]***
 * * * ***[[CUDA Handbook Notes]]***
+* * * ***[[CUDA Code Snippets]]***
 * * * ***[[CUDA Reading List]]***
 * * * ***[[CUDA Tools]]***
 * * * ***[[CUDA Library]]***
