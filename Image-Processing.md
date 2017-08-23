@@ -18,3 +18,5 @@
 
 # connect components
 * [Find connected components in a graph [closed]](https://stackoverflow.com/questions/21078445/find-connected-components-in-a-graph)
+* [wiki: 连通分量标记](https://zh.wikipedia.org/wiki/%E8%BF%9E%E9%80%9A%E5%88%86%E9%87%8F%E6%A0%87%E8%AE%B0)
+* [wiki: Connected-component labeling](https://en.wikipedia.org/wiki/Connected-component_labeling)
