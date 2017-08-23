@@ -21,6 +21,19 @@
 
 * http://blogs.atlassian.com/2013/12/git-svn-tips-and-tricks/
 
+# Remote branch
+```
+git config --add svn-remote.newbranch.url https://svn/path_to_newbranch/
+git config --add svn-remote.newbranch.fetch :refs/remotes/newbranch
+git svn fetch newbranch [-r<rev>]
+git checkout -b local-newbranch -t newbranch
+git svn rebase newbranch
+```
+
+* [How do I tell git-svn about a remote branch created after I fetched the repo?](https://stackoverflow.com/questions/296975/how-do-i-tell-git-svn-about-a-remote-branch-created-after-i-fetched-the-repo)
+
+* [git-svn: Unable to determine upstream SVN information from working tree history](https://stackoverflow.com/questions/20060363/git-svn-unable-to-determine-upstream-svn-information-from-working-tree-history)
+
 ## Unable to extract revision information  from commit ##
 * http://stackoverflow.com/questions/7772485/git-svn-dcommit-does-not-find-changes-and-reset-head
 
