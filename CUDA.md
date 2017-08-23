@@ -48,6 +48,9 @@
 * [Vector operations in cuda?](https://devtalk.nvidia.com/default/topic/370615/vector-operations-in-cuda-/)
 * [How to properly cast a global memory array using the uint4 vector in CUDA to increase memory throughput?](https://stackoverflow.com/questions/13102205/how-to-properly-cast-a-global-memory-array-using-the-uint4-vector-in-cuda-to-inc)
 
+# Macro
+* [where can I find the macro](https://devtalk.nvidia.com/default/topic/526448/where-can-i-find-the-macro/?offset=2)
+
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
 * https://stackoverflow.com/questions/6153035/cuda-fails-when-freeing-memory-after-kernel-execution-error
