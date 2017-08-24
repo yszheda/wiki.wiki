@@ -7,6 +7,12 @@
 * https://stackoverflow.com/questions/24254975/measure-the-overhead-of-context-switching-in-gpu
 * https://stackoverflow.com/questions/6605581/what-is-the-context-switching-mechanism-in-gpu
 
+# intrinsic
+* [intrinsic math functions for float2, float4](https://devtalk.nvidia.com/default/topic/371108/intrinsic-math-functions-for-float2-float4/)
+* [SIMD intrinsics - are they usable on gpus?](https://stackoverflow.com/questions/14959065/simd-intrinsics-are-they-usable-on-gpus)
+* [Can CUDA use SIMD extensions?](https://stackoverflow.com/questions/5238743/can-cuda-use-simd-extensions)
+* [Performance in CUDA](https://stackoverflow.com/questions/13611261/performance-in-cuda)
+
 # Math API
 * [Integer min/max in CUDA](https://stackoverflow.com/questions/29978155/integer-min-max-in-cuda)
 ## sqrt
