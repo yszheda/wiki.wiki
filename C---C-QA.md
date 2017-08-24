@@ -418,3 +418,7 @@ Error when `func` is declared as `extern "C"`
 
 ## linkage specification is not allowed (extern "c")
 * https://stackoverflow.com/questions/20139642/c2732-linkage-specification-error
+
+## `#pragma region`
+* [MSDN: region, endregion](https://msdn.microsoft.com/en-us/library/b6xkz944.aspx)
+* [今天学习C# 居然发现C++也有 Region](http://www.cppblog.com/lijiakxl/archive/2009/09/03/95181.html)
