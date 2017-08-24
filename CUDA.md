@@ -15,6 +15,24 @@
 
 # Math API
 * [Integer min/max in CUDA](https://stackoverflow.com/questions/29978155/integer-min-max-in-cuda)
+## type conversion
+* [Fastest way to convert float4 to uchar4? Texture conversion](https://devtalk.nvidia.com/default/topic/465003/fastest-way-to-convert-float4-to-uchar4-texture-conversion/)
+
+
+* [Accessing float4/int4 elements using a loop in CUDA](https://stackoverflow.com/questions/9044139/accessing-float4-int4-elements-using-a-loop-in-cuda)
+
+```cpp
+typedef union {
+    float4 vec;
+    float a[4];
+} U4;
+
+U4 u;
+
+for (int i = 0; i < 4; ++i) u.a[i] = ...;
+```
+
+
 ## sqrt
 * [sqrt(), sqrtf() and use_fast_math](https://devtalk.nvidia.com/default/topic/817571/sqrt-sqrtf-and-use_fast_math/)
 * [Performance of sqrt in CUDA](http://supercomputingblog.com/cuda/performance-of-sqrt-in-cuda/)
