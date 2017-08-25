@@ -1,3 +1,7 @@
+# `CV::Point`
+
+* [OpenCV Point(x,y) represent (column,row) or (row,column)](https://stackoverflow.com/questions/25642532/opencv-pointx-y-represent-column-row-or-row-column)
+
 # Time Measurement
 ```cpp
 e1 = cv2.getTickCount()
