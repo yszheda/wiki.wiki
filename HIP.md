@@ -1,3 +1,5 @@
+* https://en.wikipedia.org/wiki/Historically_informed_performance
+
 * [Period instrument movement](http://www.thecanadianencyclopedia.ca/en/article/period-instrument-movement-emc/)
 
 ----
