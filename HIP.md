@@ -11,3 +11,5 @@ music
 :  the practice of performing musical works from an earlier period (such as the Renaissance or Baroque period) using instruments modeled on those of the period and in a style as close as possible to that of performances of the time
 ```
 ----
+
+* https://en.wikipedia.org/wiki/Eduard_Melkus
