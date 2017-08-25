@@ -221,3 +221,6 @@ http://stackoverflow.com/questions/4509624/how-to-limit-depth-for-recursive-file
 
 # history
 * [Unlimited Bash History](https://stackoverflow.com/questions/9457233/unlimited-bash-history)
+
+# LANG, LC_CTYPE, LC_ALL
+* [Explain the effects of export LANG, LC_CTYPE, LC_ALL](https://stackoverflow.com/questions/30479607/explain-the-effects-of-export-lang-lc-ctype-lc-all)
