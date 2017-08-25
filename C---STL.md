@@ -68,3 +68,9 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 # `std::ceil`
 * http://www.cplusplus.com/reference/cmath/ceil/
 * [Does casting `std::floor()` and `std::ceil()` to integer type always give the correct result?](https://stackoverflow.com/questions/34996987/does-casting-stdfloor-and-stdceil-to-integer-type-always-give-the-co)
+
+# `std::wstring`
+* [How to convert wstring into string?](https://stackoverflow.com/questions/4804298/how-to-convert-wstring-into-string)
+* [How to initialize and print a std::wstring?](https://stackoverflow.com/questions/8788057/how-to-initialize-and-print-a-stdwstring)
+* https://en.cppreference.com/w/cpp/locale/setlocale
+* http://en.cppreference.com/w/cpp/locale/locale
