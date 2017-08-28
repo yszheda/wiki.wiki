@@ -19,6 +19,9 @@
 
 * [Do cudaBindTextureToArray and cudaUnbindTexture break GPU-CPU concurrency?](https://stackoverflow.com/questions/16168905/do-cudabindtexturetoarray-and-cudaunbindtexture-break-gpu-cpu-concurrency)
 
+* [Combining texture memory Unified Memory in CUDA 6](https://stackoverflow.com/questions/24672523/combining-texture-memory-unified-memory-in-cuda-6)
+* [Converting array to texture representation](https://stackoverflow.com/questions/27586173/converting-array-to-texture-representation/27586872)
+
 # Host Memory
 ## Pinned memory
 
