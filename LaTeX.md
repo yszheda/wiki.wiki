@@ -25,3 +25,6 @@
 ```
 
 * https://en.wikibooks.org/wiki/LaTeX/Colors
+
+# BibTeX
+* https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management
