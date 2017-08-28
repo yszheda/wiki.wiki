@@ -26,18 +26,12 @@
 # shell var in awk #
 * http://stackoverflow.com/questions/19075671/how-to-use-shell-variables-in-awk-script
 
-# find only show filename #
-* http://stackoverflow.com/questions/9202495/have-find-print-just-the-filenames-not-full-paths
-* http://stackoverflow.com/questions/5456120/how-to-only-get-file-name-with-linux-find
 
 # grep only show filename #
 * http://stackoverflow.com/questions/5456120/how-to-only-get-file-name-with-linux-find
 * http://stackoverflow.com/questions/27161454/silver-searcher-how-to-return-filename-without-path
 * http://stackoverflow.com/questions/18713316/search-for-files-file-names-using-silver-searcher
 
-# find empty files #
-* http://www.cyberciti.biz/faq/unix-linux-find-all-empty-files/
-* http://stackoverflow.com/questions/9964823/how-to-check-if-a-file-is-empty-in-bash-shell
 
 # array #
 * http://www.thegeekstuff.com/2010/06/bash-array-tutorial/
@@ -107,6 +101,12 @@
 * http://unix.stackexchange.com/questions/137101/find-no-such-file-or-directory-while-using-find-on-the-current-directory
 * http://unix.stackexchange.com/questions/115863/delete-files-and-directories-by-their-names-no-such-file-or-directory
 * http://unix.stackexchange.com/questions/180613/bash-find-get-directory-of-found-file
+## find only show filename
+* http://stackoverflow.com/questions/9202495/have-find-print-just-the-filenames-not-full-paths
+* http://stackoverflow.com/questions/5456120/how-to-only-get-file-name-with-linux-find
+## find empty files
+* http://www.cyberciti.biz/faq/unix-linux-find-all-empty-files/
+* http://stackoverflow.com/questions/9964823/how-to-check-if-a-file-is-empty-in-bash-shell
 ## depth ##
 http://stackoverflow.com/questions/4509624/how-to-limit-depth-for-recursive-file-list
 
