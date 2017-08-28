@@ -51,7 +51,7 @@
 # working dir #
 * http://stackoverflow.com/questions/3349105/how-to-set-current-working-directory-to-the-directory-of-the-script
 
-# `pushd / `popd` #
+# `pushd` / `popd` #
 * http://superuser.com/questions/231881/push-pop-current-directory
 * http://unix.stackexchange.com/questions/77077/how-do-i-use-pushd-and-popd-commands
 
