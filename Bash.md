@@ -220,6 +220,7 @@ http://stackoverflow.com/questions/4509624/how-to-limit-depth-for-recursive-file
 * http://stackoverflow.com/questions/4774054/reliable-way-for-a-bash-script-to-get-the-full-path-to-itself
 
 # history
+## Unlimited Bash History
 ```
 # Eternal bash history.
 # ---------------------
@@ -236,6 +237,14 @@ export HISTFILE=~/.bash_eternal_history
 PROMPT_COMMAND="history -a; $PROMPT_COMMAND"
 ```
 
+> n.  Setting HISTSIZE to a value less than zero causes the history list to be
+>     unlimited (setting it 0 zero disables the history list).
+
+> o.  Setting HISTFILESIZE to a value less than zero causes the history file size
+>     to be unlimited (setting it to 0 causes the history file to be truncated
+>     to zero size).
+
+* http://www.faqs.org/docs/bashman/bashref_60.html
 * [Unlimited Bash History](https://stackoverflow.com/questions/9457233/unlimited-bash-history)
 
 # LANG, LC_CTYPE, LC_ALL
