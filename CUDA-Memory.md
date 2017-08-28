@@ -22,6 +22,10 @@
 * [Combining texture memory Unified Memory in CUDA 6](https://stackoverflow.com/questions/24672523/combining-texture-memory-unified-memory-in-cuda-6)
 * [Converting array to texture representation](https://stackoverflow.com/questions/27586173/converting-array-to-texture-representation/27586872)
 
+## Texture Object
+* [Texture reference parameter in kernel function](https://devtalk.nvidia.com/default/topic/393184/texture-reference-parameter-in-kernel-function/)
+* [Is there a workaround to the inflexible use of texture references in CUDA](https://stackoverflow.com/questions/9710813/is-there-a-workaround-to-the-inflexible-use-of-texture-references-in-cuda)
+
 # Host Memory
 ## Pinned memory
 
