@@ -249,3 +249,10 @@ PROMPT_COMMAND="history -a; $PROMPT_COMMAND"
 
 # LANG, LC_CTYPE, LC_ALL
 * [Explain the effects of export LANG, LC_CTYPE, LC_ALL](https://stackoverflow.com/questions/30479607/explain-the-effects-of-export-lang-lc-ctype-lc-all)
+
+# `$PATH`
+* [Duplicate entries in $PATH a problem?](https://unix.stackexchange.com/questions/14895/duplicate-entries-in-path-a-problem)
+* [$PATH is filled with duplicates](https://superuser.com/questions/449636/path-is-filled-with-duplicates)
+* [Why do I get duplicated entries in my $PATH?](https://superuser.com/questions/135730/why-do-i-get-duplicated-entries-in-my-path)
+* [Remove duplicate $PATH entries with awk command](https://unix.stackexchange.com/questions/40749/remove-duplicate-path-entries-with-awk-command)
+* [How can I clean out duplicate entries from my PATH? [duplicate]](https://unix.stackexchange.com/questions/110042/how-can-i-clean-out-duplicate-entries-from-my-path)
