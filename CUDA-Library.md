@@ -1,3 +1,9 @@
+# Thrust
+## vector
+* [Array of vectors using Thrust](https://stackoverflow.com/questions/12406948/array-of-vectors-using-thrust)
+* [Is it possible to use thrust::device_vector and thrust::fill for 2D arrays using thrust library in CUDA](https://stackoverflow.com/questions/15682254/is-it-possible-to-use-thrustdevice-vector-and-thrustfill-for-2d-arrays-using)
+* [how to cast a 2-dimensional thrust::device_vector<thrust::device_vector<int>> to raw pointer](https://stackoverflow.com/questions/38056472/how-to-cast-a-2-dimensional-thrustdevice-vectorthrustdevice-vectorint-to)
+
 # NPP
 * [NVIDIA NPP](http://www.cnblogs.com/hlwfirst/articles/5003576.html)
 * https://stackoverflow.com/questions/12422498/arent-npp-functions-completely-optimized
