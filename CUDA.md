@@ -75,6 +75,11 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 # Macro
 * [where can I find the macro](https://devtalk.nvidia.com/default/topic/526448/where-can-i-find-the-macro/?offset=2)
 
+# Mutex / Lock
+* [Cuda atomics change flag](https://stackoverflow.com/questions/18963293/cuda-atomics-change-flag/)
+* [Try to use lock and unlock in CUDA](https://devtalk.nvidia.com/default/topic/1014009/cuda-programming-and-performance/try-to-use-lock-and-unlock-in-cuda/)
+* [CUDA, mutex and atomicCAS()](https://stackoverflow.com/questions/21341495/cuda-mutex-and-atomiccas)
+
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
 * https://stackoverflow.com/questions/6153035/cuda-fails-when-freeing-memory-after-kernel-execution-error
