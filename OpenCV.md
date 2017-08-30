@@ -65,3 +65,7 @@ APP_STL := gnustl_static
 # threshold
 * http://docs.opencv.org/2.4/modules/imgproc/doc/miscellaneous_transformations.html?#threshold
 * [OpenCV二值化cvThreshold和自适应二值化cvAdaptiveThreshold及Otsu](http://blog.csdn.net/lsh_2013/article/details/44853393)
+
+# `getOptimalDFTSize`
+* [cv::getOptimalDFTSize --- OpenCV代码阅读](http://www.cnblogs.com/zhuangzhuang1988/archive/2012/07/18/2597024.html)
+* https://github.com/opencv/opencv/blob/f1c8094f5fef19f3d381e86eb9578c5bd9981d94/modules/core/src/dxt.cpp
