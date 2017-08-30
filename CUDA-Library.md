@@ -30,6 +30,9 @@
 ## Half Precision FP16
 * [Unexpectedly low performance of cuFFT with half floating point (FP16)](https://devtalk.nvidia.com/default/topic/1014402/unexpectedly-low-performance-of-cufft-with-half-floating-point-fp16-/)
 * [[!] Half precision cuFFT Transforms](https://devtalk.nvidia.com/default/topic/974803/half-precision-cufft-transforms/)
+### Sample code
+* https://github.com/murphy17/YipLab-HoloDeconv/blob/master/src/main.cu
+* https://github.com/mpicbg-scicomp/gearshifft/blob/bfa433497cee48243f96040c44b4ec2eb0b2a201/inc/libraries/cufft/cufft.hpp
 
 ## Error Handling
 ```cpp
