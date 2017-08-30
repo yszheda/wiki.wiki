@@ -333,7 +333,7 @@ template <typename T>
 inline T nextPowerOfTwo(T x)
 {
     T result = 2;
-    while (x >>= 1) {
+    while (result < x) {
         result <<= 1;
     }
     return result;
