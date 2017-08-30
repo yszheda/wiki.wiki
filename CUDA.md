@@ -79,6 +79,10 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 * [Cuda atomics change flag](https://stackoverflow.com/questions/18963293/cuda-atomics-change-flag/)
 * [Try to use lock and unlock in CUDA](https://devtalk.nvidia.com/default/topic/1014009/cuda-programming-and-performance/try-to-use-lock-and-unlock-in-cuda/)
 * [CUDA, mutex and atomicCAS()](https://stackoverflow.com/questions/21341495/cuda-mutex-and-atomiccas)
+* [Lock reading/writing for rows in two dimension array in global memory](https://stackoverflow.com/questions/37113675/lock-reading-writing-for-rows-in-two-dimension-array-in-global-memory)
+* [Implementing a critical section in CUDA](https://stackoverflow.com/questions/2021019/implementing-a-critical-section-in-cuda)
+* [Atomic float operations. especially add](https://devtalk.nvidia.com/default/topic/391295/cuda-programming-and-performance/atomic-float-operations-especially-add/)
+* [atomic read or write](https://devtalk.nvidia.com/default/topic/413970/atomic-read-or-write/)
 
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
