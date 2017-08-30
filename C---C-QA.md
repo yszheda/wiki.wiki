@@ -325,6 +325,27 @@ int main() {
 * https://stackoverflow.com/questions/22387586/measuring-execution-time-of-a-function-in-c
 * https://stackoverflow.com/questions/2808398/easily-measure-elapsed-time
 
+# Next Power of Two
+
+```cpp
+
+template <typename T>
+inline T nextPowerOfTwo(T x)
+{
+    T result = 2;
+    while (x >>= 1) {
+        result <<= 1;
+    }
+    return result;
+}
+```
+
+
+* https://stackoverflow.com/questions/1322510/given-an-integer-how-do-i-find-the-next-largest-power-of-two-using-bit-twiddlin
+* https://stackoverflow.com/questions/466204/rounding-up-to-next-power-of-2
+* https://stackoverflow.com/questions/364985/algorithm-for-finding-the-smallest-power-of-two-thats-greater-or-equal-to-a-giv
+
+
 # Problem-shooting
 
 ## enum to string
