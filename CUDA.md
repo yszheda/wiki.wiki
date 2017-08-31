@@ -75,6 +75,10 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 # Macro
 * [where can I find the macro](https://devtalk.nvidia.com/default/topic/526448/where-can-i-find-the-macro/?offset=2)
 
+# Atomic
+* [GPU Pro Tip: Fast Histograms Using Shared Atomics on Maxwell](https://devblogs.nvidia.com/parallelforall/gpu-pro-tip-fast-histograms-using-shared-atomics-maxwell/)
+* [atomicAdd and shared memory issue Running the histogram code from "Cuda by example" book.](https://devtalk.nvidia.com/default/topic/496823/atomicadd-and-shared-memory-issue-running-the-histogram-code-from-34-cuda-by-example-34-book-/)
+
 # Mutex / Lock
 * [Cuda atomics change flag](https://stackoverflow.com/questions/18963293/cuda-atomics-change-flag/)
 * [Try to use lock and unlock in CUDA](https://devtalk.nvidia.com/default/topic/1014009/cuda-programming-and-performance/try-to-use-lock-and-unlock-in-cuda/)
