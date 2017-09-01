@@ -12,6 +12,8 @@
 * [nppiErode_8u_C1R from NPP library](https://devtalk.nvidia.com/default/topic/486980/nppierode_8u_c1r-from-npp-library/)
 ## stream
 * [Cuda, two streams created by a NPP function](https://stackoverflow.com/questions/39202436/cuda-two-streams-created-by-a-npp-function)
+## example
+* https://github.com/jbmulligan/quip/blob/30c22dd7b9f29f9debbdd3a600665439029070b8/libsrc/cuda/cuda_npp.cpp
 
 # cuFFT
 ## cufftPlan2d
