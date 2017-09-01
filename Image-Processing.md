@@ -23,3 +23,4 @@
 * [wiki: Pixel connectivity](https://en.wikipedia.org/wiki/Pixel_connectivity)
 ## CUDA
 * https://github.com/foota/ccl
+* https://github.com/gunrock/gunrock/wiki/Weighted-Label-Propagation-Algorithm
