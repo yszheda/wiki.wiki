@@ -107,6 +107,9 @@
 ## find empty files
 * http://www.cyberciti.biz/faq/unix-linux-find-all-empty-files/
 * http://stackoverflow.com/questions/9964823/how-to-check-if-a-file-is-empty-in-bash-shell
+## skip “permission denied”
+* https://unix.stackexchange.com/questions/42841/how-to-skip-permission-denied-errors-when-running-find-in-linux
+* https://stackoverflow.com/questions/762348/how-can-i-exclude-all-permission-denied-messages-from-find
 ## depth ##
 http://stackoverflow.com/questions/4509624/how-to-limit-depth-for-recursive-file-list
 
