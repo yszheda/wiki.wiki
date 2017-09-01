@@ -16,6 +16,13 @@ unset CUDA_INJECTION64_PATH
 * [JCuda Debugging](http://www.jcuda.org/debugging/Debugging.html#Troubleshooting)
 * https://stackoverflow.com/questions/19323560/internal-memcheck-error-memcheck-failed-initialization-as-profiler-is-attached
 
+## Unspecified launch failure
+
+* [错误：Unspecified launch failure](http://bbs.gpuworld.cn/thread-10739-1-1.html)
+* [cudaMemcpyAsync()从device向host拷贝数据的时候报错](http://bbs.gpuworld.cn/forum.php?mod=viewthread&tid=9584&fromuid=1)
+* http://docs.nvidia.com/gameworks/content/developertools/desktop/timeout_detection_recovery.htm
+* https://stackoverflow.com/questions/13177214/disabling-tdr-for-cuda-in-windows-8
+
 # `nvprof`
 ```
 nvprof --events all --metrics all <your application>
