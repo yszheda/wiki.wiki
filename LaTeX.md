@@ -26,5 +26,9 @@
 
 * https://en.wikibooks.org/wiki/LaTeX/Colors
 
+# subsubsubsection
+* [How to add an extra level of sections with headings below \subsubsection](https://tex.stackexchange.com/questions/60209/how-to-add-an-extra-level-of-sections-with-headings-below-subsubsection)
+* [Is there a \subsubsubsection command? [duplicate]](https://tex.stackexchange.com/questions/186981/is-there-a-subsubsubsection-command)
+
 # BibTeX
 * https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management
