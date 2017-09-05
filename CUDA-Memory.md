@@ -12,9 +12,25 @@
 -----
 
 * [CUDA and pointers to pointers](https://codeofhonour.blogspot.jp/2014/10/cuda-and-pointers-to-pointers.html)
-* [Texture Memory in CUDA | What is Texture Memory in CUDA programming](https://cuda-programming.blogspot.jp/2013/02/texture-memory-in-cuda-what-is-texture.html)
 
 ## Texture Memory
+
+* [Texture Memory in CUDA | What is Texture Memory in CUDA programming](https://cuda-programming.blogspot.jp/2013/02/texture-memory-in-cuda-what-is-texture.html)
+
+-----------------------
+### When to Use Texture Memory in CUDA
+
+* If you update your data rarely but read it often...especially if there tends to be some kind of spatial locality to the read access pattern...
+* * i.e. nearby threads access nearby locations in the texture
+* * especially if the precise read access pattern is difficult to predict
+* Also, you need to use texture memory in order to visualize your data using the graphics pipeline
+
+### When Not to Use Texture Memory in CUDA
+
+* We should not use texture memory when we read our input data exactly once after update it.
+
+-----------------------
+
 * [cudaChannelFormatDesc () in CUDA | How to use cudaChannelFormatDesc in CUDA](https://cuda-programming.blogspot.jp/2013/02/cudachannelformatdesc-in-cuda-how-to.html)
 
 * [Do cudaBindTextureToArray and cudaUnbindTexture break GPU-CPU concurrency?](https://stackoverflow.com/questions/16168905/do-cudabindtexturetoarray-and-cudaunbindtexture-break-gpu-cpu-concurrency)
