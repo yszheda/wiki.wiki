@@ -28,3 +28,6 @@
 # contours
 * [Contours : Getting Started](http://docs.opencv.org/3.2.0/d4/d73/tutorial_py_contours_begin.html)
 * [OpenCV: Finding contours in your image](http://docs.opencv.org/2.4/doc/tutorials/imgproc/shapedescriptors/find_contours/find_contours.html)
+
+# ghost
+* [Remove ghosts from binarized images](http://cn.mathworks.com/matlabcentral/fileexchange/41786-remove-ghosts-from-binarized-images)
