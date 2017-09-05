@@ -74,3 +74,6 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 * [How to initialize and print a std::wstring?](https://stackoverflow.com/questions/8788057/how-to-initialize-and-print-a-stdwstring)
 * https://en.cppreference.com/w/cpp/locale/setlocale
 * http://en.cppreference.com/w/cpp/locale/locale
+
+# `std::max_element`
+* http://en.cppreference.com/w/cpp/algorithm/max_element
