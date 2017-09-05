@@ -18,7 +18,14 @@
 # debug shared library
 * [gdb: how to set breakpoints on future shared libraries with a --command flag](https://stackoverflow.com/questions/100444/gdb-how-to-set-breakpoints-on-future-shared-libraries-with-a-command-flag)
 
-# Could not attach to process. If your uid matches the uid of the target process, check the setting of /proc/sys/kernel/yama/ptrace_scope, or try again as the root user.
+# STL pretty-print
+* https://sourceware.org/gdb/onlinedocs/gdb/Pretty_002dPrinter-Commands.html
+* [打印STL容器中的内容](https://wizardforcel.gitbooks.io/100-gdb-tips/print-STL-container.html)
+* https://sourceware.org/gdb/wiki/STLSupport
+* [How to enable pretty printing for STL in GDB](https://codeyarns.com/2014/07/17/how-to-enable-pretty-printing-for-stl-in-gdb/)
+
+# Trouble-shooting
+## Could not attach to process. If your uid matches the uid of the target process, check the setting of /proc/sys/kernel/yama/ptrace_scope, or try again as the root user.
 
 ```
 echo 0 | sudo tee /proc/sys/kernel/yama/ptrace_scope
