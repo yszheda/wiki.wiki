@@ -24,3 +24,6 @@
 ## CUDA
 * https://github.com/foota/ccl
 * https://github.com/gunrock/gunrock/wiki/Weighted-Label-Propagation-Algorithm
+
+# contours
+* [OpenCV: Finding contours in your image](http://docs.opencv.org/2.4/doc/tutorials/imgproc/shapedescriptors/find_contours/find_contours.html)
