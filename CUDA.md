@@ -174,7 +174,7 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 * [CUDA ，extern "C" --NVCC编译器的问题， whole program compilation与separate compilation](http://blog.sina.com.cn/s/blog_98740ded0101joow.html)
 * [Noob Q: How to extern c function?](https://devtalk.nvidia.com/default/topic/381962/cuda-programming-and-performance/noob-q-how-to-extern-c-function-/)
 
-## constant: undefined in device code
+## constant: identifier undefined in device code
 * [[!]host float constant usage in a kernel in CUDA](https://stackoverflow.com/questions/15004955/host-float-constant-usage-in-a-kernel-in-cuda)
 * [How can I use static const members in CUDA?](https://stackoverflow.com/questions/29112305/how-can-i-use-static-const-members-in-cuda)
 * [CUDA - Using __constant__ variables and cudaMemcpyFromSymbol](https://stackoverflow.com/questions/35110540/cuda-using-constant-variables-and-cudamemcpyfromsymbol)
