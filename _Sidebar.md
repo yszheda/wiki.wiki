@@ -35,6 +35,9 @@
 * * ***[[ESTL Notes]]***
 * * ***[[CPP11 Tips]]***
 * * ***[[C++ STL]]***
+* * ***[[C++ C QA]]***
+* * ***[[C++ Code Snippets]]***
+* * ***[[C++ GotW]]***
 
 * Lua
 * * ***[[[Lua]debug]]***
