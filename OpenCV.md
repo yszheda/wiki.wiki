@@ -69,3 +69,7 @@ APP_STL := gnustl_static
 # `getOptimalDFTSize`
 * [cv::getOptimalDFTSize --- OpenCV代码阅读](http://www.cnblogs.com/zhuangzhuang1988/archive/2012/07/18/2597024.html)
 * https://github.com/opencv/opencv/blob/f1c8094f5fef19f3d381e86eb9578c5bd9981d94/modules/core/src/dxt.cpp
+
+# `minAreaRect`
+* [minAreaRect函数](http://www.voidcn.com/article/p-emcpncjs-bek.html)
+* [Creating Bounding rotated boxes and ellipses for contours](http://docs.opencv.org/2.4/doc/tutorials/imgproc/shapedescriptors/bounding_rotated_ellipses/bounding_rotated_ellipses.html)
