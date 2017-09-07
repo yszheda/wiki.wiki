@@ -37,6 +37,7 @@ nvprof --events all --metrics all <your application>
 # `NSight`
 * https://stackoverflow.com/questions/16272368/cuda-perfomance-profiling-with-nvidia-nsight-in-vs2010-nvreport-report-file
 * [NVIDIA® Nsight™ Development Platform, Visual Studio Edition 4.7 User Guide: Memory Transactions](http://docs.nvidia.com/gameworks/content/developertools/desktop/analysis/report/cudaexperiments/sourcelevel/memorytransactions.htm)
+* [Use the Memory Checker](http://docs.nvidia.com/gameworks/content/developertools/desktop/nsight/use_memory_checker.htm)
 
 # `nvidia-smi`
 * [Where can I find nvidia-smi.exe utility](https://devtalk.nvidia.com/default/topic/488454/where-can-i-find-nvidia-smi-exe-utility/)
