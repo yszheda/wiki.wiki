@@ -1,3 +1,13 @@
 * [Parallel Patterns Library (PPL)](https://msdn.microsoft.com/en-us/library/dd492418.aspx)
 * [C++11: Multi-core Programming – PPL Parallel Aggregation Explained](https://katyscode.wordpress.com/2013/08/17/c11-multi-core-programming-ppl-parallel-aggregation-explained/)
 * [Best Practices in the Parallel Patterns Library](https://msdn.microsoft.com/en-us/library/ff601930.aspx)
+* [General Best Practices in the Concurrency Runtime](https://msdn.microsoft.com/en-us/library/ff601929.aspx)
+
+# concurrent container
+* [Converting concurrent_vector to std::vector](https://stackoverflow.com/questions/24066261/converting-concurrent-vector-to-stdvector)
+* [concurrent_vector for 2d array](https://stackoverflow.com/questions/8011425/concurrent-vector-for-2d-array)
+* [concurrent_vector vs vector with mutex, thread issues with push_back](https://stackoverflow.com/questions/26948111/concurrent-vector-vs-vector-with-mutex-thread-issues-with-push-back)
+
+* [Are there any concurrent containers in C++11?](https://stackoverflow.com/questions/7817364/are-there-any-concurrent-containers-in-c11)
+
+* https://github.com/jckarter/tbb/blob/master/include/tbb/concurrent_vector.h
