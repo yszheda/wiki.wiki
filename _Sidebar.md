@@ -37,7 +37,8 @@
 * * ***[[C++ STL]]***
 * * ***[[C++ C QA]]***
 * * ***[[C++ Code Snippets]]***
-* * ***[[C++ GotW]]***
+* * ***[[C GotW]]***
+* * ***[[google cppguide]]***
 
 * Lua
 * * ***[[[Lua]debug]]***
