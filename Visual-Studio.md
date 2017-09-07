@@ -37,3 +37,9 @@ Error when `func` is declared as `extern "C"`
 ### linkage specification is not allowed (extern "c")
 * https://stackoverflow.com/questions/20139642/c2732-linkage-specification-error
 
+## fatal error LNK1104: cannot open file
+Turn off anti-virus process.
+
+* [LINK : fatal error LNK1104: cannot open file 'D:\…\MyProj.exe'](https://stackoverflow.com/questions/3906404/link-fatal-error-lnk1104-cannot-open-file-d-myproj-exe)
+* [Where is the toggle to turn on Application Experience Service?](https://social.msdn.microsoft.com/Forums/windowsdesktop/en-US/6c125c71-a98c-446d-8c36-bda898477a92/where-is-the-toggle-to-turn-on-application-experience-service?forum=windowsgeneraldevelopmentissues)
+* [How to: Debug .NET Framework Source](https://msdn.microsoft.com/en-us/library/cc667410.aspx)
