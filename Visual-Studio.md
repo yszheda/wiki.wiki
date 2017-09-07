@@ -12,7 +12,28 @@
 # `_DEBUG`
 * https://stackoverflow.com/questions/2290509/debug-vs-ndebug
 
+# `#pragma region`
+* [MSDN: region, endregion](https://msdn.microsoft.com/en-us/library/b6xkz944.aspx)
+* [今天学习C# 居然发现C++也有 Region](http://www.cppblog.com/lijiakxl/archive/2009/09/03/95181.html)
+
 # Trouble-shooting
 ## C4430
 * [Compiler Warning C4430](https://msdn.microsoft.com/en-us/library/ms173696.aspx)
 * [缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int---->解决方法](http://blog.csdn.net/aa4790139/article/details/8235823)
+## VS Error: C2064
+```cpp
+std::forward<decltype(func)>(func)(std::forward<Args>(args)...);
+```
+
+Error when `func` is declared as `extern "C"`
+
+* https://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=ZH-CN&k=k(C2064)&rd=true
+
+### template function in extern "C" function
+* [Calling function template specialization using C calling conventions](https://stackoverflow.com/questions/5589381/calling-function-template-specialization-using-c-calling-conventions)
+* [How to make a function with C-linkage from template?](https://stackoverflow.com/questions/26174510/how-to-make-a-function-with-c-linkage-from-template)
+* [Why can't templates be within extern “C” blocks?](https://stackoverflow.com/questions/4877705/why-cant-templates-be-within-extern-c-blocks)
+
+### linkage specification is not allowed (extern "c")
+* https://stackoverflow.com/questions/20139642/c2732-linkage-specification-error
+
