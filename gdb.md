@@ -1,3 +1,6 @@
+# References
+* [100个gdb小技巧](https://www.gitbook.com/book/wizardforcel/100-gdb-tips/details)
+
 # Left operand of assignment is not an lvalue
 * http://stackoverflow.com/questions/22309028/gdb-left-operand-of-assignment-is-not-an-lvalue
 * http://stackoverflow.com/questions/1345338/gdb-behavior-value-optimized-out
