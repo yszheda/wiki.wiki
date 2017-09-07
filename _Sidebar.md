@@ -61,9 +61,11 @@
 * * OpenCL
 * * * ***[[OpenCL Tips]]***
 * * ***[[TBB]]***
+* * ***[[PPL]]***
 * * ***[[RenderScript]]***
-* * ***[[matrix multiplication algorithm]]***
 * * ***[[pthread]]***
+
+* ***[[matrix multiplication algorithm]]***
 
 * Android
 * * ***[[adb tips]]***
