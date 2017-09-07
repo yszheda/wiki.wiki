@@ -10,4 +10,6 @@
 
 * [Are there any concurrent containers in C++11?](https://stackoverflow.com/questions/7817364/are-there-any-concurrent-containers-in-c11)
 
+* [PPL Container performance](https://stackoverflow.com/questions/17153171/ppl-container-performance)
+
 * https://github.com/jckarter/tbb/blob/master/include/tbb/concurrent_vector.h
