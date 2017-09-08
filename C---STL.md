@@ -85,3 +85,4 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 
 # `std::for_each`
 * http://zh.cppreference.com/w/cpp/algorithm/for_each
+* [Advantages of std::for_each over for loop](https://stackoverflow.com/questions/2047414/advantages-of-stdfor-each-over-for-loop)
