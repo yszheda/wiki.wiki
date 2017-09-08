@@ -79,6 +79,7 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 * http://en.cppreference.com/w/cpp/algorithm/max_element
 
 # `std::copy`
+* http://en.cppreference.com/w/cpp/algorithm/copy
 * https://stackoverflow.com/questions/7285952/efficiency-of-stdcopy-vs-memcpy
 * https://stackoverflow.com/questions/4707012/is-it-better-to-use-stdmemcpy-or-stdcopy-in-terms-to-performance
 
