@@ -162,3 +162,8 @@ Use Unified Memory prefetching to move the data to the GPU after initializing it
 extern __shared__ float shared[];
 float data = shared[BaseIndex + s * tid];
 ```
+
+# smart pointer
+* [Is there a CUDA smart pointer?](https://stackoverflow.com/questions/16509414/is-there-a-cuda-smart-pointer)
+* https://github.com/dzitkowskik/CUDA-smart-pointers
+* [How to check where pointers lead](https://devtalk.nvidia.com/default/topic/410771/how-to-check-where-pointers-lead/)
