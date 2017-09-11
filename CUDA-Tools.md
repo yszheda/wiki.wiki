@@ -41,3 +41,6 @@ nvprof --events all --metrics all <your application>
 
 # `nvidia-smi`
 * [Where can I find nvidia-smi.exe utility](https://devtalk.nvidia.com/default/topic/488454/where-can-i-find-nvidia-smi-exe-utility/)
+
+# monitor
+* [GPU usage monitoring (CUDA)](https://unix.stackexchange.com/questions/38560/gpu-usage-monitoring-cuda)
