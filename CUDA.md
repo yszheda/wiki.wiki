@@ -85,6 +85,7 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 * [Atomic Operations and Low-Wait Algorithms in CUDA](http://www.drdobbs.com/parallel/atomic-operations-and-low-wait-algorithm/240160177)
 * [CUDA Pro Tip: Optimized Filtering with Warp-Aggregated Atomics](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-optimized-filtering-warp-aggregated-atomics/)
 * [gist: sleeepyjack/cuda_atomic_agg_inc.cuh](https://gist.github.com/sleeepyjack/9ff972b93e630a3a218b60a9744cb289)
+* [How does warp work with atomic operation?](https://stackoverflow.com/questions/20726299/how-does-warp-work-with-atomic-operation)
 
 # Mutex / Lock
 * [Cuda atomics change flag](https://stackoverflow.com/questions/18963293/cuda-atomics-change-flag/)
