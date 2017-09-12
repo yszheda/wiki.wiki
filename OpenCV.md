@@ -10,6 +10,38 @@ e2 = cv2.getTickCount()
 time = (e2 - e1)/ cv2.getTickFrequency()
 ```
 
+```cpp
+
+struct CVTimer {
+    double pcFrequency;
+    double start;
+    double end;
+
+    CVTimer()
+    {
+        pcFrequency = static_cast<double>(cvGetTickFrequency() * 1000);
+        restart();
+    }
+
+    ~CVTimer()
+    {
+    }
+
+    void restart()
+    {
+        start = static_cast<double>(cvGetTickCount());
+    }
+
+    double elapsedTime()
+    {
+        end = static_cast<double>(cvGetTickCount());
+        return (end - start) / pcFrequency;
+    }
+};				/* ----------  end of struct OpenCVTimer  ---------- */
+
+typedef struct CVTimer CVTimer;
+```
+
 * [OpenCV: Performance Measurement and Improvement Techniques](http://docs.opencv.org/trunk/dc/d71/tutorial_py_optimization.html)
 * [Opencv计算算法运行时间](https://loopvoid.github.io/2017/02/23/Opencv%E8%AE%A1%E7%AE%97%E7%AE%97%E6%B3%95%E8%BF%90%E8%A1%8C%E6%97%B6%E9%97%B4/)
 * [OpenCV深入学习(3)--opencv中测量运行时间的函数](http://blog.csdn.net/ljbkiss/article/details/7378392)
@@ -73,3 +105,8 @@ APP_STL := gnustl_static
 # `minAreaRect`
 * [minAreaRect函数](http://www.voidcn.com/article/p-emcpncjs-bek.html)
 * [Creating Bounding rotated boxes and ellipses for contours](http://docs.opencv.org/2.4/doc/tutorials/imgproc/shapedescriptors/bounding_rotated_ellipses/bounding_rotated_ellipses.html)
+
+# multithread
+* [Turn on/off multithreading?](http://answers.opencv.org/question/36065/turn-onoff-multithreading/)
+* [OpenCV parallel_for not using multiple processors](https://stackoverflow.com/questions/13736634/opencv-parallel-for-not-using-multiple-processors)
+* [How to use the OpenCV parallel_for_ to parallelize your code](http://docs.opencv.org/trunk/d7/dff/tutorial_how_to_use_OpenCV_parallel_for_.html)
