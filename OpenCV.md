@@ -110,3 +110,4 @@ APP_STL := gnustl_static
 * [Turn on/off multithreading?](http://answers.opencv.org/question/36065/turn-onoff-multithreading/)
 * [OpenCV parallel_for not using multiple processors](https://stackoverflow.com/questions/13736634/opencv-parallel-for-not-using-multiple-processors)
 * [How to use the OpenCV parallel_for_ to parallelize your code](http://docs.opencv.org/trunk/d7/dff/tutorial_how_to_use_OpenCV_parallel_for_.html)
+* [Enable Multithreading with TBB during cascade training](http://answers.opencv.org/question/63/enable-multithreading-with-tbb-during-cascade-training/)
