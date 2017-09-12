@@ -21,3 +21,10 @@
 * [How to pass multiple parameters to a thread in C](https://stackoverflow.com/questions/8223742/how-to-pass-multiple-parameters-to-a-thread-in-c)
 * [Passing multiple arguments to threaded function from pthread_create](https://stackoverflow.com/questions/16230542/passing-multiple-arguments-to-threaded-function-from-pthread-create)
 * [Pthread template argument error](https://stackoverflow.com/questions/11646185/pthread-template-argument-error)
+
+# Windows setup
+* [Open Source POSIX Threads for Win32](http://www.sourceware.org/pthreads-win32/faq.html)
+* [How to set up pthreads on windows?](https://stackoverflow.com/questions/19467455/how-to-set-up-pthreads-on-windows)
+* [在windows下配置pthread](http://blog.csdn.net/qianchenglenger/article/details/16907821)
+* [How to add pthread library to C++ project in Visual Studio Community Edition?](https://stackoverflow.com/questions/28975700/how-to-add-pthread-library-to-c-project-in-visual-studio-community-edition)
+* [Pthreads on Visual Studio/Windows](http://web.cs.du.edu/~sturtevant/pthread.html)
