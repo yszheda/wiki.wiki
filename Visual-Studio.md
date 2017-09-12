@@ -9,7 +9,9 @@
 * [使用Profiler分析程序性能](http://blog.zhaojie.me/2009/12/profiler-sampling.html)
 * [使用Visual Studio Profiler分析程序性能](http://blog.csdn.net/huyiyang2010/article/details/5935522)
 
-# `_DEBUG`
+# macro
+* [Visual Studio - Where to define custom path macros?](https://stackoverflow.com/questions/4710084/visual-studio-where-to-define-custom-path-macros)
+## `_DEBUG`
 * https://stackoverflow.com/questions/2290509/debug-vs-ndebug
 
 # `#pragma region`
