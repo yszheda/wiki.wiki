@@ -79,7 +79,7 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 * [GPU Pro Tip: Fast Histograms Using Shared Atomics on Maxwell](https://devblogs.nvidia.com/parallelforall/gpu-pro-tip-fast-histograms-using-shared-atomics-maxwell/)
 * [atomicAdd and shared memory issue Running the histogram code from "Cuda by example" book.](https://devtalk.nvidia.com/default/topic/496823/atomicadd-and-shared-memory-issue-running-the-histogram-code-from-34-cuda-by-example-34-book-/)
 * [Atomic Operations and Low-Wait Algorithms in CUDA](http://www.drdobbs.com/parallel/atomic-operations-and-low-wait-algorithm/240160177)
-
+* [CUDA Pro Tip: Optimized Filtering with Warp-Aggregated Atomics](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-optimized-filtering-warp-aggregated-atomics/)
 
 # Mutex / Lock
 * [Cuda atomics change flag](https://stackoverflow.com/questions/18963293/cuda-atomics-change-flag/)
