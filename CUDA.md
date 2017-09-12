@@ -7,6 +7,10 @@
 * https://stackoverflow.com/questions/24254975/measure-the-overhead-of-context-switching-in-gpu
 * https://stackoverflow.com/questions/6605581/what-is-the-context-switching-mechanism-in-gpu
 
+# Header
+* [Difference between cuda.h, cuda_runtime.h, cuda_runtime_api.h](https://stackoverflow.com/questions/6302695/difference-between-cuda-h-cuda-runtime-h-cuda-runtime-api-h)
+* [How to properly link cuda header file with device functions?](https://stackoverflow.com/questions/24459495/how-to-properly-link-cuda-header-file-with-device-functions)
+
 # intrinsic
 * [intrinsic math functions for float2, float4](https://devtalk.nvidia.com/default/topic/371108/intrinsic-math-functions-for-float2-float4/)
 * [SIMD intrinsics - are they usable on gpus?](https://stackoverflow.com/questions/14959065/simd-intrinsics-are-they-usable-on-gpus)
