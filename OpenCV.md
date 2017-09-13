@@ -106,6 +106,9 @@ APP_STL := gnustl_static
 * [minAreaRect函数](http://www.voidcn.com/article/p-emcpncjs-bek.html)
 * [Creating Bounding rotated boxes and ellipses for contours](http://docs.opencv.org/2.4/doc/tutorials/imgproc/shapedescriptors/bounding_rotated_ellipses/bounding_rotated_ellipses.html)
 
+# Affine Transformations
+* http://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/warp_affine/warp_affine.html
+
 # multithread
 * [Turn on/off multithreading?](http://answers.opencv.org/question/36065/turn-onoff-multithreading/)
 * [OpenCV parallel_for not using multiple processors](https://stackoverflow.com/questions/13736634/opencv-parallel-for-not-using-multiple-processors)
