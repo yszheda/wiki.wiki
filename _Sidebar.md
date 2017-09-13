@@ -63,7 +63,7 @@
 * * ***[[TBB]]***
 * * ***[[PPL]]***
 * * ***[[RenderScript]]***
-* * ***[[pthread]]***
+* * ***[[pthreads]]***
 
 * ***[[matrix multiplication algorithm]]***
 
