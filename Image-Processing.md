@@ -11,6 +11,8 @@
 * [android-opencv-ocr: graymorphlow.c](https://github.com/thorikawa/android-opencv-ocr/blob/master/mobile/jni/com_googlecode_leptonica_android/src/src/graymorphlow.c)
 * [OpenCV学习笔记——图像的腐蚀与膨胀](https://www.bbsmax.com/A/VGzlM1pOJb/)
 * [source code documents from Leptonica](http://misc.voidlinux.de/html/graymorph_8c.html)
+* [Morphology](https://homepages.inf.ed.ac.uk/rbf/HIPR2/morops.htm)
+
 ## CUDA
 * https://github.com/VictorD/LTU-CUDA/blob/master/windows/ltucudaTest/test.cpp
 * https://github.com/mompes/CUDA-dilation-and-erosion-filters
@@ -35,3 +37,7 @@
 
 # FFT
 * [Fourier Transform](https://homepages.inf.ed.ac.uk/rbf/HIPR2/fourier.htm)
+
+# Dark Field & Bright Field
+* http://public.wsu.edu/~omoto/papers/Fig1.html
+* [Dark-field microscopy](https://en.wikipedia.org/wiki/Dark-field_microscopy)
