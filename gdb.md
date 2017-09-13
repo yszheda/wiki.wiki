@@ -35,3 +35,5 @@ echo 0 | sudo tee /proc/sys/kernel/yama/ptrace_scope
 ```
 
 * https://askubuntu.com/questions/41629/after-upgrade-gdb-wont-attach-to-process
+## Missing separate debuginfos
+* [GDB在调试程序时候提示Missing separate debuginfos, use: debuginfo-install glibc…](http://blog.ifeeline.com/1079.html)
