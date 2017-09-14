@@ -86,6 +86,10 @@ class A
 ### Class default member functions
 * [Why does the address operator come as a default member of C++ class and what is it?](https://stackoverflow.com/questions/27183046/why-does-the-address-operator-come-as-a-default-member-of-c-class-and-what-is)
 
+## member initialization list
+* [Constructors and member initializer lists](http://en.cppreference.com/w/cpp/language/initializer_list)
+* https://stackoverflow.com/questions/926752/why-should-i-prefer-to-use-member-initialization-list
+
 ## Pointer vs Reference
 
 * A reference must always be initialized because the object it refers to already exists; a pointer can be initialized at any time.
