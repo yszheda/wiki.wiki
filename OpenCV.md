@@ -2,6 +2,9 @@
 
 * [OpenCV Point(x,y) represent (column,row) or (row,column)](https://stackoverflow.com/questions/25642532/opencv-pointx-y-represent-column-row-or-row-column)
 
+# `Ptr`
+* [cv::Ptr< T > Struct Template Reference](http://docs.opencv.org/3.3.0/d0/de7/structcv_1_1Ptr.html)
+
 # Time Measurement
 ```cpp
 e1 = cv2.getTickCount()
