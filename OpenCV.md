@@ -121,3 +121,6 @@ APP_STL := gnustl_static
 # CUDA
 * [Configuring CUDA and OpenCV with Visual Studio on 64 bit machine](https://stackoverflow.com/questions/3816486/configuring-cuda-and-opencv-with-visual-studio-on-64-bit-machine)
 * [Build/Compile OpenCV v3.2 on Windows with CUDA 8.0 and Intel MKL+TBB](http://jamesbowley.co.uk/build-opencv-v3-2-with-cuda-8-0-and-intel-mkltbb/)
+
+# XML / YAML
+* [File Input and Output using XML and YAML files](http://docs.opencv.org/2.4/doc/tutorials/core/file_input_output_with_xml_yml/file_input_output_with_xml_yml.html)
