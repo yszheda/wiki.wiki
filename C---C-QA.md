@@ -304,3 +304,8 @@ void process_2d_array_template(int (&array)[rows][cols])
 }
 ```
 * https://stackoverflow.com/questions/8767166/passing-a-2d-array-to-a-c-function
+
+## namespace function: unresolved external symbol
+* http://www.ficksworkshop.com/blog/post/exporting-functions-and-namespaces
+* [error LNK2019: unresolved external symbol](https://www.daniweb.com/programming/software-development/threads/313690/error-lnk2019-unresolved-external-symbol)
+* [Unresolved external symbol on used defined namespace](https://cboard.cprogramming.com/cplusplus-programming/115412-unresolved-external-symbol-used-defined-namespace.html)
