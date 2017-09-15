@@ -100,3 +100,6 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 ## contains key
 * [How to check if std::map contains a key without doing insert?](https://stackoverflow.com/questions/3886593/how-to-check-if-stdmap-contains-a-key-without-doing-insert)
 * [Check if key exists in std::map](http://www.cplusplus.com/forum/beginner/27085/)
+## const / non-const key
+* [What is difference between const and non const key?](https://stackoverflow.com/questions/17638154/what-is-difference-between-const-and-non-const-key)
+* https://stackoverflow.com/questions/6307321/does-it-make-sense-to-make-stdmap-key-const
