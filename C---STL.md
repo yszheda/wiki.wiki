@@ -92,3 +92,11 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 
 # `std::begin` / `std::end`
 * [Can std::begin work with array parameters and if so, how?](https://stackoverflow.com/questions/20059602/can-stdbegin-work-with-array-parameters-and-if-so-how)
+
+# `std::transfer`
+* http://en.cppreference.com/w/cpp/algorithm/transform
+
+# `std::map`
+## contains key
+* [How to check if std::map contains a key without doing insert?](https://stackoverflow.com/questions/3886593/how-to-check-if-stdmap-contains-a-key-without-doing-insert)
+* [Check if key exists in std::map](http://www.cplusplus.com/forum/beginner/27085/)
