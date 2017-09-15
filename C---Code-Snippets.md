@@ -127,3 +127,15 @@ int main()
 * http://en.cppreference.com/w/cpp/numeric/random/uniform_int_distribution
 * http://en.cppreference.com/w/cpp/numeric/random
 * https://stackoverflow.com/questions/5008804/generating-random-integer-from-a-range
+
+# transfer map keys to set
+
+```cpp
+// C++14
+std::transform(MyMap.begin(), MyMap.end(),
+    std::inserter(MySet, MySet.end()),
+    [](auto pair){ return pair.first; });
+```
+
+* https://stackoverflow.com/questions/681943/how-can-i-get-a-stdset-of-keys-to-a-stdmap
+* https://stackoverflow.com/questions/110157/how-to-retrieve-all-keys-or-values-from-a-stdmap-and-put-them-into-a-vector
