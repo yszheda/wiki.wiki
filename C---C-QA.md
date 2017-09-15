@@ -35,6 +35,10 @@ In C, the type of a character constant like 'a' is actually an int, with size of
 ### References
 http://david.tribble.com/text/cdiffs.htm
 
+## `extern "C"`
+* [Where is the best place to put the #ifdef __cplusplus extern “C” { #endif](https://stackoverflow.com/questions/16087451/where-is-the-best-place-to-put-the-ifdef-cplusplus-extern-c-endif/)
+* [Using “extern C” on non function call related declarations](https://stackoverflow.com/questions/38175100/using-extern-c-on-non-function-call-related-declarations)
+
 ## Const ##
 - C++: a const that is outside all functions has file scope (default to *internal linkage*)
 
