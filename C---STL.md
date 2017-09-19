@@ -118,3 +118,4 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 
 # `std::min`
 * http://en.cppreference.com/w/cpp/algorithm/min
+* http://en.cppreference.com/w/cpp/algorithm/min_element
