@@ -29,6 +29,12 @@ int main () {
 * [Initializer-list for initializing 2D std::array member](https://stackoverflow.com/questions/19756652/initializer-list-for-initializing-2d-stdarray-member)
 * [Initializer list on two dimensional std::array](https://stackoverflow.com/questions/21944003/initializer-list-on-two-dimensional-stdarray)
 
+# `std::vector`
+## release
+* http://en.cppreference.com/w/cpp/container/vector/shrink_to_fit
+* https://stackoverflow.com/questions/10464992/c-delete-vector-objects-free-memory
+* [Is shrink_to_fit the proper way of reducing the capacity a `std::vector` to its size?](https://stackoverflow.com/questions/23502291/is-shrink-to-fit-the-proper-way-of-reducing-the-capacity-a-stdvector-to-its)
+
 # `std::iota`
 * http://en.cppreference.com/w/cpp/algorithm/iota
 * https://stackoverflow.com/questions/39923968/in-c-how-to-initialize-a-vector-with-values-1-2-n-without-a-loop?noredirect=1&lq=1
