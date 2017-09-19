@@ -115,3 +115,6 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 * https://stackoverflow.com/questions/6307321/does-it-make-sense-to-make-stdmap-key-const
 ## `emplace`
 * https://stackoverflow.com/questions/14218042/most-efficient-way-to-assign-values-to-maps
+
+# `std::min`
+* http://en.cppreference.com/w/cpp/algorithm/min
