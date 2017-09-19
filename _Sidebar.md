@@ -82,6 +82,7 @@
 
 * Devboard
 * * ***[[Firefly RK3288]]***
+* * ***[[RK3399]]***
 
 
 * Game
