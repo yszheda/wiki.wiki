@@ -109,6 +109,10 @@ tasks:
 * https://superuser.com/questions/1084129/ansible-task-to-confirm-if-a-process-is-running
 * https://serverfault.com/questions/736820/ansible-playbook-ensure-a-process-is-running-on-any-one-node-of-a-cluster
 
+# user
+* [Running Ansible task as a specific user](https://serverfault.com/questions/662443/running-ansible-task-as-a-specific-user)
+* [How to switch a user per task or set of tasks?](https://stackoverflow.com/questions/21344777/how-to-switch-a-user-per-task-or-set-of-tasks)
+
 # Examples
 * https://github.com/ansible/ansible-examples
 * https://github.com/geerlingguy/ansible-vagrant-examples
