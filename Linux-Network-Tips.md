@@ -6,3 +6,9 @@
 # Ethernet device not managed
 * https://askubuntu.com/questions/882806/ethernet-device-not-managed
 * https://askubuntu.com/questions/71159/network-manager-says-device-not-managed
+
+# DNS
+* [resolveconf -u keeps adding an unwanted search domain to resolve.conf](https://askubuntu.com/questions/755297/resolveconf-u-keeps-adding-an-unwanted-search-domain-to-resolve-conf)
+* [Ubuntu resolveconf setting](http://blog.carlcarl.me/1378/ubuntu_resolveconf_setting/)
+* [Linux下域名解析的优化](http://ming.theyan.gs/2016/09/Linux%E4%B8%8B%E5%9F%9F%E5%90%8D%E8%A7%A3%E6%9E%90%E7%9A%84%E4%BC%98%E5%8C%96/)
+* [linux下DNS解析（nslookup、dig、host）](http://122269875.blog.51cto.com/1660536/1713947)
