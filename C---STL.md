@@ -24,6 +24,10 @@ int main () {
 # `std::array`
 ## Pass reference to `std::array`
 * https://stackoverflow.com/questions/17156282/passing-a-stdarray-of-unknown-size-to-a-function
+## initialize
+* [Why can't simple initialize (with braces) 2D std::array? [duplicate]](https://stackoverflow.com/questions/12844475/why-cant-simple-initialize-with-braces-2d-stdarray)
+* [Initializer-list for initializing 2D std::array member](https://stackoverflow.com/questions/19756652/initializer-list-for-initializing-2d-stdarray-member)
+* [Initializer list on two dimensional std::array](https://stackoverflow.com/questions/21944003/initializer-list-on-two-dimensional-stdarray)
 
 # `std::iota`
 * http://en.cppreference.com/w/cpp/algorithm/iota
