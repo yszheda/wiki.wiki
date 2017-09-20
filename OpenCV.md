@@ -8,6 +8,9 @@
 # `Mat`
 * [What is the best practise for passing cv::Mats around](http://answers.opencv.org/question/14798/what-is-the-best-practise-for-passing-cvmats-around/)
 
+# `CV::sum`
+* http://docs.opencv.org/2.4/modules/core/doc/operations_on_arrays.html
+
 # Time Measurement
 ```cpp
 e1 = cv2.getTickCount()
