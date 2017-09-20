@@ -5,6 +5,9 @@
 # `Ptr`
 * [cv::Ptr< T > Struct Template Reference](http://docs.opencv.org/3.3.0/d0/de7/structcv_1_1Ptr.html)
 
+# `Mat`
+* [What is the best practise for passing cv::Mats around](http://answers.opencv.org/question/14798/what-is-the-best-practise-for-passing-cvmats-around/)
+
 # Time Measurement
 ```cpp
 e1 = cv2.getTickCount()
@@ -124,3 +127,4 @@ APP_STL := gnustl_static
 
 # XML / YAML
 * [File Input and Output using XML and YAML files](http://docs.opencv.org/2.4/doc/tutorials/core/file_input_output_with_xml_yml/file_input_output_with_xml_yml.html)
+
