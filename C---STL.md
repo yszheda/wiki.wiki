@@ -119,3 +119,7 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 # `std::min`
 * http://en.cppreference.com/w/cpp/algorithm/min
 * http://en.cppreference.com/w/cpp/algorithm/min_element
+
+# `std::copy`
+* [Is it better to use std::memcpy() or std::copy() in terms to performance?](https://stackoverflow.com/questions/4707012/is-it-better-to-use-stdmemcpy-or-stdcopy-in-terms-to-performance?answertab=votes)
+* http://www.enseignement.polytechnique.fr/informatique/INF478/docs/Cpp/en/cpp/algorithm/copy.html
