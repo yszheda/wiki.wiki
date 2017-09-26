@@ -7,6 +7,9 @@
 
 # `Mat`
 * [What is the best practise for passing cv::Mats around](http://answers.opencv.org/question/14798/what-is-the-best-practise-for-passing-cvmats-around/)
+## array to `Mat`
+* [How to convert C++ array to opencv Mat](https://stackoverflow.com/questions/44453088/how-to-convert-c-array-to-opencv-mat)
+* [initialize an OpenCV Mat with an 2D array](https://stackoverflow.com/questions/12139402/initialize-an-opencv-mat-with-an-2d-array)
 
 # `CV::sum`
 * http://docs.opencv.org/2.4/modules/core/doc/operations_on_arrays.html
