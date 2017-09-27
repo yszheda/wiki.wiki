@@ -4,6 +4,9 @@
 * [演练：使用 MSBuild](https://msdn.microsoft.com/zh-cn/library/dd393573.aspx)
 * https://stackoverflow.com/questions/498106/how-do-i-compile-a-visual-studio-project-from-the-command-line
 
+# Debug
+* [How do you use the Immediate Window in Visual Studio?](https://stackoverflow.com/questions/794255/how-do-you-use-the-immediate-window-in-visual-studio)
+
 # Profile
 * [Beginners Guide to Performance Profiling](https://msdn.microsoft.com/en-us/library/ms182372.aspx)
 * [使用Profiler分析程序性能](http://blog.zhaojie.me/2009/12/profiler-sampling.html)
