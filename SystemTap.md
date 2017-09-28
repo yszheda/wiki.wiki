@@ -1,0 +1,1 @@
+* [Linux 自检和 SystemTap](https://www.ibm.com/developerworks/cn/linux/l-systemtap/index.html)
