@@ -517,3 +517,11 @@
 
 # virtual env
 * [开源包管理系统和环境管理系统 Conda](http://kuanghy.github.io/2016/03/18/conda)
+
+
+# Image Diff
+* [How to Create a Diff of an Image in Python](https://dzone.com/articles/how-to-create-a-diff-of-an-image-in-python)
+* [Image Difference with OpenCV and Python](https://www.pyimagesearch.com/2017/06/19/image-difference-with-opencv-and-python/)
+* [How can I quantify difference between two images?](https://stackoverflow.com/questions/189943/how-can-i-quantify-difference-between-two-images)
+* https://github.com/nicolashahn/python-image-diff/blob/master/diff_images.py
+* https://gist.github.com/attilaolah/1940208
