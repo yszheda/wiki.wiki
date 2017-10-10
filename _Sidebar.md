@@ -103,5 +103,6 @@
 
 * Math
 * * ***[[Algebra]]***
+* * ***[[Statistics]]***
 
 * ***[[ClassicalMusic]]***
