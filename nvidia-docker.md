@@ -1,0 +1,22 @@
+* https://github.com/NVIDIA/nvidia-docker
+* [NVIDIA Docker: GPU Server Application Deployment Made Easy](https://devblogs.nvidia.com/parallelforall/nvidia-docker-gpu-server-application-deployment-made-easy/)
+
+# GPU
+* https://stackoverflow.com/questions/25185405/using-gpu-from-a-docker-container
+
+
+# Trouble-shooting
+## dial unix /var/lib/nvidia-docker/nvidia-docker.sock: connect: no such file or directory
+查`/var/log/upstart/nvidia-docker.log`，发现是localhost没被正确解析：
+```
+/usr/bin/nvidia-docker-plugin | 2017/10/10 17:29:40 Loading NVIDIA unified memory
+/usr/bin/nvidia-docker-plugin | 2017/10/10 17:29:40 Loading NVIDIA management library
+/usr/bin/nvidia-docker-plugin | 2017/10/10 17:29:40 Discovering GPU devices
+/usr/bin/nvidia-docker-plugin | 2017/10/10 17:29:44 Provisioning volumes at /var/lib/nvidia-docker/volumes
+/usr/bin/nvidia-docker-plugin | 2017/10/10 17:29:44 Serving plugin API at /var/lib/nvidia-docker
+/usr/bin/nvidia-docker-plugin | 2017/10/10 17:29:44 Serving remote API at localhost:3476
+/usr/bin/nvidia-docker-plugin | 2017/10/10 17:29:45 Error: listen tcp: lookup localhost on 8.8.8.8:53: no such host
+```
+
+* https://github.com/NVIDIA/nvidia-docker/issues/105
+* https://stackoverflow.com/questions/25372781/docker-error-var-run-docker-sock-no-such-file-or-directory
