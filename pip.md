@@ -1,0 +1,26 @@
+# Installation
+* [How to Install Pip on CentOS 7](https://www.liquidweb.com/kb/how-to-install-pip-on-centos-7/)
+
+## Mirrors
+```
+# add simple after the urls
+
+http://pypi.douban.com/  豆瓣
+
+http://pypi.hustunique.com/  华中理工大学
+
+http://pypi.sdutlinux.org/  山东理工大学
+
+http://pypi.mirrors.ustc.edu.cn/  中国科学技术大学
+```
+
+* [使用国内镜像源来加速python pypi包的安装](http://chen.junchang.blog.163.com/blog/static/634451920141722216702/)
+
+# Remove all packages
+
+```
+pip freeze | xargs pip uninstall -y
+pip list | awk '{print $1}' | xargs pip uninstall -y
+```
+
+* [What is the easiest way to remove all packages installed by pip?](https://stackoverflow.com/questions/11248073/what-is-the-easiest-way-to-remove-all-packages-installed-by-pip)
