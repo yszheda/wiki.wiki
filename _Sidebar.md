@@ -41,7 +41,7 @@
 * * ***[[google cppguide]]***
 
 * Lua
-* * ***[[[Lua]debug]]***
+* * ***[[ [Lua]debug ]]***
 
 * ***[[Python Tips]]***
 
