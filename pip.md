@@ -24,3 +24,6 @@ pip list | awk '{print $1}' | xargs pip uninstall -y
 ```
 
 * [What is the easiest way to remove all packages installed by pip?](https://stackoverflow.com/questions/11248073/what-is-the-easiest-way-to-remove-all-packages-installed-by-pip)
+
+# Cache
+* [Removing pip's cache?](https://stackoverflow.com/questions/9510474/removing-pips-cache)
