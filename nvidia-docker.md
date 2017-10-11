@@ -20,3 +20,7 @@
 
 * https://github.com/NVIDIA/nvidia-docker/issues/105
 * https://stackoverflow.com/questions/25372781/docker-error-var-run-docker-sock-no-such-file-or-directory
+
+## nvcc not found
+Use **devel** version
+* [cuda 8.0 in docker: nvcc not found](https://devtalk.nvidia.com/default/topic/1016258/cuda-8-0-in-docker-nvcc-not-found/?offset=1)
