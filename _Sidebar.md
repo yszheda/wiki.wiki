@@ -24,6 +24,8 @@
 * * ***[[Chef]]***
 * * ***[[Fabric]]***
 * * ***[[vagrant]]***
+* * ***[[tmux]]***
+* * ***[[Byobu]]***
 
 * Performance
 * * ***[[perf]]***
