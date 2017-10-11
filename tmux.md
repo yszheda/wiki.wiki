@@ -9,3 +9,5 @@
 # read-only
 (user2)$ tmux -S /tmp/shareds attach -t shared -r
 ```
+
+* [Sharing Terminal Sessions With Tmux And Screen](https://www.howtoforge.com/sharing-terminal-sessions-with-tmux-and-screen)
