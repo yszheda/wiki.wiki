@@ -90,12 +90,12 @@
 * Game
 * * ***[[A star]]***
 * * cocos2d-x
-* * * ***[[[cocos2dx]Debug]]***
-* * * ***[[[cocos2dx]profile]]***
-* * * ***[[[cocos2dx]ETC]]***
-* * * ***[[[cocos2dx]shader]]***
-* * * ***[[[cocos2dx]outline]]***
-* * * ***[[[cocos2dx]优化]]***
+* * * ***[[ [cocos2dx]Debug]]***
+* * * ***[[ [cocos2dx]profile]]***
+* * * ***[[ [cocos2dx]ETC]]***
+* * * ***[[ [cocos2dx]shader]]***
+* * * ***[[ [cocos2dx]outline]]***
+* * * ***[[ [cocos2dx]优化]]***
 
 
 * ***[[Image Processing]]***
