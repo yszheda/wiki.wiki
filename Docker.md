@@ -144,6 +144,9 @@
 * https://yeasy.gitbooks.io/docker_practice/content/etcd/etcdctl.html
 * [!]https://segmentfault.com/a/1190000000730186
 
+# Run GUI App
+* [Can you run GUI apps in a docker container?](https://stackoverflow.com/questions/16296753/can-you-run-gui-apps-in-a-docker-container)
+
 # Trouble-shooting #
 ## shm: device or resource busy ##
 * http://niusmallnan.com/2016/12/27/docker-device-resource-busy/
