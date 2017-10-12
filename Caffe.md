@@ -1,5 +1,10 @@
+# Installation
+* http://caffe.berkeleyvision.org/installation.html
+* [Caffe + Ubuntu 14.04 64bit + CUDA 6.5 配置说明](http://www.cnblogs.com/platero/p/3993877.html)
+* [Ubuntu 16.04 安装配置Caffe 图文详解](http://www.linuxidc.com/Linux/2016-12/138870.htm)
+
 # Trouble-shooting
-## [Compilation] undefined reference to `cv::imread`...
+## [Build] undefined reference to `cv::imread`...
 
 ```
 make clean
@@ -11,7 +16,10 @@ make
 * https://github.com/BVLC/caffe/issues/3700
 * http://answers.opencv.org/question/5498/undefined-reference-to-cvimreadstdstring-const-int/
 
-## can't find hdf5.h
+## [Build] make: protoc: Command not found
+* [how to address “make: protoc: Command not found”](https://stackoverflow.com/questions/32148440/how-to-address-make-protoc-command-not-found)
+
+## [Build] can't find hdf5.h
 
 `Makefile.config`:
 ```
