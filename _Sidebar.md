@@ -5,6 +5,7 @@
 
 * Tech Tools
 * * ***[[Bash]]***
+* * ***[[awk tips]]***
 * * ***[[strace]]***
 * * ***[[gcc]]***
 * * ***[[gdb]]***
@@ -111,7 +112,7 @@
 * * ***[[OpenCV]]***
 
 * ***[[DL]]***
-* * ***[[DL Reading List]]***
+* * ***[[Caffe]]***
 
 * Math
 * * ***[[Algebra]]***
@@ -119,9 +120,15 @@
 * * ***[[matrix multiplication algorithm]]***
 * * ***[[Matlab Octave]]***
 * * ***[[floating point]]***
+* * ***[[Convolution]]***
 
-* ***[[Programming Reading List]]***
-* ***[[CS Resources List]]***
+* Tech Reading
+* * ***[[Programming Reading List]]***
+* * ***[[CS Resources List]]***
+* * ***[[Computer Architect Tips]]***
+* * ***[[CG Reading List]]***
+* * ***[[DL Reading List]]***
+* * ***[[CA AQA Reading Notes]]***
 
 * ***[[Memory Tips]]***
 * ***[[Linux Disk Tools]]***
