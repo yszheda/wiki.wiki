@@ -6,6 +6,7 @@
 * Tech Tools
 * * ***[[Bash]]***
 * * ***[[strace]]***
+* * ***[[gcc]]***
 * * ***[[gdb]]***
 * * ***[[ssh]]***
 * * ***[[git tips]]***
@@ -15,21 +16,33 @@
 * * ***[[Matlab Octave]]***
 * * ***[[XeLaTeX]]***
 * * ***[[Visual Studio]]***
+* * ***[[SystemTap]]***
+* * ***[[Doxygen]]***
 
 * ***[[DevOps]]***
 * * ***[[Docker]]***
+* * ***[[Kubernetes]]***
+
 * * ***[[puppet]]***
 * * ***[[Ansible]]***
 * * ***[[Capistrano]]***
 * * ***[[Chef]]***
 * * ***[[Fabric]]***
+
 * * ***[[vagrant]]***
+
 * * ***[[tmux]]***
 * * ***[[Byobu]]***
+
+* * ***[[PBS]]***
+* * ***[[Slurm]]***
+
+* * ***[[Graphviz DOT]]***
 
 * Performance
 * * ***[[perf]]***
 * * ***[[oProfile]]***
+* * ***[[gprof]]***
 
 * ***[[C++]]***
 * * ***[[EMC++ Reading Notes]]***
@@ -52,6 +65,7 @@
 * * * ***[[ARM NEON Programmer’s Guide Reading Notes]]***
 * * * ***[[ARM NEON tips]]***
 * * * ***[[ARM tips]]***
+* * ***[[GPGPU]]***
 * * ***[[CUDA]]***
 * * * ***[[CUDA Handbook Notes]]***
 * * * ***[[CUDA Memory]]***
@@ -59,7 +73,7 @@
 * * * ***[[CUDA Reading List]]***
 * * * ***[[CUDA Tools]]***
 * * * ***[[CUDA Library]]***
-* * * ***[[NVLink]]***
+* * * ***[[nvidia-docker]]***
 * * OpenCL
 * * * ***[[OpenCL Tips]]***
 * * ***[[TBB]]***
@@ -67,13 +81,14 @@
 * * ***[[RenderScript]]***
 * * ***[[pthreads]]***
 
-* ***[[matrix multiplication algorithm]]***
+
 
 * Android
 * * ***[[adb tips]]***
 * * ***[[Android NDK tips]]***
 * * ***[[Android tips]]***
 * * ***[[Android Performance]]***
+* * ***[[jni]]***
 
 * ***[[nginx]]***
 * * ***[[OpenResty]]***
@@ -86,6 +101,35 @@
 * * ***[[Firefly RK3288]]***
 * * ***[[RK3399]]***
 
+* ***[[Python Tips]]***
+* * ***[[Scrapy Tips]]***
+* * ***[[pip]]***
+
+* ***[[MySQL]]***
+
+* ***[[Image Processing]]***
+* * ***[[OpenCV]]***
+
+* ***[[DL]]***
+* * ***[[DL Reading List]]***
+
+* Math
+* * ***[[Algebra]]***
+* * ***[[Statistics]]***
+* * ***[[matrix multiplication algorithm]]***
+* * ***[[Matlab Octave]]***
+* * ***[[floating point]]***
+
+* ***[[Programming Reading List]]***
+* ***[[CS Resources List]]***
+
+* ***[[Memory Tips]]***
+* ***[[Linux Disk Tools]]***
+* ***[[Linux Network Tips]]***
+* ***[[Linux Network Tools]]***
+* ***[[Linux kernel]]***
+* ***[[Loader]]***
+* ***[[Software Testing]]***
 
 * Game
 * * ***[[A star]]***
@@ -96,15 +140,5 @@
 * * * ***[[ [cocos2dx]shader]]***
 * * * ***[[ [cocos2dx]outline]]***
 * * * ***[[ [cocos2dx]优化]]***
-
-
-* ***[[Image Processing]]***
-
-* ***[[DL]]***
-* * ***[[DL Reading List]]***
-
-* Math
-* * ***[[Algebra]]***
-* * ***[[Statistics]]***
 
 * ***[[ClassicalMusic]]***
