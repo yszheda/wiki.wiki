@@ -4,7 +4,6 @@ http://yszheda.github.io/wiki
 Hope some tips can also be useful for you. XD
 
 ----
-
 # Table of Contents
 * Vim
 * * ***[[Vim Tips]]***
@@ -12,6 +11,7 @@ Hope some tips can also be useful for you. XD
 
 * Tech Tools
 * * ***[[Bash]]***
+* * ***[[awk tips]]***
 * * ***[[strace]]***
 * * ***[[gcc]]***
 * * ***[[gdb]]***
@@ -118,7 +118,7 @@ Hope some tips can also be useful for you. XD
 * * ***[[OpenCV]]***
 
 * ***[[DL]]***
-* * ***[[DL Reading List]]***
+* * ***[[Caffe]]***
 
 * Math
 * * ***[[Algebra]]***
@@ -126,9 +126,15 @@ Hope some tips can also be useful for you. XD
 * * ***[[matrix multiplication algorithm]]***
 * * ***[[Matlab Octave]]***
 * * ***[[floating point]]***
+* * ***[[Convolution]]***
 
-* ***[[Programming Reading List]]***
-* ***[[CS Resources List]]***
+* Tech Reading
+* * ***[[Programming Reading List]]***
+* * ***[[CS Resources List]]***
+* * ***[[Computer Architect Tips]]***
+* * ***[[CG Reading List]]***
+* * ***[[DL Reading List]]***
+* * ***[[CA AQA Reading Notes]]***
 
 * ***[[Memory Tips]]***
 * ***[[Linux Disk Tools]]***
@@ -147,5 +153,7 @@ Hope some tips can also be useful for you. XD
 * * * ***[[ [cocos2dx]shader]]***
 * * * ***[[ [cocos2dx]outline]]***
 * * * ***[[ [cocos2dx]优化]]***
+
+----
 
 * ***[[ClassicalMusic]]***
