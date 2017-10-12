@@ -1,4 +1,4 @@
-# document #
+# document
 * https://yeasy.gitbooks.io/docker_practice
 * https://github.com/widuu/chinese_docker
 * https://docs.docker.com
@@ -6,42 +6,20 @@
 * https://joshhu.gitbooks.io/dockercommands/content/
 * http://yuedu.baidu.com/ebook/d817967416fc700abb68fca1
 
-# tips #
+# Dockerfile
+## tips
 * https://nathanleclaire.com/blog/2014/07/12/10-docker-tips-and-tricks-that-will-make-you-sing-a-whale-song-of-joy/
 * https://medium.com/@rlbaker/deploying-python-with-docker-15a472cf12a5#.fmgboro95
 
-# DEBIAN_FRONTEND #
+## DEBIAN_FRONTEND
 * https://github.com/docker/docker/issues/4032
 
-# /bin/sh: 1: source: not found #
-* http://stackoverflow.com/questions/20635472/using-the-run-instruction-in-a-dockerfile-with-source-does-not-work
-* http://stackoverflow.com/questions/13702425/source-command-not-found-in-sh-shell
-
-# nginx #
-* https://www.digitalocean.com/community/tutorials/how-to-run-nginx-in-a-docker-container-on-ubuntu-14-04
-
-# openresty #
-* https://github.com/ficusio/openresty
-* https://hub.docker.com/r/ficusio/openresty/
-* http://sinle.me/2016/01/24/%E8%AE%B0%E5%BD%95%E7%94%A8Docker%E5%88%9B%E5%BB%BA%E4%B8%80%E6%95%B4%E5%A5%97%20php7+lumen+mysql5.7+openresty%20%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83/
-* https://joway.wang/posts/docker/2016-06-11-OpenResty%E6%8A%98%E8%85%BE%E5%B0%8F%E8%AE%B0.html
 
 # file copy #
 * http://blog.e3rp4y.me/2014/05/23/copy-file-from-host-to-docker/
 * http://xiaorui.cc/2015/04/12/docker%E5%AE%B9%E5%99%A8%E5%92%8C%E4%B8%BB%E6%9C%BA%E5%A6%82%E4%BD%95%E4%BA%92%E7%9B%B8%E6%8B%B7%E8%B4%9D%E4%BC%A0%E8%BE%93%E6%96%87%E4%BB%B6/
 
-# redis #
-* http://dockone.io/article/180
-* https://docs.docker.com/engine/examples/running_redis_service/
-* http://stackoverflow.com/questions/21723691/using-redis-and-mysql-with-docker-container
-* http://debugo.com/containerized-mysql-redis/
 
-* https://segmentfault.com/a/1190000004353368
-* http://www.lxy520.net/2015/10/20/docker/
-
-* https://github.com/Grokzen/docker-redis-cluster
-* https://github.com/AliyunContainerService/redis-cluster
-* https://github.com/dockerfile/redis
 
 # network #
 * https://yeasy.gitbooks.io/docker_practice/content/network/port_mapping.html
@@ -62,29 +40,10 @@
 * http://unix.stackexchange.com/questions/183717/whats-a-uts-namespace
 
 
-# android dev #
-* https://hub.docker.com/r/ksoichiro/android/~/dockerfile/
-* https://github.com/bitrise-docker/bitrise-base/blob/master/Dockerfile
-* https://github.com/bitrise-docker/android/blob/master/Dockerfile
-* https://github.com/bitrise-docker/android-ndk/blob/master/Dockerfile
 
-# mac #
-* http://stackoverflow.com/questions/35969414/couldnt-connect-to-docker-daemon-on-mac-os-x
-* https://docs.docker.com/docker-for-mac/
 
 # chown #
 * http://chenxiaoyu.org/2014/12/26/docker-volume-chown.html
-
-# docker-registry #
-* https://github.com/docker/docker-registry
-* http://blog.huatai.me/2014/10/03/Deploy-Docker-Registry-test-environment/
-* https://www.digitalocean.com/community/tutorials/how-to-set-up-a-private-docker-registry-on-ubuntu-14-04
-* https://blog.tankywoo.com/docker/2014/05/08/docker-3-docker-registry.html
-## server gave HTTP response to HTTPS client ##
-* https://github.com/docker/distribution/issues/1874
-* http://stackoverflow.com/questions/38695515/can-not-pull-push-images-after-update-docker-to-1-12
-### Insecure registries ###
-* https://docs.docker.com/engine/reference/commandline/dockerd/
 
 # daemon #
 * http://stackoverflow.com/questions/26137834/starting-docker-as-daemon-on-ubuntu
@@ -105,12 +64,7 @@
 * https://hub.docker.com/r/pocesar/docker-git-deploy/~/dockerfile/
 * [Dockerize an SSH service](https://docs.docker.com/engine/examples/running_ssh_service/)
 
-# octopress #
-* http://stackoverflow.com/questions/32560047/dockerization-of-octopress-with-alpine-linux
 
-# luarocks in Alpine #
-* https://hub.docker.com/r/anibali/lua/
-* https://hub.docker.com/r/zot24/openresty-luarocks/
 
 # inspect #
 * https://docs.docker.com/engine/reference/commandline/inspect/
@@ -125,15 +79,6 @@
 # gc #
 * https://github.com/spotify/docker-gc
 
-# windows #
-* https://stefanscherer.github.io/run-linux-and-windows-containers-on-windows-10/
-* https://www.infoq.com/news/2016/10/windows-server-2016-docker
-* http://www.cnblogs.com/kubishishu/p/5450720.html
-* https://msdn.microsoft.com/virtualization/windowscontainers/containers_welcome
-* https://msdn.microsoft.com/en-us/virtualization/windowscontainers/deployment/system_requirements
-* https://forums.docker.com/t/unknown-blob-when-pulling-microsoft-nanoserver/20291/4
-* https://hub.docker.com/r/microsoft/nanoserver/
-
 # signal #
 * http://stackoverflow.com/questions/30775628/docker-how-to-send-a-signal-from-one-running-container-to-another-one
 * http://stackoverflow.com/questions/25687131/how-to-send-signal-to-program-run-in-a-docker-container
@@ -147,6 +92,51 @@
 # Run GUI App
 * [Can you run GUI apps in a docker container?](https://stackoverflow.com/questions/16296753/can-you-run-gui-apps-in-a-docker-container)
 
+# Image
+## nginx
+* https://www.digitalocean.com/community/tutorials/how-to-run-nginx-in-a-docker-container-on-ubuntu-14-04
+
+## openresty
+* https://github.com/ficusio/openresty
+* https://hub.docker.com/r/ficusio/openresty/
+* http://sinle.me/2016/01/24/%E8%AE%B0%E5%BD%95%E7%94%A8Docker%E5%88%9B%E5%BB%BA%E4%B8%80%E6%95%B4%E5%A5%97%20php7+lumen+mysql5.7+openresty%20%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83/
+* https://joway.wang/posts/docker/2016-06-11-OpenResty%E6%8A%98%E8%85%BE%E5%B0%8F%E8%AE%B0.html
+
+## windows
+* https://stefanscherer.github.io/run-linux-and-windows-containers-on-windows-10/
+* https://www.infoq.com/news/2016/10/windows-server-2016-docker
+* http://www.cnblogs.com/kubishishu/p/5450720.html
+* https://msdn.microsoft.com/virtualization/windowscontainers/containers_welcome
+* https://msdn.microsoft.com/en-us/virtualization/windowscontainers/deployment/system_requirements
+* https://forums.docker.com/t/unknown-blob-when-pulling-microsoft-nanoserver/20291/4
+* https://hub.docker.com/r/microsoft/nanoserver/
+
+## redis
+* http://dockone.io/article/180
+* https://docs.docker.com/engine/examples/running_redis_service/
+* http://stackoverflow.com/questions/21723691/using-redis-and-mysql-with-docker-container
+* http://debugo.com/containerized-mysql-redis/
+
+* https://segmentfault.com/a/1190000004353368
+* http://www.lxy520.net/2015/10/20/docker/
+
+* https://github.com/Grokzen/docker-redis-cluster
+* https://github.com/AliyunContainerService/redis-cluster
+* https://github.com/dockerfile/redis
+
+## octopress
+* http://stackoverflow.com/questions/32560047/dockerization-of-octopress-with-alpine-linux
+
+## android dev
+* https://hub.docker.com/r/ksoichiro/android/~/dockerfile/
+* https://github.com/bitrise-docker/bitrise-base/blob/master/Dockerfile
+* https://github.com/bitrise-docker/android/blob/master/Dockerfile
+* https://github.com/bitrise-docker/android-ndk/blob/master/Dockerfile
+
+## mac
+* http://stackoverflow.com/questions/35969414/couldnt-connect-to-docker-daemon-on-mac-os-x
+* https://docs.docker.com/docker-for-mac/
+
 # Trouble-shooting #
 ## shm: device or resource busy ##
 * http://niusmallnan.com/2016/12/27/docker-device-resource-busy/
@@ -154,3 +144,9 @@
 * https://stackoverflow.com/questions/41070528/docker-push-net-http-tls-handshake-timeout
 ## `ifconfig` not found
 * https://serverfault.com/questions/613528/why-isnt-ifconfig-available-in-ubuntu-docker-container
+## /bin/sh: 1: source: not found #
+* http://stackoverflow.com/questions/20635472/using-the-run-instruction-in-a-dockerfile-with-source-does-not-work
+* http://stackoverflow.com/questions/13702425/source-command-not-found-in-sh-shell
+## luarocks in Alpine
+* https://hub.docker.com/r/anibali/lua/
+* https://hub.docker.com/r/zot24/openresty-luarocks/
