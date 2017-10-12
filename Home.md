@@ -2,3 +2,150 @@ This is my personal wiki:
 http://yszheda.github.io/wiki
 
 Hope some tips can also be useful for you. XD
+
+----
+
+# Table of Contents
+* Vim
+* * ***[[Vim Tips]]***
+* * ***[[PracticalVim]]***
+
+* Tech Tools
+* * ***[[Bash]]***
+* * ***[[strace]]***
+* * ***[[gcc]]***
+* * ***[[gdb]]***
+* * ***[[ssh]]***
+* * ***[[git tips]]***
+* * ***[[svn tips]]***
+* * ***[[Linux Network Tips]]***
+* * ***[[Linux Network Tools]]***
+* * ***[[Matlab Octave]]***
+* * ***[[XeLaTeX]]***
+* * ***[[Visual Studio]]***
+* * ***[[SystemTap]]***
+* * ***[[Doxygen]]***
+
+* ***[[DevOps]]***
+* * ***[[Docker]]***
+* * ***[[Kubernetes]]***
+
+* * ***[[puppet]]***
+* * ***[[Ansible]]***
+* * ***[[Capistrano]]***
+* * ***[[Chef]]***
+* * ***[[Fabric]]***
+
+* * ***[[vagrant]]***
+
+* * ***[[tmux]]***
+* * ***[[Byobu]]***
+
+* * ***[[PBS]]***
+* * ***[[Slurm]]***
+
+* * ***[[Graphviz DOT]]***
+
+* Performance
+* * ***[[perf]]***
+* * ***[[oProfile]]***
+* * ***[[gprof]]***
+
+* ***[[C++]]***
+* * ***[[EMC++ Reading Notes]]***
+* * ***[[EC++ Notes]]***
+* * ***[[ESTL Notes]]***
+* * ***[[CPP11 Tips]]***
+* * ***[[C++ STL]]***
+* * ***[[C++ C QA]]***
+* * ***[[C++ Code Snippets]]***
+* * ***[[C GotW]]***
+* * ***[[google cppguide]]***
+
+* Lua
+* * ***[[ [Lua]debug ]]***
+
+* ***[[Python Tips]]***
+
+* ***[[Parallel Programming]]***
+* * ARM NEON
+* * * ***[[ARM NEON Programmer’s Guide Reading Notes]]***
+* * * ***[[ARM NEON tips]]***
+* * * ***[[ARM tips]]***
+* * ***[[GPGPU]]***
+* * ***[[CUDA]]***
+* * * ***[[CUDA Handbook Notes]]***
+* * * ***[[CUDA Memory]]***
+* * * ***[[CUDA Code Snippets]]***
+* * * ***[[CUDA Reading List]]***
+* * * ***[[CUDA Tools]]***
+* * * ***[[CUDA Library]]***
+* * * ***[[nvidia-docker]]***
+* * OpenCL
+* * * ***[[OpenCL Tips]]***
+* * ***[[TBB]]***
+* * ***[[PPL]]***
+* * ***[[RenderScript]]***
+* * ***[[pthreads]]***
+
+
+
+* Android
+* * ***[[adb tips]]***
+* * ***[[Android NDK tips]]***
+* * ***[[Android tips]]***
+* * ***[[Android Performance]]***
+* * ***[[jni]]***
+
+* ***[[nginx]]***
+* * ***[[OpenResty]]***
+
+* Build Tools
+* * ***[[CMake]]***
+* * ***[[SCons]]***
+
+* Devboard
+* * ***[[Firefly RK3288]]***
+* * ***[[RK3399]]***
+
+* ***[[Python Tips]]***
+* * ***[[Scrapy Tips]]***
+* * ***[[pip]]***
+
+* ***[[MySQL]]***
+
+* ***[[Image Processing]]***
+* * ***[[OpenCV]]***
+
+* ***[[DL]]***
+* * ***[[DL Reading List]]***
+
+* Math
+* * ***[[Algebra]]***
+* * ***[[Statistics]]***
+* * ***[[matrix multiplication algorithm]]***
+* * ***[[Matlab Octave]]***
+* * ***[[floating point]]***
+
+* ***[[Programming Reading List]]***
+* ***[[CS Resources List]]***
+
+* ***[[Memory Tips]]***
+* ***[[Linux Disk Tools]]***
+* ***[[Linux Network Tips]]***
+* ***[[Linux Network Tools]]***
+* ***[[Linux kernel]]***
+* ***[[Loader]]***
+* ***[[Software Testing]]***
+
+* Game
+* * ***[[A star]]***
+* * cocos2d-x
+* * * ***[[ [cocos2dx]Debug]]***
+* * * ***[[ [cocos2dx]profile]]***
+* * * ***[[ [cocos2dx]ETC]]***
+* * * ***[[ [cocos2dx]shader]]***
+* * * ***[[ [cocos2dx]outline]]***
+* * * ***[[ [cocos2dx]优化]]***
+
+* ***[[ClassicalMusic]]***
