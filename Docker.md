@@ -43,7 +43,7 @@
 * Save: persist an image (not a container)
 * Export: persist a container (not an image)
 * [Difference between save and export in Docker](http://tuhrig.de/difference-between-save-and-export-in-docker/)
-
+* [What is the difference between save and export in Docker?](https://stackoverflow.com/questions/22655867/what-is-the-difference-between-save-and-export-in-docker)
 
 # chown #
 * http://chenxiaoyu.org/2014/12/26/docker-volume-chown.html
