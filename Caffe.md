@@ -35,7 +35,7 @@ INCLUDE_DIRS := $(PYTHON_INCLUDE) /usr/local/include /usr/include/hdf5/serial/
 * [can't find hdf5.h when build caffe](https://github.com/NVIDIA/DIGITS/issues/156)
 * [Optimize build process on debian jessie](https://github.com/BVLC/caffe/issues/2347)
 
-## [Build] This program requires version 3.4.0 of the Protocol Buffer runtime library, but the install ed version is 2.5.0. Please update your library.
+## [Build] This program requires version 3.4.0 of the Protocol Buffer runtime library, but the installed version is 2.5.0. Please update your library.
 
 源码编译[protobuf](https://github.com/google/protobuf)
 * https://stackoverflow.com/questions/31307181/installation-issue-with-protobuf-and-caffe
