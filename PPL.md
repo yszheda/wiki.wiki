@@ -13,3 +13,8 @@
 * [PPL Container performance](https://stackoverflow.com/questions/17153171/ppl-container-performance)
 
 * https://github.com/jckarter/tbb/blob/master/include/tbb/concurrent_vector.h
+
+# Timer
+* [Timer Class](https://msdn.microsoft.com/en-us/library/system.threading.timer(v=vs.110).aspx)
+* [Microsoft VC++ PPL and sleeping](https://stackoverflow.com/questions/15721455/microsoft-vc-ppl-and-sleeping)
+* [How to make Windows Timer running in background thread](https://stackoverflow.com/questions/13457578/how-to-make-windows-timer-running-in-background-thread)
