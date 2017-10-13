@@ -42,3 +42,10 @@ INCLUDE_DIRS := $(PYTHON_INCLUDE) /usr/local/include /usr/include/hdf5/serial/
 * [This program requires version 3.3.0 of the Protocol Buffer runtime library](https://github.com/BVLC/caffe/issues/5711)
 * [Protobuf 3.0.0 beta4 support](https://github.com/BVLC/caffe/issues/4512)
 
+## libdc1394 error: Failed to initialize libdc1394
+```
+sudo ln /dev/null /dev/raw1394
+```
+
+* [ctypes error: libdc1394 error: Failed to initialize libdc1394](https://stackoverflow.com/questions/12689304/ctypes-error-libdc1394-error-failed-to-initialize-libdc1394)
+* [OpenCV: libdc1394 error: Failed to initialize libdc1394](https://stackoverflow.com/questions/29274638/opencv-libdc1394-error-failed-to-initialize-libdc1394)
