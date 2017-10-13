@@ -13,7 +13,7 @@
 
 ## DEBIAN_FRONTEND
 * https://github.com/docker/docker/issues/4032
-
+* [When building from Dockerfile, Debian/Ubuntu package install debconf Noninteractive install not allowed](https://serverfault.com/questions/618994/when-building-from-dockerfile-debian-ubuntu-package-install-debconf-noninteract)
 
 # file copy #
 * http://blog.e3rp4y.me/2014/05/23/copy-file-from-host-to-docker/
@@ -153,3 +153,5 @@
 ## luarocks in Alpine
 * https://hub.docker.com/r/anibali/lua/
 * https://hub.docker.com/r/zot24/openresty-luarocks/
+## pip
+* [Can't install pip packages inside a docker container with Ubuntu](https://stackoverflow.com/questions/28668180/cant-install-pip-packages-inside-a-docker-container-with-ubuntu)
