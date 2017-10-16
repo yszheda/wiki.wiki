@@ -6,6 +6,13 @@
 * https://devblogs.nvidia.com/parallelforall/tag/parallel-programming/
 * https://github.com/parallel-forall/code-samples
 
+# Performance Measure
+* [How to Implement Performance Metrics in CUDA C/C++](https://devblogs.nvidia.com/parallelforall/how-implement-performance-metrics-cuda-cc/)
+
+> A problem with using host-device synchronization points, such as `cudaDeviceSynchronize()`, is that they stall the GPU pipeline.
+
+----
+
 # C++11
 * https://devblogs.nvidia.com/parallelforall/tag/c11/
 * https://github.com/klmr/cpp11-range/
