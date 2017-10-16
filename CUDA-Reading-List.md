@@ -10,6 +10,28 @@
 * [How to Implement Performance Metrics in CUDA C/C++](https://devblogs.nvidia.com/parallelforall/how-implement-performance-metrics-cuda-cc/)
 
 > A problem with using host-device synchronization points, such as `cudaDeviceSynchronize()`, is that they stall the GPU pipeline.
+>
+> # Memory Bandwidth
+>
+> ## THEORETICAL BANDWIDTH
+>
+> Theoretical bandwidth can be calculated using hardware specifications available in the product literature. For example, the NVIDIA Tesla M2050 GPU uses DDR (double data rate) RAM with a memory clock rate of 1,546 MHz and a 384-bit wide memory interface. Using these data items, the peak theoretical memory bandwidth of the NVIDIA Tesla M2050 is 148 GB/sec, as computed in the following.
+>
+> BW_Theoretical = 1546 * 10^6 * (384/8) * 2 / 10^9 = 148 GB/s
+>
+> In this calculation, we convert the memory clock rate to Hz, multiply it by the interface width (divided by 8, to convert bits to bytes) and multiply by 2 due to the double data rate. Finally, we divide by 109 to convert the result to GB/s.
+>
+> ## EFFECTIVE BANDWIDTH
+>
+> We calculate effective bandwidth by timing specific program activities and by knowing how our program accesses data. We use the following equation.
+> 
+> BW_Effective = (R_B + W_B) / (t * 10^9)
+> 
+> Here, BW_Effective is the effective bandwidth in units of GB/s, R_B is the number of bytes read per kernel, W_B is the number of bytes written per kernel, and t is the elapsed time given in seconds.
+> 
+> # Computational Throughput
+> 
+> A common measure of computational throughput is GFLOP/s, which stands for “Giga-FLoating-point OPerations per second”, where Giga is that prefix for 10^9.
 
 ----
 
