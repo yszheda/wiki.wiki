@@ -123,6 +123,19 @@ inline void __cudaCheckError( const char *file, const int line )
 
 * [CUDA::Minimal and Error Handling](http://blogs.perl.org/users/david_mertens/2011/07/cudaminimal-and-error-handling.html)
 
+---
+* [How to Query Device Properties and Handle Errors in CUDA C/C++](https://devblogs.nvidia.com/parallelforall/how-query-device-properties-and-handle-errors-cuda-cc/)
+
+```cpp
+saxpy<<<(N+255)/256, 256>>>(N, 2.0, d_x, d_y);
+cudaError_t errSync  = cudaGetLastError();
+cudaError_t errAsync = cudaDeviceSynchronize();
+if (errSync != cudaSuccess) 
+  printf("Sync kernel error: %s\n", cudaGetErrorString(errSync);
+if (errAsync != cudaSuccess)
+  printf("Async kernel error: %s\n", cudaGetErrorString(errAsync);
+```
+
 # Timer
 ```cpp
 #ifndef __GPU_TIMER_H__
