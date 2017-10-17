@@ -1,0 +1,24 @@
+# Documents
+* https://autotools.io/autoconf/arguments.html
+* [The new guide of the conversation in Autoconf and Make](https://www.edwardrosten.com/code/autoconf/)
+
+# `AC_SUBST`
+* https://stackoverflow.com/questions/30462230/ac-subst-macro-usage-in-makefile-am-subdirs
+
+# `AC_ARG_ENABLE`
+* https://stackoverflow.com/questions/11898782/how-to-conditionally-compile-in-a-autotools-project
+
+# CUDA
+* [automake with CUDA/custom language and $(eval) rule creation](https://stackoverflow.com/questions/33895351/automake-with-cuda-custom-language-and-eval-rule-creation)
+* [CUDA and autotools configure.ac, makefile.am, ...](https://devtalk.nvidia.com/default/topic/382145/cuda-programming-and-performance/cuda-and-autotools-configure-ac-makefile-am-/2/post/2720300/post/2720300/)
+
+# Trouble-shooting
+## You should recreate aclocal.m4 with aclocal and run automake again.
+
+```
+aclocal
+automake
+make
+```
+
+* [Intltool: Automake version mismatch](https://askubuntu.com/questions/550824/intltool-automake-version-mismatch)
