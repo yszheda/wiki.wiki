@@ -4,3 +4,7 @@
 * [通过Strace定位故障原因](https://huoding.com/2013/10/06/288)
 * [DevOps的三板斧](https://huoding.com/2013/01/26/215)
 * [strace cheat sheet](https://blog.packagecloud.io/eng/2015/11/15/strace-cheat-sheet/)
+
+# futex: EAGAIN (Resource temporarily unavailable)
+* [Resource temporarily unavailable futex while strace'ing sqoop command](https://stackoverflow.com/questions/39920801/resource-temporarily-unavailable-futex-while-straceing-sqoop-command)
+* [Debugging connection timeouts using strace?](https://superuser.com/questions/436250/debugging-connection-timeouts-using-strace)
