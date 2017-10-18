@@ -1,6 +1,13 @@
 * https://github.com/NVIDIA/nvidia-docker
 * [NVIDIA Docker: GPU Server Application Deployment Made Easy](https://devblogs.nvidia.com/parallelforall/nvidia-docker-gpu-server-application-deployment-made-easy/)
 
+```
+$ docker inspect -f '{{index .Config.Labels "com.nvidia.volumes.needed"}}' nvidia/cuda
+nvidia_driver
+$ docker inspect -f '{{index .Config.Labels "com.nvidia.cuda.version"}}' nvidia/cuda
+7.5
+```
+
 # GPU
 * https://stackoverflow.com/questions/25185405/using-gpu-from-a-docker-container
 
