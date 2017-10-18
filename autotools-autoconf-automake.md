@@ -1,5 +1,5 @@
 # Documents
-* https://autotools.io/autoconf/arguments.html
+* [ [!]Autotools Mythbuster ](https://autotools.io/index.html)
 * [The new guide of the conversation in Autoconf and Make](https://www.edwardrosten.com/code/autoconf/)
 
 # `AC_SUBST`
