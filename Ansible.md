@@ -11,7 +11,13 @@
 * [Testing Ansible playbooks on localhost](https://medium.com/xeneta/testing-ansible-playbooks-on-localhost-58f9fddc4f8b)
 * [Running ansible playbook in localhost](http://ansible.pickle.io/post/86598332429/running-ansible-playbook-in-localhost)
 
-# `with_items`
+# sudo
+* [Specify sudo password for Ansible](https://stackoverflow.com/questions/21870083/specify-sudo-password-for-ansible)
+* [ansible - “sudo: a password is required\r\n”](https://stackoverflow.com/questions/39197844/ansible-sudo-a-password-is-required-r-n)
+
+# config
+* [ansible小结（四）ansible.cfg与默认配置](http://ju.outofmemory.cn/entry/144343)
+## `with_items`
 * [ansible with_items single or multiple module call](https://serverfault.com/questions/830382/ansible-with-items-single-or-multiple-module-call)
 * [Ansible shell and with_items](https://stackoverflow.com/questions/39787609/ansible-shell-and-with-items/39789117#39789117)
 
