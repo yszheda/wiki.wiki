@@ -65,3 +65,6 @@ $ ss -xa
 * [手把手教你用Sar诊断问题](https://huoding.com/2016/12/02/561)
 * [《sar访谈》-linux命令五分钟系列之二十九](http://roclinux.cn/?p=1647)
 * [Generate CPU, Memory & I/O report using SAR command](https://www.linuxtechi.com/generate-cpu-memory-io-report-sar-command/)
+
+# References
+* [ping tracert 用法](https://yq.aliyun.com/articles/45783?spm=5176.8246799.0.0.46kHnu)
