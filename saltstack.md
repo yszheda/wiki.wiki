@@ -1,0 +1,1 @@
+* [saltstack 简单上手](https://blog.zengrong.net/post/2627.html)
