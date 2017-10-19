@@ -66,5 +66,10 @@ $ ss -xa
 * [《sar访谈》-linux命令五分钟系列之二十九](http://roclinux.cn/?p=1647)
 * [Generate CPU, Memory & I/O report using SAR command](https://www.linuxtechi.com/generate-cpu-memory-io-report-sar-command/)
 
+# `traceroute`
+* [[转]Traceroute网络排障实用指南（1）](http://www.cnblogs.com/ld1226/p/6202674.html)
+* [[转]Traceroute网络排障实用指南（2）](http://www.cnblogs.com/ld1226/p/6202680.html)
+* [从Traceroute看网络问题](https://www.qcloud.com/community/article/627525001490342814)
+
 # References
 * [ping tracert 用法](https://yq.aliyun.com/articles/45783?spm=5176.8246799.0.0.46kHnu)
