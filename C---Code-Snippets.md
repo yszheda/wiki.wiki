@@ -128,6 +128,8 @@ int main()
 * http://en.cppreference.com/w/cpp/numeric/random
 * https://stackoverflow.com/questions/5008804/generating-random-integer-from-a-range
 
+* [Why Aren't `std::uniform_int_distribution<uint8_t>` and `std::uniform_int_distribution<int8_t>` Allowed?](https://stackoverflow.com/questions/31460733/why-arent-stduniform-int-distributionuint8-t-and-stduniform-int-distri)
+
 # transfer map keys to set
 
 ```cpp
