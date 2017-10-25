@@ -3,6 +3,9 @@
 * [Best Practices in the Parallel Patterns Library](https://msdn.microsoft.com/en-us/library/ff601930.aspx)
 * [General Best Practices in the Concurrency Runtime](https://msdn.microsoft.com/en-us/library/ff601929.aspx)
 
+* [并行模式库PPL应用实战（一）：使用task类创建并行任务](https://zhuanlan.zhihu.com/p/27419190)
+* [遇见C++ PPL：C++ 的并行和异步](http://www.cnblogs.com/allenlooplee/archive/2012/07/25/2608820.html)
+
 # concurrent container
 * [Converting concurrent_vector to std::vector](https://stackoverflow.com/questions/24066261/converting-concurrent-vector-to-stdvector)
 * [concurrent_vector for 2d array](https://stackoverflow.com/questions/8011425/concurrent-vector-for-2d-array)
