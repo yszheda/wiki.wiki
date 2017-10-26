@@ -23,3 +23,9 @@
 # HTML
 * http://stackoverflow.com/questions/6264012/vim-delete-html-tag-but-not-content
 * http://superuser.com/questions/182355/how-can-i-select-an-html-tags-content-in-vim
+
+# binary file
+* [How can I use Vim as a hex editor?](https://vi.stackexchange.com/questions/2232/how-can-i-use-vim-as-a-hex-editor)
+* [VimTip: Hex dump](http://vim.wikia.com/wiki/Hex_dump)
+* [How to edit binary files with Vim?](https://vi.stackexchange.com/questions/343/how-to-edit-binary-files-with-vim)
+* [Display file in binary format](https://stackoverflow.com/questions/8953369/display-file-in-binary-format)
