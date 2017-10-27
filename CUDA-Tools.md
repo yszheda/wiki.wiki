@@ -28,6 +28,8 @@ unset CUDA_INJECTION64_PATH
 nvprof --events all --metrics all <your application>
 ```
 
+* [CUDA Pro Tip: nvprof is Your Handy Universal GPU Profiler](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-nvprof-your-handy-universal-gpu-profiler/)
+
 # `nvcc`
 * [NVCC compilation options for generating the best code (using JIT)](https://stackoverflow.com/questions/23949928/nvcc-compilation-options-for-generating-the-best-code-using-jit)
 ## The 'compute_20', 'sm_20', and 'sm_21' architectures are deprecated, and may be removed in a future release
