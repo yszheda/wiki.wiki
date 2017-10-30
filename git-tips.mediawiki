@@ -330,3 +330,6 @@ git config --global http.postBuffer 524288000
 
 * [git clone时出现error: RPC failed; curl 18 transfer closed](http://blog.sina.com.cn/s/blog_852d92f80102xeg7.html)
 * https://stackoverflow.com/questions/38618885/error-rpc-failed-curl-transfer-closed-with-outstanding-read-data-remaining
+
+=== gnutls_handshake() failed: Error in the pull function
+* [使用 Git 同步时出现gnutls_handshake() failed: Error in the pull function](http://www.cnblogs.com/crixec/p/7339659.html)
