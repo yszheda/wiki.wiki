@@ -135,3 +135,6 @@ APP_STL := gnustl_static
 * [File Input and Output using XML and YAML files](http://docs.opencv.org/2.4/doc/tutorials/core/file_input_output_with_xml_yml/file_input_output_with_xml_yml.html)
 * https://github.com/opencv/opencv/blob/master/samples/cpp/filestorage.cpp
 * [File Input and Output using XML and YAML files](http://docs.opencv.org/3.0-rc1/dd/d74/tutorial_file_input_output_with_xml_yml.html)
+
+# Makefile
+* [Makefile to Compile OpenCV Code in C++ on Ubuntu/Linux](https://stackoverflow.com/questions/9870297/makefile-to-compile-opencv-code-in-c-on-ubuntu-linux)
