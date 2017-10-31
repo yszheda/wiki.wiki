@@ -15,6 +15,7 @@
 * [CMake设置arm-linux-gcc交叉编译器](http://blog.sina.com.cn/s/blog_627bb2cf0101ge3r.html)
 * [CMake交叉编译配置](http://www.cnblogs.com/rickyk/p/3875334.html)
 * https://stackoverflow.com/questions/12844772/how-to-cross-compile-cmake-for-arm-with-cmake
+* https://stackoverflow.com/questions/29677974/cmake-cross-compiling-gnu-tools
 * [CMake交叉编译](http://zhixinliu.com/2016/02/01/2016-02-01-cmake-cross-compile/)
 
 # Trouble shooting
