@@ -14,3 +14,6 @@
 * [Ubuntu resolveconf setting](http://blog.carlcarl.me/1378/ubuntu_resolveconf_setting/)
 * [Linux下域名解析的优化](http://ming.theyan.gs/2016/09/Linux%E4%B8%8B%E5%9F%9F%E5%90%8D%E8%A7%A3%E6%9E%90%E7%9A%84%E4%BC%98%E5%8C%96/)
 * [linux下DNS解析（nslookup、dig、host）](http://122269875.blog.51cto.com/1660536/1713947)
+
+# System Proxy
+* [在桌面版Ubuntu中用命令行更改系统代理设置](http://www.linuxdiyf.com/linux/12664.html)
