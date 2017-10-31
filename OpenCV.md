@@ -138,3 +138,6 @@ APP_STL := gnustl_static
 
 # Makefile
 * [Makefile to Compile OpenCV Code in C++ on Ubuntu/Linux](https://stackoverflow.com/questions/9870297/makefile-to-compile-opencv-code-in-c-on-ubuntu-linux)
+
+# cross compile
+* [Cross compilation for ARM based Linux systems](https://docs.opencv.org/2.4/doc/tutorials/introduction/crosscompilation/arm_crosscompile_with_cmake.html)
