@@ -1,6 +1,7 @@
 # References
 * [Android官方培训课程中文版](http://hukai.me/android-training-course-in-chinese/index.html)
 * [那些年我们踩过的RN坑——android](http://www.jianshu.com/p/5cbd7a120905)
+* http://www.androiddevtools.cn/
 * [AndroidDevTools](https://github.com/inferjay/AndroidDevTools)
 
 # Hardware specs
