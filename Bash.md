@@ -252,6 +252,7 @@ PROMPT_COMMAND="history -a; $PROMPT_COMMAND"
 
 # LANG, LC_CTYPE, LC_ALL
 * [Explain the effects of export LANG, LC_CTYPE, LC_ALL](https://stackoverflow.com/questions/30479607/explain-the-effects-of-export-lang-lc-ctype-lc-all)
+* [让ubuntu 终端显示英文提示，而桌面环境显示中文的方法](http://blog.sina.com.cn/s/blog_5f66526e0100xzpv.html)
 
 # `$PATH`
 * [Duplicate entries in $PATH a problem?](https://unix.stackexchange.com/questions/14895/duplicate-entries-in-path-a-problem)
