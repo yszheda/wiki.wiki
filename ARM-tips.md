@@ -28,7 +28,7 @@ arm-none-linux-gnueabi-readelf -a $1 | grep "Shared library:"
 ```
 
 * [cross compiler ldd](https://stackoverflow.com/questions/6150000/cross-compiler-ldd)
-
+* [实现了arm-linux-ldd](http://blog.csdn.net/Matrix_Designer/article/details/6063446)
 
 ## Assembler Error: register stride must be 1 or 2
 
