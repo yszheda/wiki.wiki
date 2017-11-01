@@ -24,7 +24,12 @@ service sshd restart
 
 * [Why does sshd requires an absolute path?](https://unix.stackexchange.com/questions/109380/why-does-sshd-requires-an-absolute-path)
 
-## root
+## cannot login with root
 * [HOW DO I DISABLE SSH LOGIN FOR THE ROOT USER?](https://mediatemple.net/community/products/dv/204643810/how-do-i-disable-ssh-login-for-the-root-user)
 * [How do I enable root login with ssh?](https://www.askdavetaylor.com/how_do_i_enable_root_login_with_ssh/)
 * [SSH server root login](https://superuser.com/questions/1164775/ssh-server-root-login)
+
+## key_load_public: No such file or directory
+* [Can't SSH to any servers](https://serverfault.com/questions/677113/cant-ssh-to-any-servers)
+* [SSH-Keygen “no such file or directory”](https://stackoverflow.com/questions/32910928/ssh-keygen-no-such-file-or-directory)
+* [key_load_public: No such file or directory](https://unix.stackexchange.com/questions/296787/key-load-public-no-such-file-or-directory)
