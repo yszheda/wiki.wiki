@@ -18,6 +18,10 @@
 * https://stackoverflow.com/questions/29677974/cmake-cross-compiling-gnu-tools
 * [CMake交叉编译](http://zhixinliu.com/2016/02/01/2016-02-01-cmake-cross-compile/)
 
+# ENV
+## RPATH
+* [CMake RPATH handling](https://cmake.org/Wiki/CMake_RPATH_handling)
+
 # Trouble shooting
 ## Link static library
 * Use full path of library
