@@ -331,5 +331,30 @@ git config --global http.postBuffer 524288000
 * [git clone时出现error: RPC failed; curl 18 transfer closed](http://blog.sina.com.cn/s/blog_852d92f80102xeg7.html)
 * https://stackoverflow.com/questions/38618885/error-rpc-failed-curl-transfer-closed-with-outstanding-read-data-remaining
 
-=== gnutls_handshake() failed: Error in the pull function
+=== gnutls_handshake() failed: Error in the pull function ===
 * [使用 Git 同步时出现gnutls_handshake() failed: Error in the pull function](http://www.cnblogs.com/crixec/p/7339659.html)
+
+=== without username password ===
+
+```
+# specify caching expire
+git config --global credential.helper 'cache --timeout 7200'
+```
+
+
+* [Git push: username, password, how to avoid?](https://stackoverflow.com/questions/8588768/git-push-username-password-how-to-avoid)
+
+
+=== ssh ===
+
+`.ssh/config`:
+```
+Host githost
+HostName git.host.de
+Port 4019
+User root
+```
+
+* [Using a remote repository with non-standard port](https://stackoverflow.com/questions/1558719/using-a-remote-repository-with-non-standard-port)
+* [window下 配置gitlab ssh非端口22端口](http://www.cnblogs.com/jackluo/p/4157183.html)
+* [Configure the /etc/ssh/ssh_config file](http://www.tldp.org/LDP/solrhe/Securing-Optimizing-Linux-RH-Edition-v1.3/chap15sec121.html)
