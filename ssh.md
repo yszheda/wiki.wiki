@@ -34,3 +34,6 @@ service sshd restart
 * [SSH-Keygen “no such file or directory”](https://stackoverflow.com/questions/32910928/ssh-keygen-no-such-file-or-directory)
 * [key_load_public: No such file or directory](https://unix.stackexchange.com/questions/296787/key-load-public-no-such-file-or-directory)
 * [Force SSH Client To Use Given Private Key ( identity file )](https://www.cyberciti.biz/faq/force-ssh-client-to-use-given-private-key-identity-file/)
+
+## ssh_exchange_identification: Connection closed by remote host
+* [ [!]ssh_exchange_identification: Connection closed by remote host ](http://edoceo.com/notabene/ssh-exchange-identification)
