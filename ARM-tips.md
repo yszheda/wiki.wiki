@@ -20,6 +20,16 @@
 $NDK_ROOT/build/tools/make-standalone-toolchain.sh --arch=arm --install-dir=/opt/android-toolchain
 ```
 
+## `ldd`
+
+```
+#!/bin/sh
+arm-none-linux-gnueabi-readelf -a $1 | grep "Shared library:"
+```
+
+* [cross compiler ldd](https://stackoverflow.com/questions/6150000/cross-compiler-ldd)
+
+
 ## Assembler Error: register stride must be 1 or 2
 
 ## invalid -march= option: `armv7-a'
