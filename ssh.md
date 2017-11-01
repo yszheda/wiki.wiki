@@ -34,6 +34,25 @@ service sshd restart
 * [SSH-Keygen “no such file or directory”](https://stackoverflow.com/questions/32910928/ssh-keygen-no-such-file-or-directory)
 * [key_load_public: No such file or directory](https://unix.stackexchange.com/questions/296787/key-load-public-no-such-file-or-directory)
 * [Force SSH Client To Use Given Private Key ( identity file )](https://www.cyberciti.biz/faq/force-ssh-client-to-use-given-private-key-identity-file/)
+* [key_load_public: invalid format with scp or git clone on Ubuntu 15.10](https://askubuntu.com/questions/698997/key-load-public-invalid-format-with-scp-or-git-clone-on-ubuntu-15-10)
 
 ## ssh_exchange_identification: Connection closed by remote host
 * [ [!]ssh_exchange_identification: Connection closed by remote host ](http://edoceo.com/notabene/ssh-exchange-identification)
+* [ssh_exchange_identification: Connection closed by remote host under Git bash](https://stackoverflow.com/questions/10127818/ssh-exchange-identification-connection-closed-by-remote-host-under-git-bash)
+* [ssh_exchange_identification: Connection closed by remote host (not using hosts.deny)](https://unix.stackexchange.com/questions/128894/ssh-exchange-identification-connection-closed-by-remote-host-not-using-hosts-d)
+
+## Permission
+* [Creating SSH keys for Gerrit and Hudson](https://stackoverflow.com/questions/3712443/creating-ssh-keys-for-gerrit-and-hudson/3712619#3712619)
+
+## debug3: Incorrect RSA1 identifier
+
+* [Could not load id_rsa as a RSA1 public key](https://stackoverflow.com/questions/13606363/could-not-load-id_rsa-as-a-rsa1-public-key)
+* [SSH requires authentication with keys](https://unix.stackexchange.com/questions/239985/ssh-requires-authentication-with-keys)
+* [SSH Public Key Authentication](https://superuser.com/questions/985031/ssh-public-key-authentication)
+* [Trying to use RSA Keys to SSH into EC2, Getting: Incorrect RSA1 identifier… permission denied (public key)](https://stackoverflow.com/questions/12449626/trying-to-use-rsa-keys-to-ssh-into-ec2-getting-incorrect-rsa1-identifier-pe/15563793#15563793)
+* [What's this SSH error about “incorrect RSA1 identifier” and “unspecified GSS failure”? [closed]](https://unix.stackexchange.com/questions/57637/whats-this-ssh-error-about-incorrect-rsa1-identifier-and-unspecified-gss-fai)
+* [Could not load id_rsa as a RSA1 public key](https://stackoverflow.com/questions/13606363/could-not-load-id-rsa-as-a-rsa1-public-key)
+
+
+
+* [ssh connection fails with and without rsa keys](https://askubuntu.com/questions/556440/ssh-connection-fails-with-and-without-rsa-keys)
