@@ -28,6 +28,8 @@
 ## RPATH
 * [CMake RPATH handling](https://cmake.org/Wiki/CMake_RPATH_handling)
 
+## LD_LIBRARY_PATH
+* [Set linker search path for build in CMake](https://stackoverflow.com/questions/35848747/set-linker-search-path-for-build-in-cmake)
 
 # CUDA
 * [Building Cross-Platform CUDA Applications with CMake](https://devblogs.nvidia.com/parallelforall/building-cuda-applications-cmake/)
@@ -37,6 +39,10 @@
 * https://cmake.org/cmake/help/v3.0/module/FindCUDA.html
 * [How to build CUDA programs using CMake](https://codeyarns.com/2013/09/13/how-to-build-cuda-programs-using-cmake/)
 
+# OpenCV
+* [CMake Linking Path](https://stackoverflow.com/questions/20441580/cmake-linking-path)
+* [Crosscompiling with cmake for ARM with OpenCV](https://stackoverflow.com/questions/23111123/crosscompiling-with-cmake-for-arm-with-opencv)
+* [OpenCV with hard-float support for Android](https://stackoverflow.com/questions/28391685/opencv-with-hard-float-support-for-android)
 
 # C++11
 * [How to detect c++11 support of a compiler with cmake](https://stackoverflow.com/questions/10984442/how-to-detect-c11-support-of-a-compiler-with-cmake)
