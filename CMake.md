@@ -38,6 +38,10 @@
 * [How to build CUDA programs using CMake](https://codeyarns.com/2013/09/13/how-to-build-cuda-programs-using-cmake/)
 
 
+# C++11
+* [How to detect c++11 support of a compiler with cmake](https://stackoverflow.com/questions/10984442/how-to-detect-c11-support-of-a-compiler-with-cmake)
+
+
 # Trouble shooting
 ## Link static library
 * Use full path of library
