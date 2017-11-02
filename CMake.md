@@ -1,6 +1,7 @@
 * [CMake使用简介(for Linux)](http://blog.sina.com.cn/s/blog_602f87700102vdji.html)
 * https://github.com/ttroy50/cmake-examples
 * [CMake 入门实战](http://www.hahack.com/codes/cmake/)
+* [CMAKE的使用](http://www.cnblogs.com/lidabo/p/3974305.html)
 
 # include_directories
 * https://stackoverflow.com/questions/19981534/cmake-include-directories
@@ -18,9 +19,24 @@
 * https://stackoverflow.com/questions/29677974/cmake-cross-compiling-gnu-tools
 * [CMake交叉编译](http://zhixinliu.com/2016/02/01/2016-02-01-cmake-cross-compile/)
 
+# DEBUG RELEASE
+* [Change default value of CMAKE_CXX_FLAGS_DEBUG and friends in CMake](https://stackoverflow.com/questions/28732209/change-default-value-of-cmake-cxx-flags-debug-and-friends-in-cmake)
+* [ [Cmake] Setting different compiler flags for Debug vs Release builds ](https://cmake.org/pipermail/cmake/2003-October/004395.html)
+* [Debug vs Release in CMAKE](https://stackoverflow.com/questions/7724569/debug-vs-release-in-cmake)
+
 # ENV
 ## RPATH
 * [CMake RPATH handling](https://cmake.org/Wiki/CMake_RPATH_handling)
+
+
+# CUDA
+* [Building Cross-Platform CUDA Applications with CMake](https://devblogs.nvidia.com/parallelforall/building-cuda-applications-cmake/)
+* [cuda_runtime.h error without even including it](http://answers.opencv.org/question/99665/cuda_runtimeh-error-without-even-including-it/)
+* [How to let cmake find CUDA](https://stackoverflow.com/questions/19980412/how-to-let-cmake-find-cuda)
+* [Building CUDA object files using cmake](https://stackoverflow.com/questions/13073717/building-cuda-object-files-using-cmake)
+* https://cmake.org/cmake/help/v3.0/module/FindCUDA.html
+* [How to build CUDA programs using CMake](https://codeyarns.com/2013/09/13/how-to-build-cuda-programs-using-cmake/)
+
 
 # Trouble shooting
 ## Link static library
