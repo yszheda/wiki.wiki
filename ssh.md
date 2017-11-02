@@ -53,6 +53,10 @@ service sshd restart
 * [What's this SSH error about “incorrect RSA1 identifier” and “unspecified GSS failure”? [closed]](https://unix.stackexchange.com/questions/57637/whats-this-ssh-error-about-incorrect-rsa1-identifier-and-unspecified-gss-fai)
 * [Could not load id_rsa as a RSA1 public key](https://stackoverflow.com/questions/13606363/could-not-load-id-rsa-as-a-rsa1-public-key)
 
+## SSH Permission denied (publickey)
+* https://help.github.com/articles/error-permission-denied-publickey/
+* [Why do I get “Permission denied (publickey)” when trying to SSH from local Ubuntu to a Amazon EC2 server?](https://serverfault.com/questions/39733/why-do-i-get-permission-denied-publickey-when-trying-to-ssh-from-local-ubunt)
+* [SSH Permission denied (publickey)](https://askubuntu.com/questions/311558/ssh-permission-denied-publickey)
 
 
 * [ssh connection fails with and without rsa keys](https://askubuntu.com/questions/556440/ssh-connection-fails-with-and-without-rsa-keys)
