@@ -11,3 +11,7 @@
 * https://github.com/seetaface/SeetaFaceEngine
 * [【开源】SEETAFACE开源人脸识别引擎！｜XTECHER要闻](http://www.anyv.net/index.php/article-722650)
 * [Jetson ARM SeetaFace编译](http://www.cnblogs.com/makefile/p/6084784.html)
+
+# mtcnn
+* [人脸检测——MTCNN](http://blog.csdn.net/u014696921/article/details/65446250)
+* https://github.com/Seanlinx/mtcnn
