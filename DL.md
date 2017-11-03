@@ -16,3 +16,7 @@
 * [人脸检测——MTCNN](http://blog.csdn.net/u014696921/article/details/65446250)
 * https://github.com/Seanlinx/mtcnn
 * https://github.com/kpzhang93/MTCNN_face_detection_alignment
+
+# Mini-Caffe
+* https://github.com/luoyetx/mini-caffe
+* [【C++版】采用mini-caffe框架实现的人脸对齐源码下载，mini-caffe框架介绍](http://www.thinkface.cn/thread-4567-1-1.html)
