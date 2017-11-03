@@ -59,6 +59,11 @@ typedef struct CVTimer CVTimer;
 * [OpenCV深入学习(3)--opencv中测量运行时间的函数](http://blog.csdn.net/ljbkiss/article/details/7378392)
 * [opencv测量程序运行时间](http://blog.csdn.net/xiatiandefeng9073/article/details/8314712)
 
+# pyramid resize
+* [Image Pyramids](https://docs.opencv.org/2.4/doc/tutorials/imgproc/pyramids/pyramids.html)
+* [How can I resize an image with OpenCV ?](http://answers.opencv.org/question/12825/how-can-i-resize-an-image-with-opencv/)
+* https://docs.opencv.org/2.4/modules/imgproc/doc/filtering.html
+
 # Android
 * [OpenCV and Android NDK integration in Android Studio](https://medium.com/@siantlords/opencv-and-android-ndk-integration-in-android-studio-883a810189e2)
 * [Android 使用OpenCV的三种方式(Android Studio)](http://blog.csdn.net/sbsujjbcy/article/details/49520791)
