@@ -15,3 +15,4 @@
 # mtcnn
 * [人脸检测——MTCNN](http://blog.csdn.net/u014696921/article/details/65446250)
 * https://github.com/Seanlinx/mtcnn
+* https://github.com/kpzhang93/MTCNN_face_detection_alignment
