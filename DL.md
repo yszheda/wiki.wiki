@@ -20,3 +20,6 @@
 # Mini-Caffe
 * https://github.com/luoyetx/mini-caffe
 * [【C++版】采用mini-caffe框架实现的人脸对齐源码下载，mini-caffe框架介绍](http://www.thinkface.cn/thread-4567-1-1.html)
+
+# ncnn
+* [Ubuntu16.04---腾讯NCNN框架入门到应用](http://blog.csdn.net/Best_Coder/article/details/76201275)
