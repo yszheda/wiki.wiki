@@ -53,3 +53,6 @@
 * Use full path of library
 
 * https://stackoverflow.com/questions/14077611/how-do-i-tell-cmake-to-link-in-a-static-library-in-the-source-directory
+* [How to add libraries with relative path via TARGET_LINK_LIBRARIES?](https://stackoverflow.com/questions/33347837/how-to-add-libraries-with-relative-path-via-target-link-libraries)
+* [CMake: Convert relative path to absolute path, with build directory as current directory](https://stackoverflow.com/questions/39027269/cmake-convert-relative-path-to-absolute-path-with-build-directory-as-current-d)
+* [How do I tell CMake to link in a static library in the source directory?](https://stackoverflow.com/questions/14077611/how-do-i-tell-cmake-to-link-in-a-static-library-in-the-source-directory)
