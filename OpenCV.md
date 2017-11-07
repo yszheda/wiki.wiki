@@ -10,6 +10,9 @@
 ## array to `Mat`
 * [How to convert C++ array to opencv Mat](https://stackoverflow.com/questions/44453088/how-to-convert-c-array-to-opencv-mat)
 * [initialize an OpenCV Mat with an 2D array](https://stackoverflow.com/questions/12139402/initialize-an-opencv-mat-with-an-2d-array)
+## `Mat` to vector
+* [Convert Mat to Array/Vector in OpenCV](https://stackoverflow.com/questions/26681713/convert-mat-to-array-vector-in-opencv)
+* [Convert Mat to vector <float> and Vector<float> to mat in opencv](https://stackoverflow.com/questions/20980723/convert-mat-to-vector-float-and-vectorfloat-to-mat-in-opencv)
 
 # `CV::sum`
 * http://docs.opencv.org/2.4/modules/core/doc/operations_on_arrays.html
