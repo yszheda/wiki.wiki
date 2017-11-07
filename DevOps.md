@@ -3,9 +3,11 @@
 * [deployment-tool-ansible-puppet-chef-salt.md](https://gist.github.com/jaceklaskowski/bd3d06489ec004af6ed9)
 
 # Blog
-* [冬大少爷的程序世界](https://pure-earth-7284.herokuapp.com/)\
+* [冬大少爷的程序世界](https://pure-earth-7284.herokuapp.com/)
 
 # Trouble-shooting
 ## device not accepting address
 * [How to fix "device not accepting address" error](https://paulphilippov.com/articles/how-to-fix-device-not-accepting-address-error)\
 ## serious errors while checking the disk drives for
+## screen resolution
+* [Ubuntu12.04设置屏幕分辨率](http://www.cnblogs.com/cobbliu/p/3818064.html)
