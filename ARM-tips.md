@@ -56,6 +56,9 @@ strings /usr/lib/arm-linux-gnueabihf/libstdc++.so.6.0.19 | grep GLIBCXX
 * [GLIBC库交叉编译](http://hezhao2000.blog.163.com/blog/static/1224363672012101253110848/)
 * [How to build GNU cross-compilers](https://rtime.felk.cvut.cz/hw/index.php/How_to_build_GNU_cross-compilers#Glibc)
 
+## boost
+* [移植boost_1_55_0至arm的方法小结](http://www.cnblogs.com/landy-weiai/p/3660224.html)
+
 ## No such file or directory
 
 **没有找到interpreter，`exec`系统调用失败。检查方式：**
