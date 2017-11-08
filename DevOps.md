@@ -18,3 +18,7 @@ $ sudo dpkg --remove account-plugin-google
 $ sudo apt-get -f install
 ```
 * [[master] kde-config-telepathy-accounts package install error](https://bugs.launchpad.net/kubuntu-ppa/+bug/1451728)
+
+## autojump: invalid literal for float() 
+Restore `~/.local/share/autojump/autojump.txt.bak`:
+[invalid literal for float() #463](https://github.com/wting/autojump/issues/463)
