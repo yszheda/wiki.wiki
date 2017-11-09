@@ -254,8 +254,9 @@ PROMPT_COMMAND="history -a; $PROMPT_COMMAND"
 * [Explain the effects of export LANG, LC_CTYPE, LC_ALL](https://stackoverflow.com/questions/30479607/explain-the-effects-of-export-lang-lc-ctype-lc-all)
 ## Terminal language
 ```
-export LANG=C
+export LC_ALL=C
 ```
+* [Switch command output language from native language to english](https://askubuntu.com/questions/264283/switch-command-output-language-from-native-language-to-english)
 * [让ubuntu 终端显示英文提示，而桌面环境显示中文的方法](http://blog.sina.com.cn/s/blog_5f66526e0100xzpv.html)
 * [How to change language only for terminal](https://askubuntu.com/questions/673741/how-to-change-language-only-for-terminal)
 
