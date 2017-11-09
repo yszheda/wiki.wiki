@@ -29,3 +29,12 @@
 * [VimTip: Hex dump](http://vim.wikia.com/wiki/Hex_dump)
 * [How to edit binary files with Vim?](https://vi.stackexchange.com/questions/343/how-to-edit-binary-files-with-vim)
 * [Display file in binary format](https://stackoverflow.com/questions/8953369/display-file-in-binary-format)
+
+# Trouble shooting
+## not highlight in visual mode (tmux)
+`~/.tmux.conf`:
+```
+set -g default-terminal "xterm"
+```
+
+* [vim + tmux visual mode not highlighting](https://stackoverflow.com/questions/21553289/vim-tmux-visual-mode-not-highlighting)
