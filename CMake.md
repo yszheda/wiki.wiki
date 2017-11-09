@@ -18,6 +18,7 @@
 * https://stackoverflow.com/questions/12844772/how-to-cross-compile-cmake-for-arm-with-cmake
 * https://stackoverflow.com/questions/29677974/cmake-cross-compiling-gnu-tools
 * [CMake交叉编译](http://zhixinliu.com/2016/02/01/2016-02-01-cmake-cross-compile/)
+* [CMake交叉编译](http://blog.csdn.net/samssm/article/details/51479741)
 
 # DEBUG RELEASE
 * [Change default value of CMAKE_CXX_FLAGS_DEBUG and friends in CMake](https://stackoverflow.com/questions/28732209/change-default-value-of-cmake-cxx-flags-debug-and-friends-in-cmake)
