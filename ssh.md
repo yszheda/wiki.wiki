@@ -1,6 +1,11 @@
 * [“Add correct host key in known_hosts” / multiple ssh host keys per hostname?](https://serverfault.com/questions/321167/add-correct-host-key-in-known-hosts-multiple-ssh-host-keys-per-hostname)
 
 # login without password
+```
+ssh-copy-id user@my.server.com
+```
+* [How to enter ssh password using bash? [duplicate]](https://stackoverflow.com/questions/16928004/how-to-enter-ssh-password-using-bash)
+* [How to automate SSH login with password?](https://serverfault.com/questions/241588/how-to-automate-ssh-login-with-password)
 * [SSH免密码登录](https://my.oschina.net/aiguozhe/blog/33994)
 
 # embedded system
