@@ -5,6 +5,10 @@
 # Blog
 * [冬大少爷的程序世界](https://pure-earth-7284.herokuapp.com/)
 
+# Printer
+* https://wiki.archlinux.org/index.php/CUPS
+* [Using Network Printers](http://localhost:631/help/network.html)
+
 # Trouble-shooting
 ## device not accepting address
 * [How to fix "device not accepting address" error](https://paulphilippov.com/articles/how-to-fix-device-not-accepting-address-error)
