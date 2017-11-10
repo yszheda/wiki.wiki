@@ -3,7 +3,12 @@
 * http://dtrace.org/blogs/brendan/2011/10/15/using-systemtap/
 * [SystemTap Beginners Guide](https://sourceware.org/systemtap/SystemTap_Beginners_Guide/)
 
+# Installation
 ## Ubuntu
 * https://wiki.ubuntu.com/Kernel/Systemtap
 * http://ddebs.ubuntu.com/pool/main/l/linux/
 * [Redhat & Ubuntu systemtap 安装及使用](http://jaseywang.me/2014/07/12/redhat-ubuntu-systemtap-%E5%AE%89%E8%A3%85%E5%8F%8A%E4%BD%BF%E7%94%A8/)
+
+# cross compile
+* http://omappedia.org/wiki/Systemtap
+* [systemtap交叉编译](http://blog.chinaunix.net/uid-10705106-id-3886742.html)
