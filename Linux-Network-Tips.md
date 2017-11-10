@@ -18,3 +18,8 @@
 
 # System Proxy
 * [在桌面版Ubuntu中用命令行更改系统代理设置](http://www.linuxdiyf.com/linux/12664.html)
+
+# route
+* [How to configure Static routing in Linux](http://www.cloudibee.com/static-route-linux/)
+* [Linux route Add Command Examples](https://www.cyberciti.biz/faq/linux-route-add/)
+* [每天一个linux命令（53）：route命令](http://www.cnblogs.com/peida/archive/2013/03/05/2943698.html)
