@@ -11,4 +11,5 @@
 
 # cross compile
 * http://omappedia.org/wiki/Systemtap
+* https://wiki.linaro.org/Platform/DevPlatform/Tools/Systemtap
 * [systemtap交叉编译](http://blog.chinaunix.net/uid-10705106-id-3886742.html)
