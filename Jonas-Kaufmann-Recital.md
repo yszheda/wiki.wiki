@@ -1,6 +1,4 @@
-演 出：	 Jonas Kaufmann； Helmut Deutsch
-
-演出曲目：
+Jonas Kaufmann & Helmut Deutsch
 
 # Schubert
 ## 鳟鱼
