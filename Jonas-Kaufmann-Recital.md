@@ -1043,8 +1043,33 @@ English: Richard Stokes © 2005
 
 ## 一个愉快的愿景 (A pleasant vision, op. 48, no. 1)
 
+* https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67602
 
+```
+Nicht im Schlafe hab ich das geträumt,
+Hell am Tage sah ich’s schön vor mir:
+Eine Wiese voller Margeritten;
+Tief ein weißes Haus in grünen Büschen;
+Götterbilder leuchten aus dem Laube.
+Und ich geh’ mit Einer, die mich lieb hat
+Ruhigen Gemütes in die Kühle
+Dieses weißen Hauses, in den Frieden,
+Der voll Schönheit wartet, daß wir kommen.
+Otto Julius Bierbaum (1865-1910)
+```
 
+```
+I did not dream it in my sleep,
+In broad daylight I saw it fair before me:
+A meadow full of daisies;
+A white house deep in green bushes;
+Statues of gods gleaming from the foliage.
+And I walk with one who loves me,
+My heart at peace, into the coolness
+Of this white house, into the peace,
+Brimming with beauty, that awaits our coming.
+English: Richard Stokes
+```
 
 ## 塞西莉 (Cäcilie Op.27 No.2)
 * https://en.wikipedia.org/wiki/C%C3%A4cilie_(Strauss)
