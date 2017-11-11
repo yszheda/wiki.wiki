@@ -623,17 +623,176 @@ reward my waiting!
 # 中场休息
 
 # Liszt：裴特拉克的三首十四行诗 S.270
-## 值得祝福的日子
+* https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67782
+* https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67956
+	
+## Tre sonetti di Petrarca S270 First version
+```
+The Tre sonetti di Petrarca were the direct result of Liszt’s sojourn in Italy during 1838–9; we learn that he and Marie d’Agoult read Petrarch and Dante together. The origins of the poetry are legendary: on Good Friday, 6 April, 1327, the great fourteenth-century poet Petrarch saw a woman named Laura in the church of Sainte-Claire d’Avignon, and his passion for her is celebrated in the 366 poems of his Rime sparse (Scattered rhymes, later known as Il Canzoniere / The Songbook). The songs—arias in all but name—exist in both a pre-Weimar version for tenor and a later revision for mezzo-soprano or baritone; we hear the virtuosic first version on this disc. The first sonnet, ‘Pace non trovo’, is packed with Petrarch’s characteristic oxymorons, antitheses, and dichotomies (staring without eyes, crying without voice, burning and freezing alike) that bespeak the paradoxes of love. For such imagery, Liszt begins with an agitated succession of his most advanced harmonies followed by extreme contrasts between dramatic-operatic outbursts and ecstatic lyricism, twice bidding the tenor reach for the D flat above high C. In ‘Benedetto sia ’l giorno’, Petrarch calls for multiple blessings on his first sight of Laura, his love for her, and his own thoughts and verses about her. Liszt moves from key to key, benediction to benediction, in his trademark restless, innovative way. ‘I’ vidi in terra angelici costumi’ tells of heavenly angels on earth and earth-shattering beauty in the person of Laura, whose harmonious being fills the air with sweetness. This celestial song, with its breathtaking harmonic shift just before the invocation of ‘Love! wisdom! valour, pity and grief’, ends quietly and reverently.
+from notes by Susan Youens © 2010
+```
 
-## 无法安宁，也不愿争斗
+## Tre sonetti di Petrarca S270 Second version
+
+```
+When Liszt and his mistress Marie d’Agoult travelled through Italy in 1837–9 (a fraught journey en route to the breach in their relationship after their son Daniel’s birth), they read Dante and Petrarch together. One result of Liszt’s immersion in Petrarch’s Rime sparse (Scattered rhymes, later known as Il Canzoniere / The Songbook) was the set of Tre sonetti di Petrarca, sketched in Italy and completed in their first version between 1842 and 1846 for publication in Vienna. The second version we hear in the present recording was recomposed for mezzo-soprano or baritone and had a long, post-Weimar gestation over nearly twenty years, before publication in 1883. Reversing the order of the first two songs from their original sequence, Liszt begins the set with ‘Benedetto sia ’l giorno’, in which Petrarch multiply blesses the memory of first seeing his muse Laura in the church of Sainte-Claire d’Avignon, his love for her, and his own poetry to her. Whether or not she actually existed is a matter of debate, with little evidence to go on, but his poetry brought a new sensibility into being, one that combines symbolic complexity, perfected form, elegance and allusiveness; these poems are among the richest portraits of the psychology of the lover in world literature. Liszt’s first version began with a lush piano introduction, followed by an aria in all but name; while the second version is more spare on its surface, it is filled with longing-drenched appoggiaturas and suspensions, with Liszt’s trademark tonal shifts as we move from one blessing to the next. Rich, even futuristic harmonies were Liszt’s wont from the beginning to the end of his life, and they are in evidence here. The prayerful harmonies at the end breathe blessing.
+‘Pace non trovo’ is one of Petrarch’s most justly famed explorations of the paradoxical effects of love, the sonnet replete with oxymorons and antitheses: no peace but no war, freezing and burning simultaneously, flying and yet earthbound, staring without eyes, shrieking without voice, laughing and crying, life and death. The agitated beginning of the virtuosic first version returns, transposed and slightly varied, and so does the expressive melodic motif for the key-words ‘Pace non trovo’ (I find no peace), with its affective ‘drop’ at the verb. In both versions, we encounter Liszt the emancipator of the augmented triad, the composer who put its dissonant intensity and symmetrical structure to new uses. At the culmination of the sonnet, the persona tells Laura that he is in this tortured-rhapsodic state because of her: in the first version, these words unleashed harp-like arpeggiations and a melody that repeatedly soars to high A flat (in an ossia for the final phrase, a high D flat is called for), but the second time around Liszt avoids the sweet and settled cadence from before. Instead, he creates extreme attenuation and indeterminacy at the ‘end’. This state of being, the music says, will go on and on; if there is rapture in it, there is also fear, doubt and tension.
+
+‘I’ vidi in terra angelici costumi’ is a complex variation on the traditional analogy of the beloved to angels in the heavens; her weeping and her words make the very heavens cease moving. The litany of Laura’s qualities—love, duty, courage, piety and sorrow—unleashed ecstasy in the first version, while here chords waft down from the treble register, darkening as they descend. When the heavens and the trees fall silent to listen to the music of Laura’s words, Liszt makes the piano fall silent, while the lush, offbeat sighs of longing in the earlier postlude become—typically for late Liszt—something far more spare.
+
+from notes by Susan Youens © 2015
+```
+
+## 值得祝福的日子 (Benedetto sia 'l giorno)
+
+```
+Benedetto sia ’l giorno, e ’l mese, e l’anno,
+E la stagione, e ’l tempo, e l’ora, e ’l punto
+E ’l bel paese e ’l loco, ov’io fui giunto
+Da’duo begli occhi che legato m’ànno;
+E benedetto il primo dolce affanno
+Ch’i’ ebbi ad esser con Amor congiunto,
+E l’arco e la saette ond’ i’ fui punto,
+E le piaghe, ch’infino al cor mi vanno.
+
+Benedette le voci tante, ch’io
+Chiamando il nome di mia Donna ho sparte,
+E i sospiri e le lagrime e ’l desio.
+
+E benedette sian tutte le carte
+Ov’io fama le acquisto, e il pensier mio,
+Ch’è sol di lei, si, ch’altra non v’ha parte.
+
+Petrarch (1304-1374)
+```
+
+```
+Blessed be the day, the month, the year,
+And the season, and the time, and the hour, and the moment,
+And the lovely landscape, and the spot where I was enthralled
+By two lovely eyes that have enslaved me.
+And blessed be the first sweet pang I suffered,
+When Love overwhelmed me,
+The bow and the arrows which stung me,
+And the wounds which penetrate my heart.
+
+Blessed be the many voices that have echoed
+When I have called my Lady’s name,
+And the sighs and the tears, and the longing,
+
+And blessed be all those writings,
+In which I have spread her fame, and my thoughts,
+Which stem from her alone.
+
+English: Richard Stokes © 2015
+```
+
+## 无法安宁，也不愿争斗 (Pace non trovo)
+
+```
+Pace non trovo, e non ho da far guerra,
+E temo, e spero, ed ardo, e son un ghiaccio:
+E volo sopra ’l cielo, e giaccio in terra;
+E nulla stringo, e tutto ’l mondo abbraccio.
+Tal m’ha in priggion, che non m’apre, né serra,
+Né per suo mi ritien, né scioglie il laccio,
+E non m’accide Amor, e non mi sferra;
+Né mi vuol vivo, né mi trahe d’impaccio.
+
+Veggio senz’occhi; e non ho lingua e grido;
+E bramo di perir, e cheggio aita;
+Ed ho in odio me stesso, ed amo altrui:
+
+Pascomi di dolor; piangendo io rido;
+Egualmente mi spiace morte e vita.
+In questo stato son, Donna, per voi.
+
+Petrarch (1304-1374)
+```
+
+```
+I find no peace, and am not inclined for war;
+And I fear, and I hope, and burn, and am turned to ice,
+And I soar in the air, and lie upon the ground;
+And I hold nothing, though I embrace the world.
+Love has me in a prison, which he neither opens nor locks;
+He neither claims me for his own, nor loosens my halter;
+And Love neither slays me, nor unshackles me;
+He would not have me live, yet he torments me.
+
+I see without eyes; and cry without a tongue;
+I long to perish, and plead for help;
+I hate myself and love another:
+
+I feed on grief; weeping I laugh;
+Death, like life, repels me.
+You have reduced me, my Lady, to this state.
+
+English: Richard Stokes © 2015
+```
 
 ## 我在大地之上看到天使般的美德
 
+```
+I’ vidi in terra angelici costumi,
+E celesti bellezze al mondo sole;
+Tal che di rimembrar mi giova, e dole:
+Che quant’io miro, par sogni, ombre, e fumi.
+E vidi lagrimar que’ duo bei lumi,
+Ch’han fatto mille volte invidia al sole;
+Ed udì’ sospirando dir parole
+Che farian gir i monti, e stare i fiumi.
+
+Amor! senno! valor, pietate, e doglia
+Facean piangendo un più dolce concento
+D’ogni altro, che nel mondo udir si soglia.
+
+Ed era ’l cielo all’armonia s’intento
+Che non si vedea in ramo mover foglia.
+Tanta dolcezza avea pien l’aer e ’l vento.
+
+Petrarch (1304-1374)
+```
+
+```
+I beheld on earth angelic grace
+And heavenly beauty unmatched in this world,
+Such as rejoice and pain my memory,
+Which is clouded with dreams, shadows, mists.
+And I beheld tears spring from those lovely eyes,
+Which many a time have put the sun to shame.
+And I heard words uttered with such sighs,
+That mountains would be moved and rivers halted.
+
+Love! wisdom! valour, pity and grief
+Created in that lament a sweeter concert
+Than any other to be heard on earth.
+
+And heaven was so intent on that harmony,
+That not a leaf was seen to move on the bough;
+Such sweetness had filled the air and the wind.
+
+English: Richard Stokes © 2015
+```
+
 # Richard Strauss
 ## 秘密邀请
+
+
 ## 少女，这有什么用
+
+
 ## 蔓延在我头上的黑发
+
+
 ## 我爱你
+
+
 ## 弗里德
+
+
 ## 一个愉快的愿景
+
+
 ## 塞西莉
+
