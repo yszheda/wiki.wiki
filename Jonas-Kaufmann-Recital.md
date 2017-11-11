@@ -1046,6 +1046,12 @@ English: Richard Stokes © 2005
 * https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67602
 
 ```
+This justly famous song has much in common with the equally celebrated Traum durch die Dämmerung: a gently moving ostinato in the piano part, a companionable walk à deux through the landscape, and—a favourite device of Strauss’s—beginning in a different tonality from that in which he means to continue. In this case, the keyshift perfectly illustrates the contrast between sleeping and waking, and the step into the daylight, with the sharp key of D major again ideal for the densely foliated landscape here described. In a final magical touch Strauss chooses to repeat the two lines beginning at ‘Und ich geh’ mit Einer, die mich lieb hat’. Over a tonic pedal, to the same rhythmic pattern that has accompanied every bar of the song, the lovers walk hand in hand out of sight, and into the ensuing silence.
+
+from notes by Roger Vignoles © 2008
+```
+
+```
 Nicht im Schlafe hab ich das geträumt,
 Hell am Tage sah ich’s schön vor mir:
 Eine Wiese voller Margeritten;
