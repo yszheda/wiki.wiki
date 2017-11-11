@@ -1,7 +1,8 @@
 Jonas Kaufmann & Helmut Deutsch
 
 # Schubert
-## 鳟鱼
+## 鳟鱼 (The Troud, D. 550)
+
 ```
 明亮的小河里面  有一条小鳟鱼   快活的游来游去  像箭儿一样
 我站在小河岸旁  静静的朝它望   在清清的河水里面  它游得
@@ -16,7 +17,7 @@ Jonas Kaufmann & Helmut Deutsch
 我满怀激愤的心情看小鳟鱼上了当
 ```
 
-## 菩提树
+## 菩提树 (The linden Tree from "Winter Journey")
 ```
 Am brunnen vor dem tore da steht ein Lindenbaum; 
 门前有棵菩提树,生长在古井边
@@ -47,7 +48,8 @@ und immer horich's rauschen;
 du fandest ruhe dort!
 到这里寻找平安!
 ```
-## 春天的青春
+
+## 春天的青春 (The Youth at the Spring, D. 300)
 * http://www.lieder.net/lieder/get_text.html?TextId=14248
 
 ```
@@ -70,7 +72,7 @@ Balm was I seeking from you and to forget her indifference.
 Ah, the brook and each tree sigh for my loved one, for thee.
 ```
 
-## 缪斯的儿子
+## 缪斯的儿子 (The Son of the Muses, D. 764)
 
 ```
 Der Musensohn
@@ -776,23 +778,327 @@ English: Richard Stokes © 2015
 ```
 
 # Richard Strauss
-## 秘密邀请
+## 秘密邀请 (Heimliche Aufforderung, op. 27, no. 3)
+* https://en.wikipedia.org/wiki/Heimliche_Aufforderung
+
+```
+Heimliche Aufforderung
+
+Auf, hebe die funkelnde Schale empor zum Mund,
+Und trinke beim Freudenmahle dein Herz gesund.
+Und wenn du sie hebst, so winke mir heimlich zu,
+Dann lächle ich und dann trinke ich still wie du...
+
+Und still gleich mir betrachte um uns das Heer
+Der trunknen Zecher [Schwätzer] - verachte sie nicht zu sehr.
+Nein, hebe die blinkende Schale, gefüllt mit Wein,
+Und laß beim lärmenden Mahle sie glücklich sein.
+
+Doch hast du das Mahl genossen, den Durst gestillt,
+Dann verlasse der lauten Genossen festfreudiges Bild,
+Und wandle hinaus in den Garten zum Rosenstrauch,
+Dort will ich dich dann erwarten nach altem Brauch,
+
+Und will an die Brust dir sinken, eh du's gehofft [erhofft],
+Und deine Küsse trinken, wie ehmals oft,
+Und flechten in deine Haare der Rose Pracht.
+O komm [komme], du wunderbare, ersehnte Nacht!
+
+John Henry Mackay (1864 - 1933)
+```
+
+```
+The Lover's Pledge
+
+Up, raise the sparkling cup to your lips,
+And drink your heart's fill at the joyous feast.
+And when you raise it, so wink secretly at me,
+Then I'll smile and drink quietly, as you...
+
+And quietly as I, look around at the crowd
+Of drunken revelers -- don't think too ill of them.
+No, lift the twinkling cup, filled with wine,
+And let them be happy at the noisy meal.
+
+But when you've savored the meal, your thirst quenched,
+Then quit the loud gathering's joyful fest,
+And wander out into the garden, to the rosebush,
+There shall I await you, as often of old.
+
+And ere you know it shall I sink upon your breast,
+And drink your kisses, as so often before,
+And twine the rose's splendour into your hair.
+Oh, come, you wondrous, longed-for night!
+
+Translation: John Bernhoff (1912)[5]
+```
+
+## 少女，这有什么用 (Wozu noch, Mädchen, soll es frommen  (No 1 of Sechs Lieder aus Lotusblättern, Op 19))
+```
+The initial interplay of piano and voice perfectly establishes a mood of affectionate banter. A delicious step to A major (‘daß du liebst!’) launches us into the heart of the matter, interweaved with a figure suggestive of Der Rosenkavalier (or is it an echo of Till Eulenspiegel?) and gently mocking chords that anticipate the Falcon’s theme in Die Frau ohne Schatten. Already in this tiny song the mature opera composer can be heard.
+
+from notes by Roger Vignoles © 2008
+```
+
+```
+Wozu noch, Mädchen, soll es frommen,
+Daß du vor mir Verstellung übst?
+Heiß froh das neue Glück willkommen
+Und sag es offen, daß du liebst!
+An deines Busens höherm Schwellen,
+Dem Wangenrot, das kommt und geht,
+Ward dein Geheimnis von den Quellen,
+Den Blumengeistern längst erspäht.
+
+Die Wogen murmelns in den Grotten,
+Es flüsterts leis der Abendwind,
+Wo du vorbei gehst, hörst du’s spotten:
+Wir wissen es seit lange, Kind!
+
+Adolf Friedrich von Schack (1815-1894)
+```
+
+```
+What is the purpose, my sweet,
+Of trying to deceive me?
+Bid your new bliss a joyful welcome
+And say openly that you’re in love!
+The quickened stirring of your breast,
+The way your blushes come and go,
+Have long since revealed your secret
+To fountains and flower-sprites.
+
+The waves murmur it in caverns,
+The evening breezes whisper it,
+Wherever you go, you hear them mocking:
+We’ve known it a long time, child!
+
+English: Richard Stokes
+```
+
+## 蔓延在我头上的黑发 (Spread over my head your black hair, op. 19, no. 2)
+```
+Breit' über mein Haupt  (No 2 of Sechs Lieder aus Lotusblättern, Op 19)
+
+In his next three sets of songs, Strauss concentrated – with the exception of one song to a translation of Michelangelo – on verses by the well known Munich poet Graf Adolf Friedrich von Schack. Breit’ über mein Haupt is distinguished by its high arching phrases, illustrative of the imagined spread of the beloved’s hair above the poet’s head, and the solemn and splendid harmonies with which they are underpinned.
+from notes by Roger Vignoles © 2005
+```
+
+```
+Breit’ über mein Haupt dein schwarzes Haar,
+Neig’ zu mir dein Angesicht,
+Da strömt in die Seele so hell und klar
+Mir deiner Augen Licht.
+Ich will nicht droben der Sonne Pracht,
+Noch der Sterne leuchtenden Kranz,
+Ich will nur deiner Locken Nacht
+Und deiner Blicke Glanz.
+
+Adolf Friedrich von Schack (1815-1894)
+```
+
+```
+Unbind your black hair right over my head,
+Incline to me your face!
+Then clearly and brightly into my soul
+The light of your eyes will stream.
+I want neither the glory of the sun above
+Nor the gleaming garland of stars,
+All I want are your black tresses
+And the radiance of your eyes.
+
+English: Richard Stokes © 2005
+```
+
+## 我爱你 (I love you, op. 37, no. 2)
+
+* https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67488
+
+```
+Ich liebe dich  Vier adlige Rosse  (No 2 of Sechs Lieder, Op 37)
+
+Composed in the same year as Ein Heldenleben, this enjoyably extravagant song shares with the tone poem the suitably heroic key of E flat, and is liberally supplied with fanfares and flourishes. In the piano version Strauss dispenses with an introduction, having the singer enter unaccompanied, as though summoning the piano’s orchestral forces by sheer strength of will (not to say vocal power). This dramatic stroke is, however, dispensed with in the orchestral version, for which Strauss added a brief prelude on wind and brass. The song has all the ardent momentum of an operatic scena, introducing a wide-sweeping new melody for the second section at ‘Steht silberbeschlagen’, later reprised in the piano’s lengthy postlude, a triumphant gallop into the jaws of death.
+
+from notes by Roger Vignoles © 2005
+```
+
+```
+Vier adlige Rosse
+Voran unserm Wagen,
+Wir wohnen im Schlosse
+In stolzem Behagen.
+Die Frühlichterwellen
+Und nächtens der Blitz,
+Was all sie erhellen,
+Ist unser Besitz.
+Und irrst du verlassen,
+Verbannt durch die Lande;
+Mit dir durch die Gassen
+In Armut und Schande!
+Es bluten die Hände,
+Die Füße sind wund,
+Vier trostlose Wände,
+Es kennt uns kein Hund.
+
+Steht silberbeschlagen
+Dein Sarg am Altar,
+Sie sollen mich tragen
+Zu dir auf die Bahr,
+Und fern auf der Heide
+Und stirbst du in Not,
+Den Dolch aus der Scheide,
+Dir nach in den Tod!
+
+Detlev von Liliencron (1844-1909)
+```
+
+```
+Four noble horses
+Draw our carriage,
+We live in the castle
+Proud and content.
+The rays of dawn
+And the lightning at night,
+All that they shine on
+Belongs to us.
+And though you roam the land,
+Abandoned and banished:
+I’ll walk through the streets with you
+In poverty and shame!
+Our hands will bleed,
+Our feet be sore,
+Four pitiless walls,
+Not a dog to know us.
+
+When your silver-edged coffin
+Stands at the altar,
+They must lay me
+Beside you on the bie
+r. Whether you die on the heath
+Or die in distress,
+I’ll draw my dagger
+And join you in death!
+
+English: Richard Stokes © 2005
+```
+
+## 弗里德 (Freed, op. 39. 4)
+
+```
+	
+Befreit  Du wirst nicht weinen. Leise, leise  (No 4 of Fünf Lieder, Op 39)
+
+Dehmel, not necessarily a good judge, expressed himself unsatisfied by Strauss’s setting of Befreit. But he did subsequently provide a clue to the question often raised as to the exact situation depicted by the poem. Apparently he had in his mind the image of a man speaking to his dying wife, but he also allowed for the possibility of a different interpretation involving the parting of two lovers. Whatever the case, Befreit is one of the greatest of Strauss’s songs, already in its piano part evoking the sonorous weight and emotional sweep of the Straussian orchestra, with its undertow of triplets and the figure of repeated brass-like chords that occasionally interrupts them. Continually anticipating the entry of the voice with a syncopated sforzato, like a momentary shudder in the earth’s foundations, this motif adds to the sense of impending change already established in the opening bars by the semitonal shift on the words ‘Du wirst nicht weinen’ and later with even greater effect at ‘Es wird sehr bald sein’. The long arching curves of the climax are worthy of the closing scene of an opera, and it is not surprising that the repeated phrase accompanying the words ‘O Glück!’ was later quoted by Strauss in Ein Heldenleben.
+
+from notes by Roger Vignoles © 2005
+```
+
+```
+Du wirst nicht weinen. Leise, leise
+wirst du lächeln und wie zur Reise
+geb’ ich dir Blick und Kuß zurück.
+Unsre lieben vier Wände, du hast sie bereitet,
+ich habe sie dir zur Welt geweitet;
+O Glück!
+Dann wirst du heiß meine Hände fassen
+und wirst mir deine Seele lassen,
+läßt unsern Kindern mich zurück.
+Du schenktest mir dein ganzes Leben,
+ich will es ihnen wieder geben;
+O Glück!
+
+Es wird sehr bald sein, wir wissen’s beide,
+wir haben einander befreit vom Leide,
+so gab’ ich dich der Welt zurück!
+Dann wirst du mir nur noch im Traum erscheinen
+und mich segnen und mit mir weinen;
+O Glück!
+
+Richard Dehmel (1863-1920)
+```
+
+```
+You will not weep. Gently, gently
+you will smile; and as before a journey
+I shall return your gaze and kiss.
+You have cared for the room we love!
+I have widened these four walls for you into a world –
+O happiness!
+Then ardently you will seize my hands
+and you will leave me your soul,
+leave me to care for our children.
+You gave your whole life to me,
+I shall give it back to them –
+O happiness!
+
+It will be very soon, we both know it,
+we have released each other from suffering,
+so I returned you to the world.
+Then you’ll appear to me only in dreams,
+and you will bless me and weep with me –
+O happiness!
+
+English: Richard Stokes © 2005
+```
+
+## 一个愉快的愿景 (A pleasant vision, op. 48, no. 1)
 
 
-## 少女，这有什么用
 
 
-## 蔓延在我头上的黑发
+## 塞西莉 (Cäcilie Op.27 No.2)
+* https://en.wikipedia.org/wiki/C%C3%A4cilie_(Strauss)
 
+```
+Cäcilie
 
-## 我爱你
+Wenn du es wüßtest,
+Was träumen heißt von brennenden Küssen,
+Von wandern und ruhen mit der Geliebten,
+Aug in Auge,
+Und kosend und plaudernd,
+Wenn du es wüßtest,
+Du neigtest dein Herz!
 
+Wenn du es wüßtest,
+Was bangen heißt in einsamen Nächten,
+Umschauert vom Sturm, da niemand tröstet
+Milden Mundes die kampfmüde Seele,
+Wenn du es wüßtest,
+Du kämest[6] zu mir.
 
-## 弗里德
+Wenn du es wüßtest,
+Was leben heißt, umhaucht von der Gottheit
+weltschaffendem Atem,
+Zu schweben empor, lichtgetragen,
+Zu seligen Höhn,[7]
+Wenn du es wüßtest, wenn du es wüßtest,
+Du lebtest mit mir.
+```
 
+```
+Cecilia
 
-## 一个愉快的愿景
+If you but knew, sweet,
+what ‘tis to dream of fond, burning kisses,
+of wand’ring and resting with the belov’d one;
+gazing fondly
+caressing and chatting,
+could I but tell you,
+your heart would assent.
 
+If you but knew, sweet,
+the anguish of waking thro' nights long and lonely
+ and rocked by the storm when no-one is near
+to soothe and comfort the strife weary spirit.
+Could I but tell you,
+you’d come, sweet, to me.
 
-## 塞西莉
-
+If you but knew, sweet,
+what living is, in the creative breath of
+God, Lord and Maker
+to hover, upborne on dove-like pinions
+to regions of light,
+if you but knew it, could I but tell you,
+you’d dwell, sweet, with me.
+```
