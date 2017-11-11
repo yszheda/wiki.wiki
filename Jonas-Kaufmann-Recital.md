@@ -731,7 +731,7 @@ You have reduced me, my Lady, to this state.
 English: Richard Stokes © 2015
 ```
 
-## 我在大地之上看到天使般的美德
+## 我在大地之上看到天使般的美德 (I' vidi in terra angelici costumi)
 
 ```
 I’ vidi in terra angelici costumi,
