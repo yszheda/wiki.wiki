@@ -22,3 +22,11 @@ make
 ```
 
 * [Intltool: Automake version mismatch](https://askubuntu.com/questions/550824/intltool-automake-version-mismatch)
+
+## configure: error: cannot find install-sh or install.sh in
+
+```
+autoreconf -f -i -Wall,no-obsolete
+```
+
+* [configure: error: cannot find install-sh or install.sh in . ./.. ./../..](https://www.linuxquestions.org/questions/debian-26/configure-error-cannot-find-install-sh-or-install-sh-in-364870/)
