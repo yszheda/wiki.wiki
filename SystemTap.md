@@ -12,6 +12,9 @@
 * http://ddebs.ubuntu.com/pool/main/l/linux/
 * [Redhat & Ubuntu systemtap 安装及使用](http://jaseywang.me/2014/07/12/redhat-ubuntu-systemtap-%E5%AE%89%E8%A3%85%E5%8F%8A%E4%BD%BF%E7%94%A8/)
 
+## Redhat
+* http://wiki.laptop.org/go/Systemtap
+
 # cross compile
 * http://omappedia.org/wiki/Systemtap
 * https://wiki.linaro.org/Platform/DevPlatform/Tools/Systemtap
