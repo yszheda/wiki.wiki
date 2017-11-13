@@ -24,3 +24,9 @@
 
 # ncnn
 * [Ubuntu16.04---腾讯NCNN框架入门到应用](http://blog.csdn.net/Best_Coder/article/details/76201275)
+
+# Metrics
+* [【YOLO学习】召回率（Recall），精确率（Precision），平均正确率（Average_precision(AP) ），交除并（Intersection-over-Union（IoU））](http://lib.csdn.net/article/deeplearning/57869)
+
+# NMS
+* [NMS——非极大值抑制](http://blog.csdn.net/shuzfan/article/details/52711706)
