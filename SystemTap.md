@@ -19,3 +19,6 @@
 * http://omappedia.org/wiki/Systemtap
 * https://wiki.linaro.org/Platform/DevPlatform/Tools/Systemtap
 * [systemtap交叉编译](http://blog.chinaunix.net/uid-10705106-id-3886742.html)
+
+
+* [How to compile elfutils for x86 ?](http://www.lynxbee.com/how-to-compile-elfutils-for-x86/)
