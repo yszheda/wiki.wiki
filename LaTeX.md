@@ -32,3 +32,8 @@
 
 # BibTeX
 * https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management
+
+# tlmgr
+## cannot setup TLPDB
+* [tlmgr中的一个错误](http://www.bagualu.net/wordpress/archives/6523)
+* [Ubuntu中如何安装*.sty文件（TeTeX或Tex Live）](http://www.cnblogs.com/JohnShao/articles/1999706.html)
