@@ -16,6 +16,7 @@
 * [人脸检测——MTCNN](http://blog.csdn.net/u014696921/article/details/65446250)
 * https://github.com/Seanlinx/mtcnn
 * https://github.com/kpzhang93/MTCNN_face_detection_alignment
+* [MTCNN人脸及特征点检测---代码应用详解（基于ncnn架构）](http://blog.csdn.net/fuwenyan/article/details/77573755)
 
 # Mini-Caffe
 * https://github.com/luoyetx/mini-caffe
