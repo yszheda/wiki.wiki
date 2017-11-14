@@ -35,6 +35,7 @@ Change `UTS_RELEASE` macro in `include/generated/utsrelease.h`.
 * [How to change the vermagic of a module](https://www.linuxquestions.org/questions/linux-kernel-70/how-to-change-the-vermagic-of-a-module-728387/)
 * [version magic error](https://www.linuxquestions.org/questions/slackware-14/version-magic-error-651716/)
 * [Loading a android kernel module with vermagic mismatch](https://stackoverflow.com/questions/15010642/loading-a-android-kernel-module-with-vermagic-mismatch)
+* [Cross compiled ARM Kernel instead of ARMHF](https://stackoverflow.com/questions/22319093/cross-compiled-arm-kernel-instead-of-armhf)
 
 ### WARNING: Kernel function symbol table missing
 * https://wiki.archlinux.org/index.php/SystemTap
@@ -54,3 +55,7 @@ Change `UTS_RELEASE` macro in `include/generated/utsrelease.h`.
 * [有人遇到过 Unknown symbol __stack_chk_fail 这样的问题么](http://bbs.chinaunix.net/thread-2049091-1-1.html)
 
 ### modprobe: can't change directory to '/lib/modules'
+
+### kmod_search_moddep() could not open moddep file '/lib/modules/x.x.x.x/modules.dep.bin'
+
+* [“Could not open moddep file '/lib/modules/3.XX-generic/modules.dep.bin'” when mounting using a loop](https://askubuntu.com/questions/459296/could-not-open-moddep-file-lib-modules-3-xx-generic-modules-dep-bin-when-mo)
