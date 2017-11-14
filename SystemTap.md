@@ -32,4 +32,12 @@ Change `UTS_RELEASE` macro in `include/generated/utsrelease.h`.
 * [Linux kernel version magic: Adding the missing plus suffix](http://billauer.co.il/blog/2013/10/version-magic-insmod-modprobe-force/)
 * [ [!] The Linux Kernel Module Programming Guide: 2.8. Building modules for a precompiled kernel](http://tldp.org/LDP/lkmpg/2.6/html/x380.html)
 * [insmod invalid module format](https://www.linuxquestions.org/questions/linux-hardware-18/insmod-invalid-module-format-280500/)
+* [How to change the vermagic of a module](https://www.linuxquestions.org/questions/linux-kernel-70/how-to-change-the-vermagic-of-a-module-728387/)
+* [version magic error](https://www.linuxquestions.org/questions/slackware-14/version-magic-error-651716/)
 * [Loading a android kernel module with vermagic mismatch](https://stackoverflow.com/questions/15010642/loading-a-android-kernel-module-with-vermagic-mismatch)
+
+### WARNING: Kernel function symbol table missing
+* https://wiki.archlinux.org/index.php/SystemTap
+
+### Unknown symbol
+* [“Unknown symbol in module” on module insertion despite EXPORT_SYMBOL](https://stackoverflow.com/questions/32392611/unknown-symbol-in-module-on-module-insertion-despite-export-symbol)
