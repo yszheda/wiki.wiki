@@ -41,3 +41,14 @@ Change `UTS_RELEASE` macro in `include/generated/utsrelease.h`.
 
 ### Unknown symbol
 * [“Unknown symbol in module” on module insertion despite EXPORT_SYMBOL](https://stackoverflow.com/questions/32392611/unknown-symbol-in-module-on-module-insertion-despite-export-symbol)
+* [insmod模块时出现"-1 Unknown symbol in module"错误](http://unixresources.net/linux/clf/driver/archive/00/00/65/31/653102.html)
+
+### Unknown symbol __stack_chk_guard / Unknown symbol __stack_chk_fail
+```
+-fno-stack-protector
+```
+
+* [Linux内核gprof与insmod模块报Unknown symbol __gnu_mcount_nc (err 0)](http://blog.csdn.net/tankai19880619/article/details/41866635)
+* [mips-openwrt交叉编译 undefined reference to `__stack_chk_guard 错误](http://blog.csdn.net/clirus/article/details/50146883)
+* [undefined reference to `__stack_chk_fail'](http://blog.csdn.net/xiaominthere/article/details/18084865)
+* [有人遇到过 Unknown symbol __stack_chk_fail 这样的问题么](http://bbs.chinaunix.net/thread-2049091-1-1.html)
