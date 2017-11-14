@@ -52,3 +52,5 @@ Change `UTS_RELEASE` macro in `include/generated/utsrelease.h`.
 * [mips-openwrt交叉编译 undefined reference to `__stack_chk_guard 错误](http://blog.csdn.net/clirus/article/details/50146883)
 * [undefined reference to `__stack_chk_fail'](http://blog.csdn.net/xiaominthere/article/details/18084865)
 * [有人遇到过 Unknown symbol __stack_chk_fail 这样的问题么](http://bbs.chinaunix.net/thread-2049091-1-1.html)
+
+### modprobe: can't change directory to '/lib/modules'
