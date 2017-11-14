@@ -30,6 +30,16 @@ service sshd restart
 * [Why does sshd requires an absolute path?](https://unix.stackexchange.com/questions/109380/why-does-sshd-requires-an-absolute-path)
 
 ## cannot login with root
+
+`/etc/ssh/sshd_config`:
+```
+PermitRootLogin
+```
+
+```
+/etc/init.d/sshd restart
+```
+
 * [HOW DO I DISABLE SSH LOGIN FOR THE ROOT USER?](https://mediatemple.net/community/products/dv/204643810/how-do-i-disable-ssh-login-for-the-root-user)
 * [How do I enable root login with ssh?](https://www.askdavetaylor.com/how_do_i_enable_root_login_with_ssh/)
 * [SSH server root login](https://superuser.com/questions/1164775/ssh-server-root-login)
