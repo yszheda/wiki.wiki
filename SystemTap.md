@@ -22,3 +22,14 @@
 
 
 * [How to compile elfutils for x86 ?](http://www.lynxbee.com/how-to-compile-elfutils-for-x86/)
+
+# Trouble shooting
+## Kernel module: Invalid module format
+### version magic mismatch
+
+Change `UTS_RELEASE` macro in `include/generated/utsrelease.h`.
+
+* [Linux kernel version magic: Adding the missing plus suffix](http://billauer.co.il/blog/2013/10/version-magic-insmod-modprobe-force/)
+* [ [!] The Linux Kernel Module Programming Guide: 2.8. Building modules for a precompiled kernel](http://tldp.org/LDP/lkmpg/2.6/html/x380.html)
+* [insmod invalid module format](https://www.linuxquestions.org/questions/linux-hardware-18/insmod-invalid-module-format-280500/)
+* [Loading a android kernel module with vermagic mismatch](https://stackoverflow.com/questions/15010642/loading-a-android-kernel-module-with-vermagic-mismatch)
