@@ -9,6 +9,10 @@
 * https://wiki.archlinux.org/index.php/CUPS
 * [Using Network Printers](http://localhost:631/help/network.html)
 
+# Log
+* [How To View and Configure Linux Logs on Ubuntu and Centos](https://www.digitalocean.com/community/tutorials/how-to-view-and-configure-linux-logs-on-ubuntu-and-centos)
+* https://help.ubuntu.com/community/LinuxLogFiles
+
 # Trouble-shooting
 ## device not accepting address
 * [How to fix "device not accepting address" error](https://paulphilippov.com/articles/how-to-fix-device-not-accepting-address-error)
