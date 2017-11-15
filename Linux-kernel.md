@@ -9,6 +9,7 @@
 # module
 * [TQ2440加载Hello world驱动模块](http://www.cnblogs.com/wanyao/archive/2011/11/21/2257628.html)
 * [ubuntu/debian 模块加载方式](http://blog.csdn.net/hunanchenxingyu/article/details/38867931)
+* [Howto: Build Linux Kernel Module Against Installed Kernel w/o Full Kernel Source Tree](https://www.cyberciti.biz/tips/build-linux-kernel-module-against-installed-kernel-source-tree.html)
 
 ## Module.symvers
 * [What is the purpose of "Module.symvers" in Linux?](https://www.quora.com/What-is-the-purpose-of-Module-symvers-in-Linux)
