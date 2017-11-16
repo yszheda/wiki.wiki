@@ -8,6 +8,10 @@
 * https://pastebin.com/nAGEV9EK
 * [Extracting weights from .caffemodel without caffe installed in Python](https://stackoverflow.com/questions/37572948/extracting-weights-from-caffemodel-without-caffe-installed-in-python)
 
+# pycaffe
+* [caffe学习入门：pycaffe的使用](http://blog.csdn.net/liyaohhh/article/details/50932430)
+* [caffe学习笔记2：使用pycaffe提取CNN特征](http://blog.csdn.net/happyer88/article/details/51723625)
+
 # Trouble-shooting
 ## [Build] undefined reference to `cv::imread`...
 
