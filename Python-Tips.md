@@ -238,6 +238,15 @@
 * http://stackoverflow.com/questions/17925166/json-dump-object-rename-attribute-before-the-dump
 * http://stackoverflow.com/questions/31813111/how-to-convert-object-with-properties-to-json-without-in-python-3
 
+# Dump object fileds
+```
+inspect.getmembers(object[, predicate])
+```
+
+* [How to enumerate an object's properties in Python?](https://stackoverflow.com/questions/1251692/how-to-enumerate-an-objects-properties-in-python)
+* [DUMP ALL THE ATTRIBUTES OF AN OBJECT (PYTHON RECIPE)](http://code.activestate.com/recipes/137951-dump-all-the-attributes-of-an-object/)
+
+
 # img #
 * http://www.pyimagesearch.com/2014/09/15/python-compare-two-images/
 * http://stackoverflow.com/questions/1927660/compare-two-images-the-python-linux-way
