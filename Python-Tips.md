@@ -525,3 +525,14 @@
 * [How can I quantify difference between two images?](https://stackoverflow.com/questions/189943/how-can-i-quantify-difference-between-two-images)
 * https://github.com/nicolashahn/python-image-diff/blob/master/diff_images.py
 * https://gist.github.com/attilaolah/1940208
+
+# Numpy
+* [python矩阵转换为一维数组](http://blog.csdn.net/lql0716/article/details/52595590)
+* [numpy教程：数组操作](http://blog.csdn.net/pipisorry/article/details/39496831)
+
+# Matplot
+* [Pyplot tutorial](http://matplotlib.org/users/pyplot_tutorial.html)
+* https://matplotlib.org/api/pyplot_api.html
+* [Numpy与Matplotlib直方图对比](http://www.deeplearn.me/642.html)
+## subplot
+* [pylab_examples example code: subplots_demo.py](http://matplotlib.org/examples/pylab_examples/subplots_demo.html#pylab-examples-subplots-demo)
