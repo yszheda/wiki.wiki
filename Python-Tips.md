@@ -529,11 +529,13 @@
 # Numpy
 * [python矩阵转换为一维数组](http://blog.csdn.net/lql0716/article/details/52595590)
 * [numpy教程：数组操作](http://blog.csdn.net/pipisorry/article/details/39496831)
+* [Python Numpy的数组array和矩阵matrix](http://blog.csdn.net/zhihaoma/article/details/51002742)
 
 # Matplot
 * [Pyplot tutorial](http://matplotlib.org/users/pyplot_tutorial.html)
 * https://matplotlib.org/api/pyplot_api.html
 * [Numpy与Matplotlib直方图对比](http://www.deeplearn.me/642.html)
+* [matplotlib的基本用法(十三)——figure绘制多图](http://blog.csdn.net/quincuntial/article/details/71177113)
 ## subplot
 * [pylab_examples example code: subplots_demo.py](http://matplotlib.org/examples/pylab_examples/subplots_demo.html#pylab-examples-subplots-demo)
 * [matplotlib subplots 设置总图的标题](http://blog.csdn.net/o1101574955/article/details/74058812)
