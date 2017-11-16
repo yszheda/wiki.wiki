@@ -44,9 +44,10 @@ INCLUDE_DIRS := $(PYTHON_INCLUDE) /usr/local/include /usr/include/hdf5/serial/
 
 ## [Build] Python
 * [Strange Issue using Python #782](https://github.com/BVLC/caffe/issues/782)
-### ImportError: No module named skimage
+### ImportError: No module named skimage.io
 * [make pycaffe error #50](https://github.com/BVLC/caffe/issues/50)
-
+* [ImportError: No module named skimage.io #5716](https://github.com/BVLC/caffe/issues/5716)
+* [ImportError: No module named skimage.io #13](https://github.com/yahoo/open_nsfw/issues/13)
 
 ## libdc1394 error: Failed to initialize libdc1394
 ```
