@@ -42,6 +42,12 @@ INCLUDE_DIRS := $(PYTHON_INCLUDE) /usr/local/include /usr/include/hdf5/serial/
 * [This program requires version 3.3.0 of the Protocol Buffer runtime library](https://github.com/BVLC/caffe/issues/5711)
 * [Protobuf 3.0.0 beta4 support](https://github.com/BVLC/caffe/issues/4512)
 
+## [Build] Python
+* [Strange Issue using Python #782](https://github.com/BVLC/caffe/issues/782)
+### ImportError: No module named skimage
+* [make pycaffe error #50](https://github.com/BVLC/caffe/issues/50)
+
+
 ## libdc1394 error: Failed to initialize libdc1394
 ```
 sudo ln /dev/null /dev/raw1394
