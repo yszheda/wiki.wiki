@@ -3,6 +3,11 @@
 * [Caffe + Ubuntu 14.04 64bit + CUDA 6.5 配置说明](http://www.cnblogs.com/platero/p/3993877.html)
 * [Ubuntu 16.04 安装配置Caffe 图文详解](http://www.linuxidc.com/Linux/2016-12/138870.htm)
 
+# Extract weight
+* [Extract weights of network in caffe](https://stackoverflow.com/questions/39169012/extract-weights-of-network-in-caffe)
+* https://pastebin.com/nAGEV9EK
+* [Extracting weights from .caffemodel without caffe installed in Python](https://stackoverflow.com/questions/37572948/extracting-weights-from-caffemodel-without-caffe-installed-in-python)
+
 # Trouble-shooting
 ## [Build] undefined reference to `cv::imread`...
 
