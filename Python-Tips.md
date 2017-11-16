@@ -536,3 +536,4 @@
 * [Numpy与Matplotlib直方图对比](http://www.deeplearn.me/642.html)
 ## subplot
 * [pylab_examples example code: subplots_demo.py](http://matplotlib.org/examples/pylab_examples/subplots_demo.html#pylab-examples-subplots-demo)
+* [matplotlib subplots 设置总图的标题](http://blog.csdn.net/o1101574955/article/details/74058812)
