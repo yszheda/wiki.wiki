@@ -10,7 +10,7 @@
 >
 > Often you need to compile the application yourself using a --with-dtrace flag.
 
-> PEBS
+> PEBS (Intel's Precise Event Based Sampling)
 
 
 > CPU Microarchitecture
