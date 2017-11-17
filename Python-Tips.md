@@ -548,3 +548,5 @@ inspect.getmembers(object[, predicate])
 ## subplot
 * [pylab_examples example code: subplots_demo.py](http://matplotlib.org/examples/pylab_examples/subplots_demo.html#pylab-examples-subplots-demo)
 * [matplotlib subplots 设置总图的标题](http://blog.csdn.net/o1101574955/article/details/74058812)
+* [In Matplotlib, what does the argument mean in fig.add_subplot(111)?](https://stackoverflow.com/questions/3584805/in-matplotlib-what-does-the-argument-mean-in-fig-add-subplot111)
+* [pylab_examples example code: subplots_demo.py](https://matplotlib.org/examples/pylab_examples/subplots_demo.html)
