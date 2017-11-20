@@ -23,3 +23,6 @@ hostname -f
 
 
 * [Torque unable to determine local server hostname](https://stackoverflow.com/questions/15955392/torque-unable-to-determine-local-server-hostname)
+
+## Jobs keep queueing
+* [Common Reasons Why Jobs Won't Start](https://www.nas.nasa.gov/hecc/support/kb/Common-Reasons-Why-Jobs-Wont-Start_198.html)
