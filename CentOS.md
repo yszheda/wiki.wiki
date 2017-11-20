@@ -1,3 +1,10 @@
+# version
+```
+cat /etc/centos-release
+```
+
+* [How to Check CentOS Version Number](https://www.rackaid.com/blog/check-your-centos-version-number/)
+
 # package
 ## axel
 ```
