@@ -6,3 +6,14 @@
 # GPU
 * [[!] Setting up Torque (PBS) for GPU job scheduling](https://gehrcke.de/2013/09/setting-up-torque-pbs-for-gpu-job-scheduling/)
 * http://docs.adaptivecomputing.com/torque/4-0-2/Content/topics/3-nodes/NVIDIAGPGPUs.htm
+
+# Trouble shooting
+## could not get host address
+
+`/etc/hosts`. Check:
+```
+hostname -f
+```
+
+
+* [Torque unable to determine local server hostname](https://stackoverflow.com/questions/15955392/torque-unable-to-determine-local-server-hostname)
