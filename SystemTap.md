@@ -15,6 +15,9 @@
 ## Redhat
 * http://wiki.laptop.org/go/Systemtap
 
+## CentOS
+* https://sourceware.org/systemtap/wiki/SystemTapOnCentOS
+
 # cross compile
 * http://omappedia.org/wiki/Systemtap
 * https://wiki.linaro.org/Platform/DevPlatform/Tools/Systemtap
