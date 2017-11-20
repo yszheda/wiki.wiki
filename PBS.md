@@ -26,3 +26,4 @@ hostname -f
 
 ## Jobs keep queueing
 * [Common Reasons Why Jobs Won't Start](https://www.nas.nasa.gov/hecc/support/kb/Common-Reasons-Why-Jobs-Wont-Start_198.html)
+* [作业提交后一直等待，所有节点不知为什么都成 停机 状态（state = down）](http://muchong.com/html/201203/4303154_2.html#pcomment)
