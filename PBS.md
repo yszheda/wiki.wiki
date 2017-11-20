@@ -3,6 +3,7 @@
 * [PORTABLE BATCH SYSTEM (PBS) MINI-HOWTO](http://dcwww.camd.dtu.dk/pbs.html)
 * [Differences/Advantages of SLURM vs. TORQUE?](https://www.reddit.com/r/HPC/comments/5go1vr/differencesadvantages_of_slurm_vs_torque/)
 * [Torque安装部署方法](http://blog.csdn.net/jiayanhui2877/article/details/8230441)
+* [[转载]PBS torque安装经验。](http://blog.sciencenet.cn/blog-548899-720364.html)
 
 # GPU
 * [[!] Setting up Torque (PBS) for GPU job scheduling](https://gehrcke.de/2013/09/setting-up-torque-pbs-for-gpu-job-scheduling/)
