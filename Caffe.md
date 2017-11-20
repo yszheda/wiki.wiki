@@ -66,3 +66,6 @@ sudo ln /dev/null /dev/raw1394
 
 * [ctypes error: libdc1394 error: Failed to initialize libdc1394](https://stackoverflow.com/questions/12689304/ctypes-error-libdc1394-error-failed-to-initialize-libdc1394)
 * [OpenCV: libdc1394 error: Failed to initialize libdc1394](https://stackoverflow.com/questions/29274638/opencv-libdc1394-error-failed-to-initialize-libdc1394)
+
+## cannot find -lopenblas
+* [“/usr/bin/ld: cannot find -lopenblas” error in Caffe compilation](https://stackoverflow.com/questions/32353509/usr-bin-ld-cannot-find-lopenblas-error-in-caffe-compilation)
