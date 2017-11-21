@@ -12,3 +12,11 @@ yum install epel-release
 yum install axel
 ```
 * [Installing Axel on CentOS 6](https://www.hugeserver.com/blog/tutorials/installing-axel-centos/)
+## vim
+
+```
+curl -L https://copr.fedorainfracloud.org/coprs/mcepl/vim8/repo/epel-7/mcepl-vim8-epel-7.repo -o /etc/yum.repos.d/mcepl-vim8-epel-7.repo
+yum update vim
+```
+
+* [How to upgrade vim to version 8 on CentOS 7?](https://www.systutorials.com/qa/2544/how-to-upgrade-vim-to-version-8-on-centos-7)
