@@ -12,7 +12,10 @@
 # GPU
 * [[!] Setting up Torque (PBS) for GPU job scheduling](https://gehrcke.de/2013/09/setting-up-torque-pbs-for-gpu-job-scheduling/)
 * http://docs.adaptivecomputing.com/torque/4-0-2/Content/topics/3-nodes/NVIDIAGPGPUs.htm
+* [Chapter N Accelerators](http://docs.adaptivecomputing.com/torque/6-1-1/adminGuide/Content/topics/moabWorkloadManager/topics/accelerators/acceleratorsOverview.htm)
 * http://docs.adaptivecomputing.com/torque/6-1-1/adminGuide/help.htm#topics/moabWorkloadManager/topics/accelerators/nvidiaGpus.htm
+* http://docs.adaptivecomputing.com/torque/6-1-1/adminGuide/help.htm#topics/moabWorkloadManager/topics/accelerators/schedulingGpus.htm
+* http://docs.adaptivecomputing.com/torque/6-1-1/adminGuide/help.htm#topics/moabWorkloadManager/topics/accelerators/gpuMetrics.html
 
 # Trouble shooting
 ## could not get host address
