@@ -545,6 +545,8 @@ inspect.getmembers(object[, predicate])
 * https://matplotlib.org/api/pyplot_api.html
 * [Numpy与Matplotlib直方图对比](http://www.deeplearn.me/642.html)
 * [matplotlib的基本用法(十三)——figure绘制多图](http://blog.csdn.net/quincuntial/article/details/71177113)
+## savefig
+* [matplotlib savefig() plots different from show()](https://stackoverflow.com/questions/7906365/matplotlib-savefig-plots-different-from-show)
 ## subplot
 * [pylab_examples example code: subplots_demo.py](http://matplotlib.org/examples/pylab_examples/subplots_demo.html#pylab-examples-subplots-demo)
 * [matplotlib subplots 设置总图的标题](http://blog.csdn.net/o1101574955/article/details/74058812)
