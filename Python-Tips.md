@@ -547,6 +547,7 @@ inspect.getmembers(object[, predicate])
 * [matplotlib的基本用法(十三)——figure绘制多图](http://blog.csdn.net/quincuntial/article/details/71177113)
 ## savefig
 * [matplotlib savefig() plots different from show()](https://stackoverflow.com/questions/7906365/matplotlib-savefig-plots-different-from-show)
+* [How to Save a Plot to a File Using Matplotlib](https://chartio.com/resources/tutorials/how-to-save-a-plot-to-a-file-using-matplotlib/)
 ## subplot
 * [pylab_examples example code: subplots_demo.py](http://matplotlib.org/examples/pylab_examples/subplots_demo.html#pylab-examples-subplots-demo)
 * [matplotlib subplots 设置总图的标题](http://blog.csdn.net/o1101574955/article/details/74058812)
