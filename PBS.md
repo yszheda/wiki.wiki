@@ -9,6 +9,7 @@
 * [Torque安装部署方法](http://blog.csdn.net/jiayanhui2877/article/details/8230441)
 * [[转载]PBS torque安装经验。](http://blog.sciencenet.cn/blog-548899-720364.html)
 * https://linux.die.net/man/1/qsub-torque
+* [Submitting a Batch Job in PBS](https://docs.loni.org/wiki/Submitting_a_Batch_Job_in_PBS)
 
 # GPU
 * [[!] Setting up Torque (PBS) for GPU job scheduling](https://gehrcke.de/2013/09/setting-up-torque-pbs-for-gpu-job-scheduling/)
