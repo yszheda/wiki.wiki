@@ -30,10 +30,19 @@ tar -xvf *.tar
 
 * [一个小时搞定VCS安装](http://www.eecourse.com/group/7/thread/267)
 * [synopsys_DC for Ubuntu10.04安装步骤](https://wenku.baidu.com/view/39088ff2856a561252d36f4f.html)
+
 ## Cannot connect to license server system. 
 * [redhat安装synopsys软件（Installer_v3.0、SCL 11.5、vcs_mx_vH-2013.06等）](http://blog.sina.com.cn/s/blog_61e10f020101e3o7.html)
 * [Accessing Mentor FlexLM License Server via SSH Port Forwarding](https://tenthousandfailures.com/blog/2014/2/1/accessing-mentor-flexlm-license-server-via-ssh-port-forwarding)
 * [Determining the Correct FLEXnet hostid](https://www.synopsys.com/support/licensing-installation-computeplatforms/licensing/determining-the-correct-flexnet-hostid.html)
+
+## /lib/ld-linux.so.2: bad ELF interpreter: No such file or directory
+
+```
+yum -y install glibc.i686
+```
+
+* [How to fix /lib/ld-linux.so.2: bad ELF interpreter: No such file or directory](http://www.howtodoityourself.org/how-to-fix-libld-linux-so-2-bad-elf-interpreter-no-such-file-or-directory.html)
 
 # Trouble-shooting
 ## device not accepting address
