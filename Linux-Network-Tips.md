@@ -3,6 +3,36 @@
 * [How to Set Static IP Address and Configure Network in Linux](https://www.tecmint.com/set-add-static-ip-address-in-linux/)
 * [Linux Static IP Address Configuration](https://www.cyberciti.biz/faq/linux-configure-a-static-ip-address-tutorial/)
 * [Linux Static IP Configuration](https://www.linode.com/docs/networking/linux-static-ip-configuration/)
+* https://gist.github.com/fernandoaleman/2172388
+
+## CentOS
+
+`/etc/sysconfig/network-scripts/ifcfg-enp0s3`:
+
+```
+HWADDR=08:00:27:6C:FF:91
+TYPE=Ethernet
+BOOTPROTO=static
+DEFROUTE=yes
+PEERDNS=yes
+PEERROUTES=yes
+IPV4_FAILURE_FATAL=no
+IPADDR=192.168.0.88
+IPV6INIT=yes
+IPV6_AUTOCONF=yes
+IPV6_DEFROUTE=yes
+IPV6_PEERDNS=yes
+IPV6_PEERROUTES=yes
+IPV6_FAILURE_FATAL=no
+NAME=enp0s3
+UUID=ea68db6e-461e-427d-b9a8-bfcf6e1a4fc6
+ONBOOT=yes
+```
+
+* [Configure Static IP Address in CentOS](http://www.mustbegeek.com/configure-static-ip-address-in-centos/)
+* [How to configure a static IP address on CentOS 7 / RHEL 7](https://www.cyberciti.biz/faq/howto-setting-rhel7-centos-7-static-ip-configuration/)
+* [How to configure static ip address on CentOS 7](https://lintut.com/how-to-configure-static-ip-address-on-centos-7/)
+* https://wiki.centos.org/FAQ/CentOS7
 
 # Ethernet device not managed
 * https://askubuntu.com/questions/882806/ethernet-device-not-managed
