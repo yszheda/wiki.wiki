@@ -43,6 +43,7 @@ yum -y install glibc.i686
 ```
 
 * [How to fix /lib/ld-linux.so.2: bad ELF interpreter: No such file or directory](http://www.howtodoityourself.org/how-to-fix-libld-linux-so-2-bad-elf-interpreter-no-such-file-or-directory.html)
+* [CentOS 64 bit bad ELF interpreter](https://stackoverflow.com/questions/8328250/centos-64-bit-bad-elf-interpreter)
 
 # Trouble-shooting
 ## device not accepting address
