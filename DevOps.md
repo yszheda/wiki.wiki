@@ -13,6 +13,9 @@
 * [How To View and Configure Linux Logs on Ubuntu and Centos](https://www.digitalocean.com/community/tutorials/how-to-view-and-configure-linux-logs-on-ubuntu-and-centos)
 * https://help.ubuntu.com/community/LinuxLogFiles
 
+# WMIC (Windows Management Instrumentation Client)
+* [WMI client (WMIC) for Linux](https://www.krenger.ch/blog/wmi-commands-from-linux/)
+
 # Trouble-shooting
 ## device not accepting address
 * [How to fix "device not accepting address" error](https://paulphilippov.com/articles/how-to-fix-device-not-accepting-address-error)
