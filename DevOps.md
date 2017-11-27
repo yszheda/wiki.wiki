@@ -26,6 +26,11 @@ tar -xvf *.tar
 
 * [ARCHIVED: In Unix, how can I uncompress *.Z or *.tar.Z files?](https://kb.iu.edu/d/acsy)
 
+# Synopsys VCS©
+
+* [一个小时搞定VCS安装](http://www.eecourse.com/group/7/thread/267)
+
+
 # Trouble-shooting
 ## device not accepting address
 * [How to fix "device not accepting address" error](https://paulphilippov.com/articles/how-to-fix-device-not-accepting-address-error)
