@@ -22,4 +22,10 @@ yum update vim
 * [How to upgrade vim to version 8 on CentOS 7?](https://www.systutorials.com/qa/2544/how-to-upgrade-vim-to-version-8-on-centos-7)
 
 ## X window
+
+```
+yum groupinstall "X Window System"
+```
+
 * https://wiki.centos.org/HowTos/Xming
+* https://www.quora.com/How-can-I-install-X-Windows-on-CentOS-7
