@@ -8,3 +8,12 @@
 # Trouble shooting
 ## The system is running in low-graphics mode
 * [Ubuntu更新出现 The system is running in low-graphics mode解决](http://blog.sina.com.cn/s/blog_66439a3e0101bnce.html)
+
+## The driver installation is unable to locate the kernel source. Please make sure that the kernel source packages are installed and set up correctly. If you know that the kernel source packages are installed and set up correctly, you may pass the location of the kernel source with the '--kernel-source-path' flag.
+
+```
+sudo yum install epel-release
+yum install --enablerepo=epel dkms
+```
+
+* https://stackoverflow.com/questions/38016466/installing-cuda-7-5-on-centos-7-unable-to-locate-the-kernel-source
