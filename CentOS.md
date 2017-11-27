@@ -20,3 +20,6 @@ yum update vim
 ```
 
 * [How to upgrade vim to version 8 on CentOS 7?](https://www.systutorials.com/qa/2544/how-to-upgrade-vim-to-version-8-on-centos-7)
+
+## X window
+* https://wiki.centos.org/HowTos/Xming
