@@ -1,5 +1,7 @@
 # Cache
 
+* [L1，L2，L3 Cache究竟在哪里？](https://zhuanlan.zhihu.com/p/31422201)
+
 ## Types of Caches
 * Direct mapping: a memory value can only be placed at a single corresponding location in the cache.
 * Set-associative mapping: a memory value can be placed in any location of a set in the cache.
