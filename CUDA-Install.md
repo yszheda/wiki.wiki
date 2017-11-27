@@ -17,3 +17,32 @@ yum install --enablerepo=epel dkms
 ```
 
 * https://stackoverflow.com/questions/38016466/installing-cuda-7-5-on-centos-7-unable-to-locate-the-kernel-source
+
+## PAM authentication failed, cannot start X server
+
+`/etc/pam.d/xserver`:
+
+```
+#%PAM-1.0
+auth sufficient pam_rootok.so
+#auth required pam_console.so
+auth sufficient pam_permit.so
+account sufficient pam_permit.so
+session optional pam_keyinit.so force revoke
+```
+
+* [[SOLVED] CentOS 6.4: Cannot run startx as non-root user](https://www.centos.org/forums/viewtopic.php?t=4743)
+* [PAM authentication failed, cannot start X server](https://listman.redhat.com/archives/pam-list/2001-December/msg00069.html)
+
+## kernel: NVRM: API mismatch
+### CentOS
+
+```
+yum erase kmod-nvidia nvidia-x11-drv
+yum install kmod-nvidia nvidia-x11-drv
+```
+
+* http://centosfaq.org/centos/nvidia-error/
+
+## NVIDIA(0): Failed to initialize the nvidia kernel module
+* [(EE) NVIDIA(0): Failed to initialize the nvidia kernel module](https://www.linuxquestions.org/questions/slackware-14/ee-nvidia-0-failed-to-initialize-the-nvidia-kernel-module-250076/)
