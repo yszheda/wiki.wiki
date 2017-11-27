@@ -45,6 +45,14 @@ yum -y install glibc.i686
 * [How to fix /lib/ld-linux.so.2: bad ELF interpreter: No such file or directory](http://www.howtodoityourself.org/how-to-fix-libld-linux-so-2-bad-elf-interpreter-no-such-file-or-directory.html)
 * [CentOS 64 bit bad ELF interpreter](https://stackoverflow.com/questions/8328250/centos-64-bit-bad-elf-interpreter)
 
+## lib64ld-lsb-x86-64.so.3: bad ELF interpreter
+```
+yum -y install redhat-lsb
+```
+
+* [Lmutil error: lib64ld-lsb-x86-64.so.3: bad ELF interpreter](https://knowledge.autodesk.com/support/maya/troubleshooting/caas/sfdcarticles/sfdcarticles/Lmutil-error-lib64ld-lsb-x86-64-so-3-bad-ELF-interpreter.html)
+
+
 # Trouble-shooting
 ## device not accepting address
 * [How to fix "device not accepting address" error](https://paulphilippov.com/articles/how-to-fix-device-not-accepting-address-error)
