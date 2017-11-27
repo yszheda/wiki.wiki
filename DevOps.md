@@ -15,6 +15,7 @@
 
 # WMIC (Windows Management Instrumentation Client)
 * [WMI client (WMIC) for Linux](https://www.krenger.ch/blog/wmi-commands-from-linux/)
+* [Installing wmic on Ubuntu 16.04 LTS](https://askubuntu.com/questions/885407/installing-wmic-on-ubuntu-16-04-lts)
 
 # Trouble-shooting
 ## device not accepting address
