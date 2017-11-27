@@ -17,6 +17,15 @@
 * [WMI client (WMIC) for Linux](https://www.krenger.ch/blog/wmi-commands-from-linux/)
 * [Installing wmic on Ubuntu 16.04 LTS](https://askubuntu.com/questions/885407/installing-wmic-on-ubuntu-16-04-lts)
 
+# Uncompress
+
+```
+uncompress *.Z
+tar -xvf *.tar
+```
+
+* [ARCHIVED: In Unix, how can I uncompress *.Z or *.tar.Z files?](https://kb.iu.edu/d/acsy)
+
 # Trouble-shooting
 ## device not accepting address
 * [How to fix "device not accepting address" error](https://paulphilippov.com/articles/how-to-fix-device-not-accepting-address-error)
