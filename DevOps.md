@@ -29,7 +29,7 @@ tar -xvf *.tar
 # Synopsys VCS©
 
 * [一个小时搞定VCS安装](http://www.eecourse.com/group/7/thread/267)
-
+* [synopsys_DC for Ubuntu10.04安装步骤](https://wenku.baidu.com/view/39088ff2856a561252d36f4f.html)
 
 # Trouble-shooting
 ## device not accepting address
