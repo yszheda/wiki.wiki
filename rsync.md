@@ -1,3 +1,5 @@
+* [HOWTO - Using rsync to move a mountain of data](https://www.linux.com/blog/howto-using-rsync-move-mountain-data)
+
 # port
 ```
 rsync -avreH --progress 'ssh -p Port' root@remoteip:/remotepath/ /localpath/
@@ -6,6 +8,12 @@ rsync -avreH --progress 'ssh -p Port' root@remoteip:/remotepath/ /localpath/
 * [Rsync使用非ssh默认端口从远程服务器同步文件到本地](http://blog.csdn.net/donglynn/article/details/53997163)
 * [rsync 端口更换(默认873)](http://www.jb51.net/article/18557.htm)
 
+# Optimize
+* [rsync的几种优化应用方案](http://blog.csdn.net/onlyforcloud/article/details/46971101)
+* [rsync速度优化](http://www.huilog.com/?p=592)
+* [rsync配置及优化](http://www.th7.cn/system/lin/201703/207610.shtml)
+* [Optimizing rsync for transferring huge files quickly](https://serverfault.com/questions/386657/optimizing-rsync-for-transferring-huge-files-quickly)
+* [Maximizing rsync performance and throughput - directly-connected gigabit servers](https://serverfault.com/questions/590230/maximizing-rsync-performance-and-throughput-directly-connected-gigabit-servers)
 
 # Trouble-shooting
 ## rsync: connection unexpectedly closed (0 bytes received so far)
