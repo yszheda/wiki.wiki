@@ -1,14 +1,20 @@
 # Synopsys VCS©
 
+
+
+## Install Trouble-shooting
+
 * [一个小时搞定VCS安装](http://www.eecourse.com/group/7/thread/267)
 * [synopsys_DC for Ubuntu10.04安装步骤](https://wenku.baidu.com/view/39088ff2856a561252d36f4f.html)
+* [VCS安装](http://blog.csdn.net/hemmingway/article/details/44896519)
+* [使用 synopsys vcs 的问题列表及解决方法](http://besky.me/2016/3/error-list-and-solutions-of-synopsys-vcs-useage)
 
-## Cannot connect to license server system. 
+### Cannot connect to license server system. 
 * [redhat安装synopsys软件（Installer_v3.0、SCL 11.5、vcs_mx_vH-2013.06等）](http://blog.sina.com.cn/s/blog_61e10f020101e3o7.html)
 * [Accessing Mentor FlexLM License Server via SSH Port Forwarding](https://tenthousandfailures.com/blog/2014/2/1/accessing-mentor-flexlm-license-server-via-ssh-port-forwarding)
 * [Determining the Correct FLEXnet hostid](https://www.synopsys.com/support/licensing-installation-computeplatforms/licensing/determining-the-correct-flexnet-hostid.html)
 
-## /lib/ld-linux.so.2: bad ELF interpreter: No such file or directory
+### /lib/ld-linux.so.2: bad ELF interpreter: No such file or directory
 
 ```
 yum -y install glibc.i686
@@ -17,14 +23,15 @@ yum -y install glibc.i686
 * [How to fix /lib/ld-linux.so.2: bad ELF interpreter: No such file or directory](http://www.howtodoityourself.org/how-to-fix-libld-linux-so-2-bad-elf-interpreter-no-such-file-or-directory.html)
 * [CentOS 64 bit bad ELF interpreter](https://stackoverflow.com/questions/8328250/centos-64-bit-bad-elf-interpreter)
 
-## lib64ld-lsb-x86-64.so.3: bad ELF interpreter
+### lib64ld-lsb-x86-64.so.3: bad ELF interpreter
+
 ```
 yum -y install redhat-lsb
 ```
 
 * [Lmutil error: lib64ld-lsb-x86-64.so.3: bad ELF interpreter](https://knowledge.autodesk.com/support/maya/troubleshooting/caas/sfdcarticles/sfdcarticles/Lmutil-error-lib64ld-lsb-x86-64-so-3-bad-ELF-interpreter.html)
 
-## snpslmd exited with status 0 signal = 17
+### snpslmd exited with status 0 signal = 17
 
 * [[原创] 安装SYNOPSYS LICENSE 报错，请专家帮忙！](http://bbs.eetop.cn/thread-440734-1-1.html)
 
