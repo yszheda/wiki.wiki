@@ -1,6 +1,17 @@
 # Synopsys VCS©
 
+## Compile
 
+```
+-j<n>
+```
+
+```
+# x为0或者1，快速编译
+vcs -lca -fastcomp=<x>
+```
+
+* [求教：VCS仿真加速的方法！](http://xilinx.eetop.cn/viewthread-338090)
 
 ## Install Trouble-shooting
 
