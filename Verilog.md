@@ -69,3 +69,6 @@ grub2-mkconfig -o /boot/grub2/grub.cfg
 
 * [CentOS 7下网卡重新命名](http://www.linuxidc.com/Linux/2014-07/104537.htm)
 * [关于CentOS 6.X下修改网卡名称的方法](http://www.linuxidc.com/Linux/2014-02/96941.htm)
+
+### dve.exe: error while loading shared libraries: libtermcap.so.2: cannot open shared object file: No such file or directory
+* https://centos.pkgs.org/6/centos-x86_64/compat-libtermcap-2.0.8-49.el6.x86_64.rpm.html
