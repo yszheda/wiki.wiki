@@ -39,3 +39,6 @@ yum groupinstall "X Window System"
 
 * https://wiki.centos.org/HowTos/Xming
 * https://www.quora.com/How-can-I-install-X-Windows-on-CentOS-7
+
+# Monitor
+* [[CentOS 0005] CentOS性能监控工具](http://www.cnblogs.com/me-sa/articles/2077660.html)
