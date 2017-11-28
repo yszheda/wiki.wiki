@@ -14,6 +14,7 @@ rsync -avreH --progress 'ssh -p Port' root@remoteip:/remotepath/ /localpath/
 * [rsync配置及优化](http://www.th7.cn/system/lin/201703/207610.shtml)
 * [Optimizing rsync for transferring huge files quickly](https://serverfault.com/questions/386657/optimizing-rsync-for-transferring-huge-files-quickly)
 * [Maximizing rsync performance and throughput - directly-connected gigabit servers](https://serverfault.com/questions/590230/maximizing-rsync-performance-and-throughput-directly-connected-gigabit-servers)
+* [rsync增量传输大文件优化技巧](https://yq.aliyun.com/ziliao/65742)
 
 # Trouble-shooting
 ## rsync: connection unexpectedly closed (0 bytes received so far)
