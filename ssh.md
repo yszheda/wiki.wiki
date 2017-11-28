@@ -19,6 +19,14 @@ ssh-copy-id user@my.server.com
 
 * https://stackoverflow.com/questions/10341032/scp-with-port-number-specified
 
+# X Window
+* [CentOS - difference between ssh -X and startx, and starting a gui](https://superuser.com/questions/26356/centos-difference-between-ssh-x-and-startx-and-starting-a-gui/26415)
+* [[SOLVED] xinit/startx through SSH?](https://bbs.archlinux.org/viewtopic.php?id=194064)
+* [Startx over SSH](https://www.raspberrypi.org/forums/viewtopic.php?f=91&t=45135)
+* [Startx via SSH questions.](https://www.linuxquestions.org/questions/linux-newbie-8/startx-via-ssh-questions-792751/)
+* [Remote x-server with ssh -X](https://askubuntu.com/questions/175902/remote-x-server-with-ssh-x)
+* [[ubuntu] startx over ssh](https://ubuntuforums.org/archive/index.php/t-1866578.html)
+
 # Trouble-shooting
 ## sshd re-exec requires execution with an absolute path
 ```
