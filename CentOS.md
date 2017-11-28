@@ -40,5 +40,15 @@ yum groupinstall "X Window System"
 * https://wiki.centos.org/HowTos/Xming
 * https://www.quora.com/How-can-I-install-X-Windows-on-CentOS-7
 
+## Desktop Enviornment (DE)
+
+```
+yum -y groupinstall "KDE desktop" "X Window System" "Fonts"
+
+yum -y groupinstall "GNOME Desktop" "Graphical Administration Tools"
+```
+
+* [Installing Gnome/KDE (GUI) on Ubuntu/CentOS](https://www.vultr.com/docs/installing-gnome-kde-gui-on-ubuntu-centos)
+
 # Monitor
 * [[CentOS 0005] CentOS性能监控工具](http://www.cnblogs.com/me-sa/articles/2077660.html)
