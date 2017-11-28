@@ -75,3 +75,7 @@ grub2-mkconfig -o /boot/grub2/grub.cfg
 
 ### lmstat cannot connect to lmgrd
 `/etc/hosts`
+
+### nLint
+* qtwebkit-devel.x86_64
+* motif-devel.x86_64
