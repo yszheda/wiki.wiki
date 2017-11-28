@@ -17,6 +17,10 @@ rsync -avreH --progress 'ssh -p Port' root@remoteip:/remotepath/ /localpath/
 * [Maximizing rsync performance and throughput - directly-connected gigabit servers](https://serverfault.com/questions/590230/maximizing-rsync-performance-and-throughput-directly-connected-gigabit-servers)
 * [rsync增量传输大文件优化技巧](https://yq.aliyun.com/ziliao/65742)
 
+----
+* [How to troubleshoot latency between 2 linux hosts](https://serverfault.com/questions/445077/how-to-troubleshoot-latency-between-2-linux-hosts/445087#445087)
+
+
 # Security
 * [rsync配置安全优化](https://www.linuxea.com/968.html)
 
