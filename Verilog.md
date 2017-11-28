@@ -76,6 +76,12 @@ grub2-mkconfig -o /boot/grub2/grub.cfg
 ### lmstat cannot connect to lmgrd
 `/etc/hosts`
 
-### nLint
-* qtwebkit-devel.x86_64
-* motif-devel.x86_64
+# nLint
+
+* Install:
+* * qtwebkit-devel.x86_64
+* * motif-devel.x86_64
+
+```
+        libQtSolutions_MotifExtension-2.7.so.1 => not found
+```
