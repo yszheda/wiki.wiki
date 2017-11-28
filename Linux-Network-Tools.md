@@ -65,6 +65,8 @@ $ ss -xa
 * [手把手教你用Sar诊断问题](https://huoding.com/2016/12/02/561)
 * [《sar访谈》-linux命令五分钟系列之二十九](http://roclinux.cn/?p=1647)
 * [Generate CPU, Memory & I/O report using SAR command](https://www.linuxtechi.com/generate-cpu-memory-io-report-sar-command/)
+* [Howto install sar & ksar system activity info in centos and Fedora](https://www.unixmen.com/howto-install-sar-a-ksar-system-activity-info-in-centos-and-fedora/)
+* [centos 下安装监控工具 sar,iostat](http://blog.csdn.net/bjbs_270/article/details/4639635)
 
 # `traceroute`
 * [[转]Traceroute网络排障实用指南（1）](http://www.cnblogs.com/ld1226/p/6202674.html)
