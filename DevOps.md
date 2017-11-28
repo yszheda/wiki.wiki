@@ -2,11 +2,23 @@
 * [让开发自动化系列专栏](https://www.gitbook.com/book/wizardforcel/ibm-j-ap)
 * [deployment-tool-ansible-puppet-chef-salt.md](https://gist.github.com/jaceklaskowski/bd3d06489ec004af6ed9)
 
-# Hardware
-* [Linux 查看系统硬件信息(实例详解)](http://www.cnblogs.com/ggjucheng/archive/2013/01/14/2859613.html)
 
 # Blog
 * [冬大少爷的程序世界](https://pure-earth-7284.herokuapp.com/)
+
+
+# Hardware
+* [Linux 查看系统硬件信息(实例详解)](http://www.cnblogs.com/ggjucheng/archive/2013/01/14/2859613.html)
+
+
+# User / Group Management
+```
+echo username:new_password | chpasswd
+```
+
+* [How to automatically add user account AND password with a Bash script?](https://stackoverflow.com/questions/2150882/how-to-automatically-add-user-account-and-password-with-a-bash-script)
+* https://www.cyberciti.biz/faq/how-to-use-chmod-and-chown-command/
+* https://wiki.archlinux.org/index.php/Users_and_groups
 
 # Printer
 * https://wiki.archlinux.org/index.php/CUPS
