@@ -82,6 +82,20 @@ grub2-mkconfig -o /boot/grub2/grub.cfg
 * * qtwebkit-devel.x86_64
 * * motif-devel.x86_64
 
+## libQtSolutions_MotifExtension-2.7.so.1 => not found
+
 ```
-        libQtSolutions_MotifExtension-2.7.so.1 => not found
+setenv LD_LIBRARY_PATH/export/tool/SpringSoft/laker/2011.06/platform/LINUX/bin/LD_LIBRARY_PATH
+setenv LD_LIBRARY_PATH/export/tool/SpringSoft/laker/2011.06/platform/LINUX64/bin/LD_LIBRARY_PATH
+
+執行32位元 /export/tool/SpringSoft/laker/2011.06/platform/LINUX/bin/laker &
+執行64位元 /export/tool/SpringSoft/laker/2011.06/platform/LINUX64/bin/laker&
+```
+
+* http://bbs.eetop.cn/thread-317975-4-1.html
+
+`/etc/ld.so.conf`:
+```
+include ld.so.conf.d/*.conf
+/opt/software/verdi/platform/LINUX64/bin/
 ```
