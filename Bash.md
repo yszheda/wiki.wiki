@@ -4,6 +4,9 @@
 # Tools
 * [ShellCheck – A Tool That Shows Warnings and Suggestions for Shell Scripts](https://www.tecmint.com/shellcheck-shell-script-code-analyzer-for-linux/)
 
+# Tip Docs
+* [Linux 中高效编写 Bash 脚本的 10 个技巧](https://zhuanlan.zhihu.com/p/27450075)
+
 
 # echo line break #
 * http://stackoverflow.com/questions/3005963/how-can-i-have-a-newline-in-a-string-in-sh
