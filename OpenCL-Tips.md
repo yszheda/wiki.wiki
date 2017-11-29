@@ -3,6 +3,7 @@
 * [Offline Compiler for OpenGL ES shaders and OpenCL kernels](https://developer.arm.com/products/software-development-tools/graphics-development-tools/mali-offline-compiler)
 * https://community.arm.com/graphics/f/discussions/3305/is-there-an-opencl-performance-guide-for-mali
 * https://www.gitbook.com/book/chenxiaowei/heterogeneous-computing-with-opencl2-0/details
+* [机器学习的新捷径：通过 SYCL 在 GPU 上加速 C++](https://zhuanlan.zhihu.com/p/27383571)
 
 # Install
 * [Getting Started with OpenCL on Android](http://arrayfire.com/getting-started-with-opencl-on-android/)
