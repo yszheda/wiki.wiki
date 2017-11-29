@@ -5,6 +5,9 @@
 * http://neuralnetworksanddeeplearning.com
 * [SEE](https://see.stanford.edu)
 
+------
+* [值得收藏的 27 个机器学习的小抄](https://zhuanlan.zhihu.com/p/28467910)
+
 # Courses
 * [Machine Learning course by Andrew Ng](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=MachineLearning)
 * [Machine Learning course - recorded at a live broadcast from Caltech](https://work.caltech.edu/telecourse.html)
