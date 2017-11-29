@@ -84,3 +84,6 @@ $ ss -xa
 
 # `bmon`
 * [bmon：Linux 下一个强大的网络带宽监视和调试工具](https://zhuanlan.zhihu.com/p/26307811)
+
+# `nmap`
+* [用 NMAP 探测操作系统](https://zhuanlan.zhihu.com/p/27655551)
