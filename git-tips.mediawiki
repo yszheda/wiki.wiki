@@ -311,6 +311,9 @@ $ git read-tree
 $ git index-pack
 ```
 
+== fsck ==
+* [如何恢复丢弃的 git stash 数据](https://zhuanlan.zhihu.com/p/28948567)
+
 == Trouble Shooting ==
 === git error: RPC failed; curl 56 GnuTLS ===
 * https://stackoverflow.com/questions/38378914/git-error-rpc-failed-curl-56-gnutls
