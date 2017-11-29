@@ -26,6 +26,7 @@ echo username:new_password | chpasswd
 # Log
 * [How To View and Configure Linux Logs on Ubuntu and Centos](https://www.digitalocean.com/community/tutorials/how-to-view-and-configure-linux-logs-on-ubuntu-and-centos)
 * https://help.ubuntu.com/community/LinuxLogFiles
+* [`lnav`：Linux 下一个基于控制台的高级日志文件查看器](https://zhuanlan.zhihu.com/p/26489556)
 
 # WMIC (Windows Management Instrumentation Client)
 * [WMI client (WMIC) for Linux](https://www.krenger.ch/blog/wmi-commands-from-linux/)
