@@ -6,7 +6,7 @@
 
 # Tip Docs
 * [Linux 中高效编写 Bash 脚本的 10 个技巧](https://zhuanlan.zhihu.com/p/27450075)
-
+* [关于 Linux 你可能不是非常了解的七件事](https://zhuanlan.zhihu.com/p/29896452)
 
 # echo line break #
 * http://stackoverflow.com/questions/3005963/how-can-i-have-a-newline-in-a-string-in-sh
