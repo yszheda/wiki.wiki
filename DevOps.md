@@ -13,6 +13,7 @@
 # File System
 * [如何在 Linux 中删除超大的（100-200GB）文件](https://zhuanlan.zhihu.com/p/27103604)
 * [pyinotify：在 Linux 中实时监控文件系统更改](https://zhuanlan.zhihu.com/p/26353329)
+* [Linux 的 EXT4 文件系统的历史、特性以及最佳实践](https://zhuanlan.zhihu.com/p/27875337)
 
 # User / Group Management
 ```
