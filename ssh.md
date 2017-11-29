@@ -1,5 +1,9 @@
 * [“Add correct host key in known_hosts” / multiple ssh host keys per hostname?](https://serverfault.com/questions/321167/add-correct-host-key-in-known-hosts-multiple-ssh-host-keys-per-hostname)
 
+# optimize login
+* [ssh 连接很慢的解决办法](http://blog.csdn.net/ablo_zhou/article/details/5074887)
+* [ssh 速度慢的问题](http://blog.csdn.net/huguohuan/article/details/6690346)
+
 # login without password
 ```
 ssh-copy-id user@my.server.com
