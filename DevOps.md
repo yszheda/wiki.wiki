@@ -10,6 +10,9 @@
 # Hardware
 * [Linux 查看系统硬件信息(实例详解)](http://www.cnblogs.com/ggjucheng/archive/2013/01/14/2859613.html)
 
+# File System
+* [如何在 Linux 中删除超大的（100-200GB）文件](https://zhuanlan.zhihu.com/p/27103604)
+
 # User / Group Management
 ```
 echo username:new_password | chpasswd
