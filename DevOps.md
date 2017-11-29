@@ -10,7 +10,6 @@
 # Hardware
 * [Linux 查看系统硬件信息(实例详解)](http://www.cnblogs.com/ggjucheng/archive/2013/01/14/2859613.html)
 
-
 # User / Group Management
 ```
 echo username:new_password | chpasswd
