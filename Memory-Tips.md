@@ -11,3 +11,4 @@
 # SRAM DRAM
 
 * [SRAM与SDRAM的区别](http://www.cnblogs.com/spartan/archive/2011/05/06/2038747.html)
+* [DRAM核心设计的新旧存取技术差异](http://www.eepw.com.cn/article/201711/371352.htm)
