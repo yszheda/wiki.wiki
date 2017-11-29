@@ -1,6 +1,10 @@
 * http://tldp.org/LDP/Bash-Beginners-Guide/html/index.html
 * http://www.tldp.org/LDP/abs/html/special-chars.html
 
+# Tools
+* [ShellCheck – A Tool That Shows Warnings and Suggestions for Shell Scripts](https://www.tecmint.com/shellcheck-shell-script-code-analyzer-for-linux/)
+
+
 # echo line break #
 * http://stackoverflow.com/questions/3005963/how-can-i-have-a-newline-in-a-string-in-sh
 * http://stackoverflow.com/questions/9139401/trying-to-embed-newline-in-a-variable-in-bash
