@@ -81,3 +81,6 @@ $ ss -xa
 
 # monitor 监控
 * [3 个简单、优秀的 Linux 网络监视器: `iftop` `nethogs` `vnstat`](https://zhuanlan.zhihu.com/p/30787331)
+
+# `bmon`
+* [bmon：Linux 下一个强大的网络带宽监视和调试工具](https://zhuanlan.zhihu.com/p/26307811)
