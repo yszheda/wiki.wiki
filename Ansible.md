@@ -124,6 +124,9 @@ tasks:
 * https://github.com/geerlingguy/ansible-vagrant-examples
 * https://github.com/yukimemi/ansible-playbook
 
+# docker
+* [使用 Ansible Container 构建和测试应用程序](https://zhuanlan.zhihu.com/p/31205204)
+
 # Trouble-shooting
 ## Failed to connect to the host via ssh
 ```
