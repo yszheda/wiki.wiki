@@ -138,7 +138,7 @@
 * * ***[[CA AQA Reading Notes]]***
 
 * ***[[Memory Tips]]***
-* ***[[Linux Disk Tools]]***
+* ***[[Linux Disk]]***
 * ***[[Linux Network Tips]]***
 * ***[[Linux Network Tools]]***
 * ***[[Linux kernel]]***
