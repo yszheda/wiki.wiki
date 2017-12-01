@@ -309,3 +309,8 @@ void process_2d_array_template(int (&array)[rows][cols])
 * http://www.ficksworkshop.com/blog/post/exporting-functions-and-namespaces
 * [error LNK2019: unresolved external symbol](https://www.daniweb.com/programming/software-development/threads/313690/error-lnk2019-unresolved-external-symbol)
 * [Unresolved external symbol on used defined namespace](https://cboard.cprogramming.com/cplusplus-programming/115412-unresolved-external-symbol-used-defined-namespace.html)
+
+## multiple definition of template specialization
+* put specialized implementation into .cpp rather then header file
+
+* [multiple definition of template specialization when using different objects](https://stackoverflow.com/questions/4445654/multiple-definition-of-template-specialization-when-using-different-objects)
