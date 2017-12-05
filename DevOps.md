@@ -46,6 +46,9 @@ tar -xvf *.tar
 
 * [ARCHIVED: In Unix, how can I uncompress *.Z or *.tar.Z files?](https://kb.iu.edu/d/acsy)
 
+# VNC
+* [How to Install and Configure VNC on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-16-04)
+
 # `systemd`
 * [Linux 系统开机启动项清理](https://zhuanlan.zhihu.com/p/29148642)
 
