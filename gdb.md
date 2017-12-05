@@ -19,6 +19,16 @@
 (gdb) catch throw
 ```
 
+# step
+
+```
+# step out
+(gdb) fin
+```
+
+* [How to step-into, step-over and step-out with GDB?](https://unix.stackexchange.com/questions/297982/how-to-step-into-step-over-and-step-out-with-gdb)
+* [Step out of current function with gdb](https://stackoverflow.com/questions/24712690/step-out-of-current-function-with-gdb)
+
 # debug shared library
 * [gdb: how to set breakpoints on future shared libraries with a --command flag](https://stackoverflow.com/questions/100444/gdb-how-to-set-breakpoints-on-future-shared-libraries-with-a-command-flag)
 
