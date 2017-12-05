@@ -2,6 +2,10 @@
 * [Octave简要语法记录](http://jinpf.github.io/2016/04/19/Octave-Tutorial/)
 * [Octave快速入门 ](http://blog.sina.com.cn/s/blog_61f013b80101ngga.html)
 
+# script
+## `pause`
+* [Showing the figure window with octave](https://stackoverflow.com/questions/36504314/showing-the-figure-window-with-octave)
+
 # plot
 * [Plotting and Graphics in Octave](https://mathblog.com/plotting-and-graphics-in-octave/)
 * [Displaying Error Bars in GNU Octave](https://mathblog.com/displaying-error-bars-in-gnu-octave/)
@@ -13,6 +17,8 @@
 * [Change Bar Graph Legend Color?](https://www.mathworks.com/matlabcentral/answers/137221-change-bar-graph-legend-color)
 * [How to add a legend for bar and line plot on one figure?](https://www.mathworks.com/matlabcentral/answers/245797-how-to-add-a-legend-for-bar-and-line-plot-on-one-figure)
 * [Legend in a bar plot in Matlab](https://stackoverflow.com/questions/14697525/legend-in-a-bar-plot-in-matlab)
+
+* [15.2.5 Multiple Plot Windows](https://www.gnu.org/software/octave/doc/v4.0.3/Multiple-Plot-Windows.html)
 
 ## annotations
 * [15.2.3 Plot Annotations](https://www.gnu.org/software/octave/doc/interpreter/Plot-Annotations.html)
