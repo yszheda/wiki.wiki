@@ -2,11 +2,44 @@
 * [Octave简要语法记录](http://jinpf.github.io/2016/04/19/Octave-Tutorial/)
 * [Octave快速入门 ](http://blog.sina.com.cn/s/blog_61f013b80101ngga.html)
 
+# Matrix
+## filter
+* [How can I filter the negative value?](https://cn.mathworks.com/matlabcentral/answers/36041-how-can-i-filter-the-negative-value)
+
+```
+   B = A.*(A>0);
+   C = A.*(A>0)*100 + A.*(A<0);
+```
+
+------
+
+
 # script
 ## `pause`
 * [Showing the figure window with octave](https://stackoverflow.com/questions/36504314/showing-the-figure-window-with-octave)
+* [How Surface Plot Data Relates to a Colormap](https://cn.mathworks.com/help/matlab/creating_plots/how-surface-plot-data-relates-to-a-colormap.html)
+
+# color
+* [How do I set a surf to one color (no gradient) in my matlab-plot?](https://stackoverflow.com/questions/492232/how-do-i-set-a-surf-to-one-color-no-gradient-in-my-matlab-plot)
+
+# multiple figures
+```
+figure(1)
+% plot
+figure(2)
+% plot
+```
+
+```
+% plot
+hold on
+% plot
+```
+
+* [Plotting two 3D figures (mesh,surf) - set different parameters](https://cn.mathworks.com/matlabcentral/answers/33080-plotting-two-3d-figures-mesh-surf-set-different-parameters)
 
 # plot
+* https://cn.mathworks.com/help/matlab/ref/plot.html
 * [Plotting and Graphics in Octave](https://mathblog.com/plotting-and-graphics-in-octave/)
 * [Displaying Error Bars in GNU Octave](https://mathblog.com/displaying-error-bars-in-gnu-octave/)
 
