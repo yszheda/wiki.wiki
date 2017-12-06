@@ -37,6 +37,9 @@
 * [打印STL容器中的内容](https://wizardforcel.gitbooks.io/100-gdb-tips/print-STL-container.html)
 * https://sourceware.org/gdb/wiki/STLSupport
 * [How to enable pretty printing for STL in GDB](https://codeyarns.com/2014/07/17/how-to-enable-pretty-printing-for-stl-in-gdb/)
+* [GDB printing STL data](https://stackoverflow.com/questions/26567110/gdb-printing-stl-data)
+* [gdb查看stl容器中的内容](http://blog.csdn.net/hitzhang/article/details/5355129)
+* [gdb pretty printer for stl throw a “TypeError”](https://stackoverflow.com/questions/24352541/gdb-pretty-printer-for-stl-throw-a-typeerror)
 
 # Trouble-shooting
 ## Could not attach to process. If your uid matches the uid of the target process, check the setting of /proc/sys/kernel/yama/ptrace_scope, or try again as the root user.
