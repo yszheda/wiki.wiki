@@ -27,6 +27,7 @@ echo username:new_password | chpasswd
 # `pkexec`
 * [Linux命令-2：强大的pkexec](http://www.itwendao.com/article/detail/15955.html)
 * [How do I run GUI applications as root by using pkexec?](https://unix.stackexchange.com/questions/203136/how-do-i-run-gui-applications-as-root-by-using-pkexec/203149)
+* [How to configure pkexec?](https://askubuntu.com/questions/287845/how-to-configure-pkexec)
 * https://www.freedesktop.org/software/polkit/docs/0.105/pkexec.1.html
 
 # Printer
