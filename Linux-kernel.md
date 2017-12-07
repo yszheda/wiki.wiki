@@ -18,3 +18,9 @@
 
 # __aeabi_unwind_cpp_pr0
 * https://stackoverflow.com/questions/9561481/error-linking-to-libgcc-a-when-cross-compiling-for-android-but-symbols-exists
+
+# clean linux kernel
+## Ubuntu
+* [ubuntu清除多余内核](http://www.cnblogs.com/xiangzi888/archive/2012/03/18/2404926.html)
+* [清理Ubuntu系统的缓存、垃圾、多余内核](http://tieba.baidu.com/p/2581554643?traceid=)
+* [清理ubuntu多余的内核](http://blackboy51.blog.163.com/blog/static/511359122010923883738/)
