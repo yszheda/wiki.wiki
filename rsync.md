@@ -1,6 +1,12 @@
 * [HOWTO - Using rsync to move a mountain of data](https://www.linux.com/blog/howto-using-rsync-move-mountain-data)
 * [Linux下同步工具inotify+rsync使用详解](https://segmentfault.com/a/1190000002427568)
 
+-----
+* [rsync 同步文件重复拷贝问题](http://kodango.com/rsync-always-copy-files)
+* [linux rsync 同步文件夹](http://wocclyl.blog.163.com/blog/static/4622350420109195222541/)
+* [Ignore existing files or update only newer files with rsync](https://www.electrictoolbox.com/rsync-ignore-existing-update-newer/)
+* [force rsync to overwrite files at destination even if they're newer](https://unix.stackexchange.com/questions/79678/force-rsync-to-overwrite-files-at-destination-even-if-theyre-newer)
+
 # port
 ```
 rsync -avreH --progress 'ssh -p Port' root@remoteip:/remotepath/ /localpath/
