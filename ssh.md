@@ -32,6 +32,7 @@ ssh-copy-id user@my.server.com
 * [Startx via SSH questions.](https://www.linuxquestions.org/questions/linux-newbie-8/startx-via-ssh-questions-792751/)
 * [Remote x-server with ssh -X](https://askubuntu.com/questions/175902/remote-x-server-with-ssh-x)
 * [[ubuntu] startx over ssh](https://ubuntuforums.org/archive/index.php/t-1866578.html)
+* [how to ssh and port forward X11](https://www.experts-exchange.com/questions/21277122/how-to-ssh-and-port-forward-X11.html)
 
 # Trouble-shooting
 ## sshd re-exec requires execution with an absolute path
