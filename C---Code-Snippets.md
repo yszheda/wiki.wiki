@@ -1,3 +1,63 @@
+# template class operator
+
+```
+// member functions
+complex& operator= (const T& val);
+complex& operator+= (const T& val);
+complex& operator-= (const T& val);
+complex& operator*= (const T& val);
+complex& operator/= (const T& val);
+
+complex& operator= (const complex& rhs);
+
+template<class X> complex& operator= (const complex<X>& rhs);
+template<class X> complex& operator+= (const complex<X>& rhs);
+template<class X> complex& operator-= (const complex<X>& rhs);
+template<class X> complex& operator*= (const complex<X>& rhs);
+template<class X> complex& operator/= (const complex<X>& rhs);
+
+// non-member functions
+
+template<class T> complex<T> operator+(const complex<T>& lhs, const complex<T>& rhs);
+template<class T> complex<T> operator+(const complex<T>& lhs, const T& val);
+template<class T> complex<T> operator+(const T& val, const complex<T>& rhs);
+
+template<class T> complex<T> operator-(const complex<T>& lhs, const complex<T>& rhs);
+template<class T> complex<T> operator-(const complex<T>& lhs, const T& val);
+template<class T> complex<T> operator-(const T& val, const complex<T>& rhs);
+
+template<class T> complex<T> operator*(const complex<T>& lhs, const complex<T>& rhs);
+template<class T> complex<T> operator*(const complex<T>& lhs, const T& val);
+template<class T> complex<T> operator*(const T& val, const complex<T>& rhs);
+
+template<class T> complex<T> operator/(const complex<T>& lhs, const complex<T>& rhs);
+template<class T> complex<T> operator/(const complex<T>& lhs, const T& val);
+template<class T> complex<T> operator/(const T& val, const complex<T>& rhs);
+
+template<class T> complex<T> operator+(const complex<T>& rhs);
+template<class T> complex<T> operator-(const complex<T>& rhs);
+
+bool operator==(const complex<T>& lhs, const complex<T>& rhs);
+bool operator==(const complex<T>& lhs, const T& val);
+bool operator==(const T& val, const complex<T>& rhs);
+
+bool operator!=(const complex<T>& lhs, const complex<T>& rhs);
+bool operator!=(const complex<T>& lhs, const T& val);
+bool operator!=(const T& val, const complex<T>& rhs);
+
+template<class T, class charT, class traits>
+  basic_istream<charT,traits>&
+    operator>> (basic_istream<charT,traits>& istr, complex<T>& rhs);
+template<class T, class charT, class traits>
+  basic_ostream<charT,traits>&
+    operator<< (basic_ostream<charT,traits>& ostr, const complex<T>& rhs);
+```
+
+* https://gcc.gnu.org/onlinedocs/gcc-4.6.3/libstdc++/api/a00812_source.html
+* http://www.cplusplus.com/reference/complex/complex/operators/
+* [A True C++ Complex Number Class](http://people.cedarville.edu/Employee/kshomper/cs1220_web/lecture_notes/true_complex_number_class.htm)
+* http://en.cppreference.com/w/cpp/numeric/complex
+
 # Bit operations
 
 ## popcount
