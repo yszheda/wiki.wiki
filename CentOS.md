@@ -58,3 +58,7 @@ yum -y groupinstall "GNOME Desktop" "Graphical Administration Tools"
 * [CentOS7运行报错kernel:NMI watchdog: BUG: soft lockup - CPU#0 stuck for 26s](https://www.cnblogs.com/vmtauto/p/7427913.html)
 * [CPU 出现soft lockup的解决办法](http://blog.csdn.net/zgl07/article/details/46493421)
 * [ubuntu16.04死机,log里反复有NMI watchdog: BUG: soft lockup - CPU#6](http://forum.ubuntu.org.cn/viewtopic.php?t=485465)
+* [CentOS7运行报错kernel:NMI watchdog: BUG: soft lockup - CPU#0 stuck for 26s](http://www.dongcoder.com/detail-652854.html)
+* [What does “kernel:NMI watchdog: BUG: soft lockup” followed by other errors mean?](https://unix.stackexchange.com/questions/216959/what-does-kernelnmi-watchdog-bug-soft-lockup-followed-by-other-errors-mean)
+* [报错kernel:NMI watchdog: BUG: soft lockup - CPU#0 stuck for 26s](http://www.cnblogs.com/nulige/p/8000490.html)
+* [linux内核线程死锁或死循环（soft lockup）之后如何让系统宕机重启](http://blog.csdn.net/fivedoumi/article/details/50865106)
