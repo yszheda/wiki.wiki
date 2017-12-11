@@ -62,3 +62,4 @@ yum -y groupinstall "GNOME Desktop" "Graphical Administration Tools"
 * [What does “kernel:NMI watchdog: BUG: soft lockup” followed by other errors mean?](https://unix.stackexchange.com/questions/216959/what-does-kernelnmi-watchdog-bug-soft-lockup-followed-by-other-errors-mean)
 * [报错kernel:NMI watchdog: BUG: soft lockup - CPU#0 stuck for 26s](http://www.cnblogs.com/nulige/p/8000490.html)
 * [linux内核线程死锁或死循环（soft lockup）之后如何让系统宕机重启](http://blog.csdn.net/fivedoumi/article/details/50865106)
+* [NMI watchdog: BUG: soft lockup - CPU#2 stuck for 23s! [plymouthd:305]](https://askubuntu.com/questions/875173/nmi-watchdog-bug-soft-lockup-cpu2-stuck-for-23s-plymouthd305)
