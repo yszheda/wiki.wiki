@@ -1,3 +1,7 @@
+# bashrc
+* [What's the equivalent of .bashrc for CentOS?](https://superuser.com/questions/943348/whats-the-equivalent-of-bashrc-for-centos)
+* [Where is the system profile that gets sourced at login on CentOS 5.8?](https://unix.stackexchange.com/questions/36762/where-is-the-system-profile-that-gets-sourced-at-login-on-centos-5-8)
+
 # version
 ```
 cat /etc/centos-release
