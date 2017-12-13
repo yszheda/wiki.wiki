@@ -90,3 +90,11 @@ PermitRootLogin
 
 
 * [ssh connection fails with and without rsa keys](https://askubuntu.com/questions/556440/ssh-connection-fails-with-and-without-rsa-keys)
+
+## Bad owner or permissions on  ~/.ssh/config
+```
+chown $USER ~/.ssh/config
+chmod 644 ~/.ssh/config
+```
+
+* [ssh returns “Bad owner or permissions on ~/.ssh/config”](https://serverfault.com/questions/253313/ssh-returns-bad-owner-or-permissions-on-ssh-config)
