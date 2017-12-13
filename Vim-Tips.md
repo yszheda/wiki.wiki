@@ -30,6 +30,29 @@
 * [How to edit binary files with Vim?](https://vi.stackexchange.com/questions/343/how-to-edit-binary-files-with-vim)
 * [Display file in binary format](https://stackoverflow.com/questions/8953369/display-file-in-binary-format)
 
+# reload config
+```
+" open .vimrc in vim
+:so %
+```
+
+* [How do you reload your .vimrc file without restarting vim?](https://superuser.com/questions/132029/how-do-you-reload-your-vimrc-file-without-restarting-vim)
+
+# search visual selection
+```
+xnoremap * :<C-u>call <SID>VSetSearch()<CR>/<C-R>=@/<CR><CR>
+xnoremap # :<C-u>call <SID>VSetSearch()<CR>?<C-R>=@/<CR><CR>
+function! s:VSetSearch()
+let temp = @s
+norm! gv"sy
+let @/ = '\V' . substitute(escape(@s, '/\'), '\n', '\\n', 'g')
+let @s = temp
+endfunction
+```
+
+* [Visual selection basics](http://vim.wikia.com/wiki/Search_and_replace_in_a_visual_selection)
+* [Search for visually selected text](http://vim.wikia.com/wiki/Search_for_visually_selected_text)
+
 # Trouble shooting
 ## not highlight in visual mode (tmux)
 `~/.tmux.conf`:
