@@ -52,6 +52,7 @@ endfunction
 
 * [Visual selection basics](http://vim.wikia.com/wiki/Search_and_replace_in_a_visual_selection)
 * [Search for visually selected text](http://vim.wikia.com/wiki/Search_for_visually_selected_text)
+* [Search from Visual Select in VIM?](https://stackoverflow.com/questions/16783017/search-from-visual-select-in-vim)
 
 # Trouble shooting
 ## not highlight in visual mode (tmux)
