@@ -1,8 +1,11 @@
 # References
 * http://www.veryarm.com/
 * [22个ARM常用概念](http://www.veryarm.com/475.html)
+* [big.LITTLE架构是什么？](http://www.veryarm.com/1057.html)
 
-# Serial Comparison
+-------
+
+# CPU Comparison
 * [ARM内核全解析，从ARM7,ARM9到Cortex-A7,A8,A9,A12,A15到Cortex-A53,A57](http://www.myir-tech.com/resource/448.asp)
 * [ARM Cortex-A5 A7 A8 A9 A12 A15 A17内核比较](http://www.veryarm.com/1025.html)
 * [ARM Linux BenchMark](http://tonyho.github.io/ARM%20Linux%20BenchMark.html)
