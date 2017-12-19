@@ -1,6 +1,9 @@
 # References
 * [The Linux Kernel Module Programming Guide](https://linux.die.net/lkmpg/index.html)
 
+# 启动参数
+* [Linux操作系统内核启动参数详细解析](https://yq.aliyun.com/articles/134701)
+
 # System call
 ## `exec`
 * [Please explain exec() function and its family](https://stackoverflow.com/questions/4204915/please-explain-exec-function-and-its-family)
