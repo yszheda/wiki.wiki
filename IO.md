@@ -1,11 +1,15 @@
-# minicom
+# com 串口
+## minicom
 * [linux minicom usb串口](http://blog.csdn.net/liang890319/article/details/8258518)
 * [Ubuntu安装配置串口通讯工具minicom&&cutecom](https://yq.aliyun.com/articles/47569)
 * [Minicom 使用初步](http://www.cnblogs.com/pied/archive/2012/04/10/2441021.html)
 * [minicom安装、配置、及使用中遇到问题](http://blog.csdn.net/xiaoyangger/article/details/8660828)
 * [linux超级终端minicom的使用方法](http://blog.csdn.net/bird67/article/details/2127235)
 
-# secureCRT
+## secureCRT
 * [secureCRT用串口连接mini2440方法](http://www.linuxidc.com/Linux/2011-10/44760.htm)
 * [让SecureCRT显示光标所在处（光标闪烁）](http://blog.sina.com.cn/s/blog_740ccd0401017ifr.html)
 * [SecureCRT让光标闪烁，确定其位置（转） ](http://blog.163.com/yanenshun@126/blog/static/1283881692012823114650339/)
+
+# JTAG
+* [JTAG调试原理](http://www.veryarm.com/1124.html)
