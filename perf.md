@@ -35,3 +35,7 @@
 
 # ARM
 * [交叉编译 perf for arm](http://freenix.blogcn.com/articles/%E4%BA%A4%E5%8F%89%E7%BC%96%E8%AF%91-perf-for-arm.html)
+
+# Flame Graph
+* [Flame Graphs](http://www.brendangregg.com/flamegraphs.html)
+* [The Flame Graph: This visualization of software execution is a new necessity for performance profiling and debugging.](http://queue.acm.org/detail.cfm?id=2927301)
