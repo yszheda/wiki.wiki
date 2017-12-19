@@ -1,4 +1,4 @@
-# com 串口
+# com
 ## minicom
 * [linux minicom usb串口](http://blog.csdn.net/liang890319/article/details/8258518)
 * [Ubuntu安装配置串口通讯工具minicom&&cutecom](https://yq.aliyun.com/articles/47569)
@@ -14,3 +14,6 @@
 # JTAG
 * [JTAG调试原理](http://www.veryarm.com/1124.html)
 * [JTAG JLink ULINK ST-LINK仿真器区别](http://www.veryarm.com/1114.html)
+
+# Flash
+* [NorFlash、NandFlash、eMMC比较区别](http://www.veryarm.com/1200.html)
