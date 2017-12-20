@@ -2,11 +2,13 @@
 * [FPGA入门到实战-录播课-上海V3学院](https://ke.qq.com/course/66019)
 * [Vivado 开发Soc FPGA入门到实战录播课-V3学院](https://ke.qq.com/course/88420)
 
------
+# Arithmetic
 
 * [A Formal Theory of RTL and Computer Arithmetic](http://www.russinoff.com/libman/top.html)
 
-
+## Booth's multiplication algorithm
+* https://en.wikipedia.org/wiki/Booth%27s_multiplication_algorithm
+* [Booth算法运算](https://wenku.baidu.com/view/7f4bae6acaaedd3383c4d3d3.html)
 
 # Synopsys VCS©
 
