@@ -89,6 +89,8 @@
 * * ***[[pthreads]]***
 
 
+* ***[[Verilog]]***
+
 
 * Android
 * * ***[[adb tips]]***
