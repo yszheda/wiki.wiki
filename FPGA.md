@@ -3,7 +3,7 @@
 * https://wiki.archlinux.org/index.php/Xilinx_Vivado
 * [Running Vivado on a CentOS 7 Virtual Machine](http://zedboard.org/content/running-vivado-centos-7-virtual-machine)
 * [Vivado HLS 简单上手](http://blog.michiru.me/post/vivado-hls-hands-on/)
-
+* [Running Vivado on Linux (Ubuntu)](http://mboers.github.io/zynq-notes/3-running-vivado/)
 
 
 # Synopsys VCS©
