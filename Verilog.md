@@ -2,6 +2,11 @@
 * [FPGA入门到实战-录播课-上海V3学院](https://ke.qq.com/course/66019)
 * [Vivado 开发Soc FPGA入门到实战录播课-V3学院](https://ke.qq.com/course/88420)
 
+-----
+
+* [A Formal Theory of RTL and Computer Arithmetic](http://www.russinoff.com/libman/top.html)
+
+
 
 # Synopsys VCS©
 
