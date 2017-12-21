@@ -89,7 +89,9 @@
 * * ***[[pthreads]]***
 
 
-* ***[[Verilog]]***
+* FPGA
+* * ***[[Verilog]]***
+* * ***[[FPGA Tools]]***
 
 
 * Android
