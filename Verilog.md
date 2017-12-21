@@ -6,6 +6,8 @@
 
 * [verilog 不可综合语句](http://www.cnblogs.com/Mrseven/articles/2247657.html)
 
+* [(原創) 深入探討blocking與nonblocking (SOC) (Verilog)](https://www.cnblogs.com/oomusou/archive/2010/07/30/blocking_vs_nonblocking.html)
+
 * [[笔记].等占空比分频器的几种写法.[Verilog]](http://www.cnblogs.com/yuphone/archive/2010/02/08/1666130.html)
 
 # Arithmetic
