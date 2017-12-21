@@ -107,3 +107,6 @@ setenv LD_LIBRARY_PATH/export/tool/SpringSoft/laker/2011.06/platform/LINUX64/bin
 include ld.so.conf.d/*.conf
 /opt/software/verdi/platform/LINUX64/bin/
 ```
+
+# WaveDrom
+* [WaveDrom 是一个非常棒的绘制时序图工具](http://blog.michiru.me/post/wavedrom-a-great-tool/)
