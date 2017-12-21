@@ -14,6 +14,8 @@
 # JTAG
 * [JTAG调试原理](http://www.veryarm.com/1124.html)
 * [JTAG JLink ULINK ST-LINK仿真器区别](http://www.veryarm.com/1114.html)
+* https://elinux.org/JTAG
+* [Debugging the Linux kernel with JTAG](https://www.embedded.com/design/operating-systems/4207333/Debugging-the-Linux-kernel-with-JTAG)
 
 # Flash
 * [NorFlash、NandFlash、eMMC比较区别](http://www.veryarm.com/1200.html)
