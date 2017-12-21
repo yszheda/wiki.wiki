@@ -6,6 +6,10 @@
 * [Running Vivado on Linux (Ubuntu)](http://mboers.github.io/zynq-notes/3-running-vivado/)
 
 
+* [Vivado Hardware Server Linux + Cable drivers](https://forums.xilinx.com/t5/Installation-and-Licensing/Vivado-Hardware-Server-Linux-Cable-drivers/td-p/660086)
+* [Xilinx Vivado on Linux](https://www.reddit.com/r/FPGA/comments/528br9/xilinx_vivado_on_linux/)
+
+
 # Synopsys VCS©
 
 ## Compile
