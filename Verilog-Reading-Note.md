@@ -30,9 +30,9 @@
 > * Myth: “Using the $display command with nonblocking assignments does not work”
 > * Truth: Nonblocking assignments are updated after all $display commands
 
-> Myth: “#0 forces an assignment to the end of a time step”
-> Truth: #0 forces an assignment to the "inactive events queue"
-> Guideline: Use $strobe to display values that have been assigned using nonblocking assignments.
+> * Myth: “#0 forces an assignment to the end of a time step”
+> * Truth: #0 forces an assignment to the "inactive events queue"
+> * Guideline: Use $strobe to display values that have been assigned using nonblocking assignments.
 
-> Myth: “Making multiple nonblocking assignments to the same variable in the same always block is undefined”
-> Truth: Making multiple nonblocking assignments to the same variable in the same always block is defined by the Verilog Standard. The last nonblocking assignment to the same variable wins!
+> * Myth: “Making multiple nonblocking assignments to the same variable in the same always block is undefined”
+> * Truth: Making multiple nonblocking assignments to the same variable in the same always block is defined by the Verilog Standard. The last nonblocking assignment to the same variable wins!
