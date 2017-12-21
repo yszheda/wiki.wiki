@@ -4,6 +4,11 @@
 
 -------
 
+* http://nthucad.cs.nthu.edu.tw/~cthuang/courses/cs4120/
+* http://nthucad.cs.nthu.edu.tw/~cthuang/courses/cs4161/
+
+-------
+
 * [verilog 不可综合语句](http://www.cnblogs.com/Mrseven/articles/2247657.html)
 
 * [(原創) 深入探討blocking與nonblocking (SOC) (Verilog)](https://www.cnblogs.com/oomusou/archive/2010/07/30/blocking_vs_nonblocking.html)
