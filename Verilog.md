@@ -2,8 +2,11 @@
 * [FPGA入门到实战-录播课-上海V3学院](https://ke.qq.com/course/66019)
 * [Vivado 开发Soc FPGA入门到实战录播课-V3学院](https://ke.qq.com/course/88420)
 
+-------
 
 * [verilog 不可综合语句](http://www.cnblogs.com/Mrseven/articles/2247657.html)
+
+* [[笔记].等占空比分频器的几种写法.[Verilog]](http://www.cnblogs.com/yuphone/archive/2010/02/08/1666130.html)
 
 # Arithmetic
 
