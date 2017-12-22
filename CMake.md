@@ -3,6 +3,11 @@
 * [CMake 入门实战](http://www.hahack.com/codes/cmake/)
 * [CMAKE的使用](http://www.cnblogs.com/lidabo/p/3974305.html)
 
+# CFLAGS
+* [Disable -Werror for one of CMakeLists.txt](https://stackoverflow.com/questions/41182827/disable-werror-for-one-of-cmakelists-txt)
+* [disable -Werror ini configure file](https://stackoverflow.com/questions/8132594/disable-werror-ini-configure-file)
+* [Quick way to override -Werror flag?](https://stackoverflow.com/questions/11750988/quick-way-to-override-werror-flag)
+
 # include_directories
 * https://stackoverflow.com/questions/19981534/cmake-include-directories
 * https://stackoverflow.com/questions/6921695/how-can-i-build-a-c-project-with-multiple-interdependent-subdirectories
