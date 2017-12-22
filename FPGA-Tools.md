@@ -10,6 +10,9 @@
 * [Xilinx Vivado on Linux](https://www.reddit.com/r/FPGA/comments/528br9/xilinx_vivado_on_linux/)
 
 
+* [Embedded Design Hub - Software Development Kit (SDK)](https://www.xilinx.com/support/documentation-navigation/design-hubs/dh0015-sdk-hub.html)
+
+
 # Synopsys VCS©
 
 ## Compile
