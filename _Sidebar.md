@@ -19,7 +19,6 @@
 * * ***[[Visual Studio]]***
 * * ***[[SystemTap]]***
 * * ***[[Doxygen]]***
-* * ***[[autotools autoconf automake]]***
 
 * ***[[DevOps]]***
 * * ***[[Docker]]***
@@ -107,7 +106,7 @@
 * Build Tools
 * * ***[[CMake]]***
 * * ***[[SCons]]***
-
+* * ***[[autotools autoconf automake]]***
 
 * Devboard
 * * ***[[Firefly RK3288]]***
