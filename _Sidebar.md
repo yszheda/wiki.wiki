@@ -107,6 +107,7 @@
 * * ***[[CMake]]***
 * * ***[[SCons]]***
 * * ***[[autotools autoconf automake]]***
+* * ***[[qmake]]***
 
 * Devboard
 * * ***[[Firefly RK3288]]***
