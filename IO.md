@@ -11,6 +11,12 @@
 * [让SecureCRT显示光标所在处（光标闪烁）](http://blog.sina.com.cn/s/blog_740ccd0401017ifr.html)
 * [SecureCRT让光标闪烁，确定其位置（转） ](http://blog.163.com/yanenshun@126/blog/static/1283881692012823114650339/)
 
+## copy
+* [File transfer over a serial line](https://superuser.com/questions/278483/file-transfer-over-a-serial-line)
+* [Copy text in minicom doesn't get copied completely](https://stackoverflow.com/questions/17360580/copy-text-in-minicom-doesnt-get-copied-completely)
+* [How can I transfer a binary file using minicom and a serial connection?](https://askubuntu.com/questions/628949/how-can-i-transfer-a-binary-file-using-minicom-and-a-serial-connection)
+
+
 # JTAG
 * [JTAG调试原理](http://www.veryarm.com/1124.html)
 * [JTAG JLink ULINK ST-LINK仿真器区别](http://www.veryarm.com/1114.html)
