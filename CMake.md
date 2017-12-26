@@ -3,6 +3,13 @@
 * [CMake 入门实战](http://www.hahack.com/codes/cmake/)
 * [CMAKE的使用](http://www.cnblogs.com/lidabo/p/3974305.html)
 
+# compiler
+```
+set(CMAKE_C_COMPILER "gcc")
+set(CMAKE_CXX_COMPILER "g++")
+```
+* [How can I make CMake use GCC instead of Clang on Mac OS X?](https://stackoverflow.com/questions/24380456/how-can-i-make-cmake-use-gcc-instead-of-clang-on-mac-os-x)
+
 # CFLAGS
 * [Disable -Werror for one of CMakeLists.txt](https://stackoverflow.com/questions/41182827/disable-werror-for-one-of-cmakelists-txt)
 * [disable -Werror ini configure file](https://stackoverflow.com/questions/8132594/disable-werror-ini-configure-file)
