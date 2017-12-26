@@ -314,3 +314,10 @@ void process_2d_array_template(int (&array)[rows][cols])
 * put specialized implementation into .cpp rather then header file
 
 * [multiple definition of template specialization when using different objects](https://stackoverflow.com/questions/4445654/multiple-definition-of-template-specialization-when-using-different-objects)
+
+
+## there are no arguments to 'memcpy' that depend on a template parameter, so a declaration of 'memcpy' must be available
+* gcc取消头文件多层关联，需加入头文件声明，参考：https://gcc.gnu.org/onlinedocs/gcc/Name-lookup.html
+* [linux编译中error: no arguments depend on a template parameter, declaration of * must 解决](http://www.aichengxu.com/linux/6767960.htm)
+* [GCC compile error : declaration of ‘strlen’ must be available](https://stackoverflow.com/questions/1629503/gcc-compile-error-declaration-of-strlen-must-be-available)
+* [There are no arguments that depend on a template parameter](https://stackoverflow.com/questions/9941987/there-are-no-arguments-that-depend-on-a-template-parameter)
