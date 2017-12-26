@@ -18,3 +18,8 @@ dpkg -l | grep '^ii' | grep <>
 
 * [How can I find the version number of an installed package via dpkg?](https://askubuntu.com/questions/15452/how-can-i-find-the-version-number-of-an-installed-package-via-dpkg)
 * [How do I list all installed packages with specific version numbers?](https://askubuntu.com/questions/347555/how-do-i-list-all-installed-packages-with-specific-version-numbers)
+
+## mount: wrong fs type, bad option, bad superblock
+* [mount: wrong fs type, bad option, bad superblock](https://unix.stackexchange.com/questions/315063/mount-wrong-fs-type-bad-option-bad-superblock)
+* [Why do I get “wrong fs type, bad option, bad superblock” error?](https://askubuntu.com/questions/525243/why-do-i-get-wrong-fs-type-bad-option-bad-superblock-error/525246)
+* [mount: wrong fs type, bad option, bad superblock on . .](https://askubuntu.com/questions/523178/mount-wrong-fs-type-bad-option-bad-superblock-on)
