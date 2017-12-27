@@ -53,6 +53,8 @@ hold on
 
 * [15.2.5 Multiple Plot Windows](https://www.gnu.org/software/octave/doc/v4.0.3/Multiple-Plot-Windows.html)
 
+* [Displaying Mean and Covariance in GNUPlot](https://stackoverflow.com/questions/12681367/displaying-mean-and-covariance-in-gnuplot)
+
 ## annotations
 * [15.2.3 Plot Annotations](https://www.gnu.org/software/octave/doc/interpreter/Plot-Annotations.html)
 
