@@ -55,8 +55,25 @@ hold on
 
 * [Displaying Mean and Covariance in GNUPlot](https://stackoverflow.com/questions/12681367/displaying-mean-and-covariance-in-gnuplot)
 
+
 ## annotations
 * [15.2.3 Plot Annotations](https://www.gnu.org/software/octave/doc/interpreter/Plot-Annotations.html)
+
+
+# axis
+* [Matlab常用函数axes和axis](http://blog.csdn.net/q1302182594/article/details/8803774)
+
+## tick
+```
+figure;
+axes;
+axis([0 100 0 1000])
+set(gca,'XTick',0:20:100);
+set(gca,'YTick',0:200:1000);
+```
+
+* [Matlab坐标轴间隔怎么设定](http://www.ilovematlab.cn/thread-53577-1-1.html)
+* [Specify Axis Tick Values and Labels](https://cn.mathworks.com/help/matlab/creating_plots/change-tick-marks-and-tick-labels-of-graph-1.html)
 
 # IO
 ```
