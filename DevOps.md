@@ -81,3 +81,6 @@ $ sudo apt-get -f install
 ## autojump: invalid literal for float() 
 Restore `~/.local/share/autojump/autojump.txt.bak`:
 [invalid literal for float() #463](https://github.com/wting/autojump/issues/463)
+
+## random: nonblocking pool is initialized
+* [Is it usual Ubuntu 14.04.2 to take a long time at “random: nonblocking pool is initialized” step during boot process?](https://askubuntu.com/questions/672121/is-it-usual-ubuntu-14-04-2-to-take-a-long-time-at-random-nonblocking-pool-is-i)
