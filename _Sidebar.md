@@ -88,7 +88,7 @@
 * * ***[[pthreads]]***
 
 
-* FPGA
+* ***[[FPGA]]***
 * * ***[[Verilog]]***
 * * ***[[FPGA Tools]]***
 
