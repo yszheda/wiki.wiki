@@ -61,6 +61,10 @@ set(CMAKE_CXX_COMPILER "g++")
 * [How to detect c++11 support of a compiler with cmake](https://stackoverflow.com/questions/10984442/how-to-detect-c11-support-of-a-compiler-with-cmake)
 
 
+# `message`
+* https://cmake.org/cmake/help/v3.0/command/message.html
+
+
 # Trouble shooting
 ## Link static library
 * Use full path of library
