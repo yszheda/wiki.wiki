@@ -58,6 +58,12 @@ tar -xvf *.tar
 # `systemd`
 * [Linux 系统开机启动项清理](https://zhuanlan.zhihu.com/p/29148642)
 
+# `top`
+> %CPU -- CPU Usage : The percentage of your CPU that is being used by the process. By default, top displays this as a percentage of a single CPU. On multi-core systems, you can have percentages that are greater than 100%. For example, if 3 cores are at 60% use,  top will show a CPU use of 180%. See here for more information. You can toggle this behavior by hitting Shifti while top is running to show the overall percentage of available CPUs in use.
+
+* [Understanding %CPU while running top command [duplicate]](https://unix.stackexchange.com/questions/145247/understanding-cpu-while-running-top-command)
+* [Why is the CPU usage reported by top in Linux over 100%?](https://superuser.com/questions/174660/why-is-the-cpu-usage-reported-by-top-in-linux-over-100)
+
 # Trouble-shooting
 ## device not accepting address
 * [How to fix "device not accepting address" error](https://paulphilippov.com/articles/how-to-fix-device-not-accepting-address-error)
