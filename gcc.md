@@ -4,3 +4,4 @@
 
 # `-fno-rtti`
 * [-fno-rtti -fno-exceptions](http://blog.csdn.net/fyfcauc/article/details/39496621)
+* [When can compiling c++ without RTTI cause problems?](https://stackoverflow.com/questions/4486609/when-can-compiling-c-without-rtti-cause-problems)
