@@ -15,6 +15,7 @@
 
 ## Remote JTAG
 * [在远程服务器上完成本地设备的程序烧写和调试（基于vivado ,SDK软件）](http://www.cnblogs.com/jiandahao/p/5734388.html)
+* [Remote JTAG with Vivado](https://www.beyond-circuits.com/wordpress/2015/01/remote-jtag-with-vivado/)
 
 
 # Synopsys VCS©
