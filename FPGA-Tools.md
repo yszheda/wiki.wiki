@@ -13,6 +13,10 @@
 * [Embedded Design Hub - Software Development Kit (SDK)](https://www.xilinx.com/support/documentation-navigation/design-hubs/dh0015-sdk-hub.html)
 
 
+## Remote JTAG
+* [在远程服务器上完成本地设备的程序烧写和调试（基于vivado ,SDK软件）](http://www.cnblogs.com/jiandahao/p/5734388.html)
+
+
 # Synopsys VCS©
 
 ## Compile
