@@ -88,6 +88,11 @@
 * * ***[[pthreads]]***
 
 
+* ***[[Embedded Linux]]***
+* * ***[[v4l2 (Video For Linux Two)]]***
+
+
+
 * ***[[FPGA]]***
 * * ***[[Verilog]]***
 * * ***[[FPGA Tools]]***
