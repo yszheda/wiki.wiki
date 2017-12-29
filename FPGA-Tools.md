@@ -12,6 +12,9 @@
 
 * [Embedded Design Hub - Software Development Kit (SDK)](https://www.xilinx.com/support/documentation-navigation/design-hubs/dh0015-sdk-hub.html)
 
+## JTAG driver
+* [ubuntu vivado hardware manager 找不到板子，要安装JTAG驱动](http://blog.csdn.net/cirs_q/article/details/60777912)
+
 
 ## Remote JTAG
 * [在远程服务器上完成本地设备的程序烧写和调试（基于vivado ,SDK软件）](http://www.cnblogs.com/jiandahao/p/5734388.html)
