@@ -273,3 +273,7 @@ export LC_ALL=C
 * [Why do I get duplicated entries in my $PATH?](https://superuser.com/questions/135730/why-do-i-get-duplicated-entries-in-my-path)
 * [Remove duplicate $PATH entries with awk command](https://unix.stackexchange.com/questions/40749/remove-duplicate-path-entries-with-awk-command)
 * [How can I clean out duplicate entries from my PATH? [duplicate]](https://unix.stackexchange.com/questions/110042/how-can-i-clean-out-duplicate-entries-from-my-path)
+
+# `trap`
+* [DEBUG trap and PROMPT_COMMAND in Bash](https://seasonofcode.com/posts/debug-trap-and-prompt_command-in-bash.html)
+* http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_12_02.html
