@@ -8,3 +8,19 @@
 * [Linux之V4L2基础编程](http://www.cnblogs.com/emouse/archive/2013/03/04/2943243.html)
 
 * https://unix.stackexchange.com/questions/5452/manipulating-dev-video
+
+* [ioctl VIDIOC_QBUF,DQBUF和驱动交换一个buffer](http://blog.chinaunix.net/uid-25318628-id-2853821.html)
+
+# OpenCV
+
+* [基于V4L2+OPENCV的摄像头采集与图像处理方案](http://blog.csdn.net/b5w2p0/article/details/38473177)
+
+# Trouble shooting
+
+## VIDIOC_DQBUF
+
+* [用V4L2采集图像经常卡死在VIDIOC_DQBUF](http://blog.csdn.net/lucykingljj/article/details/43119305)
+* [v4l2API无法执行VIDIOC_DQBUF的问题](http://blog.csdn.net/haishuicqupt/article/details/41483345)
+
+* [linux下V4L2编程，ioctl VIDIOC_DQBUF时，为什么总是返回-1呢？如何解决？](http://bbs.csdn.net/topics/370218823)
+* [V4L2 ,VIDIOC_DQBUF,Invalid argument](http://blog.csdn.net/wind4study/article/details/54375301)
