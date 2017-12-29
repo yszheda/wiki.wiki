@@ -24,3 +24,6 @@
 
 * [linux下V4L2编程，ioctl VIDIOC_DQBUF时，为什么总是返回-1呢？如何解决？](http://bbs.csdn.net/topics/370218823)
 * [V4L2 ,VIDIOC_DQBUF,Invalid argument](http://blog.csdn.net/wind4study/article/details/54375301)
+
+### VIDIOC_DQBUF: Resource temporarily unavailable
+* [V4L2打开video设备注意（阻塞方式与非阻塞方式）](http://blog.csdn.net/swtooh/article/details/6509835/)
