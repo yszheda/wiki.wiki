@@ -27,3 +27,4 @@
 
 ### VIDIOC_DQBUF: Resource temporarily unavailable
 * [V4L2打开video设备注意（阻塞方式与非阻塞方式）](http://blog.csdn.net/swtooh/article/details/6509835/)
+* [摄像头采集图片mjpeg 可以 YUYV不行](http://www.tarenacn.com/Csjxy/1487034034004.html)
