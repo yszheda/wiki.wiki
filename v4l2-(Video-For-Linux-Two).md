@@ -11,6 +11,8 @@
 
 * [ioctl VIDIOC_QBUF,DQBUF和驱动交换一个buffer](http://blog.chinaunix.net/uid-25318628-id-2853821.html)
 
+* [基于V4L2摄像头采集图片程序设计](http://blog.csdn.net/morixinguan/article/details/52602004)
+
 # OpenCV
 
 * [基于V4L2+OPENCV的摄像头采集与图像处理方案](http://blog.csdn.net/b5w2p0/article/details/38473177)
