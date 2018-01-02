@@ -7,6 +7,10 @@
 * [Ignore existing files or update only newer files with rsync](https://www.electrictoolbox.com/rsync-ignore-existing-update-newer/)
 * [force rsync to overwrite files at destination even if they're newer](https://unix.stackexchange.com/questions/79678/force-rsync-to-overwrite-files-at-destination-even-if-theyre-newer)
 
+* [Rsync (Remote Sync): 10 Practical Examples of Rsync Command in Linux](https://www.tecmint.com/rsync-local-remote-file-synchronization-commands/)
+* [rsync同步时，删除目标目录比源目录多余文件的方法（--delete）](http://www.cnblogs.com/kevingrace/p/5766139.html)
+* [What are the differences between the rsync delete options?](https://superuser.com/questions/156664/what-are-the-differences-between-the-rsync-delete-options)
+
 # port
 ```
 rsync -avreH --progress 'ssh -p Port' root@remoteip:/remotepath/ /localpath/
