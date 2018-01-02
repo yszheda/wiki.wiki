@@ -5,3 +5,8 @@
 
 * https://stackoverflow.com/questions/14001910/what-is-this-denormal-data-about-c
 * [CUDA Pro Tip: Flush Denormals with Confidence](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-flush-denormals-confidence/)
+
+# shift
+* https://linux.die.net/man/3/ldexpf
+* [Left shift Float type](https://stackoverflow.com/questions/9315539/left-shift-float-type)
+* [How to perform a bitwise operation on floating point numbers](https://stackoverflow.com/questions/1723575/how-to-perform-a-bitwise-operation-on-floating-point-numbers)
