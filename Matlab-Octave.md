@@ -75,7 +75,9 @@ set(gca,'YTick',0:200:1000);
 * [Matlab坐标轴间隔怎么设定](http://www.ilovematlab.cn/thread-53577-1-1.html)
 * [Specify Axis Tick Values and Labels](https://cn.mathworks.com/help/matlab/creating_plots/change-tick-marks-and-tick-labels-of-graph-1.html)
 * [How do I control axis tick labels, limits, and axes tick locations?](https://cn.mathworks.com/matlabcentral/answers/92565-how-do-i-control-axis-tick-labels-limits-and-axes-tick-locations)
-
+* [Matlab设置网格线密度（坐标精度）](https://www.bbsmax.com/A/1O5EwZynz7/)
+* [matlab 设置坐标轴的有效数字](http://www.cnblogs.com/zjgtan/archive/2013/03/23/2977292.html)
+* [Matlab坐标修改 gca](http://blog.sina.com.cn/s/blog_531bb7630100y43v.html)
 
 # IO
 ```
