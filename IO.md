@@ -25,3 +25,8 @@
 
 # Flash
 * [NorFlash、NandFlash、eMMC比较区别](http://www.veryarm.com/1200.html)
+
+# I2C
+* https://en.wikipedia.org/wiki/I%C2%B2C
+* https://baike.baidu.com/item/I2C%E6%80%BB%E7%BA%BF
+* [诸如SPI、 I2C、USART等协议有什么共同点和区别啊？什么时候该用什么？](https://www.zhihu.com/question/22079830)
