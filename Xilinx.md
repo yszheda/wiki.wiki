@@ -1,6 +1,7 @@
 * https://github.com/Xilinx/embeddedsw
 
 # Interrupt
+* [Learn ZYNQ Programming(1)](http://www.cnblogs.com/shenerguang/p/3730047.html)
 * [Run you first gpio-ps interrupt application](http://www.cnblogs.com/dragen/p/3141898.html)
 * [Interrupt Controller Documentation and Example](http://ecen330wiki.groups.et.byu.net/wiki/doku.php?id=interrupt_controller_documentation_and_example)
 * [PL-PS FPGA Interrupt for FreeRTOS](https://sourceforge.net/p/freertos/discussion/382005/thread/d0774f70/)
