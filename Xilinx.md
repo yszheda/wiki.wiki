@@ -6,5 +6,7 @@
 * [PL-PS FPGA Interrupt for FreeRTOS](https://sourceforge.net/p/freertos/discussion/382005/thread/d0774f70/)
 * [第十三章 ZYNQ-MIZ702 PL中断请求](http://www.cnblogs.com/milinker/p/5906004.html)
 
+* [让 Linux 接收来自 PL 的自定义中断信号](http://power.21ic.com/poc/technical/201709/57558.html)
+
 # Timer
 * [Implementing the Zynq SoC's Private Timer: Adam Taylor’s MicroZed Chronicles Part 15](https://forums.xilinx.com/t5/Xcell-Daily-Blog/Implementing-the-Zynq-SoC-s-Private-Timer-Adam-Taylor-s-MicroZed/ba-p/402203)
