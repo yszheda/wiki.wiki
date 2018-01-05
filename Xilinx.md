@@ -26,3 +26,5 @@
 * [Vivado IP集成器（IPI）基本设计流程](http://blog.fpgaplayer.com/2017/02/08/vivadobase-ipi-1/)
 * [Vivado IP集成器（IPI）必知必会IP核](http://blog.fpgaplayer.com/2017/02/08/vivadobase-ipi-2/)
 * [zc702-自定义AXI-IP核实验](http://blog.csdn.net/shushm/article/details/49536845)
+* [Creating a custom IP block in Vivado](http://www.fpgadeveloper.com/2014/08/creating-a-custom-ip-block-in-vivado.html)
+* [Creating a custom AXI-Streaming IP in Vivado](http://www.fpgadeveloper.com/2017/11/creating-a-custom-axi-streaming-ip-in-vivado.html)
