@@ -17,3 +17,7 @@
 * [Xilinx Zynq器件要点（3）](http://blog.csdn.net/haoxingheng/article/details/41920957)
 * ["30年---我与赛灵思FPGA的故事”：ZYNQ-7000使用总结（6）——AXI接口简述](http://xilinx.eetrend.com/blog/7320)
 * [【OpenHW参赛手记】AXI-Stream接口开发详细流程](http://blog.csdn.net/kkk584520/article/details/9290069)
+
+# IP core
+* [Vivado IP集成器（IPI）基本设计流程](http://blog.fpgaplayer.com/2017/02/08/vivadobase-ipi-1/)
+* [Vivado IP集成器（IPI）必知必会IP核](http://blog.fpgaplayer.com/2017/02/08/vivadobase-ipi-2/)
