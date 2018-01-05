@@ -1,6 +1,10 @@
 * https://github.com/Xilinx/embeddedsw
 
-# Interrupt
+# BSP
+
+* [ZYNQ上手教程1-软硬件协同设计流程](http://blog.fpgaplayer.com/2017/02/26/zynqflow-1/)
+
+## Interrupt
 * [Learn ZYNQ Programming(1)](http://www.cnblogs.com/shenerguang/p/3730047.html)
 * [Run you first gpio-ps interrupt application](http://www.cnblogs.com/dragen/p/3141898.html)
 * [Interrupt Controller Documentation and Example](http://ecen330wiki.groups.et.byu.net/wiki/doku.php?id=interrupt_controller_documentation_and_example)
@@ -10,10 +14,10 @@
 
 * [让 Linux 接收来自 PL 的自定义中断信号](http://power.21ic.com/poc/technical/201709/57558.html)
 
-# Timer
+## Timer
 * [Implementing the Zynq SoC's Private Timer: Adam Taylor’s MicroZed Chronicles Part 15](https://forums.xilinx.com/t5/Xcell-Daily-Blog/Implementing-the-Zynq-SoC-s-Private-Timer-Adam-Taylor-s-MicroZed/ba-p/402203)
 
-# AXI
+## AXI
 * [Xilinx Zynq器件要点（3）](http://blog.csdn.net/haoxingheng/article/details/41920957)
 * ["30年---我与赛灵思FPGA的故事”：ZYNQ-7000使用总结（6）——AXI接口简述](http://xilinx.eetrend.com/blog/7320)
 * [【OpenHW参赛手记】AXI-Stream接口开发详细流程](http://blog.csdn.net/kkk584520/article/details/9290069)
