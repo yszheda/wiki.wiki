@@ -11,6 +11,7 @@
 * [PL-PS FPGA Interrupt for FreeRTOS](https://sourceforge.net/p/freertos/discussion/382005/thread/d0774f70/)
 * [第十三章 ZYNQ-MIZ702 PL中断请求](http://www.cnblogs.com/milinker/p/5906004.html)
 * [Problem understending interrupt handling example in The Zynq Book](https://electronics.stackexchange.com/questions/305820/problem-understending-interrupt-handling-example-in-the-zynq-book)
+* [Scu gic in depth – 1](http://www.cnblogs.com/dragen/archive/2013/06/11/3131957.html)
 
 * [让 Linux 接收来自 PL 的自定义中断信号](http://power.21ic.com/poc/technical/201709/57558.html)
 
