@@ -23,3 +23,11 @@ dpkg -l | grep '^ii' | grep <>
 * [mount: wrong fs type, bad option, bad superblock](https://unix.stackexchange.com/questions/315063/mount-wrong-fs-type-bad-option-bad-superblock)
 * [Why do I get “wrong fs type, bad option, bad superblock” error?](https://askubuntu.com/questions/525243/why-do-i-get-wrong-fs-type-bad-option-bad-superblock-error/525246)
 * [mount: wrong fs type, bad option, bad superblock on . .](https://askubuntu.com/questions/523178/mount-wrong-fs-type-bad-option-bad-superblock-on)
+
+## lightdm
+* [How do I change the default session for when using auto-logins?](https://askubuntu.com/questions/62833/how-do-i-change-the-default-session-for-when-using-auto-logins)
+### failed to start session
+* [How To Fix Failed To Start Session At Ubuntu Login](http://sourcedigit.com/16407-how-to-fix-failed-to-start-session-at-ubuntu-login/)
+* [“Failed to start session” after interrupted upgrade to 14.04](https://askubuntu.com/questions/450567/failed-to-start-session-after-interrupted-upgrade-to-14-04)
+* [Failed to start session after upgrade to 14.04](https://ubuntuforums.org/showthread.php?t=2217895)
+* [“Failed to start session” for main and guest accounts [duplicate]](https://askubuntu.com/questions/912621/failed-to-start-session-for-main-and-guest-accounts)
