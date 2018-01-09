@@ -26,6 +26,10 @@ dpkg -l | grep '^ii' | grep <>
 
 ## lightdm
 * [How do I change the default session for when using auto-logins?](https://askubuntu.com/questions/62833/how-do-i-change-the-default-session-for-when-using-auto-logins)
+## login
+* `rm ~/.Xauthority`
+* [lightdm登录重复循环](http://forum.ubuntu.com.cn/viewtopic.php?f=77&t=386091)
+
 ### failed to start session
 * [How To Fix Failed To Start Session At Ubuntu Login](http://sourcedigit.com/16407-how-to-fix-failed-to-start-session-at-ubuntu-login/)
 * [“Failed to start session” after interrupted upgrade to 14.04](https://askubuntu.com/questions/450567/failed-to-start-session-after-interrupted-upgrade-to-14-04)
