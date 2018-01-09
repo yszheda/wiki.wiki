@@ -15,6 +15,8 @@
 
 * [让 Linux 接收来自 PL 的自定义中断信号](http://power.21ic.com/poc/technical/201709/57558.html)
 
+* [Zynq中断例程分析，带你熟知zynq中断执行过程](http://www.openhw.org/topic-1073)
+
 ## Timer
 * [Implementing the Zynq SoC's Private Timer: Adam Taylor’s MicroZed Chronicles Part 15](https://forums.xilinx.com/t5/Xcell-Daily-Blog/Implementing-the-Zynq-SoC-s-Private-Timer-Adam-Taylor-s-MicroZed/ba-p/402203)
 
