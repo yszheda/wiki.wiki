@@ -108,6 +108,12 @@ void IRQInterrupt(void)
 
 -----
 
+
+# Device Tree
+* [A Tutorial on the Device Tree (Zynq) -- Part IV](http://xillybus.com/tutorials/device-tree-zynq-4)
+
+
+
 ## Timer
 * [Implementing the Zynq SoC's Private Timer: Adam Taylor’s MicroZed Chronicles Part 15](https://forums.xilinx.com/t5/Xcell-Daily-Blog/Implementing-the-Zynq-SoC-s-Private-Timer-Adam-Taylor-s-MicroZed/ba-p/402203)
 
