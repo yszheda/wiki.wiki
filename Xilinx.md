@@ -18,6 +18,8 @@
 
 * [让 Linux 接收来自 PL 的自定义中断信号](http://power.21ic.com/poc/technical/201709/57558.html)
 
+* [Zynq的中断号在dts中的表示](http://blog.csdn.net/jackyard/article/details/30485841)
+
 -----
 * [[!] Zynq中断例程分析，带你熟知zynq中断执行过程](http://www.openhw.org/topic-1073)
 
