@@ -1,4 +1,5 @@
 * https://github.com/Xilinx/embeddedsw
+* https://forums.xilinx.com/
 * http://www.openhw.org/
 
 # BSP
