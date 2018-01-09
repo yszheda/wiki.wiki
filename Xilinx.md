@@ -20,6 +20,8 @@
 
 * [Zynq的中断号在dts中的表示](http://blog.csdn.net/jackyard/article/details/30485841)
 
+* [How to change the interrupt trigger type to "Rising/Falling edge triggered"?](http://zedboard.org/content/how-change-interrupt-trigger-type-risingfalling-edge-triggered)
+
 -----
 * [[!] Zynq中断例程分析，带你熟知zynq中断执行过程](http://www.openhw.org/topic-1073)
 
