@@ -150,3 +150,7 @@ APP_STL := gnustl_static
 # cross compile
 * [Cross compilation for ARM based Linux systems](https://docs.opencv.org/2.4/doc/tutorials/introduction/crosscompilation/arm_crosscompile_with_cmake.html)
 * [Installing OpenCV on Debian Linux](https://indranilsinharoy.com/2012/11/01/installing-opencv-on-linux/)
+
+## `imread` not implemented
+* [cross compiling opencv with gtk](http://answers.opencv.org/question/23096/cross-compiling-opencv-with-gtk/)
+* https://www.zhihu.com/question/263917089
