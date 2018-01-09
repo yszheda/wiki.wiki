@@ -10,6 +10,18 @@
 * [ARM Cortex-A5 A7 A8 A9 A12 A15 A17内核比较](http://www.veryarm.com/1025.html)
 * [ARM Linux BenchMark](http://tonyho.github.io/ARM%20Linux%20BenchMark.html)
 
+-------
+# Architect
+## GIC (Generic Interrupt Controller)
+* [Linux 中断(irq)控制器以及device tree设置](http://www.aichengxu.com/linux/8488943.htm)
+* [linux kernel的中断子系统之（七）：GIC代码分析](http://www.wowotech.net/linux_kenrel/gic_driver.html)
+* [linux-arm中断系统之GIC](http://blog.csdn.net/velanjun/article/details/8757862)
+* [linux kernel 中断子系统之（一）-- ARM GIC 硬件](http://blog.csdn.net/xiafeng1113/article/details/44998179)
+* [Linux 内核中断内幕](https://www.ibm.com/developerworks/cn/linux/l-cn-linuxkernelint/index.html)
+* [Linux中断（interrupt）子系统](http://www.aichengxu.com/linux/8488942.htm)
+
+-------
+
 # cross compile
 * https://community.arm.com/cn/f/discussions/5443/eclipse-neon
 * http://fedoraforum.org/forum/showthread.php?t=313869
