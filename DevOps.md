@@ -64,6 +64,12 @@ tar -xvf *.tar
 * [Understanding %CPU while running top command [duplicate]](https://unix.stackexchange.com/questions/145247/understanding-cpu-while-running-top-command)
 * [Why is the CPU usage reported by top in Linux over 100%?](https://superuser.com/questions/174660/why-is-the-cpu-usage-reported-by-top-in-linux-over-100)
 
+
+# grub
+## `nomodeset`
+* [nomodeset的作用](https://www.douban.com/note/343152353/)
+* [解决安装Ubuntu后，启动出现屏幕空白（全黑，无内容）](http://www.cnblogs.com/ericsun/archive/2011/08/02/2125468.html)
+
 # Trouble-shooting
 ## device not accepting address
 * [How to fix "device not accepting address" error](https://paulphilippov.com/articles/how-to-fix-device-not-accepting-address-error)
