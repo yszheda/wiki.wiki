@@ -25,3 +25,4 @@
 * [QImage 与 cv::Mat 之间的相互转换](http://blog.csdn.net/liyuanbhu/article/details/46662115)
 * [IplImage QImage Mat 格式互转](http://www.cnblogs.com/emouse/archive/2013/03/29/2988807.html)
 * [人脸识别系统开发(7) -- cv::Mat与QImage相互转换](http://blog.csdn.net/china_jeffery/article/details/78962939)
+* [How to convert QImage to opencv Mat](https://stackoverflow.com/questions/11886123/how-to-convert-qimage-to-opencv-mat)
