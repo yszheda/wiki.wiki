@@ -30,3 +30,11 @@
 * https://en.wikipedia.org/wiki/I%C2%B2C
 * https://baike.baidu.com/item/I2C%E6%80%BB%E7%BA%BF
 * [诸如SPI、 I2C、USART等协议有什么共同点和区别啊？什么时候该用什么？](https://www.zhihu.com/question/22079830)
+
+
+
+
+
+
+# Linux
+* [Linux下用文件IO的方式操作GPIO（/sys/class/gpio）](http://blog.sina.com.cn/s/blog_7880d3350102w2um.html)
