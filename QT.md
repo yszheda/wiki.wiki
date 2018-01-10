@@ -1,6 +1,12 @@
 # Install
 * https://wiki.qt.io/Install_Qt_5_on_Ubuntu
 
+# OpenCV
+* [How to link opencv in QtCreator and use Qt library](https://stackoverflow.com/questions/15881913/how-to-link-opencv-in-qtcreator-and-use-qt-library)
+* [Using OpenCV 3 on Qt Creator 3.2 (Qt 5.3)](http://rodrigoberriel.com/2014/11/using-opencv-3-qt-creator-3-2-qt-5-3/)
+* https://wiki.qt.io/OpenCV_with_Qt
+* [Building OpenCV for ARM Cortex-A8](http://processors.wiki.ti.com/index.php/Building_OpenCV_for_ARM_Cortex-A8)
+
 # API
 ## `QFileDialog`
 * [QT之文件对话框](http://www.cnblogs.com/ylan2009/archive/2012/05/06/2486606.html)
