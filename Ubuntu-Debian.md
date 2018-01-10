@@ -29,6 +29,7 @@ dpkg -l | grep '^ii' | grep <>
 ## login
 * `rm ~/.Xauthority`
 * [lightdm登录重复循环](http://forum.ubuntu.com.cn/viewtopic.php?f=77&t=386091)
+* [How To Re-Install Xorg Xserver Completely In Ubuntu](https://www.computersnyou.com/4945/re-install-xorg-xserver-completely-ubuntu/)
 
 ### failed to start session
 * [How To Fix Failed To Start Session At Ubuntu Login](http://sourcedigit.com/16407-how-to-fix-failed-to-start-session-at-ubuntu-login/)
