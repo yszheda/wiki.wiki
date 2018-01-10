@@ -6,6 +6,7 @@
 * [Using OpenCV 3 on Qt Creator 3.2 (Qt 5.3)](http://rodrigoberriel.com/2014/11/using-opencv-3-qt-creator-3-2-qt-5-3/)
 * https://wiki.qt.io/OpenCV_with_Qt
 * [Building OpenCV for ARM Cortex-A8](http://processors.wiki.ti.com/index.php/Building_OpenCV_for_ARM_Cortex-A8)
+* [Linux下移植OpenCV + Qt 到ARM(Tiny6410)总结](http://www.cnblogs.com/s_agapo/archive/2011/11/24/2262346.html)
 
 # API
 ## `QFileDialog`
