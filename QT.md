@@ -8,6 +8,10 @@
 * [Building OpenCV for ARM Cortex-A8](http://processors.wiki.ti.com/index.php/Building_OpenCV_for_ARM_Cortex-A8)
 * [Linux下移植OpenCV + Qt 到ARM(Tiny6410)总结](http://www.cnblogs.com/s_agapo/archive/2011/11/24/2262346.html)
 
+# MVC
+* http://doc.qt.io/archives/qt-4.8/model-view-programming.html
+* [细说Qt中的MVC （一）](https://www.tuicool.com/articles/UbYVRjE)
+
 # API
 ## `QFileDialog`
 * [QT之文件对话框](http://www.cnblogs.com/ylan2009/archive/2012/05/06/2486606.html)
@@ -15,3 +19,6 @@
 
 ## button
 * [QT 为按钮添加事件](http://blog.csdn.net/ly0303521/article/details/54097434)
+
+## `QImage`
+* [opencv cv::MAT 和 QT QImage 相互转化代码](http://www.cnitblog.com/schkui/archive/2013/09/05/88529.html)
