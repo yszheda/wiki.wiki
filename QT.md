@@ -22,3 +22,6 @@
 
 ## `QImage`
 * [opencv cv::MAT 和 QT QImage 相互转化代码](http://www.cnitblog.com/schkui/archive/2013/09/05/88529.html)
+* [QImage 与 cv::Mat 之间的相互转换](http://blog.csdn.net/liyuanbhu/article/details/46662115)
+* [IplImage QImage Mat 格式互转](http://www.cnblogs.com/emouse/archive/2013/03/29/2988807.html)
+* [人脸识别系统开发(7) -- cv::Mat与QImage相互转换](http://blog.csdn.net/china_jeffery/article/details/78962939)
