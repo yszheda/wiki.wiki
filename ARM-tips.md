@@ -72,6 +72,9 @@ strings /usr/lib/arm-linux-gnueabihf/libstdc++.so.6.0.19 | grep GLIBCXX
 * [libstdc++.so.6: version `GLIBCXX_3.4.20' not found](https://developer.ibm.com/answers/questions/184266/libstdcso6-version-glibcxx-3420-not-found.html)
 * [/usr/lib64/libstdc++.so.6: version `GLIBCXX_3.4.21 not found in amazon linux ami](https://unix.stackexchange.com/questions/378478/usr-lib64-libstdc-so-6-version-glibcxx-3-4-21-not-found-in-amazon-linux-ami)
 
+## libgomp.spec: No such file or directory
+* [Bug 33371 - gcc: libgomp.spec: No such file or directory](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=33371)
+
 ## glibc
 * [Should `arm-none-eabi-gcc` include a `stdio.h`?](https://askubuntu.com/questions/502815/should-arm-none-eabi-gcc-include-a-stdio-h)
 * [fedora20 arm-linux-gcc 找不到stdio.h头文件](http://tieba.baidu.com/p/3266476379)
