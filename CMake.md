@@ -33,6 +33,19 @@ set(CMAKE_CXX_COMPILER "g++")
 * [CMake交叉编译](http://blog.csdn.net/samssm/article/details/51479741)
 
 # DEBUG RELEASE
+```
+mkdir Release
+cd Release
+cmake -DCMAKE_BUILD_TYPE=Release ..
+make
+
+
+mkdir Debug
+cd Debug
+cmake -DCMAKE_BUILD_TYPE=Debug ..
+make
+```
+
 * [Change default value of CMAKE_CXX_FLAGS_DEBUG and friends in CMake](https://stackoverflow.com/questions/28732209/change-default-value-of-cmake-cxx-flags-debug-and-friends-in-cmake)
 * [ [Cmake] Setting different compiler flags for Debug vs Release builds ](https://cmake.org/pipermail/cmake/2003-October/004395.html)
 * [Debug vs Release in CMAKE](https://stackoverflow.com/questions/7724569/debug-vs-release-in-cmake)
