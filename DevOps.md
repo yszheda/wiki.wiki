@@ -76,6 +76,8 @@ tar -xvf *.tar
 * [probing EDD boot message stays for ten minutes on centos 6.6](https://serverfault.com/questions/708447/probing-edd-boot-message-stays-for-ten-minutes-on-centos-6-6)
 * [LiveUSB stuck after “Probing EDD” during boot](https://unix.stackexchange.com/questions/272701/liveusb-stuck-after-probing-edd-during-boot)
 * [Why does installation halt at the "Probing EDD" message on the Fujitsu PRIMERGY TX120 S2?](https://access.redhat.com/solutions/47621)
+* [Altering the default boot option on CentOS](https://unix.stackexchange.com/questions/28658/altering-the-default-boot-option-on-centos)
+* [How do I disable X at boot time so that the system boots in text mode?](https://askubuntu.com/questions/16371/how-do-i-disable-x-at-boot-time-so-that-the-system-boots-in-text-mode)
 
 # Trouble-shooting
 ## device not accepting address
@@ -97,3 +99,13 @@ Restore `~/.local/share/autojump/autojump.txt.bak`:
 
 ## random: nonblocking pool is initialized
 * [Is it usual Ubuntu 14.04.2 to take a long time at “random: nonblocking pool is initialized” step during boot process?](https://askubuntu.com/questions/672121/is-it-usual-ubuntu-14-04-2-to-take-a-long-time-at-random-nonblocking-pool-is-i)
+
+## Kernel panic - not syncing: UFS: Unable to mount root fs on unknown-block(0,0)
+* [Linux系统更新后启动异常](http://www.linuxdiyf.com/linux/27819.html)
+
+## boot in text console
+* [SysVinit to Systemd Cheatsheet](https://fedoraproject.org/wiki/SysVinit_to_Systemd_Cheatsheet)
+* [How to Change Runlevels (targets) in SystemD](https://www.tecmint.com/change-runlevels-targets-in-systemd/)
+* [Intro to Systemd Runlevels and Service Management Commands](https://www.linux.com/learn/intro-systemd-runlevels-and-service-management-commands)
+* [How to disable X server autostart in Debian Jessie?](https://unix.stackexchange.com/questions/264393/how-to-disable-x-server-autostart-in-debian-jessie)
+* https://wiki.archlinux.org/index.php/Systemd-boot
