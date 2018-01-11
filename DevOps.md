@@ -69,6 +69,13 @@ tar -xvf *.tar
 ## `nomodeset`
 * [nomodeset的作用](https://www.douban.com/note/343152353/)
 * [解决安装Ubuntu后，启动出现屏幕空白（全黑，无内容）](http://www.cnblogs.com/ericsun/archive/2011/08/02/2125468.html)
+## `console`
+* [How do I boot into true text mode?](https://askubuntu.com/questions/92276/how-do-i-boot-into-true-text-mode)
+* [GRUB in text-only mode?](https://superuser.com/questions/462092/grub-in-text-only-mode)
+## EDD
+* [probing EDD boot message stays for ten minutes on centos 6.6](https://serverfault.com/questions/708447/probing-edd-boot-message-stays-for-ten-minutes-on-centos-6-6)
+* [LiveUSB stuck after “Probing EDD” during boot](https://unix.stackexchange.com/questions/272701/liveusb-stuck-after-probing-edd-during-boot)
+* [Why does installation halt at the "Probing EDD" message on the Fujitsu PRIMERGY TX120 S2?](https://access.redhat.com/solutions/47621)
 
 # Trouble-shooting
 ## device not accepting address
