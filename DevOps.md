@@ -104,6 +104,7 @@ Restore `~/.local/share/autojump/autojump.txt.bak`:
 * [Linux系统更新后启动异常](http://www.linuxdiyf.com/linux/27819.html)
 
 ## boot in text console
+* [Linux Disable X Window System](https://www.cyberciti.biz/faq/linux-disable-x-windows-system/)
 * [SysVinit to Systemd Cheatsheet](https://fedoraproject.org/wiki/SysVinit_to_Systemd_Cheatsheet)
 * [How to Change Runlevels (targets) in SystemD](https://www.tecmint.com/change-runlevels-targets-in-systemd/)
 * [Intro to Systemd Runlevels and Service Management Commands](https://www.linux.com/learn/intro-systemd-runlevels-and-service-management-commands)
