@@ -58,3 +58,5 @@ cv::Mat QImage2Mat(QImage const& src)
 QString str;
 str.sprintf("%s %d", "string", 213);
 ```
+
+* [QString 使用 -- 输出， 数字 字符串 转换等](http://blog.csdn.net/yunccll/article/details/6861109)
