@@ -1,6 +1,15 @@
 # thread safe
 * [C++11 STL containers and thread safety](https://stackoverflow.com/questions/12931787/c11-stl-containers-and-thread-safety)
 
+# `istreambuf_iterator`
+```
+std::ifstream stream("mona-lisa.raw", std::ios::in | std::ios::binary);
+std::vector<uint8_t> contents((std::istreambuf_iterator<char>(stream)), std::istreambuf_iterator<char>());
+```
+
+* [How to read a binary file into a vector of unsigned chars](https://stackoverflow.com/questions/15138353/how-to-read-a-binary-file-into-a-vector-of-unsigned-chars)
+* [how to efficiently read a binary file into a vector C++](https://stackoverflow.com/questions/28707928/how-to-efficiently-read-a-binary-file-into-a-vector-c)
+
 # `ostream_iterator`
 ```cpp
 // ostream_iterator example
