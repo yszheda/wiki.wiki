@@ -32,6 +32,41 @@ cat /sys/devices/system/cpu/possible
 * [Android使用procrank和dumpsys meminfo分析内存占用情况](http://blog.csdn.net/deng0zhaotai/article/details/34848929)
 * [Android 分析应用程序占用native内存](http://blog.csdn.net/typename/article/details/13189495)
 
+* [How do I discover memory usage of my application in Android?](https://stackoverflow.com/questions/2298208/how-do-i-discover-memory-usage-of-my-application-in-android)
+-----
+* [How to find memory usage of my android application written C++ using NDK](https://stackoverflow.com/questions/17109284/how-to-find-memory-usage-of-my-android-application-written-c-using-ndk)
+* https://developer.android.com/reference/android/os/Debug.html#getNativeHeapAllocatedSize%28%29
+```
+static long getNativeHeapAllocatedSize(JNIEnv *env)
+{
+    jclass clazz = env->FindClass("android/os/Debug");
+    if (clazz)
+    {
+        jmethodID mid = env->GetStaticMethodID(clazz, "getNativeHeapAllocatedSize", "()J");
+        if (mid)
+        {
+            return env->CallStaticLongMethod(clazz, mid);
+        }
+    }
+    return -1L;
+}
+
+static long getNativeHeapSize(JNIEnv *env)
+{
+    jclass clazz = env->FindClass("android/os/Debug");
+    if (clazz)
+    {
+        jmethodID mid = env->GetStaticMethodID(clazz, "getNativeHeapSize", "()J");
+        if (mid)
+        {
+            return env->CallStaticLongMethod(clazz, mid);
+        }
+    }
+    return -1L;
+}
+```
+
+
 ## Memory Leak
 * [Android开发————分析Native层内存泄漏](http://blog.csdn.net/u010307119/article/details/53144176)
 * [[Android Memory] 内存分析工具 MAT 的使用](http://www.cnblogs.com/0616--ataozhijia/p/3954423.html)
@@ -79,6 +114,11 @@ adb shell dumpsys
 * https://stackoverflow.com/questions/39252102/how-to-install-android-constraint-layout-tools-outside-of-android-studio-by-usin
 * https://stackoverflow.com/questions/38930654/unable-to-find-and-use-android-constraintlayout-as-before
 * [Android Studio 2.2 NDK/JNI配置](http://www.jianshu.com/p/b667baf10306)
+
+
+# Android Studio
+* [Maven Dependencies with Android Studio / Gradle](https://stackoverflow.com/questions/16671277/maven-dependencies-with-android-studio-gradle)
+
 
 # Gradle
 * https://guides.gradle.org/using-an-existing-gradle-build/
