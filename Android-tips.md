@@ -24,6 +24,17 @@ cat /sys/devices/system/cpu/possible
 
 * https://stackoverflow.com/questions/30119604/how-to-get-the-number-of-cores-of-an-android-device
 
+# Memory
+* [Android使用procrank和dumpsys meminfo分析内存占用情况](http://blog.csdn.net/deng0zhaotai/article/details/34848929)
+* [Android 分析应用程序占用native内存](http://blog.csdn.net/typename/article/details/13189495)
+
+## Memory Leak
+* [Android开发————分析Native层内存泄漏](http://blog.csdn.net/u010307119/article/details/53144176)
+* [[Android Memory] 内存分析工具 MAT 的使用](http://www.cnblogs.com/0616--ataozhijia/p/3954423.html)
+* [Android应用内存泄露分析、改善经验总结](https://zhuanlan.zhihu.com/p/20831913)
+* [Android 性能优化之使用MAT分析内存泄露问题](http://blog.csdn.net/xiaanming/article/details/42396507)
+
+
 # GPU
 
 ```
