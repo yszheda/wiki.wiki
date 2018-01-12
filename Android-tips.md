@@ -67,6 +67,9 @@ static long getNativeHeapSize(JNIEnv *env)
 }
 ```
 ## DDMS
+* [How to enable native heap tracking in DDMS](https://bricolsoftconsulting.com/how-to-enable-native-heap-tracking-in-ddms/)
+* https://groups.google.com/forum/#!topic/android-porting/nIS6oQzru2g
+* [Android NDK: Dalvik Heap and Native Heap - How Separate Between the two](https://stackoverflow.com/questions/21520110/android-ndk-dalvik-heap-and-native-heap-how-separate-between-the-two)
 * [DDMS调试native heap实战](http://blog.csdn.net/sunnytina/article/details/50737294)
 * [使用android ddms native heap查看Native层内存 by 空子](https://www.douban.com/note/251843138/)
 * [How to Find memory leaks from native code in android](https://stackoverflow.com/questions/5094242/how-to-find-memory-leaks-from-native-code-in-android)
