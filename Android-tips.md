@@ -28,9 +28,10 @@ cat /sys/devices/system/cpu/possible
 * [Android内存优化之OOM](http://hukai.me/android-performance-oom/)
 * [Android性能优化之内存篇](http://hukai.me/android-performance-memory/)
 
-
 * [Android使用procrank和dumpsys meminfo分析内存占用情况](http://blog.csdn.net/deng0zhaotai/article/details/34848929)
 * [Android 分析应用程序占用native内存](http://blog.csdn.net/typename/article/details/13189495)
+
+* [android Native堆](https://yq.aliyun.com/articles/63755)
 
 * [How do I discover memory usage of my application in Android?](https://stackoverflow.com/questions/2298208/how-do-i-discover-memory-usage-of-my-application-in-android)
 -----
@@ -65,7 +66,11 @@ static long getNativeHeapSize(JNIEnv *env)
     return -1L;
 }
 ```
-
+## DDMS
+* [DDMS调试native heap实战](http://blog.csdn.net/sunnytina/article/details/50737294)
+* [使用android ddms native heap查看Native层内存 by 空子](https://www.douban.com/note/251843138/)
+* [How to Find memory leaks from native code in android](https://stackoverflow.com/questions/5094242/how-to-find-memory-leaks-from-native-code-in-android)
+* [android调试工具DDMS](http://blog.163.com/bluesky_07_06_1/blog/static/164440083201142352334597/)
 
 ## Memory Leak
 * [Android开发————分析Native层内存泄漏](http://blog.csdn.net/u010307119/article/details/53144176)
