@@ -19,6 +19,17 @@
 (gdb) catch throw
 ```
 
+# syscall
+```
+(gdb) catch syscall mmap
+```
+
+* [为系统调用设置catchpoint](https://wizardforcel.gitbooks.io/100-gdb-tips/catch-syscall.html)
+* [Examining mmaped addresses using GDB](https://stackoverflow.com/questions/654393/examining-mmaped-addresses-using-gdb)
+
+# Mem
+* [gdb调试查看链表内存分配](http://blog.163.com/cailing_07@126/blog/static/339150872011930104839149/)
+
 # step
 
 ```
