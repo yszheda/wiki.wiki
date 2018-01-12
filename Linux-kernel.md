@@ -10,6 +10,13 @@
 * [source code for execve() and fork() [closed]](https://stackoverflow.com/questions/4689189/source-code-for-execve-and-fork)
 * [source code for execve()](https://stackoverflow.com/questions/4689724/source-code-for-execve)
 
+## `brk`
+* [[!] What does brk( ) system call do?](https://stackoverflow.com/questions/6988487/what-does-brk-system-call-do)
+* [brk() - Unix, Linux System Call](http://www.tutorialspoint.com/unix_system_calls/brk.htm)
+* [Linux中brk()系统调用,sbrk(),mmap(),malloc(),calloc()的异同](http://blog.csdn.net/kobbee9/article/details/7397010)
+
+
+
 # module
 * [TQ2440加载Hello world驱动模块](http://www.cnblogs.com/wanyao/archive/2011/11/21/2257628.html)
 * [ubuntu/debian 模块加载方式](http://blog.csdn.net/hunanchenxingyu/article/details/38867931)
