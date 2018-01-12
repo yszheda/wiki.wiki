@@ -95,6 +95,10 @@ static long getNativeHeapSize(JNIEnv *env)
 * [Android应用内存泄露分析、改善经验总结](https://zhuanlan.zhihu.com/p/20831913)
 * [Android 性能优化之使用MAT分析内存泄露问题](http://blog.csdn.net/xiaanming/article/details/42396507)
 
+## `dumpNativeHeap`
+* https://android.googlesource.com/platform/frameworks/base/+/kitkat-release/core/jni/android_os_Debug.cpp
+* [How to call dumpNativeHeap api?](https://stackoverflow.com/questions/20608448/how-to-call-dumpnativeheap-api)
+* [Android : How to analyse the native heap dump?](https://stackoverflow.com/questions/20001153/android-how-to-analyse-the-native-heap-dump)
 
 # GPU
 
