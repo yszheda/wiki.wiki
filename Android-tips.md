@@ -25,6 +25,10 @@ cat /sys/devices/system/cpu/possible
 * https://stackoverflow.com/questions/30119604/how-to-get-the-number-of-cores-of-an-android-device
 
 # Memory
+* [Android内存优化之OOM](http://hukai.me/android-performance-oom/)
+* [Android性能优化之内存篇](http://hukai.me/android-performance-memory/)
+
+
 * [Android使用procrank和dumpsys meminfo分析内存占用情况](http://blog.csdn.net/deng0zhaotai/article/details/34848929)
 * [Android 分析应用程序占用native内存](http://blog.csdn.net/typename/article/details/13189495)
 
