@@ -36,7 +36,7 @@ cat /sys/devices/system/cpu/possible
 * [How do I discover memory usage of my application in Android?](https://stackoverflow.com/questions/2298208/how-do-i-discover-memory-usage-of-my-application-in-android)
 
 * [android内存耗用：VSS/RSS/PSS/USS](http://www.cnblogs.com/lzl-sml/p/3970020.html)
-
+* [浅谈Android应用性能之内存](http://blogs.360.cn/blog/%E6%B5%85%E8%B0%88android%E5%BA%94%E7%94%A8%E6%80%A7%E8%83%BD%E4%B9%8B%E5%86%85%E5%AD%98/)
 -----
 
 * [调查 RAM 使用情况](https://developer.android.com/studio/profile/investigate-ram.html#hdanalyze)
