@@ -34,6 +34,20 @@ cat /sys/devices/system/cpu/possible
 * [android Native堆](https://yq.aliyun.com/articles/63755)
 
 * [How do I discover memory usage of my application in Android?](https://stackoverflow.com/questions/2298208/how-do-i-discover-memory-usage-of-my-application-in-android)
+
+* [android内存耗用：VSS/RSS/PSS/USS](http://www.cnblogs.com/lzl-sml/p/3970020.html)
+
+-----
+
+* [调查 RAM 使用情况](https://developer.android.com/studio/profile/investigate-ram.html#hdanalyze)
+* [Is it possible to trigger an Android heap dump from the command line?](https://stackoverflow.com/questions/25795458/is-it-possible-to-trigger-an-android-heap-dump-from-the-command-line)
+
+```
+adb shell am dumpheap your.package.name /sdcard/heap-original.hprof
+adb pull /sdcard/heap-original.hprof .
+$ANDROID_SDK/platform-tools/hprof-conv heap-original.hprof heap-converted.hprof
+```
+
 -----
 * [How to find memory usage of my android application written C++ using NDK](https://stackoverflow.com/questions/17109284/how-to-find-memory-usage-of-my-android-application-written-c-using-ndk)
 * https://developer.android.com/reference/android/os/Debug.html#getNativeHeapAllocatedSize%28%29
