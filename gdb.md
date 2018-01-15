@@ -27,8 +27,50 @@
 * [为系统调用设置catchpoint](https://wizardforcel.gitbooks.io/100-gdb-tips/catch-syscall.html)
 * [Examining mmaped addresses using GDB](https://stackoverflow.com/questions/654393/examining-mmaped-addresses-using-gdb)
 
-# Mem
+# Memory
+* [Using GNU's GDB Debugger: Memory Layout And The Stack](http://dirac.org/linux/gdb/02a-Memory_Layout_And_The_Stack.php)
 * [gdb调试查看链表内存分配](http://blog.163.com/cailing_07@126/blog/static/339150872011930104839149/)
+## Heap
+* [How to set up gdb to scan through heap memory?](https://unix.stackexchange.com/questions/193862/how-to-set-up-gdb-to-scan-through-heap-memory)
+
+
+```
+(gdb) call malloc_stats()
+Arena 0:
+system bytes     =     135168
+in use bytes     =         96
+Total (incl. mmap):
+system bytes     =     135168
+in use bytes     =         96
+max mmap regions =          0
+max mmap bytes   =          0
+
+(gdb) call malloc_info(0, stdout)
+<malloc version="1">
+<heap nr="0">
+<sizes>
+<unsorted from="1228788" to="1229476" total="3917678" count="3221220448"/>
+</sizes>
+<total type="fast" count="0" size="0"/>
+<total type="rest" count="3221220448" size="3917678"/>
+<system type="current" size="135168"/>
+<system type="max" size="135168"/>
+<aspace type="total" size="135168"/>
+<aspace type="mprotect" size="135168"/>
+</heap>
+<total type="fast" count="0" size="0"/>
+<total type="rest" count="3221220448" size="3917678"/>
+<system type="current" size="135168
+/>
+<system type="max" size="135168
+/>
+<aspace type="total" size="135168"/>
+<aspace type="mprotect" size="135168"/>
+</malloc>
+```
+* [Examining C/C++ Heap memory statistics in gdb](https://stackoverflow.com/questions/2564752/examining-c-c-heap-memory-statistics-in-gdb)
+* [How to use malloc_stats in C program on Linux](https://stackoverflow.com/questions/13280714/how-to-use-malloc-stats-in-c-program-on-linux)
+* https://sourceware.org/git/?p=glibc.git;a=blob;f=malloc/malloc.c;h=558e8bab0ab3808ec9f5b569ca62863ef4651b27;hb=HEAD#l6323
 
 # step
 
