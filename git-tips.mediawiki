@@ -93,6 +93,10 @@ $ git cherry-pick A..C
 
 == Rebase ==
 
+* [“git rebase origin” vs.“git rebase origin/master”](https://stackoverflow.com/questions/5963597/git-rebase-origin-vs-git-rebase-origin-master)
+* [git pull VS git fetch git rebase](https://stackoverflow.com/questions/3357122/git-pull-vs-git-fetch-git-rebase)
+* [Please, oh please, use git pull --rebase](https://coderwall.com/p/7aymfa/please-oh-please-use-git-pull-rebase)
+
 == Archive ==
 
 * http://blog.nutsfactory.net/2010/02/01/git-archive-and-log/
