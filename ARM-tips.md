@@ -155,12 +155,20 @@ $ gdb <prog>
 * [gdbserver man](https://sourceware.org/gdb/onlinedocs/gdb/gdbserver-man.html)
 * [gdbserver-remote-debug-測試](http://kezeodsnx.pixnet.net/blog/post/31901130-gdbserver-remote-debug-%E6%B8%AC%E8%A9%A6)
 * [Command Line Programming and Debugging with GDB](https://mcuoneclipse.com/2015/03/25/command-line-programming-and-debugging-with-gdb/)
+
 * [android gdb 调试实例演示(有源代码篇）](http://sunzeduo.blog.51cto.com/2758509/1388555)
 * [使用adb+gdb调试android native代码](http://www.jianshu.com/p/fdd538ea2e6b)
 * [gdb 远程调试android进程](http://blog.csdn.net/xinfuqizao/article/details/7955346)
 * [Android Debug Bridge 技术实现原理](http://www.cnblogs.com/vus520/archive/2012/09/18/2690281.html)
 * [Android使用gdb调试native程序](http://blog.csdn.net/oujunli/article/details/9718173)
 * [[VIP] Android debugging with remote GDB](https://github.com/mapbox/mapbox-gl-native/wiki/Android-debugging-with-remote-GDB)
+* [用android自带的gdb与gdbserver调试native C/C++程序](http://blog.csdn.net/yypony/article/details/17250171)
+* [Android gdb调试](http://blog.csdn.net/l460133921/article/details/52931328)
+
+* https://elinux.org/GDB
+* [arm-linux-gdb+gdbserver环境搭建以及远程调试](http://www.cnblogs.com/lidabo/p/4497876.html)
+* [ARM7TDMI cross development with OpenOCD 0.5.0](http://www.bolatdinc.com/?tag=arm-linux-gdb)
+
 
 ### registers
 
