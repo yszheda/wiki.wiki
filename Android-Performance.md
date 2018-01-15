@@ -40,3 +40,6 @@ System.nanoTime()
 * https://code.google.com/archive/p/shinyprofiler/
 ## perf
 * https://wiki.linaro.org/LMG/Engineering/UsingPerfOnAndroid
+
+## TraceView
+* [android TraceView 使用方法搜集](http://blog.csdn.net/xiabo851205/article/details/8313462)
