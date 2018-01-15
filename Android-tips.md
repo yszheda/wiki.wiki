@@ -88,6 +88,7 @@ static long getNativeHeapSize(JNIEnv *env)
 * [使用android ddms native heap查看Native层内存 by 空子](https://www.douban.com/note/251843138/)
 * [How to Find memory leaks from native code in android](https://stackoverflow.com/questions/5094242/how-to-find-memory-leaks-from-native-code-in-android)
 * [android调试工具DDMS](http://blog.163.com/bluesky_07_06_1/blog/static/164440083201142352334597/)
+* [How to automate the DDMS snapshot mechanism?](https://stackoverflow.com/questions/19954420/how-to-automate-the-ddms-snapshot-mechanism)
 
 ## Memory Leak
 * [Android开发————分析Native层内存泄漏](http://blog.csdn.net/u010307119/article/details/53144176)
