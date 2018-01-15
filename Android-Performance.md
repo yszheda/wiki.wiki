@@ -13,6 +13,14 @@
 SystemClock.currentThreadTimeMillis()
 ```
 * [如何正确地统计函数执行时间](https://zhuanlan.zhihu.com/p/22817626)
+
+```
+System.nanoTime()
+```
+* [System.currentTimeMillis vs System.nanoTime](https://stackoverflow.com/questions/351565/system-currenttimemillis-vs-system-nanotime)
+* [System.nanoTime与System.currentTimeMillis的区别](http://blog.csdn.net/dliyuedong/article/details/8806868)
+* [Is System.nanoTime() completely useless?](https://stackoverflow.com/questions/510462/is-system-nanotime-completely-useless)
+
 ## android-ndk-profiler
 * [Android 平台用 Gprof 给 Cocos2d-x 做性能分析](http://leenjewel.github.io/blog/2015/04/17/android-ping-tai-yong-gprof-gei-cocos2d-x-zuo-xing-neng-fen-xi/)
 ## ndk-perf / fplutil
