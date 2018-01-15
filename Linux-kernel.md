@@ -16,6 +16,11 @@
 * [Linux中brk()系统调用,sbrk(),mmap(),malloc(),calloc()的异同](http://blog.csdn.net/kobbee9/article/details/7397010)
 
 
+## `mmap` / `mmap2`
+* http://man7.org/linux/man-pages/man2/mmap2.2.html
+* [Linux mmap内存映射](http://blog.csdn.net/kickxxx/article/details/8754738)
+
+
 
 # module
 * [TQ2440加载Hello world驱动模块](http://www.cnblogs.com/wanyao/archive/2011/11/21/2257628.html)
