@@ -42,4 +42,22 @@ System.nanoTime()
 * https://wiki.linaro.org/LMG/Engineering/UsingPerfOnAndroid
 
 ## TraceView
+* [Inspect Trace Logs with Traceview](https://developer.android.com/studio/profile/traceview.html)
+
+```
+// Starts recording a trace log with the name you provide. For example, the
+// following code tells the system to start recording a .trace file to the
+// device with the name "sample.trace".
+Debug.startMethodTracing("sample");
+...
+// The system begins buffering the generated trace data, until your
+// application calls stopMethodTracing(), at which time it writes
+// the buffered data to the output file.
+Debug.stopMethodTracing();
+```
+
+* [Generate Trace Logs by Instrumenting Your App](https://developer.android.com/studio/profile/generate-trace-logs.html)
 * [android TraceView 使用方法搜集](http://blog.csdn.net/xiabo851205/article/details/8313462)
+
+## Memory
+* [View the Java Heap and Memory Allocations with Memory Profiler](https://developer.android.com/studio/profile/memory-profiler.html)
