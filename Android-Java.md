@@ -2,6 +2,11 @@
 * [How to convert byte array to Bitmap](https://stackoverflow.com/questions/7620401/how-to-convert-byte-array-to-bitmap)
 * [Android中Bitmap,byte[],Drawable相互转化](http://www.cnblogs.com/fighter/archive/2012/02/20/android-bitmap-drawable.html)
 
+* [Android: Bitmap recycle() how does it work?](https://stackoverflow.com/questions/3823799/android-bitmap-recycle-how-does-it-work)
+* [Bitmap.recycle引发的血案](https://www.jianshu.com/p/b5c8e98ff5b0)
+* [是否需要主动调用Bitmap的recycle方法](http://www.cnblogs.com/zhucai/p/5413340.html)
+* [一、Bitmap的recycle问题](http://blog.csdn.net/lonelyroamer/article/details/7569248)
+
 # `YuvImage`
 * https://developer.android.com/reference/android/graphics/YuvImage.html
 * [关于android的YuvImage旋转](http://blog.csdn.net/illidantao/article/details/51366047)
@@ -16,8 +21,11 @@
 
 * [How to set Android camera orientation properly?](https://stackoverflow.com/questions/4645960/how-to-set-android-camera-orientation-properly)
 * [Why does an image captured using camera intent gets rotated on some devices on Android?](https://stackoverflow.com/questions/14066038/why-does-an-image-captured-using-camera-intent-gets-rotated-on-some-devices-on-a)
+* [Android Camera recording video but plays upside down](https://stackoverflow.com/questions/11426230/android-camera-recording-video-but-plays-upside-down)
 
 * [解决android有的手机拍照后上传图片被旋转的问题](http://blog.csdn.net/walker02/article/details/8211628)
 * [Android camera onPreviewFrame 图片旋转问题](http://blog.csdn.net/pbm863521/article/details/76429132)
 * [Android用摄像头的那点破事](http://eyehere.net/2011/android-camera/)
 * [Android 关于获取摄像头帧数据解码](http://www.cnblogs.com/lyout/archive/2012/03/16/2400370.html)
+
+* [Android camera rotate](https://stackoverflow.com/questions/5309029/android-camera-rotate)
