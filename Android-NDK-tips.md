@@ -54,6 +54,15 @@ include $(BUILD_SHARED_LIBRARY)
 ### c++11
 * https://stackoverflow.com/questions/15616254/enable-c11-support-on-android
 
+
+
+# `ndk-stack`
+
+```
+adb logcat | ./ndk-stack -sym ~/<path>/obj/local/armeabi
+```
+
+
 # Trouble Shooting
 ## cannot find `-lrt`
 * Remove it
@@ -124,10 +133,5 @@ LOCAL_STATIC_LIBRARIES := openblas
 * [fatal error:jni:pread failed:Is a directory](https://tieba.baidu.com/p/3254458316)
 * https://stackoverflow.com/questions/37866942/how-to-fix-the-ndk-build-error-pread-failed-is-a-directory
 
-
-
-# `ndk-stack`
-
-```
-adb logcat | ./ndk-stack -sym ~/<path>/obj/local/armeabi
-```
+## no implementation found for native
+* [Android NDK C++ JNI (no implementation found for native…)](https://stackoverflow.com/questions/2197889/android-ndk-c-jni-no-implementation-found-for-native?rq=1)
