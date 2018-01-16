@@ -163,6 +163,9 @@ adb shell dumpsys
 * [Android学习系列(29)--App调试的几个命令实践](http://www.cnblogs.com/qianxudetianxia/archive/2012/05/14/2497073.html)
 
 # Cross compile
+## Enable NEON
+* [How can i enable VFP or NEON support in my C++ Android appolication?](https://stackoverflow.com/questions/9324940/how-can-i-enable-vfp-or-neon-support-in-my-c-android-appolication)
+* [How do I enable ARM NEON builds using Gradle?](https://stackoverflow.com/questions/34958125/how-do-i-enable-arm-neon-builds-using-gradle)
 ## error: only position independent executables (PIE) are supported.
 * [Android 5.0 运行Linux C++程序?](https://www.zhihu.com/question/30575223)
 ## Lib
