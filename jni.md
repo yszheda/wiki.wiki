@@ -3,3 +3,6 @@
 * https://stackoverflow.com/questions/17038793/reading-integer-field-from-java-object-with-c-jni
 * [Calling C code from Java using JNI](http://stuf.ro/calling-c-code-from-java-using-jni)
 * [Java Programming Tutorial: Java Native Interface (JNI)](https://www3.ntu.edu.sg/home/ehchua/programming/java/JavaNativeInterface.html)
+
+# `jbyte`
+* [How to convert jbyteArray to native char* in jni?](https://stackoverflow.com/questions/8439233/how-to-convert-jbytearray-to-native-char-in-jni)
