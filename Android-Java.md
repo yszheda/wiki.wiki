@@ -34,6 +34,8 @@
 * [Android 相机(一):摄像头属性,预览方向,预览尺寸等问题探究](http://leoray.leanote.com/post/camera_basic)
 * [Android 相机(二): 最详细的自定义相机的步骤拆解](http://leoray.leanote.com/post/camera_custom)
 * [关于Android Camera几点须知](http://blog.csdn.net/daiqiquan/article/details/40650055)
+* [Android摄像头开发完美demo---(循环聚焦,缩放大小,旋转picture,查询支持的picturesize, ImageButton按键效果）](http://blog.csdn.net/yanzi1225627/article/details/8577756)
+* [Android开发：实时处理摄像头预览帧视频------浅析PreviewCallback,onPreviewFrame，AsyncTask的综合应用](http://blog.csdn.net/yanzi1225627/article/details/8605061)
 * [Android 相机预览方向及其适配探索](http://dev.qq.com/topic/583ba1df25d735cd2797004d)
 
 * [camera pixels rotated](https://stackoverflow.com/questions/6853401/camera-pixels-rotated)
