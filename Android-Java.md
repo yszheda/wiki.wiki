@@ -16,6 +16,13 @@
 * https://developer.android.com/reference/android/graphics/YuvImage.html
 * [关于android的YuvImage旋转](http://blog.csdn.net/illidantao/article/details/51366047)
 
+## rotate
+* [roll that camera, zombie: rotation and conversion from YV12 to YUV 420 Planar](http://www.wordsaretoys.com/2013/10/25/roll-that-camera-zombie-rotation-and-coversion-from-yv12-to-yuv420planar/)
+* [Rotate an YUV byte array on Android](https://stackoverflow.com/questions/14167976/rotate-an-yuv-byte-array-on-android?rq=1)
+* [Rotate YUV420/NV21 Image in android](https://stackoverflow.com/questions/23107057/rotate-yuv420-nv21-image-in-android)
+* [camera pixels rotated](https://stackoverflow.com/questions/6853401/camera-pixels-rotated)
+
+
 # Log
 * https://stackoverflow.com/questions/3773252/log-d-and-impact-on-performance
 * https://stackoverflow.com/questions/2446248/remove-all-debug-logging-calls-before-publishing-are-there-tools-to-do-this/2466662#2466662
@@ -34,3 +41,5 @@
 * [Android 关于获取摄像头帧数据解码](http://www.cnblogs.com/lyout/archive/2012/03/16/2400370.html)
 
 * [Android camera rotate](https://stackoverflow.com/questions/5309029/android-camera-rotate)
+
+* [OnPreviewFrame data image to imageView](https://stackoverflow.com/questions/20298699/onpreviewframe-data-image-to-imageview)
