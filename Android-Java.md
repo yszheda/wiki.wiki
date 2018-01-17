@@ -56,3 +56,7 @@
 * [OnPreviewFrame data image to imageView](https://stackoverflow.com/questions/20298699/onpreviewframe-data-image-to-imageview)
 
 * [Converting YUV->RGB(Image processing)->YUV during onPreviewFrame in android?](https://stackoverflow.com/questions/9325861/converting-yuv-rgbimage-processing-yuv-during-onpreviewframe-in-android)
+
+## RenderScript
+* [Converting preview frame to bitmap](https://stackoverflow.com/questions/4768165/converting-preview-frame-to-bitmap?noredirect=1&lq=1)
+* [How to use ScriptIntrinsicYuvToRGB (converting byte[] yuv to byte[] rgba)](https://stackoverflow.com/questions/20358803/how-to-use-scriptintrinsicyuvtorgb-converting-byte-yuv-to-byte-rgba)
