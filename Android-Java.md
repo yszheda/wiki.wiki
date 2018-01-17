@@ -28,6 +28,14 @@
 * https://stackoverflow.com/questions/2446248/remove-all-debug-logging-calls-before-publishing-are-there-tools-to-do-this/2466662#2466662
 
 # Camera
+* https://developer.android.google.cn/guide/topics/media/camera.html
+
+* [Android摄像头开发：实时摄像头视频预览帧的编码问题（二）](https://www.kancloud.cn/yanzi1225627/android-opencv/117597)
+* [Android 相机(一):摄像头属性,预览方向,预览尺寸等问题探究](http://leoray.leanote.com/post/camera_basic)
+* [Android 相机(二): 最详细的自定义相机的步骤拆解](http://leoray.leanote.com/post/camera_custom)
+* [关于Android Camera几点须知](http://blog.csdn.net/daiqiquan/article/details/40650055)
+* [Android 相机预览方向及其适配探索](http://dev.qq.com/topic/583ba1df25d735cd2797004d)
+
 * [camera pixels rotated](https://stackoverflow.com/questions/6853401/camera-pixels-rotated)
 * [How to change orientation of captured byte[] frames through onPreviewFrame callback?](https://stackoverflow.com/questions/15131663/how-to-change-orientation-of-captured-byte-frames-through-onpreviewframe-callb)
 
