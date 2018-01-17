@@ -56,6 +56,7 @@
 * [OnPreviewFrame data image to imageView](https://stackoverflow.com/questions/20298699/onpreviewframe-data-image-to-imageview)
 
 * [Converting YUV->RGB(Image processing)->YUV during onPreviewFrame in android?](https://stackoverflow.com/questions/9325861/converting-yuv-rgbimage-processing-yuv-during-onpreviewframe-in-android)
+* [Android: Retrieving the Camera preview as a Pixel Array](http://www.41post.com/3470/programming/android-retrieving-the-camera-preview-as-a-pixel-array)
 
 ## RenderScript
 * [Converting preview frame to bitmap](https://stackoverflow.com/questions/4768165/converting-preview-frame-to-bitmap?noredirect=1&lq=1)
