@@ -4,6 +4,7 @@
 
 # `Bitmap`
 * [How to convert byte array to Bitmap](https://stackoverflow.com/questions/7620401/how-to-convert-byte-array-to-bitmap)
+* [Converting bitmap to byteArray android](https://stackoverflow.com/questions/10191871/converting-bitmap-to-bytearray-android)
 * [Android中Bitmap,byte[],Drawable相互转化](http://www.cnblogs.com/fighter/archive/2012/02/20/android-bitmap-drawable.html)
 
 * [Android: Bitmap recycle() how does it work?](https://stackoverflow.com/questions/3823799/android-bitmap-recycle-how-does-it-work)
