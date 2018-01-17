@@ -58,6 +58,9 @@
 * [Converting YUV->RGB(Image processing)->YUV during onPreviewFrame in android?](https://stackoverflow.com/questions/9325861/converting-yuv-rgbimage-processing-yuv-during-onpreviewframe-in-android)
 * [Android: Retrieving the Camera preview as a Pixel Array](http://www.41post.com/3470/programming/android-retrieving-the-camera-preview-as-a-pixel-array)
 
+* [Android Camera开发分辨率相关问题总结](http://blog.csdn.net/jiayite/article/details/52039929)
+* [Android 人脸检测实现](https://juejin.im/entry/58bcc7f761ff4b006cf5d9ae)
+
 ## RenderScript
 * [Converting preview frame to bitmap](https://stackoverflow.com/questions/4768165/converting-preview-frame-to-bitmap?noredirect=1&lq=1)
 * [How to use ScriptIntrinsicYuvToRGB (converting byte[] yuv to byte[] rgba)](https://stackoverflow.com/questions/20358803/how-to-use-scriptintrinsicyuvtorgb-converting-byte-yuv-to-byte-rgba)
