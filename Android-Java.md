@@ -15,6 +15,7 @@
 # `YuvImage`
 * https://developer.android.com/reference/android/graphics/YuvImage.html
 * [关于android的YuvImage旋转](http://blog.csdn.net/illidantao/article/details/51366047)
+* [How to resize Yuv image on android](https://stackoverflow.com/questions/23169910/how-to-resize-yuv-image-on-android)
 
 ## rotate
 * [roll that camera, zombie: rotation and conversion from YV12 to YUV 420 Planar](http://www.wordsaretoys.com/2013/10/25/roll-that-camera-zombie-rotation-and-coversion-from-yv12-to-yuv420planar/)
@@ -53,3 +54,5 @@
 * [Android camera rotate](https://stackoverflow.com/questions/5309029/android-camera-rotate)
 
 * [OnPreviewFrame data image to imageView](https://stackoverflow.com/questions/20298699/onpreviewframe-data-image-to-imageview)
+
+* [Converting YUV->RGB(Image processing)->YUV during onPreviewFrame in android?](https://stackoverflow.com/questions/9325861/converting-yuv-rgbimage-processing-yuv-during-onpreviewframe-in-android)
