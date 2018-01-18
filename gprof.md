@@ -1,6 +1,10 @@
 * https://sourceware.org/binutils/docs/gprof/
 * https://stackoverflow.com/questions/9608949/gprof-time-spent-in-particular-lines-of-code
 
+* [Linux性能评测工具之一：gprof篇](http://blog.csdn.net/stanjiang2010/article/details/5655143)
+* [使用 GNU profiler 来提高代码运行速度](https://www.ibm.com/developerworks/cn/linux/l-gnuprof.html)
+* [gprof Quick-Start Guide](http://web.eecs.umich.edu/~sugih/pointers/gprof_quick.html)
+
 -----
 * [Tutorial: Using GNU Profiling (gprof) with ARM Cortex-M](https://mcuoneclipse.com/2015/08/23/tutorial-using-gnu-profiling-gprof-with-arm-cortex-m/)
 
