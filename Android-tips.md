@@ -4,6 +4,10 @@
 * http://www.androiddevtools.cn/
 * [AndroidDevTools](https://github.com/inferjay/AndroidDevTools)
 
+* [一次触摸，Android到底干了啥](http://www.see-source.com/blog/300000040/10017.html)
+* [5分钟教你打造一个秒开的 Android App](http://www.see-source.com/blog/300000040/9971.html)
+* https://github.com/AbrahamCaiJin/CommonUtilLibrary
+
 # Hardware specs
 * https://android.stackexchange.com/questions/6372/how-to-get-hardware-specs-of-android-device
 
