@@ -184,6 +184,7 @@ info all-registers
 
 
 # profile
+* [Profiling on baremetal embedded systems (ARM)](https://stackoverflow.com/questions/8703441/profiling-on-baremetal-embedded-systems-arm)
 * https://en.wikipedia.org/wiki/List_of_performance_analysis_tools
 * [linux 平台性能分析工具](http://blog.csdn.net/onlyForCloud/article/details/46430667)
 * [Measure application performance on ARM development board](https://stackoverflow.com/questions/9299985/measure-application-performance-on-arm-development-board/9300162#9300162)
