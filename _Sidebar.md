@@ -101,8 +101,9 @@
 * Android
 * * ***[[adb tips]]***
 * * ***[[Android NDK tips]]***
-* * ***[[Android Java]]***
 * * ***[[Android tips]]***
+* * ***[[Android Java]]***
+* * ***[[Android Tools]]***
 * * ***[[Android Performance]]***
 * * ***[[jni]]***
 
