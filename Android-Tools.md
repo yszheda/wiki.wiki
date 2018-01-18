@@ -14,9 +14,15 @@
 # Lint
 * https://stackoverflow.com/questions/36860021/gradle-build-execution-failed-for-task-applint
 
-
 # Android Studio
 * [Maven Dependencies with Android Studio / Gradle](https://stackoverflow.com/questions/16671277/maven-dependencies-with-android-studio-gradle)
+
+
+# proguard
+* https://www.guardsquare.com/en/proguard
+* [proguard 原理](http://www.cnblogs.com/royi123/archive/2013/02/28/2937657.html)
+* [cocos2dx项目使用proguard](http://www.cnblogs.com/geniusalex/p/4034579.html)
+* [Remove all debug logging calls before publishing: are there tools to do this?](https://stackoverflow.com/questions/2446248/remove-all-debug-logging-calls-before-publishing-are-there-tools-to-do-this/2466662#)
 
 
 # Memory check
