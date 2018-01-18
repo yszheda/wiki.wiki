@@ -54,6 +54,7 @@ m64" CFLAGS="--sysroot=/opt/android-ndk-r14b/platforms/android-21/arch-arm64"` i
 * http://www.andreasen.org/LeakTracer/
 ## Sanitizer
 * https://github.com/google/sanitizers/wiki/AddressSanitizerOnAndroid
+* [Android 擦除器（AddressSanitizer、UndefinedBehaviorSanitizer 和 SanitizerCoverage）](http://www.see-source.com/blog/300000040/9972.html)
 ### library "libclang_rt.asan-arm-android.so" not found
 Run `asan_device_setup` script from NDK.
 
