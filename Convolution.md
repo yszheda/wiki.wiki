@@ -10,3 +10,10 @@
 * [OpenBLAS矩阵乘法源码结构分析](http://blog.csdn.net/zzk1995/article/details/70991878)
 
 * https://github.com/chrischoy/CUDA-FFT-Convolution
+
+
+# Implementation
+## RenderScript
+* https://developer.android.com/reference/android/renderscript/ScriptIntrinsicConvolve3x3.html
+* https://developer.android.com/reference/android/renderscript/ScriptIntrinsicConvolve5x5.html
+* https://github.com/mtmd/Mobile_ConvNet
