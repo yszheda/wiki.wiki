@@ -1,6 +1,26 @@
 * https://sourceware.org/binutils/docs/gprof/
 * https://stackoverflow.com/questions/9608949/gprof-time-spent-in-particular-lines-of-code
 
+-----
+* [Tutorial: Using GNU Profiling (gprof) with ARM Cortex-M](https://mcuoneclipse.com/2015/08/23/tutorial-using-gnu-profiling-gprof-with-arm-cortex-m/)
+
+## gprof: Call Counting and PC Sampling
+
+* **Function Call Counting**: it counts for every instrumented function, how many times the function is called and from where. gcc inserts at the beginning of each instrumented function a call to a special library function to count the calls. This creates ‘Arcs’: information about who is calling what, how many times. Think about directed edges in a graph. Counting is done with _mcount() or in the case of GNU for ARM with __gnu_mcount_nc().
+* **Program Counter Sampling**: at a period time, the current PC (Program Counter) gets sampled, creating a histogram of PC over addresses. This is typically done with a profile() function.
+
+![](https://mcuoneclipse.files.wordpress.com/2015/08/calling-_mcount.png)
+
+## Memory Requirements for Arcs and Histogram
+
+![](https://mcuoneclipse.files.wordpress.com/2015/08/data-structure-to-collect-information-for-gprof.png)
+
+## Program Flow
+
+![](https://mcuoneclipse.files.wordpress.com/2015/08/program-flow-to-write-gmon-out.png)
+
+-----
+
 
 # Trouble-shooting
 ## no gmon.out
