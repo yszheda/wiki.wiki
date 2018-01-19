@@ -78,7 +78,53 @@ uchar4 rsYuvToRGBA_uchar4(uchar y, uchar u, uchar v);
 * [ScriptIntrinsicYuvToRGB Document](https://developer.android.com/reference/android/support/v8/renderscript/ScriptIntrinsicYuvToRGB.html)
 
 ------------
+* [android - Renderscript to convert NV12 yuv to RGB](https://stackoverflow.com/questions/43642111/android-renderscript-to-convert-nv12-yuv-to-rgb)
 
+```
+public Bitmap YUV_toRGB(byte[] yuv,int W,int H) {
+        RenderScript rs = RenderScript.create(this);
+        Type.Builder yuvBlder = new Type.Builder(rs, Element.U8(rs))
+                .setX(W).setY(H*3/2);
+        Allocation allocIn = Allocation.createTyped(rs,yuvBlder.create(),Allocation.USAGE_SCRIPT);
+        Type rgbType = Type.createXY(rs, Element.RGBA_8888(rs), W, H);
+        Allocation allocOut = Allocation.createTyped(rs,rgbType,Allocation.USAGE_SCRIPT);
+
+        ScriptC_yuv2rgb scriptC_yuv2rgb = new ScriptC_yuv2rgb(rs);
+        allocIn.copyFrom(yuv);
+        scriptC_yuv2rgb.set_gW(W);
+        scriptC_yuv2rgb.set_gH(H);
+        scriptC_yuv2rgb.set_gYUV(allocIn);
+        scriptC_yuv2rgb.forEach_YUV2RGB(allocOut);
+
+        Bitmap bmp = Bitmap.createBitmap(W, H, Bitmap.Config.ARGB_8888);
+        allocOut.copyTo(bmp);
+
+        allocIn.destroy();
+        scriptC_yuv2rgb.destroy();
+        return bmp;
+    }
+```
+
+```
+#pragma version(1)
+#pragma rs java_package_name(com.example.myexam)
+#pragma rs_fp_relaxed
+
+rs_allocation gYUV;
+uint32_t gW;
+uint32_t gH;
+
+uchar4 __attribute__((kernel)) YUV2RGB(uint32_t x,uint32_t y)
+{
+    uchar yps = rsGetElementAt_uchar(gYUV, x, y);
+    uchar u = rsGetElementAt_uchar(gYUV,(x & ~1),gH + (y>>1));
+    uchar v = rsGetElementAt_uchar(gYUV,(x & ~1)+1,gH + (y>>1));
+    uchar4 rgb = rsYuvToRGBA_uchar4(yps, u, v);
+    return rgb;
+}
+```
+
+------------
 * https://stackoverflow.com/questions/41154500/scriptintrinsicyuvtorgb-or-yuv420-allocation-is-broken
 * https://stackoverflow.com/questions/20358803/how-to-use-scriptintrinsicyuvtorgb-converting-byte-yuv-to-byte-rgba
 * [人脸识别在Android端的实现](http://blog.ybbz.site/2016/09/03/face-recognition-with-android/)
