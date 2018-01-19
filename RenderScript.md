@@ -65,7 +65,20 @@ uchar4 __attribute__ ((kernel)) rotate_270_clockwise (uchar4 in, uint32_t x, uin
 ## blur
 * [Android ProTips: Blur Images Efficiently using Renderscript](https://medium.com/google-developer-experts/android-protips-blur-images-efficiently-using-renderscript-631d5ccb16fd)
 ## yuv2rgb
+
+-----------
+### buildin intrinsic
+* [rsYuvToRGBA](https://developer.android.com/guide/topics/renderscript/reference/rs_convert.html#android_rs:rsYuvToRGBA)
+
+```
+float4 rsYuvToRGBA_float4(uchar y, uchar u, uchar v);	
+uchar4 rsYuvToRGBA_uchar4(uchar y, uchar u, uchar v);
+```
+
 * [ScriptIntrinsicYuvToRGB Document](https://developer.android.com/reference/android/support/v8/renderscript/ScriptIntrinsicYuvToRGB.html)
+
+------------
+
 * https://stackoverflow.com/questions/41154500/scriptintrinsicyuvtorgb-or-yuv420-allocation-is-broken
 * https://stackoverflow.com/questions/20358803/how-to-use-scriptintrinsicyuvtorgb-converting-byte-yuv-to-byte-rgba
 * [人脸识别在Android端的实现](http://blog.ybbz.site/2016/09/03/face-recognition-with-android/)
