@@ -3,6 +3,7 @@
 
 # NDK
 * [NDK中使用RenderScript](http://blog.csdn.net/oDongFangZhiZi/article/details/71439552)
+* [RenderScript使用教程（二）](http://blog.csdn.net/oDongFangZhiZi/article/details/71439552)
 
 # floating point
 `rs_fp_relaxed`
