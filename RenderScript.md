@@ -181,10 +181,12 @@ sp<ScriptIntrinsicYuvToRGB>
 * [Error with renderscript on android studio 0.2.2](https://stackoverflow.com/questions/17916831/error-with-renderscript-on-android-studio-0-2-2)
 ## non fatal RS error, rsForEach called with null out allocations
 * [rsForEach called with null out allocation](https://stackoverflow.com/questions/24282044/rsforeach-called-with-null-out-allocation)
+
+
 ## Unable to load BLAS lib, ONLY BNNM will be supported
 * https://stackoverflow.com/questions/39902119/renderscripts-allocation-output-returns-a-black-bitmap
 
-* https://android.googlesource.com/platform/frameworks/support/+/4819862/v8/renderscript/java/src/android/support/v8/renderscript/RenderScript.java
+* 缺少libblasV8.so，见[RenderScript.java源代码]( https://android.googlesource.com/platform/frameworks/support/+/4819862/v8/renderscript/java/src/android/support/v8/renderscript/RenderScript.java)
 ```
         // For old APIs with dlopen bug, need to load blas lib in Java first.
         // Only try load to blasV8 when the desired API level includes IntrinsicBLAS.
@@ -200,3 +202,4 @@ sp<ScriptIntrinsicYuvToRGB>
 ```
 
 * [使用RenderScript-v8 报错的问题 couldn't find "librsjni.so"](http://blog.csdn.net/yilylong/article/details/51063861)
+
