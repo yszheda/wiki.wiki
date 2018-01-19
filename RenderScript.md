@@ -209,3 +209,7 @@ RenderScript rs = RenderScript.create(context, RenderScript.ContextType.DEBUG);
 
 * [使用RenderScript-v8 报错的问题 couldn't find "librsjni.so"](http://blog.csdn.net/yilylong/article/details/51063861)
 
+## Unable to load libRSSupportIO.so, USAGE_IO not supported
+* [My app crashing everytime chashing when using renderscript](https://stackoverflow.com/questions/32317046/my-app-crashing-everytime-chashing-when-using-renderscript)
+* [RenderScript - arm64-v8a device can't load any generated ScriptC file, “libRSSupportIO.so” not found](https://stackoverflow.com/questions/44104234/renderscript-arm64-v8a-device-cant-load-any-generated-scriptc-file-librssup)
+* [buildToolsVersion 23 Couldn't load libRSSupportIO.so](https://issuetracker.google.com/issues/37069803)
