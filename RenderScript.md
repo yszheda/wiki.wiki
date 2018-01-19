@@ -186,6 +186,12 @@ sp<ScriptIntrinsicYuvToRGB>
 ## Unable to load BLAS lib, ONLY BNNM will be supported
 * https://stackoverflow.com/questions/39902119/renderscripts-allocation-output-returns-a-black-bitmap
 
+脚本有runtime error，建议采用`RenderScript.ContextType.DEBUG`排查：
+```
+RenderScript rs = RenderScript.create(context, RenderScript.ContextType.DEBUG);
+```
+
+
 * 缺少libblasV8.so，见[RenderScript.java源代码]( https://android.googlesource.com/platform/frameworks/support/+/4819862/v8/renderscript/java/src/android/support/v8/renderscript/RenderScript.java)
 ```
         // For old APIs with dlopen bug, need to load blas lib in Java first.
