@@ -57,6 +57,34 @@ uchar4 __attribute__ ((kernel)) rotate_270_clockwise (uchar4 in, uint32_t x, uin
 }
 ```
 
+```
+import ua.kulku.rs.ScriptC_rotator;
+
+    public Bitmap rotate(Bitmap bitmap) {
+        RenderScript rs = RenderScript.create(mContext);
+        ScriptC_rotator script = new ScriptC_rotator(rs);
+        script.set_inWidth(bitmap.getWidth());
+        script.set_inHeight(bitmap.getHeight());
+        Allocation sourceAllocation = Allocation.createFromBitmap(rs, bitmap,
+                Allocation.MipmapControl.MIPMAP_NONE,
+                Allocation.USAGE_SCRIPT);
+        bitmap.recycle();
+        script.set_inImage(sourceAllocation);
+
+        int targetHeight = bitmap.getWidth();
+        int targetWidth = bitmap.getHeight();
+        Bitmap.Config config = bitmap.getConfig();
+        Bitmap target = Bitmap.createBitmap(targetWidth, targetHeight, config);
+        final Allocation targetAllocation = Allocation.createFromBitmap(rs, target,
+                Allocation.MipmapControl.MIPMAP_NONE,
+                Allocation.USAGE_SCRIPT);
+        script.forEach_rotate_90_clockwise(targetAllocation, targetAllocation);
+        targetAllocation.copyTo(target);
+        rs.destroy();
+        return target;
+    }
+```
+
 * [Rotate image in RenderScript](https://stackoverflow.com/questions/13361723/rotate-image-in-renderscript)
 
 ## FFT
