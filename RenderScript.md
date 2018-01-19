@@ -182,3 +182,18 @@ sp<ScriptIntrinsicYuvToRGB>
 * [rsForEach called with null out allocation](https://stackoverflow.com/questions/24282044/rsforeach-called-with-null-out-allocation)
 ## Unable to load BLAS lib, ONLY BNNM will be supported
 * https://stackoverflow.com/questions/39902119/renderscripts-allocation-output-returns-a-black-bitmap
+
+* https://android.googlesource.com/platform/frameworks/support/+/4819862/v8/renderscript/java/src/android/support/v8/renderscript/RenderScript.java
+```
+        // For old APIs with dlopen bug, need to load blas lib in Java first.
+        // Only try load to blasV8 when the desired API level includes IntrinsicBLAS.
+        if (dispatchAPI >= 23) {
+            // Enable multi-input kernels only when diapatchAPI is M+.
+            rs.mEnableMultiInput = true;
+            try {
+                System.loadLibrary("blasV8");
+            } catch (UnsatisfiedLinkError e) {
+                Log.v(LOG_TAG, "Unable to load BLAS lib, ONLY BNNM will be supported: " + e);
+            }
+        }
+```
