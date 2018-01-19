@@ -29,6 +29,36 @@
 * [android.renderscript.ScriptIntrinsicConvolve3x3](http://programtalk.com/java-api-usage-examples/android.renderscript.ScriptIntrinsicConvolve3x3/)
 * https://github.com/EE202B/RenderScriptOps/blob/master/app/libs/rsKernels_jni/jni/rsConv.h
 * https://github.com/thenewcircle/renderscriptimaging/blob/master/app/src/main/java/com/example/android/renderscriptimaging/image/ImageFilter.java
+## rotate
+* [Rotate a bitmap using render script android](https://stackoverflow.com/questions/34192748/rotate-a-bitmap-using-render-script-android)
+* [Android: rotate image without loading it to memory](https://stackoverflow.com/questions/12044674/android-rotate-image-without-loading-it-to-memory)
+
+```
+#pragma version(1)
+#pragma rs java_package_name(ua.kulku.rs)
+
+rs_allocation inImage;
+int inWidth;
+int inHeight;
+
+uchar4 __attribute__ ((kernel)) rotate_90_clockwise (uchar4 in, uint32_t x, uint32_t y) {
+    uint32_t inX  = inWidth - 1 - y;
+    uint32_t inY = x;
+    const uchar4 *out = rsGetElementAt(inImage, inX, inY);
+    return *out;
+}
+
+uchar4 __attribute__ ((kernel)) rotate_270_clockwise (uchar4 in, uint32_t x, uint32_t y) {
+    uint32_t inX = y;
+    uint32_t inY = inHeight - 1 - x;
+
+    const uchar4 *out = rsGetElementAt(inImage, inX, inY);
+    return *out;
+}
+```
+
+* [Rotate image in RenderScript](https://stackoverflow.com/questions/13361723/rotate-image-in-renderscript)
+
 ## FFT
 * https://stackoverflow.com/questions/31195653/android-fourier-transform-realtime-renderscript
 * https://github.com/nesl/renderScriptFFT
