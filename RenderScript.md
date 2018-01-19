@@ -198,3 +198,5 @@ sp<ScriptIntrinsicYuvToRGB>
             }
         }
 ```
+
+* [使用RenderScript-v8 报错的问题 couldn't find "librsjni.so"](http://blog.csdn.net/yilylong/article/details/51063861)
