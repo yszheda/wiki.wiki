@@ -1,6 +1,11 @@
 * https://developer.android.com/guide/topics/renderscript/compute.html
 * https://stuff.mit.edu/afs/sipb/project/android/docs/guide/topics/renderscript/compute.html
 
+
+------
+* [RenderScript speedup 10x when forcing default CPU implementation](https://stackoverflow.com/questions/37228427/renderscript-speedup-10x-when-forcing-default-cpu-implementation)
+
+
 # NDK
 * [NDK中使用RenderScript](http://blog.csdn.net/oDongFangZhiZi/article/details/71439552)
 * [RenderScript使用教程（二）](http://blog.csdn.net/oDongFangZhiZi/article/details/71439552)
