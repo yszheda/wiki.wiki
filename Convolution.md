@@ -19,3 +19,5 @@
 * https://github.com/mtmd/Mobile_ConvNet
 ## OpenCL
 * [Optimizing Mobile Deep Learning on ARM GPU with TVM](http://tvmlang.org/2018/01/16/opt-mali-gpu.html)
+## MXNet
+* [Operators in MXNet-Convolution](http://blog.csdn.net/qq_20965753/article/details/71641388)
