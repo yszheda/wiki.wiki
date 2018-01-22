@@ -4,7 +4,7 @@
 
 ------
 * [RenderScript speedup 10x when forcing default CPU implementation](https://stackoverflow.com/questions/37228427/renderscript-speedup-10x-when-forcing-default-cpu-implementation)
-
+* [How to do correct timing of Android RenderScript code on Nvidia Shield](https://stackoverflow.com/questions/37080673/how-to-do-correct-timing-of-android-renderscript-code-on-nvidia-shield)
 
 # NDK
 * [NDK中使用RenderScript](http://blog.csdn.net/oDongFangZhiZi/article/details/71439552)
