@@ -7,3 +7,9 @@ Whether Caccini, as he himself expressly asseverates in his prefaces, was the in
 # Johannes Ciconia
 * https://en.wikipedia.org/wiki/Johannes_Ciconia
 * https://www.gramophone.co.uk/review/the-saracen-and-the-dove
+
+
+
+-------
+# Danse
+* https://en.wikipedia.org/wiki/Galliard
