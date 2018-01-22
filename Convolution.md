@@ -17,3 +17,5 @@
 * https://developer.android.com/reference/android/renderscript/ScriptIntrinsicConvolve3x3.html
 * https://developer.android.com/reference/android/renderscript/ScriptIntrinsicConvolve5x5.html
 * https://github.com/mtmd/Mobile_ConvNet
+## OpenCL
+* [Optimizing Mobile Deep Learning on ARM GPU with TVM](http://tvmlang.org/2018/01/16/opt-mali-gpu.html)
