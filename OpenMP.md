@@ -4,3 +4,12 @@
 * [omp parallel vs. omp parallel for](https://stackoverflow.com/questions/1448318/omp-parallel-vs-omp-parallel-for)
 
 * [Is it possible to use OpenMP library with Android NDK?](https://stackoverflow.com/questions/6375028/is-it-possible-to-use-openmp-library-with-android-ndk)
+
+# Profile
+* [How to profile OpenMP bottlenecks](https://stackoverflow.com/questions/7181078/how-to-profile-openmp-bottlenecks)
+* [How can I profile C++ code running in Linux?](https://stackoverflow.com/questions/375913/how-can-i-profile-c-code-running-in-linux/378024#378024)
+
+* [为什么服务器linux下用openmp结果比单线程还要慢?](https://www.zhihu.com/question/23772041/answer/71541130)
+* [为什么用OpenMP并行计算会出现比单线程还要慢？该怎样正确使用OpenMP？](https://www.zhihu.com/question/23556249/answer/24957538)
+
+* [mac上安装gcc不支持openmp，如何让他支持？](https://www.zhihu.com/question/25739758/answer/44293283)
