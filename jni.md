@@ -4,5 +4,7 @@
 * [Calling C code from Java using JNI](http://stuf.ro/calling-c-code-from-java-using-jni)
 * [Java Programming Tutorial: Java Native Interface (JNI)](https://www3.ntu.edu.sg/home/ehchua/programming/java/JavaNativeInterface.html)
 
+* [[Android]關於JNI的學習筆記](http://www.evanlin.com/jni-survey-note/)
+
 # `jbyte`
 * [How to convert jbyteArray to native char* in jni?](https://stackoverflow.com/questions/8439233/how-to-convert-jbytearray-to-native-char-in-jni)
