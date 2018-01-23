@@ -36,6 +36,8 @@
 * [Detecting native memory leaks in Android JNI code](https://stackoverflow.com/questions/3768463/detecting-native-memory-leaks-in-android-jni-code)
 * [Tracing the Memory/Window Leaks in Android?](https://stackoverflow.com/questions/2851483/tracing-the-memory-window-leaks-in-android)
 
+* [3.5 Diagnose Leaks in Native Code](https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/memleaks005.html)
+
 ## Valgrind
 * http://valgrind.org/docs/manual/dist.readme-android.html
 * https://source.android.com/devices/tech/debug/valgrind
