@@ -32,6 +32,10 @@
 * [Android 性能优化之使用MAT分析内存泄露问题](http://blog.csdn.net/xiaanming/article/details/42396507)
 * [Memory leaks in Android — identify, treat and avoid](https://medium.com/freenet-engineering/memory-leaks-in-android-identify-treat-and-avoid-d0b1233acc8)
 * [一个给开发者使用的Android App内存清理、监控工具](http://www.see-source.com/blog/300000040/1187.html)
+
+* [Detecting native memory leaks in Android JNI code](https://stackoverflow.com/questions/3768463/detecting-native-memory-leaks-in-android-jni-code)
+* [Tracing the Memory/Window Leaks in Android?](https://stackoverflow.com/questions/2851483/tracing-the-memory-window-leaks-in-android)
+
 ## Valgrind
 * http://valgrind.org/docs/manual/dist.readme-android.html
 * https://source.android.com/devices/tech/debug/valgrind
