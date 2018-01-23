@@ -1,4 +1,6 @@
+# Course
 * [Welcome to ECEn 330 - Intro to Embedded System Programming](http://ecen330wiki.groups.et.byu.net/wiki/doku.php?id=start)
+* [ECE 699 - Software/Hardware Codesign - Spring 2015](http://ece.gmu.edu/coursewebpages/ECE/ECE699_SW_HW/S15/)
 
 
 * [FPGA深度学习之资料收集](http://blog.csdn.net/my_share/article/details/43561993)
