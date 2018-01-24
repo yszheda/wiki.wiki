@@ -7,9 +7,10 @@
 
 * [CUDA并行算法系列之FFT快速卷积](http://www.cnblogs.com/5long/p/algorithms-on-cuda-fft-convolution.html)
 
-* [OpenBLAS矩阵乘法源码结构分析](http://blog.csdn.net/zzk1995/article/details/70991878)
 
 * https://github.com/chrischoy/CUDA-FFT-Convolution
+
+* https://github.com/vdumoulin/conv_arithmetic
 
 # Winograd
 * https://www.encyclopediaofmath.org/index.php/Winograd_small_convolution_algorithm
@@ -33,3 +34,5 @@
 ## Snapdragon Neural Processing Engine
 * https://developer.qualcomm.com/software/snapdragon-neural-processing-engine-ai
 * [安装使用Qualcomm® Snapdragon™ Neural Processing Engine (NPE) SDK](http://blog.csdn.net/cgx090902/article/details/78054756)
+## OpenBLAS
+* [OpenBLAS矩阵乘法源码结构分析](http://blog.csdn.net/zzk1995/article/details/70991878)
