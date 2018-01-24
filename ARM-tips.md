@@ -193,6 +193,7 @@ info all-registers
 * [Code Profiler for ARM](https://stackoverflow.com/questions/1340056/code-profiler-for-arm)
 * [Cycle Count Profiling on ARM DS-5 Simulator](https://stackoverflow.com/questions/18728291/cycle-count-profiling-on-arm-ds-5-simulator)
 * [ARM DS5仿真器使用记录](http://blog.csdn.net/jijiagang/article/details/11785179)
+* [How can I do profiling in DS-5 without hardware](https://community.arm.com/tools/f/discussions/3851/how-can-i-do-profiling-in-ds-5-without-hardware)
 ## gprof
 * [[!]Tutorial: Using GNU Profiling (gprof) with ARM Cortex-M](https://mcuoneclipse.com/2015/08/23/tutorial-using-gnu-profiling-gprof-with-arm-cortex-m/)
 ## SystemTap
