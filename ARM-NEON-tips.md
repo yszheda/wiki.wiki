@@ -1,30 +1,3 @@
-
-
-<!-- toc -->
-
-- [check NEON support](#check-neon-support)
-- [reorder op](#reorder-op)
-- [intrinsics](#intrinsics)
-- [assembly](#assembly)
-  * [junk at end of line, first unrecognized character is](#junk-at-end-of-line-first-unrecognized-character-is)
-- [debug](#debug)
-- [optimization](#optimization)
-  * [dual issue](#dual-issue)
-- [VFP vs. NEON](#vfp-vs-neon)
-- [performance measure](#performance-measure)
-  * [timing](#timing)
-- [Tools](#tools)
-- [OpenCL](#opencl)
-- [References](#references)
-- [Samples](#samples)
-  * [Gaussian Blur](#gaussian-blur)
-  * [rgb yuv](#rgb-yuv)
-    + [原理](#%E5%8E%9F%E7%90%86)
-    + [Implementation](#implementation)
-      - [OpenCV](#opencv)
-
-<!-- tocstop -->
-
 # check NEON support
 * https://stackoverflow.com/questions/26701262/how-to-check-the-existence-of-neon-on-arm
 
@@ -75,6 +48,9 @@ Use `BRK` to set break point in assembly code. See the documents of `BRK`:
 * [ARM and NEON can work in parallel?](https://stackoverflow.com/questions/12277484/arm-and-neon-can-work-in-parallel/12285295#12285295)
 * [[VIP!] 从一个复数点积算法看NEON的汇编优化](https://community.arm.com/cn/b/blog/posts/neon-assemble-optimization-2013)
 * https://stackoverflow.com/questions/31766844/neon-and-arm-assembly-optimization
+## pld
+* [neon memory copy](http://blog.csdn.net/xiabodan/article/details/40042863)
+* [通过PLD指令提升软件性能](http://blog.csdn.net/waverider2012/article/details/8538923)
 
 # VFP vs. NEON
 * [ARM Cortex-A8: Whats the difference between VFP and NEON](https://stackoverflow.com/questions/4097034/arm-cortex-a8-whats-the-difference-between-vfp-and-neon)
@@ -94,6 +70,12 @@ Use `BRK` to set break point in assembly code. See the documents of `BRK`:
 * * [[VIP]How to measure program execution time in ARM Cortex-A8 processor?](https://stackoverflow.com/questions/3247373/how-to-measure-program-execution-time-in-arm-cortex-a8-processor)
 * * [[SOLVED] Cortex-A9 cycle counter access](https://archlinuxarm.org/forum/viewtopic.php?f=23&t=3291)
 * * https://stackoverflow.com/questions/32374599/mcr-and-mrc-does-not-exist-on-aarch64
+
+* * [Arm NEON not able to understand the cycles?](https://community.arm.com/tools/f/discussions/1133/arm-neon-not-able-to-understand-the-cycles)
+* * [NEON pipeline stages in instruction timing](https://community.arm.com/tools/f/discussions/1008/neon-pipeline-stages-in-instruction-timing)
+* * [ARM Profiler shows SMLAxy consumes 2 cycles in Cortex-A9. It conflicts with the Technical Reference Manual](https://stackoverflow.com/questions/20256585/arm-profiler-shows-smlaxy-consumes-2-cycles-in-cortex-a9-it-conflicts-with-the)
+* * https://github.com/projectNe10/Ne10/issues/127
+
 * * Build Kernel Module
 * * * [How do you create a loadable kernel module for Android?](https://stackoverflow.com/questions/6282669/how-do-you-create-a-loadable-kernel-module-for-android)
 * * * [Android-Build-Kernel-Modules-HOWTO.txt](https://github.com/marco-pratesi/android/blob/master/HOWTOs/Android-Build-Kernel-Modules-HOWTO.txt)
