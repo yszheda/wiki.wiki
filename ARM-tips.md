@@ -188,6 +188,10 @@ info all-registers
 * https://en.wikipedia.org/wiki/List_of_performance_analysis_tools
 * [linux 平台性能分析工具](http://blog.csdn.net/onlyForCloud/article/details/46430667)
 * [Measure application performance on ARM development board](https://stackoverflow.com/questions/9299985/measure-application-performance-on-arm-development-board/9300162#9300162)
+## DS-5
+* [搭建ARM DS-5 Streamline](http://ju.outofmemory.cn/entry/146312)
+* [Code Profiler for ARM](https://stackoverflow.com/questions/1340056/code-profiler-for-arm)
+* [Cycle Count Profiling on ARM DS-5 Simulator](https://stackoverflow.com/questions/18728291/cycle-count-profiling-on-arm-ds-5-simulator)
 ## gprof
 * [[!]Tutorial: Using GNU Profiling (gprof) with ARM Cortex-M](https://mcuoneclipse.com/2015/08/23/tutorial-using-gnu-profiling-gprof-with-arm-cortex-m/)
 ## SystemTap
