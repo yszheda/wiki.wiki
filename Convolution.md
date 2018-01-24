@@ -11,6 +11,11 @@
 
 * https://github.com/chrischoy/CUDA-FFT-Convolution
 
+# Winograd
+* https://www.encyclopediaofmath.org/index.php/Winograd_small_convolution_algorithm
+* [深度学习（十一）——Winograd（1）](http://blog.csdn.net/antkillerfarm/article/details/78769624)
+* [黄教主的开源NVDLA，“核”爆还是“核”平？](http://36kr.com/p/5096377.html)
+
 
 # Implementation
 ## RenderScript
