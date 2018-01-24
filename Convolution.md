@@ -16,6 +16,7 @@
 * [深度学习（十一）——Winograd（1）](http://blog.csdn.net/antkillerfarm/article/details/78769624)
 * [深度学习（十一）——Winograd（1）](https://antkillerfarm.github.io/dl/2017/08/26/Deep_Learning_11.html)
 * [深度学习（十二）——Winograd（2）](https://antkillerfarm.github.io/dl/2017/08/27/Deep_Learning_12.html)
+* [Winograd大白话](http://blog.csdn.net/u014551513/article/details/75540655)
 
 * [黄教主的开源NVDLA，“核”爆还是“核”平？](http://36kr.com/p/5096377.html)
 
