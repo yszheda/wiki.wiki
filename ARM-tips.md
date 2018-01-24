@@ -192,6 +192,7 @@ info all-registers
 * [搭建ARM DS-5 Streamline](http://ju.outofmemory.cn/entry/146312)
 * [Code Profiler for ARM](https://stackoverflow.com/questions/1340056/code-profiler-for-arm)
 * [Cycle Count Profiling on ARM DS-5 Simulator](https://stackoverflow.com/questions/18728291/cycle-count-profiling-on-arm-ds-5-simulator)
+* [ARM DS5仿真器使用记录](http://blog.csdn.net/jijiagang/article/details/11785179)
 ## gprof
 * [[!]Tutorial: Using GNU Profiling (gprof) with ARM Cortex-M](https://mcuoneclipse.com/2015/08/23/tutorial-using-gnu-profiling-gprof-with-arm-cortex-m/)
 ## SystemTap
