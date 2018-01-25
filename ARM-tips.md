@@ -196,6 +196,7 @@ info all-registers
 * [linux 平台性能分析工具](http://blog.csdn.net/onlyForCloud/article/details/46430667)
 * [Measure application performance on ARM development board](https://stackoverflow.com/questions/9299985/measure-application-performance-on-arm-development-board/9300162#9300162)
 ## DS-5
+* [ARM DS-5 Streamline User Guide Version 5.22](https://developer.arm.com/products/software-development-tools/graphics-development-tools/mali-graphics-debugger/docs/dui0482/t/target-setup)
 * [搭建ARM DS-5 Streamline](http://ju.outofmemory.cn/entry/146312)
 * [Code Profiler for ARM](https://stackoverflow.com/questions/1340056/code-profiler-for-arm)
 * [Cycle Count Profiling on ARM DS-5 Simulator](https://stackoverflow.com/questions/18728291/cycle-count-profiling-on-arm-ds-5-simulator)
