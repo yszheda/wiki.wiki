@@ -70,6 +70,7 @@ Use `BRK` to set break point in assembly code. See the documents of `BRK`:
 * * [[VIP]How to measure program execution time in ARM Cortex-A8 processor?](https://stackoverflow.com/questions/3247373/how-to-measure-program-execution-time-in-arm-cortex-a8-processor)
 * * [[SOLVED] Cortex-A9 cycle counter access](https://archlinuxarm.org/forum/viewtopic.php?f=23&t=3291)
 * * https://stackoverflow.com/questions/32374599/mcr-and-mrc-does-not-exist-on-aarch64
+* * [neon指令每条指令花费的时钟周期是多少?有相关的文档吗？](https://community.arm.com/cn/f/discussions/8942/neon)
 
 * * [Arm NEON not able to understand the cycles?](https://community.arm.com/tools/f/discussions/1133/arm-neon-not-able-to-understand-the-cycles)
 * * [NEON pipeline stages in instruction timing](https://community.arm.com/tools/f/discussions/1008/neon-pipeline-stages-in-instruction-timing)
