@@ -197,6 +197,10 @@ info all-registers
 * [Measure application performance on ARM development board](https://stackoverflow.com/questions/9299985/measure-application-performance-on-arm-development-board/9300162#9300162)
 ## DS-5
 * [ARM DS-5 Streamline User Guide Version 5.22](https://developer.arm.com/products/software-development-tools/graphics-development-tools/mali-graphics-debugger/docs/dui0482/t/target-setup)
+* [[转]设置Android手机以使用ARM Streamline进行性能分析（二）](http://www.cnblogs.com/Lifehacker/p/enable_arm_ds_5_part_two.html)
+* [查找性能瓶颈](https://community.arm.com/cn/b/blog/posts/8420)
+* [Hunting Down Performance Bottlenecks](https://community.arm.com/groups/tools/blog/2013/10/22/hunting-down-performance-bottlenecks)
+
 * [搭建ARM DS-5 Streamline](http://ju.outofmemory.cn/entry/146312)
 * [Code Profiler for ARM](https://stackoverflow.com/questions/1340056/code-profiler-for-arm)
 * [Cycle Count Profiling on ARM DS-5 Simulator](https://stackoverflow.com/questions/18728291/cycle-count-profiling-on-arm-ds-5-simulator)
