@@ -22,6 +22,13 @@
 
 -------
 
+# GPU
+* [GPU 性能 测试](https://community.arm.com/cn/f/discussions/9451/gpu)
+
+> 关于GPU的性能测试，可以跑一些benchmark的评测程序，比如GfxBench 3.0/3.1等，还有国内的Antutu也有一些测试GPU性能的指标。
+
+-------
+
 # cross compile
 * https://community.arm.com/cn/f/discussions/5443/eclipse-neon
 * http://fedoraforum.org/forum/showthread.php?t=313869
