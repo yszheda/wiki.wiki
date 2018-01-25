@@ -207,6 +207,15 @@ info all-registers
 * 不可用`clock()`测量多线程程序时间
 * * [C: using clock() to measure time in multi-threaded programs](https://stackoverflow.com/questions/2962785/c-using-clock-to-measure-time-in-multi-threaded-programs)
 * [VIP: How to measure program execution time in ARM Cortex-A8 processor?](https://stackoverflow.com/questions/3247373/how-to-measure-program-execution-time-in-arm-cortex-a8-processor)
+
+## clock cycle
+
+* [User-mode performance counters for ARM/Linux](https://neocontra.blogspot.kr/2013/05/user-mode-performance-counters-for.html)
+* [perf_event_open 设置性能监视](http://blog.csdn.net/u012884354/article/details/45720737)
+* http://www.man7.org/linux/man-pages/man2/perf_event_open.2.html
+* [linux perf_event_open() 如何监控多重事件?](https://www.zhihu.com/question/55540487)
+
+
 * [Measuring CPU(Cortex-A8) clock cycles](https://groups.google.com/forum/#!topic/beagleboard/TRdPAhf0M_Y)
 * https://stackoverflow.com/questions/9795132/measure-executing-time-on-arm-cortex-a8-using-hardware-counter
 * [Cortex-A7 instruction cycle timings](http://hardwarebug.org/2014/05/15/cortex-a7-instruction-cycle-timings/)
@@ -215,6 +224,8 @@ info all-registers
 ### PMU
 
 * [How to Use Performance Monitor Unit(PMU) of 64-bit ARMv8-A in Linux](http://zhiyisun.github.io/2016/03/02/How-to-Use-Performance-Monitor-Unit-(PMU)-of-64-bit-ARMv8-A-in-Linux.html)
+
+
 
 
 # ASIMD
