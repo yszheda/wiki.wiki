@@ -10,6 +10,23 @@
 * [ARM Cortex-A5 A7 A8 A9 A12 A15 A17内核比较](http://www.veryarm.com/1025.html)
 * [ARM Linux BenchMark](http://tonyho.github.io/ARM%20Linux%20BenchMark.html)
 
+# 32-bit / 64-bit
+* [How AARCH32 bit applications will be supported on AARCH64 ?](https://community.arm.com/processors/f/discussions/3330/how-aarch32-bit-applications-will-be-supported-on-aarch64)
+* [How to determine whether a given Linux is 32 bit or 64 bit?](https://stackoverflow.com/questions/246007/how-to-determine-whether-a-given-linux-is-32-bit-or-64-bit)
+
+```
+# Check CPU
+cat /proc/cpuinfo
+lscpu
+
+# Check Linux kernel
+arch
+uname -m
+
+# Check OS
+getconf LONG_BIT
+```
+
 -------
 # Architect
 ## GIC (Generic Interrupt Controller)
