@@ -1,3 +1,6 @@
+# References
+* [PERF tutorial: Finding execution hot spots](http://sandsoftwaresound.net/perf/perf-tutorial-hot-spots/)
+
 # Documents
 * http://www.brendangregg.com/perf.html
 
