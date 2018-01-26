@@ -69,6 +69,7 @@ Use `BRK` to set break point in assembly code. See the documents of `BRK`:
 ## pld
 * [neon memory copy](http://blog.csdn.net/xiabodan/article/details/40042863)
 * [通过PLD指令提升软件性能](http://blog.csdn.net/waverider2012/article/details/8538923)
+* [How to use pld instruction in ARM](https://stackoverflow.com/questions/16032202/how-to-use-pld-instruction-in-arm)
 
 
 # performance measure
