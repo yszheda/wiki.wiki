@@ -1,7 +1,11 @@
 cocos2dx profile
+
+DS-5 Streamline
 ====
 * http://www.cocos2d-x.org/wiki/Profiling_Cocos2d-x_with_ARM_DS-5_Streamline
 * https://community.arm.com/groups/tools/blog/2013/12/16/profiling-cocos2d-x-game-engine--ds-5-streamline-case-study
+* [可以使用Streamline的Android设备](https://community.arm.com/cn/f/discussions/3930/streamline-android)
+* [使用ARM DS-5与Dstream StreamLine进行Android底层性能分析的一个实例](http://lib.csdn.net/article/embeddeddevelopment/60174)
 
 
 android-ndk-profiler
