@@ -2,6 +2,7 @@
 * http://www.veryarm.com/
 * [22个ARM常用概念](http://www.veryarm.com/475.html)
 * [big.LITTLE架构是什么？](http://www.veryarm.com/1057.html)
+* https://github.com/ARM-software/optimized-routines
 
 -------
 
