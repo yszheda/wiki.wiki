@@ -24,6 +24,12 @@ $ git ls-files -s
 $ git write-tree
 ```
 
+== Config ==
+=== Mode ===
+```
+git config --add core.filemode false
+```
+
 == Log ==
 
 * 
