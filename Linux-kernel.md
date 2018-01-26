@@ -39,3 +39,8 @@
 * [ubuntu清除多余内核](http://www.cnblogs.com/xiangzi888/archive/2012/03/18/2404926.html)
 * [清理Ubuntu系统的缓存、垃圾、多余内核](http://tieba.baidu.com/p/2581554643?traceid=)
 * [清理ubuntu多余的内核](http://blackboy51.blog.163.com/blog/static/511359122010923883738/)
+
+
+# Trouble shooting
+## error, forbidden warning
+* [关闭error, forbidden warning](http://blog.csdn.net/ppt060984/article/details/17371731)：`kernel/scripts/gcc-wrapper.py`中注释掉`interpret_warning(line)`
