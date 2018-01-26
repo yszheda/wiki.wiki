@@ -1,3 +1,5 @@
+* https://wiki.debian.org/Multiarch/HOWTO
+
 # Trouble shooting
 ## Sub-process /usr/bin/dpkg returned an error code
 * [“E: Sub-process /usr/bin/dpkg returned an error code (1) ” What does this mean?](https://unix.stackexchange.com/questions/139586/e-sub-process-usr-bin-dpkg-returned-an-error-code-1-what-does-this-mean)
