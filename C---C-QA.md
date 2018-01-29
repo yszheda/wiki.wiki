@@ -327,3 +327,6 @@ void process_2d_array_template(int (&array)[rows][cols])
 * [linux编译中error: no arguments depend on a template parameter, declaration of * must 解决](http://www.aichengxu.com/linux/6767960.htm)
 * [GCC compile error : declaration of ‘strlen’ must be available](https://stackoverflow.com/questions/1629503/gcc-compile-error-declaration-of-strlen-must-be-available)
 * [There are no arguments that depend on a template parameter](https://stackoverflow.com/questions/9941987/there-are-no-arguments-that-depend-on-a-template-parameter)
+
+## hide private function in header
+* pImpl idiom: [Avoiding declaring private functions in class header files (C++)](https://stackoverflow.com/questions/5665471/avoiding-declaring-private-functions-in-class-header-files-c)
