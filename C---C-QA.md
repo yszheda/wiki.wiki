@@ -330,3 +330,7 @@ void process_2d_array_template(int (&array)[rows][cols])
 
 ## hide private function in header
 * pImpl idiom: [Avoiding declaring private functions in class header files (C++)](https://stackoverflow.com/questions/5665471/avoiding-declaring-private-functions-in-class-header-files-c)
+
+## Use unique_ptr in pImpl
+* [How do I use unique_ptr for pimpl?](https://stackoverflow.com/questions/9020372/how-do-i-use-unique-ptr-for-pimpl)
+* [How to implement the pimpl idiom by using unique_ptr](https://www.fluentcpp.com/2017/09/22/make-pimpl-using-unique_ptr/)
