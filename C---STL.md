@@ -141,3 +141,5 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 * [C++ unique_ptr and map](https://stackoverflow.com/questions/3906295/c-unique-ptr-and-map)
 ## `release` `reset`
 * [Does unique_ptr::release() call the destructor?](https://stackoverflow.com/questions/25609457/does-unique-ptrrelease-call-the-destructor)
+## `std::make_unique`
+* http://en.cppreference.com/w/cpp/memory/unique_ptr/make_unique
