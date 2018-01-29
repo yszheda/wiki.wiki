@@ -135,3 +135,8 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 
 # `std::function`
 * http://zh.cppreference.com/w/cpp/utility/functional/function
+
+# `std::unique_ptr`
+* http://en.cppreference.com/w/cpp/memory/unique_ptr
+## `release` `reset`
+* [Does unique_ptr::release() call the destructor?](https://stackoverflow.com/questions/25609457/does-unique-ptrrelease-call-the-destructor)
