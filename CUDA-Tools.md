@@ -42,6 +42,9 @@ nvprof --events all --metrics all <your application>
 * [Use the Memory Checker](http://docs.nvidia.com/gameworks/content/developertools/desktop/nsight/use_memory_checker.htm)
 ## Application received signal 139
 * Uncheck "Enable concurrent kernel profiling". [NSight Profiler Signal 139](https://stackoverflow.com/questions/14363314/nsight-profiler-signal-139)
+## org.eclipse.swt.SWTException.: Failed to execute runnable (java.long.OutOfMemoryError: Java heap space)
+* [Out of memory during profiling](https://devtalk.nvidia.com/default/topic/523764/nsight-eclipse-edition/out-of-memory-during-profiling/)
+* [JVM内存的设置（解决eclipse下out of memory问题）](http://blog.csdn.net/SJF0115/article/details/8889201)
 
 
 # `nvidia-smi`
