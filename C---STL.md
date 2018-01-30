@@ -58,6 +58,9 @@ int main () {
 ### `emplace`
 * https://stackoverflow.com/questions/14218042/most-efficient-way-to-assign-values-to-maps
 
+## `std::queue`
+* [is std::queue thread safe with producer and multiple consumers](https://stackoverflow.com/questions/21302142/is-stdqueue-thread-safe-with-producer-and-multiple-consumers)
+
 
 # `std::iota`
 * http://en.cppreference.com/w/cpp/algorithm/iota
