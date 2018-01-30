@@ -30,21 +30,33 @@ int main () {
 
 * http://www.cplusplus.com/reference/iterator/ostream_iterator/
 
-# `std::array`
-## Pass reference to `std::array`
+# Container
+
+## `std::array`
+### Pass reference to `std::array`
 * https://stackoverflow.com/questions/17156282/passing-a-stdarray-of-unknown-size-to-a-function
 ## initialize
 * [Why can't simple initialize (with braces) 2D std::array? [duplicate]](https://stackoverflow.com/questions/12844475/why-cant-simple-initialize-with-braces-2d-stdarray)
 * [Initializer-list for initializing 2D std::array member](https://stackoverflow.com/questions/19756652/initializer-list-for-initializing-2d-stdarray-member)
 * [Initializer list on two dimensional std::array](https://stackoverflow.com/questions/21944003/initializer-list-on-two-dimensional-stdarray)
 
-# `std::vector`
-## release
+## `std::vector`
+### release
 * http://en.cppreference.com/w/cpp/container/vector/shrink_to_fit
 * https://stackoverflow.com/questions/10464992/c-delete-vector-objects-free-memory
 * [Is shrink_to_fit the proper way of reducing the capacity a `std::vector` to its size?](https://stackoverflow.com/questions/23502291/is-shrink-to-fit-the-proper-way-of-reducing-the-capacity-a-stdvector-to-its)
-## split
+### split
 * [Splitting an STL vector](https://stackoverflow.com/questions/675811/splitting-an-stl-vector)
+
+## `std::map`
+### contains key
+* [How to check if std::map contains a key without doing insert?](https://stackoverflow.com/questions/3886593/how-to-check-if-stdmap-contains-a-key-without-doing-insert)
+* [Check if key exists in std::map](http://www.cplusplus.com/forum/beginner/27085/)
+### const / non-const key
+* [What is difference between const and non const key?](https://stackoverflow.com/questions/17638154/what-is-difference-between-const-and-non-const-key)
+* https://stackoverflow.com/questions/6307321/does-it-make-sense-to-make-stdmap-key-const
+### `emplace`
+* https://stackoverflow.com/questions/14218042/most-efficient-way-to-assign-values-to-maps
 
 
 # `std::iota`
@@ -118,15 +130,7 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 # `std::transfer`
 * http://en.cppreference.com/w/cpp/algorithm/transform
 
-# `std::map`
-## contains key
-* [How to check if std::map contains a key without doing insert?](https://stackoverflow.com/questions/3886593/how-to-check-if-stdmap-contains-a-key-without-doing-insert)
-* [Check if key exists in std::map](http://www.cplusplus.com/forum/beginner/27085/)
-## const / non-const key
-* [What is difference between const and non const key?](https://stackoverflow.com/questions/17638154/what-is-difference-between-const-and-non-const-key)
-* https://stackoverflow.com/questions/6307321/does-it-make-sense-to-make-stdmap-key-const
-## `emplace`
-* https://stackoverflow.com/questions/14218042/most-efficient-way-to-assign-values-to-maps
+
 
 # `std::min`
 * http://en.cppreference.com/w/cpp/algorithm/min
