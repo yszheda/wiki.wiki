@@ -162,3 +162,7 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 # `std::ref`
 * http://en.cppreference.com/w/cpp/utility/functional/ref
 * http://en.cppreference.com/w/cpp/utility/functional/reference_wrapper
+
+# `std::uintptr_t`
+* http://www.cplusplus.com/reference/cstdint/
+* [What is uintptr_t data type](https://stackoverflow.com/questions/1845482/what-is-uintptr-t-data-type)
