@@ -64,6 +64,12 @@ tar -xvf *.tar
 * [Understanding %CPU while running top command [duplicate]](https://unix.stackexchange.com/questions/145247/understanding-cpu-while-running-top-command)
 * [Why is the CPU usage reported by top in Linux over 100%?](https://superuser.com/questions/174660/why-is-the-cpu-usage-reported-by-top-in-linux-over-100)
 
+* [How to dynamically monitor CPU per core usage on Linux?](https://stackoverflow.com/questions/20124508/how-to-dynamically-monitor-cpu-per-core-usage-on-linux)
+```
+dstat -C 0,1,2,3,total
+```
+* [How do I get per-cpu stats (system, idle, nice, …) like the “top” command does?](https://stackoverflow.com/questions/2122778/how-do-i-get-per-cpu-stats-system-idle-nice-like-the-top-command-does)
+
 
 # grub
 ## `nomodeset`
