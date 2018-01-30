@@ -46,6 +46,7 @@ $ git log --merge --left-right -p [<file>]
 ```
 $ git log -S<string> [--pretty=oneline] [--abbrev-commit] <file>
 ```
+* [How to search a Git repository by commit message?](https://stackoverflow.com/questions/7124914/how-to-search-a-git-repository-by-commit-message)
 
 == Diff ==
 
