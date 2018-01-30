@@ -43,6 +43,9 @@ int main () {
 * http://en.cppreference.com/w/cpp/container/vector/shrink_to_fit
 * https://stackoverflow.com/questions/10464992/c-delete-vector-objects-free-memory
 * [Is shrink_to_fit the proper way of reducing the capacity a `std::vector` to its size?](https://stackoverflow.com/questions/23502291/is-shrink-to-fit-the-proper-way-of-reducing-the-capacity-a-stdvector-to-its)
+## split
+* [Splitting an STL vector](https://stackoverflow.com/questions/675811/splitting-an-stl-vector)
+
 
 # `std::iota`
 * http://en.cppreference.com/w/cpp/algorithm/iota
@@ -136,6 +139,14 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 # `std::function`
 * http://zh.cppreference.com/w/cpp/utility/functional/function
 
+# `std::thread`
+* [std::thread member function. Should class fields be accessed by this pointer?](https://stackoverflow.com/questions/38144297/stdthread-member-function-should-class-fields-be-accessed-by-this-pointer)
+## error: no type named ‘type’ in ‘class std::result_of<std::_Mem_fn
+* [c++11 Thread class how to use a class member function](https://stackoverflow.com/questions/21059115/c11-thread-class-how-to-use-a-class-member-function)
+* [/usr/include/c++/4.8/functional:1697:61: error: no type named ‘type’ in ‘class std::result_of<std::_Mem_fn<void](http://www.cnblogs.com/rebot/p/6802560.html)
+* [c++: error: no type named ‘type’ in ‘class std::result_of<void (*(std::unordered_map](https://stackoverflow.com/questions/28950835/c-error-no-type-named-type-in-class-stdresult-ofvoid-stdunordered)
+
+
 # `std::unique_ptr`
 * http://en.cppreference.com/w/cpp/memory/unique_ptr
 * [C++ unique_ptr and map](https://stackoverflow.com/questions/3906295/c-unique-ptr-and-map)
@@ -143,3 +154,7 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 * [Does unique_ptr::release() call the destructor?](https://stackoverflow.com/questions/25609457/does-unique-ptrrelease-call-the-destructor)
 ## `std::make_unique`
 * http://en.cppreference.com/w/cpp/memory/unique_ptr/make_unique
+
+# `std::ref`
+* http://en.cppreference.com/w/cpp/utility/functional/ref
+* http://en.cppreference.com/w/cpp/utility/functional/reference_wrapper
