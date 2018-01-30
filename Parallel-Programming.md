@@ -203,6 +203,12 @@ while (true) {
 }
 ```
 
+* [C++11 non-blocking producer/consumer](https://stackoverflow.com/questions/21414933/c11-non-blocking-producer-consumer)
+* [A multi-threaded Producer Consumer with C++11](https://codereview.stackexchange.com/questions/84109/a-multi-threaded-producer-consumer-with-c11)
+* [Multi producer/consumer queue (without Boost) in C++11](https://codereview.stackexchange.com/questions/39199/multi-producer-consumer-queue-without-boost-in-c11)
+* [C++11 non-blocking producer/consumer](https://stackoverflow.com/questions/21414933/c11-non-blocking-producer-consumer)
+
+
 ### Readers and Writers Problem
 Allow multiple readers to read at the same time.  Only one single writer can access the shared data at the same time.
 
