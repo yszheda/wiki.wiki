@@ -35,7 +35,7 @@ git config --add core.filemode false
 git config --global color.ui auto
 ```
 
-* [How to color the Git console in Ubuntu?](https://stackoverflow.com/questions/10998792/how-to-color-the-git-console-in-ubuntu)
+* <https://stackoverflow.com/questions/10998792/how-to-color-the-git-console-in-ubuntu>[How to color the Git console in Ubuntu?]
 
 
 == Log ==
