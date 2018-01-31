@@ -67,6 +67,13 @@ typedef struct CVTimer CVTimer;
 * [How can I resize an image with OpenCV ?](http://answers.opencv.org/question/12825/how-can-i-resize-an-image-with-opencv/)
 * https://docs.opencv.org/2.4/modules/imgproc/doc/filtering.html
 
+# `VideoCapture`
+* https://docs.opencv.org/2.4/modules/highgui/doc/reading_and_writing_images_and_video.html
+* [VideoCapture: access the same webcam from two threads](http://answers.opencv.org/question/50963/videocapture-access-the-same-webcam-from-two-threads/)
+* [highgui.VideoCapture buffer introducing lag](http://answers.opencv.org/question/29957/highguivideocapture-buffer-introducing-lag/post-id-38217/)
+* [OpenCV Python cv2.VideoCapture.read() returns wrong images](https://stackoverflow.com/questions/23318336/opencv-python-cv2-videocapture-read-returns-wrong-images)
+
+
 # Android
 * [OpenCV and Android NDK integration in Android Studio](https://medium.com/@siantlords/opencv-and-android-ndk-integration-in-android-studio-883a810189e2)
 * [Android 使用OpenCV的三种方式(Android Studio)](http://blog.csdn.net/sbsujjbcy/article/details/49520791)
