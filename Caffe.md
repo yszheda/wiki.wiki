@@ -13,6 +13,9 @@
 * [caffe学习入门：pycaffe的使用](http://blog.csdn.net/liyaohhh/article/details/50932430)
 * [caffe学习笔记2：使用pycaffe提取CNN特征](http://blog.csdn.net/happyer88/article/details/51723625)
 
+# multi-gpu
+* https://github.com/BVLC/caffe/blob/master/docs/multigpu.md
+
 # Trouble-shooting
 ## [Build] undefined reference to `cv::imread`...
 
