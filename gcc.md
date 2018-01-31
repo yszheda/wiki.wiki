@@ -1,3 +1,10 @@
+* [Program Library HOWTO](http://tldp.org/HOWTO/Program-Library-HOWTO/shared-libraries.html)
+
+# `-l`
+## specified version library
+* [How can I force linking with a static library when a shared library of same name is present](https://stackoverflow.com/questions/4500158/how-can-i-force-linking-with-a-static-library-when-a-shared-library-of-same-name)
+* [How do you link to a specific version of a shared library in GCC](https://stackoverflow.com/questions/828053/how-do-you-link-to-a-specific-version-of-a-shared-library-in-gcc)
+
 # `-fpermissive`
 * https://stackoverflow.com/questions/8843818/what-does-the-fpermissive-flag-do
 * https://stackoverflow.com/questions/10932479/in-gcc-how-to-mute-the-fpermissive-warning
