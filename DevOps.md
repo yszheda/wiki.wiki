@@ -9,6 +9,15 @@
 
 # Hardware
 * [Linux 查看系统硬件信息(实例详解)](http://www.cnblogs.com/ggjucheng/archive/2013/01/14/2859613.html)
+## CPU Core Number
+```
+lscpu | egrep '^Thread|^Core|^Socket|^CPU\('
+
+nproc --all
+```
+* [How to know number of cores of a system in Linux?](https://unix.stackexchange.com/questions/218074/how-to-know-number-of-cores-of-a-system-in-linux)
+* [Linux: Find Number of CPU Cores Command](https://www.cyberciti.biz/faq/linux-get-number-of-cpus-core-command/)
+
 
 # File System
 * [如何在 Linux 中删除超大的（100-200GB）文件](https://zhuanlan.zhihu.com/p/27103604)
