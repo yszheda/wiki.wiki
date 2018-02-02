@@ -57,6 +57,12 @@ yum -y groupinstall "GNOME Desktop" "Graphical Administration Tools"
 # Monitor
 * [[CentOS 0005] CentOS性能监控工具](http://www.cnblogs.com/me-sa/articles/2077660.html)
 
+# Docker
+## Trouble-shooting
+### docker: Error response from daemon: OCI runtime create failed: unable to retrieve OCI runtime error
+* 升级libseccomp：[最新docker-ce安装及配置阿里云镜像加速](https://chegva.com/2802.html)
+
+
 # Trouble-shooting
 ## kernel:NMI watchdog: BUG: soft lockup
 * [CentOS7运行报错kernel:NMI watchdog: BUG: soft lockup - CPU#0 stuck for 26s](https://www.cnblogs.com/vmtauto/p/7427913.html)
