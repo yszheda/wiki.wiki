@@ -15,3 +15,23 @@
 * [parallel_for is easier with lambdas, Intel® Threading Building Blocks](https://software.intel.com/en-us/blogs/2009/08/03/parallel_for-is-easier-with-lambdas-intel-threading-building-blocks)
 * https://www.threadingbuildingblocks.org/docs/help/tbb_userguide/parallel_for.html
 * [TBB基础之parallel_for](http://blog.csdn.net/zoufeiyy/article/details/1887579)
+
+
+# Intel Threading Building Blocks
+## Chap.1 Why Threading Building Blocks?
+### Comparison with Raw Threads and MPI
+> Raw threads and MPI expose the control of parallelism at its lowest level. They represent the **assembly languages of parallelism**.
+
+### Comparison with OpenMP
+> Threading Building Blocks does away with this in favor of a single, automatic, divide-and-conquer approach to scheduling. Implemented with **work stealing** (a technique for moving tasks from loaded processors to idle ones), it compares favorably to dynamic or guided scheduling, but without the problems of a centralized dealer.
+
+## Chap.2 Thinking Parallel
+## Decomposition
+### Data Parallelism
+* embarrassingly parallel
+### Task Parallelism
+* can be embarrassingly parallel
+### Pipelining (Task and Data Parallelism Together)
+### Mixed Solutions
+* **coarse-grained** parallelism: the interactions between the tasks are infrequent
+* **fine-grained** parallelism: frequent interactions
