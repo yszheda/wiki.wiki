@@ -62,6 +62,11 @@ yum -y groupinstall "GNOME Desktop" "Graphical Administration Tools"
 ## Trouble-shooting
 ### docker: Error response from daemon: OCI runtime create failed: unable to retrieve OCI runtime error
 * 升级libseccomp：[最新docker-ce安装及配置阿里云镜像加速](https://chegva.com/2802.html)
+### Error response from daemon: mkdir /var/lib/docker/overlay/XXXX/merged/dev/shm: invalid argument
+* Change storage driver to device mapper: [Cannt run or build Docker images on CentOS 7](https://stackoverflow.com/questions/42248571/cannt-run-or-build-docker-images-on-centos-7)
+* https://github.com/moby/moby/issues/10294
+* https://docs.docker.com/storage/storagedriver/device-mapper-driver/
+
 
 
 # Trouble-shooting
