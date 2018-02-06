@@ -15,6 +15,13 @@
 * https://github.com/docker/docker/issues/4032
 * [When building from Dockerfile, Debian/Ubuntu package install debconf Noninteractive install not allowed](https://serverfault.com/questions/618994/when-building-from-dockerfile-debian-ubuntu-package-install-debconf-noninteract)
 
+## Ruby
+* https://coderwall.com/p/tgprsw/dockerfile-for-rvm
+### Don't run Bundler as root.
+* https://github.com/docker-library/rails/issues/10
+
+
+
 # file copy #
 * http://blog.e3rp4y.me/2014/05/23/copy-file-from-host-to-docker/
 * http://xiaorui.cc/2015/04/12/docker%E5%AE%B9%E5%99%A8%E5%92%8C%E4%B8%BB%E6%9C%BA%E5%A6%82%E4%BD%95%E4%BA%92%E7%9B%B8%E6%8B%B7%E8%B4%9D%E4%BC%A0%E8%BE%93%E6%96%87%E4%BB%B6/
