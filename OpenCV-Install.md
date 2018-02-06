@@ -1,3 +1,39 @@
+# OpenCV 3
+* https://docs.opencv.org/master/d7/d9f/tutorial_linux_install.html
+* https://github.com/BVLC/caffe/wiki/OpenCV-3.2-Installation-Guide-on-Ubuntu-16.04
+```
+sudo apt-get install --assume-yes build-essential cmake git
+sudo apt-get install --assume-yes pkg-config unzip ffmpeg qtbase5-dev python-dev python3-dev python-numpy python3-numpy
+sudo apt-get install --assume-yes libopencv-dev libgtk-3-dev libdc1394-22 libdc1394-22-dev libjpeg-dev libpng12-dev libtiff5-dev libjasper-dev
+sudo apt-get install --assume-yes libavcodec-dev libavformat-dev libswscale-dev libxine2-dev libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev
+sudo apt-get install --assume-yes libv4l-dev libtbb-dev libfaac-dev libmp3lame-dev libopencore-amrnb-dev libopencore-amrwb-dev libtheora-dev
+sudo apt-get install --assume-yes libvorbis-dev libxvidcore-dev v4l-utils python-vtk
+sudo apt-get install --assume-yes liblapacke-dev libopenblas-dev checkinstall
+sudo apt-get install --assume-yes libgdal-dev
+```
+
+```
+mkdir build
+cd build/    
+cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/opt -D WITH_TBB=ON -D WITH_V4L=ON -D WITH_QT=ON -D WITH_OPENGL=ON -D WITH_CUBLAS=ON -D CUDA_NVCC_FLAGS="-D_FORCE_INLINES" -D ENABLE_FAST_MATH=1 -D CUDA_FAST_MATH=1 -D WITH_GDAL=ON -D WITH_XINE=ON -D BUILD_EXAMPLES=ON -D CUDA_CUDA_LIBRARY=/usr/local/cuda -D CUDA_GENERATION="Pa
+scal" ..
+make -j $(($(nproc) + 1))
+```
+
+## cuda_compile_generated_gpu_mat.cu.o Error
+```
+-D CUDA_GENERATION="Kepler" 
+```
+* [Build OpenCV with CUDA support](https://stackoverflow.com/questions/28010399/build-opencv-with-cuda-support)
+
+## `fast_math`
+```
+-D ENABLE_FAST_MATH=1 -D CUDA_FAST_MATH=1
+```
+* [Build and install OpenCV](http://blog.aicry.com/ubuntu-14-04-install-opencv-with-cuda/)
+* [Compiling OpenCV with CUDA support](https://www.pyimagesearch.com/2016/07/11/compiling-opencv-with-cuda-support/)
+
+
 # cross compile
 * [Cross compilation for ARM based Linux systems](https://docs.opencv.org/2.4/doc/tutorials/introduction/crosscompilation/arm_crosscompile_with_cmake.html)
 * [Installing OpenCV on Debian Linux](https://indranilsinharoy.com/2012/11/01/installing-opencv-on-linux/)
