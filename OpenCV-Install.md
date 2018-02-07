@@ -32,6 +32,15 @@ make -j $(($(nproc) + 1))
 * [Build and install OpenCV](http://blog.aicry.com/ubuntu-14-04-install-opencv-with-cuda/)
 * [Compiling OpenCV with CUDA support](https://www.pyimagesearch.com/2016/07/11/compiling-opencv-with-cuda-support/)
 
+## undefined reference to `cuInit'
+`samples/gpu/CMakeLists.txt`:
+```
+target_link_libraries(${the_target} ${OPENCV_LINKER_LIBS} ${OPENCV_GPU_SAMPLES_REQUIRED_DEPS} cuda)
+```
+
+* [Sample build failed with CUDA 5.5 and OpenCV 2.4.6.1](http://answers.opencv.org/question/18721/sample-build-failed-with-cuda-55-and-opencv-2461/)
+
+
 
 # cross compile
 * [Cross compilation for ARM based Linux systems](https://docs.opencv.org/2.4/doc/tutorials/introduction/crosscompilation/arm_crosscompile_with_cmake.html)
