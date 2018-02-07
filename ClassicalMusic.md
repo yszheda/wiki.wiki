@@ -8,3 +8,4 @@
 
 [[reading notes of the "Dancing Colours of the Black and White: The Art of Vladimir Horowitz"|Dancing-Colours-of-the-Black-and-White-The-Art-of-Vladimir-Horowitz]]
 
+http://www.cello.org/heaven/bios/viennese/viennese.htm
