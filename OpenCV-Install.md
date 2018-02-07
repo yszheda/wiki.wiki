@@ -40,6 +40,17 @@ target_link_libraries(${the_target} ${OPENCV_LINKER_LIBS} ${OPENCV_GPU_SAMPLES_R
 
 * [Sample build failed with CUDA 5.5 and OpenCV 2.4.6.1](http://answers.opencv.org/question/18721/sample-build-failed-with-cuda-55-and-opencv-2461/)
 
+## ``
+
+## /usr/lib/libblas.so.3: undefined symbol: gotoblas
+```
+sudo apt-get remove libopenblas-base
+```
+* https://github.com/xianyi/OpenBLAS/issues/1114
+* https://stackoverflow.com/questions/8917977/installing-lapack-for-numpy
+* [OpenCV 使用记录 #8](https://github.com/zhiyue/mirror-blog/issues/8)
+* [/usr/lib/libblas.so.3: undefined symbol: gotoblas](https://askubuntu.com/questions/880730/usr-lib-libblas-so-3-undefined-symbol-gotoblas)
+
 
 
 # cross compile
