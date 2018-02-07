@@ -277,3 +277,9 @@ export LC_ALL=C
 # `trap`
 * [DEBUG trap and PROMPT_COMMAND in Bash](https://seasonofcode.com/posts/debug-trap-and-prompt_command-in-bash.html)
 * http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_12_02.html
+
+# `diff`
+* [Difference between two directories in Linux](https://stackoverflow.com/questions/16787916/difference-between-two-directories-in-linux)
+```
+diff -rq dir1 dir2
+```
