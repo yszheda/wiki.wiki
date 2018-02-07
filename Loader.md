@@ -7,3 +7,6 @@
 
 # ldconfig #
 * http://www.cnblogs.com/lwm-1988/archive/2012/05/28/2520725.html
+
+# `ldd`
+* [Hierarchical ldd(1)](https://stackoverflow.com/questions/1488527/hierarchical-ldd1)
