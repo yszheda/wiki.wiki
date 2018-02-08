@@ -44,3 +44,6 @@
 # Flame Graph
 * [Flame Graphs](http://www.brendangregg.com/flamegraphs.html)
 * [The Flame Graph: This visualization of software execution is a new necessity for performance profiling and debugging.](http://queue.acm.org/detail.cfm?id=2927301)
+
+## [Memory Leak (and Growth) Flame Graphs](http://www.brendangregg.com/FlameGraphs/memoryflamegraphs.html)
+![](http://www.brendangregg.com/FlameGraphs/memorytracing_1000.png)
