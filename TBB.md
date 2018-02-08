@@ -21,6 +21,7 @@
 
 # container
 * [TBB之concurrent_vector](http://blog.csdn.net/shaomingliang499/article/details/50629718)
+* [Converting concurrent_vector to std::vector](https://stackoverflow.com/questions/24066261/converting-concurrent-vector-to-stdvector)
 
 
 # Intel Threading Building Blocks
