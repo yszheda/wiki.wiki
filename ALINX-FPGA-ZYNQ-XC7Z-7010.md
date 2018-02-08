@@ -2,6 +2,7 @@
 
 * http://china.xilinx.com/products/silicon-devices/soc/zynq-7000.html
 * http://www.wiki.xilinx.com/Zynq+AP+SoC
+* http://www.heijin.org/forum.php?mod=forumdisplay&fid=77&page=1
 
 
 # PetaLinux
