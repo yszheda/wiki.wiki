@@ -1,7 +1,10 @@
 # References
 * [PERF tutorial: Finding execution hot spots](http://sandsoftwaresound.net/perf/perf-tutorial-hot-spots/)
-* [How can I get perf to find symbols in my program](https://stackoverflow.com/questions/10933408/how-can-i-get-perf-to-find-symbols-in-my-program)
 
+------
+
+* [How can I get perf to find symbols in my program](https://stackoverflow.com/questions/10933408/how-can-i-get-perf-to-find-symbols-in-my-program)
+* [linux perf: how to interpret and find hotspots](https://stackoverflow.com/questions/7031210/linux-perf-how-to-interpret-and-find-hotspots)
 
 # Documents
 * http://www.brendangregg.com/perf.html
