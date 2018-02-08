@@ -11,10 +11,16 @@
 
 
 * [Simplest TBB example](https://stackoverflow.com/questions/10607215/simplest-tbb-example/10609806#10609806)
+
+
 # `parallel_for`
 * [parallel_for is easier with lambdas, Intel® Threading Building Blocks](https://software.intel.com/en-us/blogs/2009/08/03/parallel_for-is-easier-with-lambdas-intel-threading-building-blocks)
 * https://www.threadingbuildingblocks.org/docs/help/tbb_userguide/parallel_for.html
 * [TBB基础之parallel_for](http://blog.csdn.net/zoufeiyy/article/details/1887579)
+
+
+# container
+* [TBB之concurrent_vector](http://blog.csdn.net/shaomingliang499/article/details/50629718)
 
 
 # Intel Threading Building Blocks
