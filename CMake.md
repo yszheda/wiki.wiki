@@ -10,6 +10,23 @@ set(CMAKE_CXX_COMPILER "g++")
 ```
 * [How can I make CMake use GCC instead of Clang on Mac OS X?](https://stackoverflow.com/questions/24380456/how-can-i-make-cmake-use-gcc-instead-of-clang-on-mac-os-x)
 
+指定从某一路径中寻找toolchain
+```
+set(TOOLCHAIN_ROOT "/opt/hisi-linux/x86-arm/arm-hisiv300-linux/bin/")
+set(CMAKE_PROGRAM_PATH "/opt/hisi-linux/x86-arm/arm-hisiv300-linux/bin/")
+set(GNU_MACHINE "arm-hisiv300-linux-uclibcgnueabi" CACHE STRING "GNU compiler triple")
+# set(CMAKE_C_COMPILER  "${TOOLCHAIN_ROOT}${GNU_MACHINE}-gcc")
+# set(CMAKE_CXX_COMPILER  "${TOOLCHAIN_ROOT}${GNU_MACHINE}-g++")
+# set(CMAKE_LINKER  "${TOOLCHAIN_ROOT}${GNU_MACHINE}-ld")
+# set(CMAKE_AR  "${TOOLCHAIN_ROOT}${GNU_MACHINE}-ar")
+find_program(CMAKE_C_COMPILER NAMES ${GNU_MACHINE}-gcc)
+find_program(CMAKE_CXX_COMPILER NAMES ${GNU_MACHINE}-g++)
+find_program(CMAKE_LINKER NAMES ${GNU_MACHINE}-ld)
+find_program(CMAKE_AR NAMES ${GNU_MACHINE}-ar)
+```
+* https://cmake.org/cmake/help/v3.0/command/find_program.html
+
+
 # CFLAGS
 * [CMake 入门/加入编译选项](https://zh.wikibooks.org/zh-cn/CMake_%E5%85%A5%E9%96%80/%E5%8A%A0%E5%85%A5%E7%B7%A8%E8%AD%AF%E9%81%B8%E9%A0%85)
 * [Disable -Werror for one of CMakeLists.txt](https://stackoverflow.com/questions/41182827/disable-werror-for-one-of-cmakelists-txt)
