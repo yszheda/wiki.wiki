@@ -66,3 +66,14 @@
 
 > `affinity_partitioner` should be considered a tool, not a cure-all, when there is a **low ratio of computations to memory accesses**.
 
+### 3.2.5 Partitioner Summary
+
+> `simple_partitioner` can be useful in the following situations:
+> 
+> * The subrange size for operator() must not exceed a limit. That might be advantageous, for example, if your operator() needs a temporary array proportional to the size of the range. With a limited subrange size, you can use an automatic variable for the array instead of having to use dynamic memory allocation.
+> * A large subrange might use cache inefficiently. For example, suppose the processing of a subrange involves repeated sweeps over the same memory locations. Keeping the subrange below a limit might enable the repeated
+> referenced memory locations to fit in cache.
+> * You want to tune to a specific machine.
+
+
+
