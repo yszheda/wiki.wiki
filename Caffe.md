@@ -72,3 +72,6 @@ sudo ln /dev/null /dev/raw1394
 
 ## cannot find -lopenblas
 * [“/usr/bin/ld: cannot find -lopenblas” error in Caffe compilation](https://stackoverflow.com/questions/32353509/usr-bin-ld-cannot-find-lopenblas-error-in-caffe-compilation)
+
+## Check failed: status == CUDNN_STATUS_SUCCESS (8 vs. 0) CUDNN_STATUS_EXECUTION_FAILED
+* https://github.com/BVLC/caffe/issues/2197
