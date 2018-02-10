@@ -1,3 +1,4 @@
+* [strace Wow Much Syscall](http://www.brendangregg.com/blog/2014-05-11/strace-wow-much-syscall.html)
 * [5 simple ways to troubleshoot using Strace](http://hokstad.com/5-simple-ways-to-troubleshoot-using-strace)
 * [手把手教你用Strace诊断问题](https://huoding.com/2015/10/16/474)
 * [通过Strace定位故障原因](https://huoding.com/2013/10/06/288)
@@ -5,6 +6,11 @@
 * [strace cheat sheet](https://blog.packagecloud.io/eng/2015/11/15/strace-cheat-sheet/)
 * [Linux strace命令](http://www.cnblogs.com/ggjucheng/archive/2012/01/08/2316692.html)
 * [How to Use `strace` to Trace the System Call in Linux](http://blog.csdn.net/wxqee/article/details/7644814)
+* [Linux性能测试 strace命令](http://www.cnblogs.com/txw1958/archive/2012/07/26/linux-strace.html)
+
+# multi-thread
+* [Strace Multithreaded Program](https://stackoverflow.com/questions/10655868/strace-multithreaded-program)
+* [Stracing to attach to a multi-threaded process](https://stackoverflow.com/questions/14694582/stracing-to-attach-to-a-multi-threaded-process)
 
 # Trouble-shooting
 ## futex: EAGAIN (Resource temporarily unavailable)
