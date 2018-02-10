@@ -48,11 +48,13 @@
 # Intel® Threading Building Blocks Tutorial
 ## Chap.3 Parallelizing Simple Loops
 ### 3.2.3 Controlling Chunking
-A rule of thumb is that grainsize iterations of operator() should take at least 100,000 clock cycles to execute.
+> A rule of thumb is that grainsize iterations of operator() should take at least 100,000 clock cycles to execute.
 
-1. Set the grainsize parameter higher than necessary. The grainsize is specified in units of loop iterations. If you have no idea of how many clock cycles an iteration might take, start with grainsize=100,000. The rationale is that each iteration normally requires at least one clock per iteration. In most cases, step 3 will guide you to a much smaller value.
-2. Run your algorithm.
-3. Iteratively halve the grainsize parameter and see how much the algorithm slows down or speeds up as the value decreases.
+> 1. Set the grainsize parameter higher than necessary. The grainsize is specified in units of loop iterations. If you have no idea of how many clock cycles an iteration might take, start with grainsize=100,000. The rationale is that each iteration normally requires at least one clock per iteration. In most cases, step 3 will guide you to a much smaller value.
+> 2. Run your algorithm.
+> 3. Iteratively halve the grainsize parameter and see how much the algorithm slows down or speeds up as the value decreases.
+
+> Tip: A general rule of thumb for parallelizing loop nests is to parallelize the outermost one possible. The reason is that each iteration of an outer loop is likely to provide a bigger grain of work than an iteration of an inner loop.
 
 
 
