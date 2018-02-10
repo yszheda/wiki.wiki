@@ -56,5 +56,13 @@
 
 > Tip: A general rule of thumb for parallelizing loop nests is to parallelize the outermost one possible. The reason is that each iteration of an outer loop is likely to provide a bigger grain of work than an iteration of an inner loop.
 
+### 3.2.4 Bandwidth and Cache Affinity
 
+> Using `affinity_partitioner` can significantly improve performance when:
+> * The computation does a few operations per data access.
+> * The data acted upon by the loop fits in cache.
+> * The loop, or a similar loop, is re-executed over the same data.
+> * There are more than two hardware threads available. If only two threads are available, the default scheduling in Intel® TBB usually provides sufficient cache affinity.
+
+> `affinity_partitioner` should be considered a tool, not a cure-all, when there is a **low ratio of computations to memory accesses**.
 
