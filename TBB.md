@@ -47,7 +47,8 @@
 
 # Intel® Threading Building Blocks Tutorial
 ## Chap.3 Parallelizing Simple Loops
-### 3.2.3 Controlling Chunking
+### 3.2 `parallel_for`
+#### 3.2.3 Controlling Chunking
 > A rule of thumb is that grainsize iterations of operator() should take at least 100,000 clock cycles to execute.
 
 > 1. Set the grainsize parameter higher than necessary. The grainsize is specified in units of loop iterations. If you have no idea of how many clock cycles an iteration might take, start with grainsize=100,000. The rationale is that each iteration normally requires at least one clock per iteration. In most cases, step 3 will guide you to a much smaller value.
@@ -56,7 +57,7 @@
 
 > Tip: A general rule of thumb for parallelizing loop nests is to parallelize the outermost one possible. The reason is that each iteration of an outer loop is likely to provide a bigger grain of work than an iteration of an inner loop.
 
-### 3.2.4 Bandwidth and Cache Affinity
+#### 3.2.4 Bandwidth and Cache Affinity
 
 > Using `affinity_partitioner` can significantly improve performance when:
 > * The computation does a few operations per data access.
@@ -66,7 +67,7 @@
 
 > `affinity_partitioner` should be considered a tool, not a cure-all, when there is a **low ratio of computations to memory accesses**.
 
-### 3.2.5 Partitioner Summary
+#### 3.2.5 Partitioner Summary
 
 > `simple_partitioner` can be useful in the following situations:
 > 
@@ -75,5 +76,9 @@
 > referenced memory locations to fit in cache.
 > * You want to tune to a specific machine.
 
+### 3.3 `parallel_reduce`
+> In general, the splitting constructor does two things:
+> * Copy read-only information necessary to run the loop body.
+> * Initialize the reduction variable(s) to the identity element of the operation(s).
 
 
