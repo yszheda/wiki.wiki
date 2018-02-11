@@ -87,4 +87,82 @@
 > * The iterators can be random-access iterators.
 > * The body argument to `parallel_do`, if it takes a second argument feeder of type `parallel_do<Item>&`, can add more work by calling `feeder.add(item)`. For example, suppose processing a node in a tree is a prerequisite to processing its descendants. With `parallel_do`, after processing a node, you could use `feeder.add` to add the descendant nodes. The instance of parallel_do does not terminate until all items have been processed.
 
+## Chap.6 Containers
 
+## Chap.7 Mutual Exclusion
+### 7.1 Mutex Flavors
+> * **Scalable**. Some mutexes are called scalable. In a strict sense, this is not an accurate name, because a mutex limits execution to one thread at a time. A scalable mutex is one that does not do worse than this. A mutex can do worse than serialize execution if the waiting threads consume excessive processor cycles and memory bandwidth, reducing the speed of threads trying to do real work. Scalable mutexes are often slower than non-scalable mutexes under light contention, so a non-scalable mutex may be better. When in doubt, use a scalable mutex.
+> * **Fair**. Mutexes can be fair or unfair. A fair mutex lets threads through in the order they arrived. Fair mutexes avoid starving threads. Each thread gets its turn. However, unfair mutexes can be faster, because they let threads that are running go through first, instead of the thread that is next in line which may be sleeping on account of an interrupt.
+> * **Recursive**. Mutexes can be recursive or non-recursive. A recursive mutex allows a thread that is already holding a lock on the mutex to acquire another lock on the mutex. This is useful in some recursive algorithms, but typically adds overhead to the lock implementation.
+> * **Yield** or **Block**. This is an implementation detail that impacts performance. On long waits, an Intel® TBB mutex either yields or blocks. Here yields means to repeatedly poll whether progress can be made, and if not, temporarily yield (The yielding is implemented via `SwitchToThread()` on Microsoft Windows operating systems and by `sched_yield()` on other systems.) the processor. To block means to yield the processor until the mutex permits progress. Use the yielding mutexes if waits are typically short and blocking mutexes if waits are typically long.
+
+### 7.4 Lock Pathologies
+#### 7.4.1 Deadlock
+> deadlock happens when:
+> * There is a cycle of threads
+> * Each thread holds at least one lock on a mutex, and is waiting on a mutex for which the next thread in the cycle already has a lock.
+> * No thread is willing to give up its lock.
+
+> Two common ways to avoid deadlock are:
+> * Avoid needing to hold two locks at the same time. Break your program into small actions in which each can be accomplished while holding a single lock.
+> * Always acquire locks in the same order.
+> * Use atomic operations instead of locks.
+
+#### 7.4.2 Convoying
+> Convoying occurs when the operating system interrupts a thread that is holding a lock. All other threads must wait until the interrupted thread resumes and releases the lock. Fair mutexes can make the situation even worse, because if a waiting thread is interrupted, all the threads behind it must wait for it to resume.
+> 
+> To minimize convoying, try to hold the lock as briefly as possible. Precompute whatever you can before acquiring the lock.
+> 
+> To avoid convoying, use atomic operations instead of locks where possible.
+
+## Chap.8 Atomic Operations
+> * The advantage of atomic operations is that they are relatively quick compared to locks, and do not suffer from deadlock and convoying. 
+> * The disadvantage is that they only do a limited set of operations, and often these are not enough to synthesize more complicate operations efficiently. 
+
+> ABA problem
+### 8.2 Memory Consistency
+> weak memory consistency
+
+## Chap.9 Timing
+> When measuring the performance of parallel programs, it is usually _wall clock time_, not CPU time, that matters.
+
+```cpp
+tick_count t0 = tick_count::now();
+... do some work ...
+tick_count t1 = tick_count::now();
+printf(“work took %g seconds\n”,(t1-t0).seconds());
+```
+
+## Chap.10 Memory Allocation
+* **Scalability**. Problems of scalability arise when using memory allocators originally designed for serial programs, on threads that might have to compete for a single shared pool in a way that allows only one thread to allocate at a time. Use the memory allocator template `scalable_allocator<T>` to avoid such scalability bottlenecks. This template can improve the performance of programs that rapidly allocate and free memory.
+* **False sharing**. Problems of sharing arise when two threads access different words that share the same cache line. The problem is that a cache line is the unit of information interchange between processor caches. If one processor modifies a cache line and another processor reads (or writes) the same cache line, the cache line must be moved from one processor to the other, even if the two processors are dealing with different words within the line. False sharing can hurt performance because cache lines can take hundreds of clocks to move.
+
+### 10.2 Automically Replacing malloc and Other C/C++ Functions for Dynamic Memory Allocation
+```
+# Set LD_PRELOAD so that loader loads release version of proxy
+LD_PRELOAD=libtbbmalloc_proxy.so.2
+# Link with release version of proxy and scalable allocator
+g++ foo.o bar.o -ltbbmalloc_proxy -ltbbmalloc -o a.out
+```
+
+## Chap.11 The Task Scheduler
+### 11.1 Task-Based Programming
+> The threads you create with a threading package are _logical threads_, which map onto the _physical threads_ of the hardware. For computations that do not wait on external devices, highest efficiency usually occurs when there is exactly one running logical thread per physical thread. 
+> * **Undersubscription** occurs when there are not enough running logical threads to keep the physical threads working.
+> * **Oversubscription** occurs when there are more running logical threads than physical threads. Oversubscription usually leads to time sliced execution of logical threads.
+
+> The key advantage of tasks versus logical threads is that tasks are much _lighter weight_ than logical threads. A task in Intel® Threading Building Blocks, in contrast, is typically a small routine, and also, _cannot be preempted_ at the task level (though its logical thread can be preempted).
+
+> Tasks in Intel® Threading Building Blocks are efficient too because the scheduler is _unfair_.
+
+> The scheduler does _load balancing_.
+
+### 11.2 When Task-Based Programming Is Inappropriate
+> However, if threads block frequently, there is a performance loss when using the task scheduler because while the thread is blocked, it is not working on any tasks. Blocking typically occurs while waiting for I/O or mutexes for long periods.
+
+### 11.4 How Task Scheduling Works
+
+## Appendix A Costs of Time Slicing
+> * The most obvious is the time for _context switching_ between logical threads.
+> * A more subtle cost is _cache cooling_.
+> * Another cost is _lock preemption_. The effect is called _convoying_, because the threads end up “bumper to bumper” waiting for the preempted thread in front to resume driving.
