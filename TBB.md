@@ -83,4 +83,8 @@
 
 ## Chap.4 Parallelizing Complex Loops
 ### 4.1 Cook Until Done: `parallel_do`
+> There are two ways that `parallel_do` can acquire work scalably.
+> * The iterators can be random-access iterators.
+> * The body argument to `parallel_do`, if it takes a second argument feeder of type `parallel_do<Item>&`, can add more work by calling `feeder.add(item)`. For example, suppose processing a node in a tree is a prerequisite to processing its descendants. With `parallel_do`, after processing a node, you could use `feeder.add` to add the descendant nodes. The instance of parallel_do does not terminate until all items have been processed.
+
 
