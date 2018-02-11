@@ -81,4 +81,6 @@
 > * Copy read-only information necessary to run the loop body.
 > * Initialize the reduction variable(s) to the identity element of the operation(s).
 
+## Chap.4 Parallelizing Complex Loops
+### 4.1 Cook Until Done: `parallel_do`
 
