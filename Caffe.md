@@ -16,6 +16,10 @@
 # multi-gpu
 * https://github.com/BVLC/caffe/blob/master/docs/multigpu.md
 
+# multi-thread
+* https://github.com/BVLC/caffe/issues/4595
+* https://github.com/luoyetx/mini-caffe/issues/54
+
 # Trouble-shooting
 ## [Build] undefined reference to `cv::imread`...
 
