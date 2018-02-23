@@ -55,3 +55,7 @@ git svn rebase newbranch
 * http://stackoverflow.com/questions/750120/ra-layer-request-failed-while-git-svn-fetch
 * http://stackoverflow.com/questions/11491579/how-do-i-clean-up-completely-after-svn-git-migration
 * http://tomasmuller.com.br/2010/10/08/resolving-svn-ra-layer-request-failed-error/
+
+
+## cygwin_exception::open_stackdumpfile: Dumping stack trace to perl.exe.stackdump
+* [git svn cygwin_exception](http://www.cnblogs.com/chucklu/p/4768295.html)
