@@ -170,3 +170,5 @@
 * [Can't install pip packages inside a docker container with Ubuntu](https://stackoverflow.com/questions/28668180/cant-install-pip-packages-inside-a-docker-container-with-ubuntu)
 ## unable to prepare context: unable to evaluate symlinks in context path
 * [linux docker 安装 unable to prepare context: unable to evaluate symlinks in Docker](http://chuichuige.iteye.com/blog/2407284)
+## Permission denied mounting host directory
+* host path每一级目录需要x权限
