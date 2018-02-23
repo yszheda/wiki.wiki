@@ -96,6 +96,11 @@ max mmap bytes   =          0
 * [gdb查看stl容器中的内容](http://blog.csdn.net/hitzhang/article/details/5355129)
 * [gdb pretty printer for stl throw a “TypeError”](https://stackoverflow.com/questions/24352541/gdb-pretty-printer-for-stl-throw-a-typeerror)
 
+# deadlock
+* [一个 Linux 上分析死锁的简单方法](https://www.ibm.com/developerworks/cn/linux/l-cn-deadlock/index.html)
+* [嵌入式 GDB调试死锁示例](http://www.cnblogs.com/lidabo/p/5384025.html)
+
+
 # Trouble-shooting
 ## Could not attach to process. If your uid matches the uid of the target process, check the setting of /proc/sys/kernel/yama/ptrace_scope, or try again as the root user.
 
