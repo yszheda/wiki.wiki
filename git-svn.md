@@ -34,16 +34,23 @@ git svn rebase newbranch
 
 * [git-svn: Unable to determine upstream SVN information from working tree history](https://stackoverflow.com/questions/20060363/git-svn-unable-to-determine-upstream-svn-information-from-working-tree-history)
 
-## Unable to extract revision information  from commit ##
-* http://stackoverflow.com/questions/7772485/git-svn-dcommit-does-not-find-changes-and-reset-head
 
-## cherry-pick ##
+# cherry-pick
 * http://yanpritzker.com/2008/05/13/git-tips-and-tricks-part-3-working-with-svn-branches-and-cherry-pick/
 * http://www.draconianoverlord.com/2013/09/07/no-cherry-picking.html
 * http://stackoverflow.com/questions/9429922/git-svn-cherry-pick-ignored-warning
 
-## ignore ##
+# ignore
 * http://stackoverflow.com/questions/7430645/with-git-svn-can-i-ignore-specific-git-commits-while-fetching
+
+# password
+* [git-svn pass password on command-line](https://superuser.com/questions/354819/git-svn-pass-password-on-command-line)
+* [git svn: password for svn is not stored](https://stackoverflow.com/questions/3127097/git-svn-password-for-svn-is-not-stored)
+
+# Trouble shooting
+## Unable to extract revision information  from commit ##
+* http://stackoverflow.com/questions/7772485/git-svn-dcommit-does-not-find-changes-and-reset-head
+
 
 ## RA layer request failed: REPORT ##
 * http://stackoverflow.com/questions/8451480/ra-layer-request-failed-report-request-failed-during-git-svn
