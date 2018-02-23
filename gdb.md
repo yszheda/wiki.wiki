@@ -19,6 +19,8 @@
 (gdb) catch throw
 ```
 
+* [How to break when a specific exception type is thrown in GDB?](https://stackoverflow.com/questions/6835728/how-to-break-when-a-specific-exception-type-is-thrown-in-gdb)
+
 # syscall
 ```
 (gdb) catch syscall mmap
