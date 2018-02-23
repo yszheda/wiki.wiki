@@ -59,3 +59,4 @@ git svn rebase newbranch
 
 ## cygwin_exception::open_stackdumpfile: Dumping stack trace to perl.exe.stackdump
 * [git svn cygwin_exception](http://www.cnblogs.com/chucklu/p/4768295.html)
+* https://github.com/git-for-windows/git/issues/274
