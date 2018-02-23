@@ -1,5 +1,5 @@
 * https://software.intel.com/en-us/node/506153
-
+* [Parallel Programming Essentials via the Intel TBB](https://www.codeproject.com/articles/87488/parallel-programming-essentials-via-the-intel-tbb)
 
 
 # Comparison
@@ -17,12 +17,15 @@
 * [parallel_for is easier with lambdas, Intel® Threading Building Blocks](https://software.intel.com/en-us/blogs/2009/08/03/parallel_for-is-easier-with-lambdas-intel-threading-building-blocks)
 * https://www.threadingbuildingblocks.org/docs/help/tbb_userguide/parallel_for.html
 * [TBB基础之parallel_for](http://blog.csdn.net/zoufeiyy/article/details/1887579)
-
+* [tbb::serial::parallel_for()](https://software.intel.com/en-us/node/506353)
 
 # container
 * [TBB之concurrent_vector](http://blog.csdn.net/shaomingliang499/article/details/50629718)
 * [Converting concurrent_vector to std::vector](https://stackoverflow.com/questions/24066261/converting-concurrent-vector-to-stdvector)
 
+# `task_scheduler_init`
+* https://software.intel.com/en-us/node/506296
+* [tbb:task_scheduler_init custom allocator?](https://stackoverflow.com/questions/23336669/tbbtask-scheduler-init-custom-allocator)
 
 # Intel Threading Building Blocks
 ## Chap.1 Why Threading Building Blocks?
