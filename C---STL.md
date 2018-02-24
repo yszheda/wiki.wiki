@@ -133,7 +133,13 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 # `std::transfer`
 * http://en.cppreference.com/w/cpp/algorithm/transform
 
-
+# `std::swap`
+* [C++ trying to swap values in a vector](https://stackoverflow.com/questions/6224830/c-trying-to-swap-values-in-a-vector)
+```
+// assuming your vector is called v
+iter_swap(v.begin() + position, v.begin() + nextPosition);
+// position, nextPosition are the indices of the elements you want to swap
+```
 
 # `std::min`
 * http://en.cppreference.com/w/cpp/algorithm/min
