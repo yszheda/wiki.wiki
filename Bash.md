@@ -283,3 +283,6 @@ export LC_ALL=C
 ```
 diff -rq dir1 dir2
 ```
+
+# `$IFS`
+* [BASH Shell: For Loop File Names With Spaces](https://www.cyberciti.biz/tips/handling-filenames-with-spaces-in-bash.html)
