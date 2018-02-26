@@ -114,3 +114,35 @@ typedef struct CVTimer CVTimer;
 # Makefile
 * [Makefile to Compile OpenCV Code in C++ on Ubuntu/Linux](https://stackoverflow.com/questions/9870297/makefile-to-compile-opencv-code-in-c-on-ubuntu-linux)
 
+
+# multithread
+* [Turn on/off multithreading?](http://answers.opencv.org/question/36065/turn-onoff-multithreading/)
+* [Enable Multithreading with TBB during cascade training](http://answers.opencv.org/question/63/enable-multithreading-with-tbb-during-cascade-training/)
+## `parallel_for_`
+* [OpenCV parallel_for not using multiple processors](https://stackoverflow.com/questions/13736634/opencv-parallel-for-not-using-multiple-processors)
+* [How to use the OpenCV parallel_for_ to parallelize your code](http://docs.opencv.org/trunk/d7/dff/tutorial_how_to_use_OpenCV_parallel_for_.html)
+* [How to use lambda as a parameter to parallel_for_](http://answers.opencv.org/question/65800/how-to-use-lambda-as-a-parameter-to-parallel_for_/)
+* [core: add an ability to use c++ 11 lambda expression as a parallel_for_ body #9017](https://github.com/opencv/opencv/pull/9017#ref-commit-5f1b6ee)
+
+```cpp
+  class LambdaParallLoopBody : public cv::ParallelLoopBody {
+    private:
+      std::function<void(const cv::Range&)> functor_;
+    public:
+      LambdaParallLoopBody(std::function<void(const cv::Range&)> functor):
+        functor_(functor) {}
+      virtual void operator() (const cv::Range& range) const {
+        functor_(range);
+      }
+  };
+
+  inline void parallel_for(const cv::Range& range, std::function<void(const cv::Range&)> functor, double nstripes = -1.) {
+    cv::parallel_for_(range, LambdaParallLoopBody(functor), nstripes);
+  }
+```
+
+
+
+# CUDA
+* [Configuring CUDA and OpenCV with Visual Studio on 64 bit machine](https://stackoverflow.com/questions/3816486/configuring-cuda-and-opencv-with-visual-studio-on-64-bit-machine)
+* [Build/Compile OpenCV v3.2 on Windows with CUDA 8.0 and Intel MKL+TBB](http://jamesbowley.co.uk/build-opencv-v3-2-with-cuda-8-0-and-intel-mkltbb/)
