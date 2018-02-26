@@ -18,6 +18,7 @@
 * https://www.threadingbuildingblocks.org/docs/help/tbb_userguide/parallel_for.html
 * [TBB基础之parallel_for](http://blog.csdn.net/zoufeiyy/article/details/1887579)
 * [tbb::serial::parallel_for()](https://software.intel.com/en-us/node/506353)
+* [Parallel more than one nested loops with tbb](https://stackoverflow.com/questions/29719787/parallel-more-than-one-nested-loops-with-tbb)
 
 # container
 * [TBB之concurrent_vector](http://blog.csdn.net/shaomingliang499/article/details/50629718)
