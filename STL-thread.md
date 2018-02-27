@@ -1,0 +1,2 @@
+* [Creation of std::thread slows down main program by 50%](https://stackoverflow.com/questions/28613328/creation-of-stdthread-slows-down-main-program-by-50)
+* [Why is std::async slow compared to simple detached threads?](https://stackoverflow.com/questions/37362865/why-is-stdasync-slow-compared-to-simple-detached-threads)
