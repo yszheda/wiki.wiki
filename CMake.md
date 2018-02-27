@@ -26,6 +26,7 @@ find_program(CMAKE_AR NAMES ${GNU_MACHINE}-ar)
 ```
 * https://cmake.org/cmake/help/v3.0/command/find_program.html
 
+* [Switching between GCC and Clang/LLVM using CMake](https://stackoverflow.com/questions/7031126/switching-between-gcc-and-clang-llvm-using-cmake)
 
 # CFLAGS
 * [CMake 入门/加入编译选项](https://zh.wikibooks.org/zh-cn/CMake_%E5%85%A5%E9%96%80/%E5%8A%A0%E5%85%A5%E7%B7%A8%E8%AD%AF%E9%81%B8%E9%A0%85)
