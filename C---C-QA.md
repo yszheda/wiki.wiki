@@ -29,6 +29,9 @@ int (*a[10])(int);
 * [restrict类型资格符](http://zh.cppreference.com/w/c/language/restrict)
 * [Array declaration](http://en.cppreference.com/w/c/language/array)
 
+### volatile
+* https://en.wikipedia.org/wiki/Volatile_(computer_programming)
+
 ### Character Constant
 In C, the type of a character constant like 'a' is actually an int, with size of 4. In C++, the type is char, with size of 1. 
 
