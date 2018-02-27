@@ -185,3 +185,5 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 * [Difference between CLOCK_REALTIME and CLOCK_MONOTONIC?](https://stackoverflow.com/questions/3523442/difference-between-clock-realtime-and-clock-monotonic)
 * [Measure time in Linux - time vs clock vs getrusage vs clock_gettime vs gettimeofday vs timespec_get?](https://stackoverflow.com/questions/12392278/measure-time-in-linux-time-vs-clock-vs-getrusage-vs-clock-gettime-vs-gettimeof)
 * [Time Calculation on parallel programs](https://stackoverflow.com/questions/37084950/time-calculation-on-parallel-programs)
+* [Is there any std::chrono thread safety guaranty even with multicore context?](https://stackoverflow.com/questions/10894504/is-there-any-stdchrono-thread-safety-guaranty-even-with-multicore-context)
+* [is clock_gettime() call atomic?](https://stackoverflow.com/questions/21427284/is-clock-gettime-call-atomic)
