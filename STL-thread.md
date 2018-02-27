@@ -1,2 +1,11 @@
 * [Creation of std::thread slows down main program by 50%](https://stackoverflow.com/questions/28613328/creation-of-stdthread-slows-down-main-program-by-50)
 * [Why is std::async slow compared to simple detached threads?](https://stackoverflow.com/questions/37362865/why-is-stdasync-slow-compared-to-simple-detached-threads)
+
+
+* [A Thread Pool with C++11](http://progsch.net/wordpress/?p=81)
+
+* [Concurrency note](https://people.cs.pitt.edu/~xianeizhang/notes/Concurrency.html)
+* [MULTI-THREADED PROGRAMMING WITH C++11 - PART A](http://www.bogotobogo.com/cplusplus/multithreaded4_cplusplus11.php)
+
+-----
+* [Why using more threads makes it slower than using less threads](https://unix.stackexchange.com/questions/80424/why-using-more-threads-makes-it-slower-than-using-less-threads)
