@@ -31,6 +31,10 @@ int (*a[10])(int);
 
 ### volatile
 * https://en.wikipedia.org/wiki/Volatile_(computer_programming)
+* [the volatile keyword in C language? ](https://stackoverflow.com/questions/5822386/the-volatile-keyword-in-c-language)
+* [Why is volatile needed in C?](https://stackoverflow.com/questions/246127/why-is-volatile-needed-in-c)
+* [Realistic usage of the C99 'restrict' keyword?](https://stackoverflow.com/questions/745870/realistic-usage-of-the-c99-restrict-keyword)
+* [Is there a practical use for a `volatile restrict` pointer?](https://stackoverflow.com/questions/8989243/is-there-a-practical-use-for-a-volatile-restrict-pointer)
 
 ### Character Constant
 In C, the type of a character constant like 'a' is actually an int, with size of 4. In C++, the type is char, with size of 1. 
