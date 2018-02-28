@@ -47,6 +47,12 @@ getconf LONG_BIT
 
 -------
 
+# interrupt
+* [What is the difference between FIQ and IRQ interrupt system?](https://stackoverflow.com/questions/973933/what-is-the-difference-between-fiq-and-irq-interrupt-system)
+* [ARM中断模式（IRQ）和快速中断模式（FIQ）区别比较](http://www.myir-tech.com/resource/503.asp)
+
+-------
+
 # cross compile
 * https://community.arm.com/cn/f/discussions/5443/eclipse-neon
 * http://fedoraforum.org/forum/showthread.php?t=313869
