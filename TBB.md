@@ -28,9 +28,10 @@
 * https://software.intel.com/en-us/node/506296
 * [tbb:task_scheduler_init custom allocator?](https://stackoverflow.com/questions/23336669/tbbtask-scheduler-init-custom-allocator)
 
-# allocator
+# Memory
 * [初识tbb-malloc](https://www.douban.com/note/260161650/)
-
+* [使用TBB的scalable_malloc 重载标准的内存分配接口函数](https://software.intel.com/zh-cn/blogs/2011/08/16/tbb-scalable-malloc)
+* [TBB（intel threading building blocks)内存分配算法(一)](http://www.aichengxu.com/suanfa/6870669.htm)
 
 # Intel Threading Building Blocks
 ## Chap.1 Why Threading Building Blocks?
