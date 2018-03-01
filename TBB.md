@@ -146,7 +146,12 @@ printf(“work took %g seconds\n”,(t1-t0).seconds());
 * **Scalability**. Problems of scalability arise when using memory allocators originally designed for serial programs, on threads that might have to compete for a single shared pool in a way that allows only one thread to allocate at a time. Use the memory allocator template `scalable_allocator<T>` to avoid such scalability bottlenecks. This template can improve the performance of programs that rapidly allocate and free memory.
 * **False sharing**. Problems of sharing arise when two threads access different words that share the same cache line. The problem is that a cache line is the unit of information interchange between processor caches. If one processor modifies a cache line and another processor reads (or writes) the same cache line, the cache line must be moved from one processor to the other, even if the two processors are dealing with different words within the line. False sharing can hurt performance because cache lines can take hundreds of clocks to move.
 
+* https://en.wikipedia.org/wiki/False_sharing
 * [Avoiding and Identifying False Sharing Among Threads](https://software.intel.com/en-us/articles/avoiding-and-identifying-false-sharing-among-threads)
+* [Understanding False Sharing](https://parallelcomputing2017.wordpress.com/2017/03/17/understanding-false-sharing/)
+* [False Sharing hits again!](https://cpp-today.blogspot.com/2008/05/false-sharing-hits-again.html)
+* [Eliminate False Sharing](http://www.drdobbs.com/parallel/eliminate-false-sharing/217500206)
+* [[!]Effective Concurrency: Eliminate False Sharing](https://herbsutter.com/2009/05/15/effective-concurrency-eliminate-false-sharing/)
 
 ### 10.2 Automically Replacing malloc and Other C/C++ Functions for Dynamic Memory Allocation
 ```
