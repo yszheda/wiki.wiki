@@ -5,7 +5,7 @@
 * [ssh 速度慢的问题](http://blog.csdn.net/huguohuan/article/details/6690346)
 * [4 Ways to Speed Up SSH Connections in Linux](https://www.tecmint.com/speed-up-ssh-connections-in-linux/)
 
-# login without password
+# login without password `ssh-copy-id`
 ```
 ssh-copy-id user@my.server.com
 ```
@@ -13,6 +13,12 @@ ssh-copy-id user@my.server.com
 * [How to automate SSH login with password?](https://serverfault.com/questions/241588/how-to-automate-ssh-login-with-password)
 * [SSH免密码登录](https://my.oschina.net/aiguozhe/blog/33994)
 * [Easiest way to copy ssh keys to another machine?](https://askubuntu.com/questions/4830/easiest-way-to-copy-ssh-keys-to-another-machine)
+
+## port
+```
+ssh-copy-id "-p 8129 user@host"
+```
+* [Is it possible to run ssh-copy-id on port other than 22?](https://unix.stackexchange.com/questions/29401/is-it-possible-to-run-ssh-copy-id-on-port-other-than-22)
 
 # embedded system
 * [How to connect to ssh-server running on embedded linux without /etc/passwd?](https://unix.stackexchange.com/questions/147366/how-to-connect-to-ssh-server-running-on-embedded-linux-without-etc-passwd)
