@@ -28,6 +28,10 @@
 * https://software.intel.com/en-us/node/506296
 * [tbb:task_scheduler_init custom allocator?](https://stackoverflow.com/questions/23336669/tbbtask-scheduler-init-custom-allocator)
 
+# allocator
+* [初识tbb-malloc](https://www.douban.com/note/260161650/)
+
+
 # Intel Threading Building Blocks
 ## Chap.1 Why Threading Building Blocks?
 ### Comparison with Raw Threads and MPI
