@@ -34,6 +34,12 @@ ssh-copy-id user@my.server.com
 * [[ubuntu] startx over ssh](https://ubuntuforums.org/archive/index.php/t-1866578.html)
 * [how to ssh and port forward X11](https://www.experts-exchange.com/questions/21277122/how-to-ssh-and-port-forward-X11.html)
 
+# Run Command
+* [Run / Execute Command Using SSH](https://www.cyberciti.biz/faq/unix-linux-execute-command-using-ssh/)
+* [How can I run a program remotely via SSH but display locally](https://superuser.com/questions/123765/how-can-i-run-a-program-remotely-via-ssh-but-display-locally)
+* [Using SSH to remotely start a process](https://serverfault.com/questions/36419/using-ssh-to-remotely-start-a-process)
+
+
 # Trouble-shooting
 ## sshd re-exec requires execution with an absolute path
 ```
