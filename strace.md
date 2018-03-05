@@ -8,6 +8,8 @@
 * [How to Use `strace` to Trace the System Call in Linux](http://blog.csdn.net/wxqee/article/details/7644814)
 * [Linux性能测试 strace命令](http://www.cnblogs.com/txw1958/archive/2012/07/26/linux-strace.html)
 
+* [5 simple ways to troubleshoot using Strace](http://hokstad.com/5-simple-ways-to-troubleshoot-using-strace)
+
 # multi-thread
 * [Strace Multithreaded Program](https://stackoverflow.com/questions/10655868/strace-multithreaded-program)
 * [Stracing to attach to a multi-threaded process](https://stackoverflow.com/questions/14694582/stracing-to-attach-to-a-multi-threaded-process)
