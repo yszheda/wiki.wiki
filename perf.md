@@ -1,6 +1,6 @@
 # References
 * [PERF tutorial: Finding execution hot spots](http://sandsoftwaresound.net/perf/perf-tutorial-hot-spots/)
-
+* https://perf.wiki.kernel.org/index.php/Tutorial
 ------
 
 * [How can I get perf to find symbols in my program](https://stackoverflow.com/questions/10933408/how-can-i-get-perf-to-find-symbols-in-my-program)
