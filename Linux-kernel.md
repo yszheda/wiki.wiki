@@ -21,6 +21,15 @@
 * [Linux mmap内存映射](http://blog.csdn.net/kickxxx/article/details/8754738)
 
 
+## `madvise`
+* https://linux.die.net/man/2/madvise
+
+
+## `futex`
+* http://man7.org/linux/man-pages/man2/futex.2.html
+* [Why is a pthread mutex considered “slower” than a futex?](https://stackoverflow.com/questions/6364314/why-is-a-pthread-mutex-considered-slower-than-a-futex)
+* [sem_wait not unblocking with EINTR](https://stackoverflow.com/questions/33853901/sem-wait-not-unblocking-with-eintr)
+
 
 # module
 * [TQ2440加载Hello world驱动模块](http://www.cnblogs.com/wanyao/archive/2011/11/21/2257628.html)
