@@ -32,7 +32,8 @@
 * [诸如SPI、 I2C、USART等协议有什么共同点和区别啊？什么时候该用什么？](https://www.zhihu.com/question/22079830)
 
 
-
+# Memory-mapped IO
+* [What is the difference between DMA and memory-mapped IO?](https://stackoverflow.com/questions/3851677/what-is-the-difference-between-dma-and-memory-mapped-io)
 
 
 
