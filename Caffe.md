@@ -79,3 +79,13 @@ sudo ln /dev/null /dev/raw1394
 
 ## Check failed: status == CUDNN_STATUS_SUCCESS (8 vs. 0) CUDNN_STATUS_EXECUTION_FAILED
 * https://github.com/BVLC/caffe/issues/2197
+
+## CUDA: invalid device ordinal
+* [CUDA: invalid device ordinal](https://stackoverflow.com/questions/22175825/cuda-invalid-device-ordinal)
+
+## gpu-0
+* [I set device id not 0, but caffe always use gpu0 #6042](https://github.com/BVLC/caffe/issues/6042)
+* [CUDA Pro Tip: Control GPU Visibility with CUDA_VISIBLE_DEVICES](https://devblogs.nvidia.com/cuda-pro-tip-control-gpu-visibility-cuda_visible_devices/)
+* [would the instance of caffe running on gpu 1 with pythonlayer always take some memory of gpu 0? #5983](https://github.com/BVLC/caffe/issues/5983)
+* [GPU 0 is also used when running on other GPUs (#440 reocurred?) #2186](https://github.com/BVLC/caffe/issues/2186)
+* [GPU Memory Usage for Multiple GPUS #1399](https://github.com/BVLC/caffe/issues/1399)
