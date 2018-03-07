@@ -94,6 +94,17 @@ dstat -C 0,1,2,3,total
 * [Altering the default boot option on CentOS](https://unix.stackexchange.com/questions/28658/altering-the-default-boot-option-on-centos)
 * [How do I disable X at boot time so that the system boots in text mode?](https://askubuntu.com/questions/16371/how-do-i-disable-x-at-boot-time-so-that-the-system-boots-in-text-mode)
 
+# Change default shell
+* [Changing a Users Default Shell](https://unix.stackexchange.com/questions/237631/changing-a-users-default-shell)
+* [How to change from csh to bash as default shell](https://unix.stackexchange.com/questions/20629/how-to-change-from-csh-to-bash-as-default-shell)
+
+`~/.profile`:
+```
+export SHELL=/bin/bash
+exec /bin/bash
+```
+
+
 # Trouble-shooting
 ## device not accepting address
 * [How to fix "device not accepting address" error](https://paulphilippov.com/articles/how-to-fix-device-not-accepting-address-error)
