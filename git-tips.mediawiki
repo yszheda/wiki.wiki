@@ -1,4 +1,7 @@
 = My Git Tips =
+
+* https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration
+
 == Git Low-level Commands ==
 
 * Print SHA1 hash:
@@ -36,6 +39,12 @@ git config --global color.ui auto
 ```
 
 * <https://stackoverflow.com/questions/10998792/how-to-color-the-git-console-in-ubuntu>[How to color the Git console in Ubuntu?]
+
+
+=== Editor ===
+```
+git config --global core.editor emacs
+```
 
 
 == Log ==
