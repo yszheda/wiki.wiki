@@ -18,6 +18,20 @@ nproc --all
 * [How to know number of cores of a system in Linux?](https://unix.stackexchange.com/questions/218074/how-to-know-number-of-cores-of-a-system-in-linux)
 * [Linux: Find Number of CPU Cores Command](https://www.cyberciti.biz/faq/linux-get-number-of-cpus-core-command/)
 
+* https://github.com/BVLC/caffe/pull/439#issuecomment-49251490
+```
+# Get the CPU
+grep 'physical id' /proc/cpuinfo | sort -u
+
+# Get the core
+grep 'core id' /proc/cpuinfo | sort -u | wc -l
+
+# Get the threads
+grep 'processor' /proc/cpuinfo | sort -u | wc -l
+
+# Get the cpu version
+dmidecode -s processor-version
+```
 
 # File System
 * [如何在 Linux 中删除超大的（100-200GB）文件](https://zhuanlan.zhihu.com/p/27103604)
