@@ -28,3 +28,8 @@
 * [在windows下配置pthread](http://blog.csdn.net/qianchenglenger/article/details/16907821)
 * [How to add pthread library to C++ project in Visual Studio Community Edition?](https://stackoverflow.com/questions/28975700/how-to-add-pthread-library-to-c-project-in-visual-studio-community-edition)
 * [Pthreads on Visual Studio/Windows](http://web.cs.du.edu/~sturtevant/pthread.html)
+
+# thread priority
+* http://man7.org/linux/man-pages/man3/pthread_setschedparam.3.html
+* [How to increase thread priority in pthreads?](https://stackoverflow.com/questions/3649281/how-to-increase-thread-priority-in-pthreads)
+* [Increasing thread priority in Linux](http://www.yonch.com/tech/82-linux-thread-priority)
