@@ -21,6 +21,7 @@
 * * ***[[Doxygen]]***
 
 * ***[[DevOps]]***
+* * ***[[Linux DevOps]]***
 * * ***[[Docker]]***
 * * ***[[Kubernetes]]***
 
