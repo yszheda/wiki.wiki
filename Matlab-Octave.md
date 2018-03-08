@@ -59,6 +59,10 @@ hold on
 ## annotations
 * [15.2.3 Plot Annotations](https://www.gnu.org/software/octave/doc/interpreter/Plot-Annotations.html)
 
+# boxplot
+* [[!] Statistics with Matlab](http://www.agnld.uni-potsdam.de/~marwan/matlab-tutorials/html/statistics.html)
+* https://cn.mathworks.com/help/stats/boxplot.html
+
 
 # axis
 * [Matlab常用函数axes和axis](http://blog.csdn.net/q1302182594/article/details/8803774)
