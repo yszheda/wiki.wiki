@@ -9,3 +9,8 @@
 
 -----
 * [Why using more threads makes it slower than using less threads](https://unix.stackexchange.com/questions/80424/why-using-more-threads-makes-it-slower-than-using-less-threads)
+
+# Trouble shooting
+## terminate called without an active exception Program received signal SIGABRT, Aborted.
+* [thread terminate called without an active exception](https://stackoverflow.com/questions/6257370/thread-terminate-called-without-an-active-exception)
+* [C++ terminate called without an active exception](https://stackoverflow.com/questions/7381757/c-terminate-called-without-an-active-exception)
