@@ -72,6 +72,10 @@ typedef struct CVTimer CVTimer;
 * [VideoCapture: access the same webcam from two threads](http://answers.opencv.org/question/50963/videocapture-access-the-same-webcam-from-two-threads/)
 * [highgui.VideoCapture buffer introducing lag](http://answers.opencv.org/question/29957/highguivideocapture-buffer-introducing-lag/post-id-38217/)
 * [OpenCV Python cv2.VideoCapture.read() returns wrong images](https://stackoverflow.com/questions/23318336/opencv-python-cv2-videocapture-read-returns-wrong-images)
+
+* [OpenCV capture loops video/Does not detect last frame](https://stackoverflow.com/questions/13798795/opencv-capture-loops-video-does-not-detect-last-frame)
+* [How to tell if video reached end in opencv?](https://stackoverflow.com/questions/17725079/how-to-tell-if-video-reached-end-in-opencv)
+
 ## 'CAP_PROP_FRAME_COUNT' was not declared in this scope
 * [CAP_PROP_FRAME_WIDTH undeclared in 'How to build applications with OpenCV inside the Microsoft Visual Studio' sample code](https://stackoverflow.com/questions/19278012/cap-prop-frame-width-undeclared-in-how-to-build-applications-with-opencv-inside)
 
