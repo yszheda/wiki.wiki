@@ -162,6 +162,9 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 # `std::condition_variable`
 * http://en.cppreference.com/w/cpp/thread/condition_variable
 
+# `std::mutex`
+* [How can I use something like std::vector<std::mutex>?](https://stackoverflow.com/questions/16465633/how-can-i-use-something-like-stdvectorstdmutex)
+
 
 
 # `std::unique_ptr`
