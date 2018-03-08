@@ -38,7 +38,7 @@ git config --add core.filemode false
 git config --global color.ui auto
 ```
 
-* <https://stackoverflow.com/questions/10998792/how-to-color-the-git-console-in-ubuntu>[How to color the Git console in Ubuntu?]
+* [https://stackoverflow.com/questions/10998792/how-to-color-the-git-console-in-ubuntu How to color the Git console in Ubuntu?]
 
 
 === Editor ===
@@ -63,7 +63,7 @@ $ git log --merge --left-right -p [<file>]
 ```
 $ git log -S<string> [--pretty=oneline] [--abbrev-commit] <file>
 ```
-* [How to search a Git repository by commit message?](https://stackoverflow.com/questions/7124914/how-to-search-a-git-repository-by-commit-message)
+* [https://stackoverflow.com/questions/7124914/how-to-search-a-git-repository-by-commit-message How to search a Git repository by commit message?]
 
 == Diff ==
 
@@ -95,6 +95,17 @@ $ git bisect [start | bad | good]
 	- recursive
 	- octopus
 
+=== Squash ===
+
+* [https://stackoverflow.com/questions/5308816/how-to-use-git-merge-squash How to use git merge --squash?]
+
+* [https://stackoverflow.com/questions/3605385/merge-conflicts-ruin-my-commit-message-while-squashing-commits Merge conflicts ruin my commit message while squashing commits]
+
+```
+git commit --file .git/SQUASH_MSG
+```
+
+
 
 == Reset ==
 
@@ -117,9 +128,9 @@ $ git cherry-pick A..C
 
 == Rebase ==
 
-* [“git rebase origin” vs.“git rebase origin/master”](https://stackoverflow.com/questions/5963597/git-rebase-origin-vs-git-rebase-origin-master)
-* [git pull VS git fetch git rebase](https://stackoverflow.com/questions/3357122/git-pull-vs-git-fetch-git-rebase)
-* [Please, oh please, use git pull --rebase](https://coderwall.com/p/7aymfa/please-oh-please-use-git-pull-rebase)
+* [https://stackoverflow.com/questions/5963597/git-rebase-origin-vs-git-rebase-origin-master “git rebase origin” vs.“git rebase origin/master”]
+* [https://stackoverflow.com/questions/3357122/git-pull-vs-git-fetch-git-rebase git pull VS git fetch git rebase]
+* [https://coderwall.com/p/7aymfa/please-oh-please-use-git-pull-rebase Please, oh please, use git pull --rebase]
 
 == Archive ==
 
@@ -340,7 +351,7 @@ $ git index-pack
 ```
 
 * Move commits to another branch
-* * [Move the most recent commit(s) to a new branch with Git](https://stackoverflow.com/questions/1628563/move-the-most-recent-commits-to-a-new-branch-with-git)
+* * [https://stackoverflow.com/questions/1628563/move-the-most-recent-commits-to-a-new-branch-with-git Move the most recent commit(s) to a new branch with Git]
 ```
 # Moving to a new branch
 # Note: Any changes not committed will be lost.
@@ -358,12 +369,12 @@ git checkout existingbranch
 
 
 == fsck ==
-* [如何恢复丢弃的 git stash 数据](https://zhuanlan.zhihu.com/p/28948567)
+* [https://zhuanlan.zhihu.com/p/28948567 如何恢复丢弃的 git stash 数据]
 
 == Trouble Shooting ==
 === git error: RPC failed; curl 56 GnuTLS ===
 * https://stackoverflow.com/questions/38378914/git-error-rpc-failed-curl-56-gnutls
-* [Rebuilding git with `openssl` instead of `gnutls`](http://devopscube.com/gnutls-handshake-failed-aws-codecommit/)
+* [http://devopscube.com/gnutls-handshake-failed-aws-codecommit/ Rebuilding git with `openssl` instead of `gnutls`]
 
 Error in `dpkg-buildpackage`:  failed to sign
 
@@ -377,11 +388,11 @@ dpkg-buildpackage -uc -us
 git config --global http.postBuffer 524288000
 ```
 
-* [git clone时出现error: RPC failed; curl 18 transfer closed](http://blog.sina.com.cn/s/blog_852d92f80102xeg7.html)
+* [http://blog.sina.com.cn/s/blog_852d92f80102xeg7.html git clone时出现error: RPC failed; curl 18 transfer closed]
 * https://stackoverflow.com/questions/38618885/error-rpc-failed-curl-transfer-closed-with-outstanding-read-data-remaining
 
 === gnutls_handshake() failed: Error in the pull function ===
-* [使用 Git 同步时出现gnutls_handshake() failed: Error in the pull function](http://www.cnblogs.com/crixec/p/7339659.html)
+* [http://www.cnblogs.com/crixec/p/7339659.html 使用 Git 同步时出现gnutls_handshake() failed: Error in the pull function]
 
 === without username password ===
 
@@ -391,7 +402,7 @@ git config --global credential.helper 'cache --timeout 7200'
 ```
 
 
-* [Git push: username, password, how to avoid?](https://stackoverflow.com/questions/8588768/git-push-username-password-how-to-avoid)
+* [https://stackoverflow.com/questions/8588768/git-push-username-password-how-to-avoid Git push: username, password, how to avoid?]
 
 
 === ssh ===
@@ -404,6 +415,6 @@ Port 4019
 User root
 ```
 
-* [Using a remote repository with non-standard port](https://stackoverflow.com/questions/1558719/using-a-remote-repository-with-non-standard-port)
-* [window下 配置gitlab ssh非端口22端口](http://www.cnblogs.com/jackluo/p/4157183.html)
-* [Configure the /etc/ssh/ssh_config file](http://www.tldp.org/LDP/solrhe/Securing-Optimizing-Linux-RH-Edition-v1.3/chap15sec121.html)
+* [https://stackoverflow.com/questions/1558719/using-a-remote-repository-with-non-standard-port Using a remote repository with non-standard port]
+* [http://www.cnblogs.com/jackluo/p/4157183.html  window下 配置gitlab ssh非端口22端口]
+* [http://www.tldp.org/LDP/solrhe/Securing-Optimizing-Linux-RH-Edition-v1.3/chap15sec121.html Configure the /etc/ssh/ssh_config file]
