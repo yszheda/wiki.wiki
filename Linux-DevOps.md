@@ -24,6 +24,10 @@ grep 'processor' /proc/cpuinfo | sort -u | wc -l
 dmidecode -s processor-version
 ```
 
+# OOM Killer
+* [How to Configure the Linux Out-of-Memory Killer](http://www.oracle.com/technetwork/articles/servers-storage-dev/oom-killer-1911807.html)
+
+
 # File System
 * [如何在 Linux 中删除超大的（100-200GB）文件](https://zhuanlan.zhihu.com/p/27103604)
 * [pyinotify：在 Linux 中实时监控文件系统更改](https://zhuanlan.zhihu.com/p/26353329)
