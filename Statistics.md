@@ -1,2 +1,8 @@
 * https://en.wikipedia.org/wiki/Skewness
 * https://en.wikipedia.org/wiki/Kurtosis
+
+------
+
+* [Standard Deviation and Percentiles in Load Testing Metrics](https://loadfocus.com/blog/2016/03/14/standard-deviation-and-percentiles-in-load-testing-metrics/)
+* [Chapter 15 – Key Mathematic Principles for Performance Testers](https://msdn.microsoft.com/en-us/library/bb924370.aspx)
+* [What is best metric in Web Performance Monitoring? Average, Percentiles, or Standard Deviation?](http://blog.catchpoint.com/2010/09/02/web_performance_metrics_best/)
