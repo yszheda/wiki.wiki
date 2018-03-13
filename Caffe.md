@@ -20,6 +20,13 @@
 * https://github.com/BVLC/caffe/issues/4595
 * https://github.com/luoyetx/mini-caffe/issues/54
 
+# log
+`GLOG_minloglevel`
+
+* [Setting GLOG_minloglevel=1 to prevent output in shell from Caffe](https://stackoverflow.com/questions/29788075/setting-glog-minloglevel-1-to-prevent-output-in-shell-from-caffe)
+* [Monitor training/validation process in Caffe](https://stackoverflow.com/questions/31978186/monitor-training-validation-process-in-caffe)
+
+
 # Trouble-shooting
 ## [Build] undefined reference to `cv::imread`...
 
