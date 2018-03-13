@@ -74,6 +74,11 @@ max mmap bytes   =          0
 * [How to use malloc_stats in C program on Linux](https://stackoverflow.com/questions/13280714/how-to-use-malloc-stats-in-c-program-on-linux)
 * https://sourceware.org/git/?p=glibc.git;a=blob;f=malloc/malloc.c;h=558e8bab0ab3808ec9f5b569ca62863ef4651b27;hb=HEAD#l6323
 
+
+# env
+* [Finding environment variables with gdb, to exploit a buffer overflow](https://security.stackexchange.com/questions/13194/finding-environment-variables-with-gdb-to-exploit-a-buffer-overflow)
+
+
 # step
 
 ```
