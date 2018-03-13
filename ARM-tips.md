@@ -50,6 +50,7 @@ getconf LONG_BIT
 # interrupt
 * [What is the difference between FIQ and IRQ interrupt system?](https://stackoverflow.com/questions/973933/what-is-the-difference-between-fiq-and-irq-interrupt-system)
 * [ARM中断模式（IRQ）和快速中断模式（FIQ）区别比较](http://www.myir-tech.com/resource/503.asp)
+* [ARM的异常处理过程分析](http://blog.chinaunix.net/uid-20937170-id-3220124.html)
 
 -------
 
