@@ -31,6 +31,11 @@
 * [sem_wait not unblocking with EINTR](https://stackoverflow.com/questions/33853901/sem-wait-not-unblocking-with-eintr)
 * [High system CPU usage when contending futex](https://stackoverflow.com/questions/13293452/high-system-cpu-usage-when-contending-futex)
 
+## `epoll`
+* [epoll详解](http://blog.chinaunix.net/uid-20937170-id-4206879.html)
+
+
+
 
 # module
 * [TQ2440加载Hello world驱动模块](http://www.cnblogs.com/wanyao/archive/2011/11/21/2257628.html)
