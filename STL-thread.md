@@ -10,6 +10,13 @@
 -----
 * [Why using more threads makes it slower than using less threads](https://unix.stackexchange.com/questions/80424/why-using-more-threads-makes-it-slower-than-using-less-threads)
 
+
+# `std::thread::native_handle`
+* http://en.cppreference.com/w/cpp/thread/thread/native_handle
+* [Obtaining thread Core affinity in C++ 11 through pthreads](https://stackoverflow.com/questions/16034448/obtaining-thread-core-affinity-in-c-11-through-pthreads)
+* [How to ensure that std::thread are created in multi core?](https://stackoverflow.com/questions/15802208/how-to-ensure-that-stdthread-are-created-in-multi-core)
+
+
 # Trouble shooting
 ## terminate called without an active exception Program received signal SIGABRT, Aborted.
 * [thread terminate called without an active exception](https://stackoverflow.com/questions/6257370/thread-terminate-called-without-an-active-exception)
