@@ -746,10 +746,10 @@ std::future<typename std::result_of<F(Ts...)>::type> reallyAsync(F&& f, Ts&&... 
 ## Item 37: Make std::threads unjoinable on all paths. ##
 
 > Unjoinable std::thread objects include:
-> * • Default-constructed std::threads. Such std::threads have no function to execute, hence don’t correspond to an underlying thread of execution.
-> * • std::thread objects that have been moved from. The result of a move is that the underlying thread of execution a std::thread used to correspond to (if any) now corresponds to a different std::thread.
-> * • std::threads that have been joined. After a join, the std::thread object no longer corresponds to the underlying thread of execution that has finished running.
-> * • std::threads that have been detached. A detach severs the connection between a std::thread object and the underlying thread of execution it corresponds to.
+> * Default-constructed std::threads. Such std::threads have no function to execute, hence don’t correspond to an underlying thread of execution.
+> * std::thread objects that have been moved from. The result of a move is that the underlying thread of execution a std::thread used to correspond to (if any) now corresponds to a different std::thread.
+> * std::threads that have been joined. After a join, the std::thread object no longer corresponds to the underlying thread of execution that has finished running.
+> * std::threads that have been detached. A detach severs the connection between a std::thread object and the underlying thread of execution it corresponds to.
 
 // TODO: destruction of a joinable thread causes program termination, why?
 
@@ -784,9 +784,10 @@ class ThreadRAII {
 ```
 
 ------
-* • Make std::threads unjoinable on all paths.
-* • join-on-destruction can lead to difficult-to-debug performance anomalies. • detach-on-destruction can lead to difficult-to-debug undefined behavior.
-* • Declare std::thread objects last in lists of data members.
+* Make std::threads unjoinable on all paths.
+* join-on-destruction can lead to difficult-to-debug performance anomalies.
+* detach-on-destruction can lead to difficult-to-debug undefined behavior.
+* Declare std::thread objects last in lists of data members.
 
 
 ## Item 38: Be aware of varying thread handle destructor behavior. ##
