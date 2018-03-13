@@ -25,7 +25,9 @@
 
 * [Setting GLOG_minloglevel=1 to prevent output in shell from Caffe](https://stackoverflow.com/questions/29788075/setting-glog-minloglevel-1-to-prevent-output-in-shell-from-caffe)
 * [Monitor training/validation process in Caffe](https://stackoverflow.com/questions/31978186/monitor-training-validation-process-in-caffe)
-
+* [【神经网络与深度学习】【C/C++】C++日志操作开源函数库之Google-glog](http://www.voidcn.com/article/p-smjmvdnn-bgn.html)
+* [Google glog rolling files](https://stackoverflow.com/questions/16439857/google-glog-rolling-files)
+* [How To Use Google Logging Library (glog)](https://hpc.nih.gov/development/glog.html)
 
 # Trouble-shooting
 ## [Build] undefined reference to `cv::imread`...
