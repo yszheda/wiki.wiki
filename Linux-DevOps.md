@@ -61,6 +61,10 @@ echo username:new_password | chpasswd
 * [WMI client (WMIC) for Linux](https://www.krenger.ch/blog/wmi-commands-from-linux/)
 * [Installing wmic on Ubuntu 16.04 LTS](https://askubuntu.com/questions/885407/installing-wmic-on-ubuntu-16-04-lts)
 
+# Image size
+* [Fast way to get image dimensions (not filesize)](https://stackoverflow.com/questions/4670013/fast-way-to-get-image-dimensions-not-filesize)
+
+
 # Uncompress
 
 ```
