@@ -31,6 +31,11 @@ ssh-copy-id "-p 8129 user@host"
 
 * https://stackoverflow.com/questions/10341032/scp-with-port-number-specified
 
+## only update
+* [How to copy only new files using “scp” command?](https://unix.stackexchange.com/questions/105140/how-to-copy-only-new-files-using-scp-command)
+* [scp without replacing existing files in the destination](https://unix.stackexchange.com/questions/14191/scp-without-replacing-existing-files-in-the-destination)
+
+
 # X Window
 * [CentOS - difference between ssh -X and startx, and starting a gui](https://superuser.com/questions/26356/centos-difference-between-ssh-x-and-startx-and-starting-a-gui/26415)
 * [[SOLVED] xinit/startx through SSH?](https://bbs.archlinux.org/viewtopic.php?id=194064)
