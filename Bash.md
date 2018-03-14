@@ -286,3 +286,8 @@ diff -rq dir1 dir2
 
 # `$IFS`
 * [BASH Shell: For Loop File Names With Spaces](https://www.cyberciti.biz/tips/handling-filenames-with-spaces-in-bash.html)
+
+# `split`
+* [How to split a large text file into smaller files with equal number of lines?](https://stackoverflow.com/questions/2016894/how-to-split-a-large-text-file-into-smaller-files-with-equal-number-of-lines)
+* https://linux.die.net/man/1/split
+* [Split large files into a number of smaller files in Unix](https://kb.iu.edu/d/afar)
