@@ -217,6 +217,9 @@ http://stackoverflow.com/questions/4509624/how-to-limit-depth-for-recursive-file
 * https://www.gnu.org/software/parallel/parallel_tutorial.html
 * http://stackoverflow.com/questions/30315532/parallel-shell-execution-and-parameters
 
+* [BASH: launch background process and check when it ends](https://unix.stackexchange.com/questions/76717/bash-launch-background-process-and-check-when-it-ends)
+
+
 # loop through alphabet #
 * http://stackoverflow.com/questions/7300070/bash-script-looping-through-alphabet
 
@@ -291,3 +294,8 @@ diff -rq dir1 dir2
 * [How to split a large text file into smaller files with equal number of lines?](https://stackoverflow.com/questions/2016894/how-to-split-a-large-text-file-into-smaller-files-with-equal-number-of-lines)
 * https://linux.die.net/man/1/split
 * [Split large files into a number of smaller files in Unix](https://kb.iu.edu/d/afar)
+
+# Time measure
+* [How to get execution time of a script effectively?](https://unix.stackexchange.com/questions/52313/how-to-get-execution-time-of-a-script-effectively)
+* [Get program execution time in the shell](https://stackoverflow.com/questions/385408/get-program-execution-time-in-the-shell)
+* [How to measure time of program execution and store that inside a variable](https://unix.stackexchange.com/questions/12068/how-to-measure-time-of-program-execution-and-store-that-inside-a-variable)
