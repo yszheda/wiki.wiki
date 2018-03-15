@@ -14,6 +14,9 @@
 * [When can compiling c++ without RTTI cause problems?](https://stackoverflow.com/questions/4486609/when-can-compiling-c-without-rtti-cause-problems)
 
 
+# `--ffast-math`
+* [What does gcc's ffast-math actually do?](https://stackoverflow.com/questions/7420665/what-does-gccs-ffast-math-actually-do?rq=1)
+* [gcc, simd intrinsics and fast-math concepts](https://stackoverflow.com/questions/4966489/gcc-simd-intrinsics-and-fast-math-concepts?rq=1)
 
 -------
 
