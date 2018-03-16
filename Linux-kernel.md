@@ -38,6 +38,7 @@
 * https://linux.die.net/man/2/sched_yield
 * [Behavior of sched_yield](https://stackoverflow.com/questions/6357080/behavior-of-sched-yield)
 * [What does sched_yield do in this case?](https://stackoverflow.com/questions/16216683/what-does-sched-yield-do-in-this-case)
+* [sched_yield()函数 高级进程管理](http://blog.csdn.net/magod/article/details/7265555)
 
 
 # module
