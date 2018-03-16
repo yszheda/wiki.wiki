@@ -7,8 +7,10 @@
 * [Linux strace命令](http://www.cnblogs.com/ggjucheng/archive/2012/01/08/2316692.html)
 * [How to Use `strace` to Trace the System Call in Linux](http://blog.csdn.net/wxqee/article/details/7644814)
 * [Linux性能测试 strace命令](http://www.cnblogs.com/txw1958/archive/2012/07/26/linux-strace.html)
+* [自助Linux之问题诊断工具strace](http://www.cnblogs.com/bangerlee/archive/2012/02/20/2356818.html)
 
 * [5 simple ways to troubleshoot using Strace](http://hokstad.com/5-simple-ways-to-troubleshoot-using-strace)
+* [如何使用strace+pstack利器分析程序性能](http://www.cnblogs.com/bangerlee/archive/2012/04/30/2476190.html)
 
 # multi-thread
 * [Strace Multithreaded Program](https://stackoverflow.com/questions/10655868/strace-multithreaded-program)
