@@ -17,6 +17,17 @@
 * [How to ensure that std::thread are created in multi core?](https://stackoverflow.com/questions/15802208/how-to-ensure-that-stdthread-are-created-in-multi-core)
 
 
+# `std::future`
+* http://en.cppreference.com/w/cpp/thread/future/wait_for
+* [Get the status of a std::future](https://stackoverflow.com/questions/10890242/get-the-status-of-a-stdfuture)
+```cpp
+template<typename R>
+  bool is_ready(std::future<R> const& f)
+  { return f.wait_for(std::chrono::seconds(0)) == std::future_status::ready; }
+```
+
+
+
 # Trouble shooting
 ## terminate called without an active exception Program received signal SIGABRT, Aborted.
 * [thread terminate called without an active exception](https://stackoverflow.com/questions/6257370/thread-terminate-called-without-an-active-exception)
