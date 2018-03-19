@@ -798,11 +798,148 @@ class ThreadRAII {
 * **The destructor for all other futures simply destroys the future object.** For asynchronously running tasks, this is akin to an implicit detach on the underlying thread. For deferred tasks for which this is the final future, it means that the deferred task will never run.
 
 ------
-* • Future destructors normally just destroy the future’s data members.
-* • The final future referring to a shared state for a non-deferred task launched via std::async blocks until the task completes.
+### Things to Remember ###
+* Future destructors normally just destroy the future’s data members.
+* The final future referring to a shared state for a non-deferred task launched via std::async blocks until the task completes.
 
 ## Item 39: Consider void futures for one-shot event communication. ##
 
+### condition variable (condvar)
+
+```cpp
+// detecting task
+
+std::condition_variable cv; // condvar for event
+std::mutex m;               // mutex for use with cv
+…                           // detect event
+cv.notify_one();            // tell reacting task
+```
+
+```cpp
+// wrong reacting task
+
+…                                       // prepare to react
+{                                       // open critical section
+    std::unique_lock<std::mutex> lk(m); // lock mutex
+    cv.wait(lk);                        // wait for notify; this isn't correct!
+    …                                   // react to event (m is locked)
+}                                       // close crit. section; unlock m via lk's dtor
+…                                       // continue reacting (m now unlocked)
+```
+
+* If the detecting task notifies the condvar before the reacting task waits, the reacting task will hang.
+* The wait statement fails to account for **spurious wakeups**. spurious wakeups: threading APIs (in many languages—not just C++) is that code waiting on a condition variable may be awakened even if the condvar wasn’t notified.
+
+```cpp
+// reacting task
+
+…                                       // prepare to react
+{                                       // open critical section
+    std::unique_lock<std::mutex> lk(m); // lock mutex
+    cv.wait(lk,
+            []{ return whether the event has occurred; });
+    …                                   // react to event (m is locked)
+}                                       // close crit. section; unlock m via lk's dtor
+…                                       // continue reacting (m now unlocked)
+```
+
+### shared boolean flag
+```cpp
+// detecting task
+
+std::atomic<bool> flag(false);  // shared flag
+…                               // detect event
+flag = true;                    // tell reacting task
+```
+
+```cpp
+// reacting task
+
+…                   // prepare to react
+while (!flag);      // wait for event
+…                   // react to event
+```
+
+the cost of **polling** in the reacting task: during the time the task is waiting for the flag to be set, the task is essentially blocked, yet it’s still running. As such, it occupies a hardware thread that another task might be able to make use of, it incurs the cost of a context switch each time it starts or completes its time-slice, and it could keep a core running that might otherwise be shut down to save power.
+
+### combine the condvar and flag-based designs
+```cpp
+// detecting task
+
+std::condition_variable cv;
+std::mutex m;
+bool flag(false);               // not std::atomic
+…                               // detect event
+{
+    std::lock_guard<std::mutex> g(m); // lock m via g's ctor
+    flag = true;                      // tell reacting task (part 1)
+}                               // unlock m via g's dtor
+cv.notify_one();                // tell reacting task (part 2)
+```
+
+```cpp
+// reacting task
+
+…                                   // prepare to react
+{                                   // as before
+    std::unique_lock<std::mutex> lk(m);
+    cv.wait(lk, [] { return flag; });   // use lambda to avoid spurious wakeups
+    …                                   // react to event (m is locked)
+}
+…                                   // continue reacting (m now unlocked)
+```
+
+### void future
+```cpp
+// One reacting task
+
+std::promise<void> p;
+void react();      // func for reacting task
+void detect()      // func for detecting task
+{
+    std::thread t([] // create thread
+        {
+            p.get_future().wait();  // suspend t until
+            react();                // future is set
+        });
+    …               // here, t is suspended prior to call to react
+    p.set_value();  // unsuspend t (and thus call react)
+    …               // do additional work
+    t.join();       // make t unjoinable
+}
+```
+
+* Between a `std::promise` and a `future` is a shared state, and shared states are typically dynamically allocated. You should therefore assume that this design incurs the cost of heap-based allocation and deallocation.
+* a `std::promise` may be set only once. The communications channel between a std::promise and a future is a one-shot mechanism: it can’t be used repeatedly.
+
+```cpp
+// Multiple reacting tasks
+
+std::promise<void> p;
+void detect()   // now for multiple reacting tasks
+{
+    auto sf = p.get_future().share();   // sf's type is `std::shared_future<void>`
+    std::vector<std::thread> vt;        // container for reacting threads
+    for (int i = 0; i < threadsToRun; ++i) {
+        vt.emplace_back([sf]{
+                sf.wait();      // wait on local copy of sf
+                react(); });
+    }
+    … // detect hangs if this "…" code throws!
+    p.set_value();              // unsuspend all threads
+    …
+    for (auto& t : vt) {        // make all threads unjoinable
+        t.join();
+    }
+}
+```
+
+------
+### Things to Remember ###
+* For simple event communication, condvar-based designs require a superfluous mutex, impose constraints on the relative progress of detecting and reacting tasks, and require reacting tasks to verify that the event has taken place.
+* Designs employing a flag avoid those problems, but are based on polling, not blocking.
+* A condvar and flag can be used together, but the resulting communications mechanism is somewhat stilted.
+* Using `std::promise`s and futures dodges these issues, but the approach uses heap memory for shared states, and it’s limited to one-shot communication.
 
 ## Item 40: Use std::atomic for concurrency, volatile for special memory. ##
 
@@ -835,6 +972,7 @@ y.store(register); // store register value into y
 
 
 ------
+### Things to Remember ###
 * `std::atomic` is for data accessed from multiple threads without using mutexes. It’s a tool for writing concurrent software.
 * `volatile` is for memory where reads and writes should not be optimized away. It’s a tool for working with special memory.
 
