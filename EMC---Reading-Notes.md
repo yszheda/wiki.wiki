@@ -799,6 +799,41 @@ class ThreadRAII {
 * • The final future referring to a shared state for a non-deferred task launched via std::async blocks until the task completes.
 
 
+## Item 40: Use std::atomic for concurrency, volatile for special memory. ##
+
+```cpp
+std::atomic<bool> valAvailable(false);
+auto imptValue = computeImportantValue(); // compute value
+valAvailable = true; // tell other task it's available
+```
+
+* `volatile`: prevent compiler from optimizing _redundant loads and dead stores_
+
+```cpp
+std::atomic<int> x;
+auto y = x; // error!
+y = x; // error!
+```
+
+* Copy operations for `std::atomic` are deleted. Hardware generally can’t read x and write y in a single atomic operation.
+* `std::atomic` offers neither move construction nor move assignment.
+
+```cpp
+std::atomic<int> y(x.load()); // read x
+y.store(x.load()); // read x again
+
+// compiler optimization
+register = x.load(); // read x into register
+std::atomic<int> y(register); // init y with register value
+y.store(register); // store register value into y
+```
+
+
+------
+* `std::atomic` is for data accessed from multiple threads without using mutexes. It’s a tool for writing concurrent software.
+* `volatile` is for memory where reads and writes should not be optimized away. It’s a tool for working with special memory.
+
+
 # Tweaks #
 
 ## Item 41: Consider pass by value for copyable parameters that are cheap to move and always copied. ##
