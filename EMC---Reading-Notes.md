@@ -713,9 +713,15 @@ std::bind(
 
 ## Item 35: Prefer task-based programming to thread-based. ##
 
+* **Hardware threads** are the threads that actually perform computation. Contemporary machine architectures offer one or more hardware threads per CPU core.
+* **Software threads** (also known as **OS threads** or **system threads**) are the threads that the operating system manages across all processes and schedules for execution on hardware threads.
+* `std::thread`s are objects in a C++ process that act as handles to underlying software threads.
+
+
 // TODO: oversubscription? context switch causes cache polluting?
 
 -----
+### Things to Remember ###
 * • The std::thread API offers no direct way to get return values from asynchronously run functions, and if those functions throw, the program is terminated.
 * • Thread-based programming calls for manual management of thread exhaustion, oversubscription, load balancing, and adaptation to new platforms.
 * • Task-based programming via std::async with the default launch policy handles most of these issues for you.
