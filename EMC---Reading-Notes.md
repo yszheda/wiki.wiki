@@ -794,9 +794,14 @@ class ThreadRAII {
 
 // TODO
 
+* **The destructor for the last future referring to a shared state for a nondeferred task launched via std::async blocks** until the task completes. In essence, the destructor for such a future does an implicit join on the thread on which the asynchronously executing task is running.
+* **The destructor for all other futures simply destroys the future object.** For asynchronously running tasks, this is akin to an implicit detach on the underlying thread. For deferred tasks for which this is the final future, it means that the deferred task will never run.
+
 ------
 * • Future destructors normally just destroy the future’s data members.
 * • The final future referring to a shared state for a non-deferred task launched via std::async blocks until the task completes.
+
+## Item 39: Consider void futures for one-shot event communication. ##
 
 
 ## Item 40: Use std::atomic for concurrency, volatile for special memory. ##
