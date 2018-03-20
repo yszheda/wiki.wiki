@@ -2,6 +2,9 @@
 * [Octave简要语法记录](http://jinpf.github.io/2016/04/19/Octave-Tutorial/)
 * [Octave快速入门 ](http://blog.sina.com.cn/s/blog_61f013b80101ngga.html)
 
+
+
+
 # Matrix
 ## filter
 * [How can I filter the negative value?](https://cn.mathworks.com/matlabcentral/answers/36041-how-can-i-filter-the-negative-value)
@@ -89,6 +92,14 @@ set(gca,'YTick',0:200:1000);
 * [matlab 设置坐标轴的有效数字](http://www.cnblogs.com/zjgtan/archive/2013/03/23/2977292.html)
 * [Matlab坐标修改 gca](http://blog.sina.com.cn/s/blog_531bb7630100y43v.html)
 
+
+# errorbar
+* https://cn.mathworks.com/help/matlab/ref/errorbar.html
+* [How can I add standard error bars to individual points on a scatter plot with known standard deviation?](https://cn.mathworks.com/matlabcentral/answers/270083-how-can-i-add-standard-error-bars-to-individual-points-on-a-scatter-plot-with-known-standard-deviati)
+* [How can I add error bars on a scatter plot using the calculated errors?](https://cn.mathworks.com/matlabcentral/answers/142424-how-can-i-add-error-bars-on-a-scatter-plot-using-the-calculated-errors)
+* [How to plot an error bar plot with standard deviation values in MATLAB?](https://stackoverflow.com/questions/7879449/how-to-plot-an-error-bar-plot-with-standard-deviation-values-in-matlab)
+
+
 # IO
 ```
 load <file>
@@ -142,3 +153,5 @@ xlabel_name = input('Please enter xlabel (default is ''samples''):', 's');
 * [26.2 Basic Statistical Functions](https://www.gnu.org/software/octave/doc/v4.0.3/Basic-Statistical-Functions.html)
 * [26.1 Descriptive Statistics](https://www.gnu.org/software/octave/doc/v4.0.3/Descriptive-Statistics.html)
 * [prctile](https://cn.mathworks.com/help/stats/prctile.html)
+
+* [Mean value of multiple columns](https://stackoverflow.com/questions/17544517/mean-value-of-multiple-columns)
