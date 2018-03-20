@@ -98,6 +98,18 @@ set(gca,'YTick',0:200:1000);
 * [How can I add standard error bars to individual points on a scatter plot with known standard deviation?](https://cn.mathworks.com/matlabcentral/answers/270083-how-can-i-add-standard-error-bars-to-individual-points-on-a-scatter-plot-with-known-standard-deviati)
 * [How can I add error bars on a scatter plot using the calculated errors?](https://cn.mathworks.com/matlabcentral/answers/142424-how-can-i-add-error-bars-on-a-scatter-plot-using-the-calculated-errors)
 * [How to plot an error bar plot with standard deviation values in MATLAB?](https://stackoverflow.com/questions/7879449/how-to-plot-an-error-bar-plot-with-standard-deviation-values-in-matlab)
+## errorbar width
+* [Matlab different linewith of marker and errorbar](https://stackoverflow.com/questions/38585755/matlab-different-linewith-of-marker-and-errorbar)
+```
+x = 0:pi/3:pi;
+y = sin(x);
+h=errorbar(x,y,e,'rx:')
+hchildren = get(h,'children');
+set(hchildren(1), 'LineWidth', 1, 'Color', 'b')
+set(hchildren(2), 'LineWidth', 3, 'Color', 'g');
+```
+* [Adjust error bar width in Matlab](https://stackoverflow.com/questions/29008977/adjust-error-bar-width-in-matlab)
+* http://cn.mathworks.com/help/matlab/ref/get.html
 
 
 # IO
