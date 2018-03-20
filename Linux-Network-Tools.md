@@ -58,7 +58,10 @@ $ ss -xa
 
 ![](http://roclinux.cn/wp-content/uploads/2012/07/netstat_subsititute.jpg)
 
+# `ip`
+
 ![](http://roclinux.cn/wp-content/uploads/2012/07/iproute2.png)
+* [试试Linux下的ip命令，ifconfig已经过时了](https://linux.cn/article-3144-1.html)
 
 # `sar` 监控
 * [Linux Tools Quick Tutorial / sar 找出系统瓶颈的利器](http://linuxtools-rst.readthedocs.io/zh_CN/latest/tool/sar.html)
