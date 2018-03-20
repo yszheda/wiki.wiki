@@ -1,3 +1,6 @@
+# template
+* https://github.com/wuye9036/CppTemplateTutorial
+
 # thread safe
 * [C++11 STL containers and thread safety](https://stackoverflow.com/questions/12931787/c11-stl-containers-and-thread-safety)
 
