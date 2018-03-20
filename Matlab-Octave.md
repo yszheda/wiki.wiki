@@ -11,7 +11,13 @@
    C = A.*(A>0)*100 + A.*(A<0);
 ```
 
+* [Filtering a matrix with different rules for each columns](https://cn.mathworks.com/matlabcentral/answers/55944-filtering-a-matrix-with-different-rules-for-each-columns)
+
 ------
+
+## unique
+* https://cn.mathworks.com/help/matlab/ref/unique.html
+
 
 
 # script
