@@ -188,3 +188,18 @@ xlabel_name = input('Please enter xlabel (default is ''samples''):', 's');
 * [prctile](https://cn.mathworks.com/help/stats/prctile.html)
 
 * [Mean value of multiple columns](https://stackoverflow.com/questions/17544517/mean-value-of-multiple-columns)
+
+
+# self-defined function
+## default arguments
+* [Default Arguments in Matlab](https://stackoverflow.com/questions/795823/default-arguments-in-matlab)
+```
+function f(arg1,arg2,arg3)
+
+  if nargin < 3
+    arg3 =   'some default'
+  end
+
+end
+```
+
