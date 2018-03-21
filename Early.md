@@ -1,3 +1,6 @@
+# References
+* [Music In The Seventeenth And Eighteenth Centuries](http://www.oxfordwesternmusic.com/view/Volume2/actrade-9780195384826.xml)
+
 * http://www.medieval.org/emfaq/
 
 # Giulio Caccini
