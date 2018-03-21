@@ -98,7 +98,9 @@ set(gca,'YTick',0:200:1000);
 * [How can I add standard error bars to individual points on a scatter plot with known standard deviation?](https://cn.mathworks.com/matlabcentral/answers/270083-how-can-i-add-standard-error-bars-to-individual-points-on-a-scatter-plot-with-known-standard-deviati)
 * [How can I add error bars on a scatter plot using the calculated errors?](https://cn.mathworks.com/matlabcentral/answers/142424-how-can-i-add-error-bars-on-a-scatter-plot-using-the-calculated-errors)
 * [How to plot an error bar plot with standard deviation values in MATLAB?](https://stackoverflow.com/questions/7879449/how-to-plot-an-error-bar-plot-with-standard-deviation-values-in-matlab)
+
 ## errorbar width
+* http://cn.mathworks.com/help/matlab/ref/get.html
 * [Matlab different linewith of marker and errorbar](https://stackoverflow.com/questions/38585755/matlab-different-linewith-of-marker-and-errorbar)
 ```
 x = 0:pi/3:pi;
@@ -108,8 +110,27 @@ hchildren = get(h,'children');
 set(hchildren(1), 'LineWidth', 1, 'Color', 'b')
 set(hchildren(2), 'LineWidth', 3, 'Color', 'g');
 ```
+
 * [Adjust error bar width in Matlab](https://stackoverflow.com/questions/29008977/adjust-error-bar-width-in-matlab)
-* http://cn.mathworks.com/help/matlab/ref/get.html
+* [How do I change the width of the horizontal lines at top and bottom of error bars in my Errorbar plot?](https://cn.mathworks.com/matlabcentral/answers/100333-how-do-i-change-the-width-of-the-horizontal-lines-at-top-and-bottom-of-error-bars-in-my-errorbar-plo)
+```
+hf = figure;
+X = 0:pi/10:pi;
+Y = sin(X);
+E = std(Y)*ones(size(X));
+ha = errorbar(X,Y,E);
+hb = get(ha,'children'); 
+Xdata = get(hb(2),'Xdata');
+temp = 4:3:length(Xdata);
+temp(3:3:end) = [];
+% xleft and xright contain the indices of the left and right
+%  endpoints of the horizontal lines
+xleft = temp; xright = temp+1;
+% Increase line length by 0.2 units
+Xdata(xleft) = Xdata(xleft) - .1;
+Xdata(xright) = Xdata(xright) + .1;
+set(hb(2),'Xdata',Xdata)
+```
 
 
 # IO
