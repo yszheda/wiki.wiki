@@ -1,9 +1,5 @@
-
 * [Octave简要语法记录](http://jinpf.github.io/2016/04/19/Octave-Tutorial/)
 * [Octave快速入门 ](http://blog.sina.com.cn/s/blog_61f013b80101ngga.html)
-
-
-
 
 # Matrix
 ## filter
@@ -22,16 +18,34 @@
 * https://cn.mathworks.com/help/matlab/ref/unique.html
 
 
-
 # script
 ## `pause`
 * [Showing the figure window with octave](https://stackoverflow.com/questions/36504314/showing-the-figure-window-with-octave)
 * [How Surface Plot Data Relates to a Colormap](https://cn.mathworks.com/help/matlab/creating_plots/how-surface-plot-data-relates-to-a-colormap.html)
 
-# color
+## directory
+* [MATLAB: Set current folder to script's locaton](https://stackoverflow.com/questions/15103440/matlab-set-current-folder-to-scripts-locaton)
+```
+cd(fileparts(mfilename('fullpath')))
+```
+* [Get path from running script](https://cn.mathworks.com/matlabcentral/answers/81148-get-path-from-running-script)
+
+
+# Figure
+## legend
+* [Create Legend From Array](https://cn.mathworks.com/matlabcentral/answers/373771-create-legend-from-array)
+```
+ for iN = 1:nN
+      legendCell{iN} = num2str(N(iN),'N=%-d');
+ end
+ legend(legendCell)
+```
+
+
+## color
 * [How do I set a surf to one color (no gradient) in my matlab-plot?](https://stackoverflow.com/questions/492232/how-do-i-set-a-surf-to-one-color-no-gradient-in-my-matlab-plot)
 
-# multiple figures
+## multiple figures
 ```
 figure(1)
 % plot
@@ -47,7 +61,7 @@ hold on
 
 * [Plotting two 3D figures (mesh,surf) - set different parameters](https://cn.mathworks.com/matlabcentral/answers/33080-plotting-two-3d-figures-mesh-surf-set-different-parameters)
 
-# plot
+## plot
 * https://cn.mathworks.com/help/matlab/ref/plot.html
 * [Plotting and Graphics in Octave](https://mathblog.com/plotting-and-graphics-in-octave/)
 * [Displaying Error Bars in GNU Octave](https://mathblog.com/displaying-error-bars-in-gnu-octave/)
@@ -65,15 +79,15 @@ hold on
 * [Displaying Mean and Covariance in GNUPlot](https://stackoverflow.com/questions/12681367/displaying-mean-and-covariance-in-gnuplot)
 
 
-## annotations
+### annotations
 * [15.2.3 Plot Annotations](https://www.gnu.org/software/octave/doc/interpreter/Plot-Annotations.html)
 
-# boxplot
+## boxplot
 * [[!] Statistics with Matlab](http://www.agnld.uni-potsdam.de/~marwan/matlab-tutorials/html/statistics.html)
 * https://cn.mathworks.com/help/stats/boxplot.html
 
 
-# axis
+## axis
 * [Matlab常用函数axes和axis](http://blog.csdn.net/q1302182594/article/details/8803774)
 
 ## tick
@@ -92,14 +106,13 @@ set(gca,'YTick',0:200:1000);
 * [matlab 设置坐标轴的有效数字](http://www.cnblogs.com/zjgtan/archive/2013/03/23/2977292.html)
 * [Matlab坐标修改 gca](http://blog.sina.com.cn/s/blog_531bb7630100y43v.html)
 
-
-# errorbar
+## errorbar
 * https://cn.mathworks.com/help/matlab/ref/errorbar.html
 * [How can I add standard error bars to individual points on a scatter plot with known standard deviation?](https://cn.mathworks.com/matlabcentral/answers/270083-how-can-i-add-standard-error-bars-to-individual-points-on-a-scatter-plot-with-known-standard-deviati)
 * [How can I add error bars on a scatter plot using the calculated errors?](https://cn.mathworks.com/matlabcentral/answers/142424-how-can-i-add-error-bars-on-a-scatter-plot-using-the-calculated-errors)
 * [How to plot an error bar plot with standard deviation values in MATLAB?](https://stackoverflow.com/questions/7879449/how-to-plot-an-error-bar-plot-with-standard-deviation-values-in-matlab)
 
-## errorbar width
+### errorbar width
 * http://cn.mathworks.com/help/matlab/ref/get.html
 * [Matlab different linewith of marker and errorbar](https://stackoverflow.com/questions/38585755/matlab-different-linewith-of-marker-and-errorbar)
 ```
@@ -150,6 +163,7 @@ print -color -depsc test.eps
 
 * [15.2.9 Printing and Saving Plots](https://www.gnu.org/software/octave/doc/interpreter/Printing-and-Saving-Plots.html)
 * [How to save plots as colorful .eps in octave](https://stackoverflow.com/questions/20598761/how-to-save-plots-as-colorful-eps-in-octave/20607246)
+
 
 # User Interactive Operations
 * [MATLAB:交互式命令](http://blog.sina.com.cn/s/blog_4d66c6ca0100jgdp.html)
@@ -203,10 +217,6 @@ function f(arg1,arg2,arg3)
 end
 ```
 
-# script
-## directory
-* [MATLAB: Set current folder to script's locaton](https://stackoverflow.com/questions/15103440/matlab-set-current-folder-to-scripts-locaton)
-```
-cd(fileparts(mfilename('fullpath')))
-```
-* [Get path from running script](https://cn.mathworks.com/matlabcentral/answers/81148-get-path-from-running-script)
+# string
+## `sprintf`
+* https://cn.mathworks.com/help/matlab/matlab_prog/formatting-strings.html
