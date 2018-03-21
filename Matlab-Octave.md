@@ -203,3 +203,10 @@ function f(arg1,arg2,arg3)
 end
 ```
 
+# script
+## directory
+* [MATLAB: Set current folder to script's locaton](https://stackoverflow.com/questions/15103440/matlab-set-current-folder-to-scripts-locaton)
+```
+cd(fileparts(mfilename('fullpath')))
+```
+* [Get path from running script](https://cn.mathworks.com/matlabcentral/answers/81148-get-path-from-running-script)
