@@ -122,6 +122,7 @@
 * * ***[[Firefly RK3288]]***
 * * ***[[RK3399]]***
 * * ***[[ALINX FPGA ZYNQ XC7Z 7010]]***
+* * ***[[Intel Movidius]]***
 
 
 * ***[[Python Tips]]***
