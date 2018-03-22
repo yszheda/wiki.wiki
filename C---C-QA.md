@@ -341,3 +341,7 @@ void process_2d_array_template(int (&array)[rows][cols])
 ## Use unique_ptr in pImpl
 * [How do I use unique_ptr for pimpl?](https://stackoverflow.com/questions/9020372/how-do-i-use-unique-ptr-for-pimpl)
 * [How to implement the pimpl idiom by using unique_ptr](https://www.fluentcpp.com/2017/09/22/make-pimpl-using-unique_ptr/)
+
+## 'to_string' is not a member of 'std'
+* ['to_string' is not a member of 'std' [duplicate]](https://stackoverflow.com/questions/22173912/to-string-is-not-a-member-of-std)
+* [to_string is not a member of std, says g++ (mingw)](https://stackoverflow.com/questions/12975341/to-string-is-not-a-member-of-std-says-g-mingw)
