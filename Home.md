@@ -1,5 +1,5 @@
-This is my personal wiki:
-http://yszheda.github.io/wiki
+* My personal wiki: http://yszheda.github.io/wiki
+* My blog: http://galoisplusplus.coding.me/
 
 Hope some tips can also be useful for you. XD
 
