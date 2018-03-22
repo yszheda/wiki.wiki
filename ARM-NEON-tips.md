@@ -4,6 +4,7 @@
 * https://stackoverflow.com/questions/2851421/is-there-a-good-reference-for-arm-neon-intrinsics
 * https://stackoverflow.com/questions/28547697/coding-for-arm-neon-how-to-start
 * [关于Android NDK的10个技巧](https://community.arm.com/cn/b/blog/posts/android-ndk-10)
+* [ARM NEON编程初探——一个简单的BGR888转YUV444实例详解](http://galoisplusplus.coding.me/blog/2017/06/10/use-arm-neon-to-accelerate-bgr888-to-yuv444/)
 
 # check NEON support
 * https://stackoverflow.com/questions/26701262/how-to-check-the-existence-of-neon-on-arm
