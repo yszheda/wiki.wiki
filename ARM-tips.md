@@ -28,6 +28,9 @@ uname -m
 getconf LONG_BIT
 ```
 
+* [is my linux ARM 32 or 64 bit?](https://unix.stackexchange.com/questions/136407/is-my-linux-arm-32-or-64-bit)
+* [64-bit kernel, but all 32-bit ELF executable running processes, how is this?](https://unix.stackexchange.com/questions/134391/64-bit-kernel-but-all-32-bit-elf-executable-running-processes-how-is-this/134394#134394)
+
 -------
 # Architect
 ## GIC (Generic Interrupt Controller)
