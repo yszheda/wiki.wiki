@@ -299,3 +299,6 @@ diff -rq dir1 dir2
 * [How to get execution time of a script effectively?](https://unix.stackexchange.com/questions/52313/how-to-get-execution-time-of-a-script-effectively)
 * [Get program execution time in the shell](https://stackoverflow.com/questions/385408/get-program-execution-time-in-the-shell)
 * [How to measure time of program execution and store that inside a variable](https://unix.stackexchange.com/questions/12068/how-to-measure-time-of-program-execution-and-store-that-inside-a-variable)
+
+# `seq`
+* [sh shell for loop without seq](https://stackoverflow.com/questions/24897772/sh-shell-for-loop-without-seq)
