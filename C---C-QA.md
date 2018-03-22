@@ -345,3 +345,14 @@ void process_2d_array_template(int (&array)[rows][cols])
 ## 'to_string' is not a member of 'std'
 * ['to_string' is not a member of 'std' [duplicate]](https://stackoverflow.com/questions/22173912/to-string-is-not-a-member-of-std)
 * [to_string is not a member of std, says g++ (mingw)](https://stackoverflow.com/questions/12975341/to-string-is-not-a-member-of-std-says-g-mingw)
+```cpp
+#include <string>
+#include <sstream>
+
+template <typename T> std::string to_string(const T& n)
+{
+    std::ostringstream stm;
+    stm << n;
+    return stm.str();
+}
+```
