@@ -32,12 +32,21 @@ nvprof --events all --metrics all <your application>
 
 # `nvcc`
 * [NVCC compilation options for generating the best code (using JIT)](https://stackoverflow.com/questions/23949928/nvcc-compilation-options-for-generating-the-best-code-using-jit)
-## The 'compute_20', 'sm_20', and 'sm_21' architectures are deprecated, and may be removed in a future release
+
+## Compute Capacibility
+* [Does 'code=sm_X' embed only binary (cubin) code, or also PTX code, or both?](https://stackoverflow.com/questions/26232500/does-code-sm-x-embed-only-binary-cubin-code-or-also-ptx-code-or-both/26238964#26238964)
+* [CUDA: How to use -arch and -code and SM vs COMPUTE](https://stackoverflow.com/questions/35656294/cuda-how-to-use-arch-and-code-and-sm-vs-compute)
+* [What is the purpose of using multiple “arch” flags in Nvidia's NVCC compiler?](https://stackoverflow.com/questions/17599189/what-is-the-purpose-of-using-multiple-arch-flags-in-nvidias-nvcc-compiler)
+
+### The 'compute_20', 'sm_20', and 'sm_21' architectures are deprecated, and may be removed in a future release
 * https://devtalk.nvidia.com/default/topic/995286/nvcc-compiler-warning-compute_20-/?offset=6
 * https://stackoverflow.com/questions/42382987/nvcc-warning-in-cuda-8-0
+
 ## `-use-fast-math`
 * [Does -use-fast-math option translate SP multiplications to intrinsics?](https://stackoverflow.com/questions/11507440/does-use-fast-math-option-translate-sp-multiplications-to-intrinsics)
 
+# `cuobjdump`
+* http://docs.nvidia.com/cuda/cuda-binary-utilities/index.html
 
 # `NSight`
 * https://stackoverflow.com/questions/16272368/cuda-perfomance-profiling-with-nvidia-nsight-in-vs2010-nvreport-report-file
