@@ -27,6 +27,9 @@ template<typename R>
 ```
 
 
+# `thread_local`
+* [How to allocate thread local storage?](https://stackoverflow.com/questions/6021273/how-to-allocate-thread-local-storage)
+* [boost::thread_specific_ptr](http://www.boost.org/doc/libs/1_34_0/doc/html/boost/thread_specific_ptr.html)
 
 # Trouble shooting
 ## terminate called without an active exception Program received signal SIGABRT, Aborted.
