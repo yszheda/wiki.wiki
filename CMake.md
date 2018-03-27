@@ -96,6 +96,9 @@ make
 # `message`
 * https://cmake.org/cmake/help/v3.0/command/message.html
 
+# multi-line string
+* [How to split strings across multiple lines in CMake?](https://stackoverflow.com/questions/7637539/how-to-split-strings-across-multiple-lines-in-cmake)
+
 
 # Trouble shooting
 ## Link static library
