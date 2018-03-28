@@ -87,6 +87,7 @@
 
 # cuDNN
 * [Optimizing Recurrent Neural Networks in cuDNN 5](https://devblogs.nvidia.com/parallelforall/optimizing-recurrent-neural-networks-cudnn-5/)
+* [How to know which cuDNN version one should use?](https://stackoverflow.com/questions/33760192/how-to-know-which-cudnn-version-one-should-use)
 
 # restrict
 * [CUDA Pro Tip: Optimize for Pointer Aliasing](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-optimize-pointer-aliasing/)
