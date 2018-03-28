@@ -1,3 +1,6 @@
+* https://thoughtbot.com/upcase/videos/intro-to-ssh
+
+
 * [“Add correct host key in known_hosts” / multiple ssh host keys per hostname?](https://serverfault.com/questions/321167/add-correct-host-key-in-known-hosts-multiple-ssh-host-keys-per-hostname)
 
 # optimize login speed
