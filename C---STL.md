@@ -194,3 +194,8 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 * [Time Calculation on parallel programs](https://stackoverflow.com/questions/37084950/time-calculation-on-parallel-programs)
 * [Is there any std::chrono thread safety guaranty even with multicore context?](https://stackoverflow.com/questions/10894504/is-there-any-stdchrono-thread-safety-guaranty-even-with-multicore-context)
 * [is clock_gettime() call atomic?](https://stackoverflow.com/questions/21427284/is-clock-gettime-call-atomic)
+
+
+# `std::partial_sort`
+* http://en.cppreference.com/w/cpp/algorithm/partial_sort
+* [Use std::sort to find top N items in a std::vector](https://stackoverflow.com/questions/4391372/use-stdsort-to-find-top-n-items-in-a-stdvector)
