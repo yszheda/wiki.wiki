@@ -40,6 +40,7 @@
 * [What does sched_yield do in this case?](https://stackoverflow.com/questions/16216683/what-does-sched-yield-do-in-this-case)
 * [sched_yield()函数 高级进程管理](http://blog.csdn.net/magod/article/details/7265555)
 * [hadoop集群System Cpu消耗过高问题分析 by 杂货店店长](http://blogs.360.cn/360xitong/2013/03/26/hadoop%E9%9B%86%E7%BE%A4system-cpu%E6%B6%88%E8%80%97%E8%BF%87%E9%AB%98%E9%97%AE%E9%A2%98%E5%88%86%E6%9E%90-by-%E6%9D%82%E8%B4%A7%E5%BA%97%E5%BA%97%E9%95%BF/)
+* [Alternative to sched_yield()](https://bytefreaks.net/programming-2/c-programming-2/alternative-to-sched_yield)
 
 ## `sleep`
 * https://linux.die.net/man/3/sleep
