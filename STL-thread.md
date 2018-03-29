@@ -32,6 +32,10 @@ template<typename R>
 * [boost::thread_specific_ptr](http://www.boost.org/doc/libs/1_34_0/doc/html/boost/thread_specific_ptr.html)
 * [How does the gcc `__thread` work?](https://stackoverflow.com/questions/32245103/how-does-the-gcc-thread-work)
 
+# `this_thread`
+* http://en.cppreference.com/w/cpp/thread/sleep_for
+* http://en.cppreference.com/w/cpp/thread/yield
+
 # Trouble shooting
 ## terminate called without an active exception Program received signal SIGABRT, Aborted.
 * [thread terminate called without an active exception](https://stackoverflow.com/questions/6257370/thread-terminate-called-without-an-active-exception)
