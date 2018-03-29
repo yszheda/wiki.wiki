@@ -35,6 +35,8 @@ template<typename R>
 # `this_thread`
 * http://en.cppreference.com/w/cpp/thread/sleep_for
 * http://en.cppreference.com/w/cpp/thread/yield
+* [Multithreading, when to yield versus sleep](https://stackoverflow.com/questions/2668546/multithreading-when-to-yield-versus-sleep)
+
 
 # Trouble shooting
 ## terminate called without an active exception Program received signal SIGABRT, Aborted.
