@@ -211,6 +211,8 @@ $
 $ git stash branch <branch-name>
 ```
 
+* [How to ignore error on git pull about my local changes would be overwritten by merge?](https://stackoverflow.com/questions/14318234/how-to-ignore-error-on-git-pull-about-my-local-changes-would-be-overwritten-by-m)
+
 == Clean ==
 
 * http://stackoverflow.com/questions/61212/how-to-remove-local-untracked-files-from-the-current-git-working-tree
