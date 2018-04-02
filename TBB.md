@@ -40,6 +40,11 @@
 * [使用TBB的scalable_malloc 重载标准的内存分配接口函数](https://software.intel.com/zh-cn/blogs/2011/08/16/tbb-scalable-malloc)
 * [TBB（intel threading building blocks)内存分配算法(一)](http://www.aichengxu.com/suanfa/6870669.htm)
 
+# thread num limit
+* [TBB with fixed number of threads for one task, and default for others](https://stackoverflow.com/questions/25430790/tbb-with-fixed-number-of-threads-for-one-task-and-default-for-others)
+* [Number of threads used by Intel TBB](https://stackoverflow.com/questions/3786408/number-of-threads-used-by-intel-tbb)
+
+
 # Intel Threading Building Blocks
 ## Chap.1 Why Threading Building Blocks?
 ### Comparison with Raw Threads and MPI
