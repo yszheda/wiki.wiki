@@ -8,6 +8,7 @@
 * [TBB parallel_for vs std::thread](http://answers.opencv.org/question/39857/tbb-parallel_for-vs-stdthread/)
 * [TBB vs. C++ 11 concurrency](https://software.intel.com/en-us/forums/intel-threading-building-blocks/topic/278721)
 * [TBB equivalants in C++11](https://stackoverflow.com/questions/38798207/tbb-equivalants-in-c11)
+* [OpenMp vs Intel Threading Building Blocks?](https://www.quora.com/OpenMp-vs-Intel-Threading-Building-Blocks)
 
 
 * [Simplest TBB example](https://stackoverflow.com/questions/10607215/simplest-tbb-example/10609806#10609806)
