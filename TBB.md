@@ -43,7 +43,8 @@
 # thread num limit
 * [TBB with fixed number of threads for one task, and default for others](https://stackoverflow.com/questions/25430790/tbb-with-fixed-number-of-threads-for-one-task-and-default-for-others)
 * [Number of threads used by Intel TBB](https://stackoverflow.com/questions/3786408/number-of-threads-used-by-intel-tbb)
-
+* https://www.threadingbuildingblocks.org/docs/help/reference/task_scheduler/task_scheduler_init_cls.html
+* https://www.threadingbuildingblocks.org/docs/help/index.htm#reference/threads.html
 
 # Intel Threading Building Blocks
 ## Chap.1 Why Threading Building Blocks?
