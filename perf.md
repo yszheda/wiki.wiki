@@ -50,3 +50,6 @@
 
 ## [Memory Leak (and Growth) Flame Graphs](http://www.brendangregg.com/FlameGraphs/memoryflamegraphs.html)
 ![](http://www.brendangregg.com/FlameGraphs/memorytracing_1000.png)
+
+# Tools
+* https://github.com/KDAB/hotspot
