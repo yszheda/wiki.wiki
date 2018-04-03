@@ -60,6 +60,25 @@ int main () {
 * https://stackoverflow.com/questions/6307321/does-it-make-sense-to-make-stdmap-key-const
 ### `emplace`
 * https://stackoverflow.com/questions/14218042/most-efficient-way-to-assign-values-to-maps
+### enum class as key
+* [enum class as map key](http://www.cplusplus.com/forum/general/74363/)
+* [Can't use enum class as unordered_map key](https://stackoverflow.com/questions/18837857/cant-use-enum-class-as-unordered-map-key)
+
+```cpp
+struct EnumClassHash
+{
+    template <typename T>
+    std::size_t operator()(T t) const
+    {
+        return static_cast<std::size_t>(t);
+    }
+};
+
+enum class MyEnum {};
+
+std::unordered_map<MyEnum, int, EnumClassHash> myMap;
+```
+
 
 ## `std::queue`
 * [is std::queue thread safe with producer and multiple consumers](https://stackoverflow.com/questions/21302142/is-stdqueue-thread-safe-with-producer-and-multiple-consumers)
