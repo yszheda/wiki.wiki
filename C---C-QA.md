@@ -286,6 +286,21 @@ assert(a == b && "A is not equal to B");
 assert(("A must be equal to B", a == b));
 ```
 
+```cpp
+#ifndef NDEBUG
+#   define ASSERT(condition, message) \
+    do { \
+        if (! (condition)) { \
+            std::cerr << "Assertion `" #condition "` failed in " << __FILE__ \
+                      << " line " << __LINE__ << ": " << message << std::endl; \
+            std::terminate(); \
+        } \
+    } while (false)
+#else
+#   define ASSERT(condition, message) do { } while (false)
+#endif
+```
+
 * https://stackoverflow.com/questions/3767869/adding-message-to-assert
 * https://stackoverflow.com/questions/3692954/add-custom-messages-in-assert
 * https://stackoverflow.com/questions/43011737/is-it-better-to-include-cassert-or-assert-h
