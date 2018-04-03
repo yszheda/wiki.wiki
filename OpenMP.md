@@ -13,3 +13,7 @@
 * [为什么用OpenMP并行计算会出现比单线程还要慢？该怎样正确使用OpenMP？](https://www.zhihu.com/question/23556249/answer/24957538)
 
 * [mac上安装gcc不支持openmp，如何让他支持？](https://www.zhihu.com/question/25739758/answer/44293283)
+
+# Environment Variables
+* [Environment variables for OpenMP](https://www.ibm.com/support/knowledgecenter/SSLTBW_2.2.0/com.ibm.zos.v2r2.cbcux01/ruomprun.htm)
+* [2.25. OpenMP Environment Variables](http://docs.cray.com/books/S-2179-52/html-S-2179-52/z1050587246oswald.html)
