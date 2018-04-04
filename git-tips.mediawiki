@@ -250,6 +250,9 @@ $ git push origin :<branch name>
 $ git push origin :refs/heads/v2.0
 ```
 
+* [https://stackoverflow.com/questions/2003505/how-do-i-delete-a-git-branch-both-locally-and-remotely How do I delete a Git branch both locally and remotely?]
+* [https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches 3.5 Git Branching - Remote Branches]
+
 == Submodule ==
 
 === Remove Submodule ===
