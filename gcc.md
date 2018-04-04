@@ -1,5 +1,9 @@
 * [Program Library HOWTO](http://tldp.org/HOWTO/Program-Library-HOWTO/shared-libraries.html)
 
+# `-rpath`
+* https://gcc.gnu.org/faq.html#rpath
+* [How to specify preference of library path?](https://stackoverflow.com/questions/2726993/how-to-specify-preference-of-library-path)
+
 # `-l`
 ## specified version library
 * [How can I force linking with a static library when a shared library of same name is present](https://stackoverflow.com/questions/4500158/how-can-i-force-linking-with-a-static-library-when-a-shared-library-of-same-name)
