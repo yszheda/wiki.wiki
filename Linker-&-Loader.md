@@ -1,5 +1,7 @@
 // TODO
 
+* [Where do executables look for shared objects at runtime?](https://unix.stackexchange.com/questions/22926/where-do-executables-look-for-shared-objects-at-runtime)
+
 # LD_PRELOAD #
 * http://yurichev.com/mirrors/LD_PRELOAD/lca2009.pdf
 * http://lilydjwg.is-programmer.com/2011/6/26/use-ld_preload-to-redirect-file-read-and-write.27558.html
