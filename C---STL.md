@@ -79,9 +79,15 @@ enum class MyEnum {};
 std::unordered_map<MyEnum, int, EnumClassHash> myMap;
 ```
 
+### reference
+* [Using std::reference_wrapper as the key in a std::map](https://stackoverflow.com/questions/9139748/using-stdreference-wrapper-as-the-key-in-a-stdmap)
+* [Using an object reference as a key in std::unordered_map](https://stackoverflow.com/questions/10703852/using-an-object-reference-as-a-key-in-stdunordered-map)
+* [unordered_map with reference as value](https://stackoverflow.com/questions/24719044/unordered-map-with-reference-as-value)
+
 
 ## `std::queue`
 * [is std::queue thread safe with producer and multiple consumers](https://stackoverflow.com/questions/21302142/is-stdqueue-thread-safe-with-producer-and-multiple-consumers)
+
 
 
 # `std::iota`
