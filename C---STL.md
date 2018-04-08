@@ -3,6 +3,8 @@
 
 # thread safe
 * [C++11 STL containers and thread safety](https://stackoverflow.com/questions/12931787/c11-stl-containers-and-thread-safety)
+* [std::shared_ptr thread safety](https://stackoverflow.com/questions/14482830/stdshared-ptr-thread-safety)
+
 
 # `istreambuf_iterator`
 ```
