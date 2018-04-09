@@ -65,6 +65,7 @@ nvprof --events all --metrics all <your application>
 # NVML
 * [Increase Performance with GPU Boost and K80 Autoboost](https://devblogs.nvidia.com/increase-performance-gpu-boost-k80-autoboost/)
 * [CUDA Pro Tip: Increase Application Performance with NVIDIA GPU Boost](https://devblogs.nvidia.com/cuda-pro-tip-increase-application-performance-nvidia-gpu-boost/)
+* [GPU Boost on NVIDIA’s Tesla K40 GPUs](http://acceleware.com/blog/gpu-boost-nvidias-tesla-k40-gpus)
 
 # monitor
 * [GPU usage monitoring (CUDA)](https://unix.stackexchange.com/questions/38560/gpu-usage-monitoring-cuda)
