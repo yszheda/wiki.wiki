@@ -62,5 +62,9 @@ nvprof --events all --metrics all <your application>
 # `nvidia-smi`
 * [Where can I find nvidia-smi.exe utility](https://devtalk.nvidia.com/default/topic/488454/where-can-i-find-nvidia-smi-exe-utility/)
 
+# NVML
+* [Increase Performance with GPU Boost and K80 Autoboost](https://devblogs.nvidia.com/increase-performance-gpu-boost-k80-autoboost/)
+* [CUDA Pro Tip: Increase Application Performance with NVIDIA GPU Boost](https://devblogs.nvidia.com/cuda-pro-tip-increase-application-performance-nvidia-gpu-boost/)
+
 # monitor
 * [GPU usage monitoring (CUDA)](https://unix.stackexchange.com/questions/38560/gpu-usage-monitoring-cuda)
