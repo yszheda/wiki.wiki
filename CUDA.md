@@ -188,3 +188,8 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 * [How can I use static const members in CUDA?](https://stackoverflow.com/questions/29112305/how-can-i-use-static-const-members-in-cuda)
 * [CUDA - Using __constant__ variables and cudaMemcpyFromSymbol](https://stackoverflow.com/questions/35110540/cuda-using-constant-variables-and-cudamemcpyfromsymbol)
 * [__constant__ memory which is device-side only (avoiding cudaMemcpyToSymbol)](https://devtalk.nvidia.com/default/topic/1014292/cuda-programming-and-performance/__constant__-memory-which-is-device-side-only-avoiding-cudamemcpytosymbol-/)
+
+## Program hit cudaErrorCudartUnloading (error 29) due to "driver shutting down" on CUDA API call to cudaFree.
+* https://github.com/opencv/opencv/issues/7816
+* https://github.com/BVLC/caffe/issues/6281
+* [cudaErrorCudartUnloading (error 29) due to “driver shutting down”](https://stackoverflow.com/questions/40979060/cudaerrorcudartunloading-error-29-due-to-driver-shutting-down)
