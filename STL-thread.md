@@ -31,6 +31,7 @@ template<typename R>
 * [How to allocate thread local storage?](https://stackoverflow.com/questions/6021273/how-to-allocate-thread-local-storage)
 * [boost::thread_specific_ptr](http://www.boost.org/doc/libs/1_34_0/doc/html/boost/thread_specific_ptr.html)
 * [How does the gcc `__thread` work?](https://stackoverflow.com/questions/32245103/how-does-the-gcc-thread-work)
+* [线程本地存储TLS(Thread Local Storage)的原理和实现——分类和原理](http://www.cppblog.com/Tim/archive/2012/07/04/181018.html)
 
 # `this_thread`
 * http://en.cppreference.com/w/cpp/thread/sleep_for
