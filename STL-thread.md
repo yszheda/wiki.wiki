@@ -9,6 +9,7 @@
 
 -----
 * [Why using more threads makes it slower than using less threads](https://unix.stackexchange.com/questions/80424/why-using-more-threads-makes-it-slower-than-using-less-threads)
+* [Reusing thread in loop c++](https://stackoverflow.com/questions/26516683/reusing-thread-in-loop-c)
 
 
 # `std::thread::native_handle`
