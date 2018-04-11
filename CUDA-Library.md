@@ -111,3 +111,7 @@ static const char *_cudaGetErrorEnum(cufftResult error)
 * [Error String for cufft?](https://devtalk.nvidia.com/default/topic/490138/error-string-for-cufft-/)
 * https://stackoverflow.com/questions/16267149/cufft-error-handling
 * [CUFFT error handling](https://devtalk.nvidia.com/default/topic/542160/cufft-error-handling/)
+
+# `CuDNN`
+* [Convolutions with cuDNN](http://www.goldsborough.me/cuda/ml/cudnn/c++/2017/10/01/14-37-23-convolutions_with_cudnn/)
+* [Choosing Convolution Algo in cuDNN v2](https://devtalk.nvidia.com/default/topic/820974/choosing-convolution-algo-in-cudnn-v2/)
