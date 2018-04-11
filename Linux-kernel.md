@@ -34,6 +34,7 @@
 ## `epoll`
 * [epoll详解](http://blog.chinaunix.net/uid-20937170-id-4206879.html)
 * [Why is epoll faster than select?](https://stackoverflow.com/questions/17355593/why-is-epoll-faster-than-select/17355702#17355702)
+* [What's the difference between epoll, poll, threadpool?](https://stackoverflow.com/questions/4093185/whats-the-difference-between-epoll-poll-threadpool)
 
 ## `sched_yield`
 * https://linux.die.net/man/2/sched_yield
