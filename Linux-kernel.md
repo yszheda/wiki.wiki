@@ -33,6 +33,7 @@
 
 ## `epoll`
 * [epoll详解](http://blog.chinaunix.net/uid-20937170-id-4206879.html)
+* [Why is epoll faster than select?](https://stackoverflow.com/questions/17355593/why-is-epoll-faster-than-select/17355702#17355702)
 
 ## `sched_yield`
 * https://linux.die.net/man/2/sched_yield
