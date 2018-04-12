@@ -235,7 +235,12 @@ In `gdb`:
 * http://en.cppreference.com/w/cpp/language/const_cast
 
 
-# compile-time print macro
+# Preprocessor
+* https://gcc.gnu.org/onlinedocs/cpp/Macros.html
+* https://www.cprogramming.com/tutorial/cpreprocessor.html
+## `##`
+* [## macro operator](https://www.cprogramming.com/reference/preprocessor/token-pasting-operator.html)
+## compile-time print macro
 * [Conveniently Declaring Compile-Time Strings in C++](https://stackoverflow.com/questions/15858141/conveniently-declaring-compile-time-strings-in-c)
 * [C++ Get name of type in template](https://stackoverflow.com/questions/1055452/c-get-name-of-type-in-template)
 * [How do I show the value of a #define at compile-time?](https://stackoverflow.com/questions/1562074/how-do-i-show-the-value-of-a-define-at-compile-time)
