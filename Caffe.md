@@ -13,12 +13,22 @@
 * [caffe学习入门：pycaffe的使用](http://blog.csdn.net/liyaohhh/article/details/50932430)
 * [caffe学习笔记2：使用pycaffe提取CNN特征](http://blog.csdn.net/happyer88/article/details/51723625)
 
+# mini caffe
+## MemPool
+* [[Proposal] Strategy to reduce memory usage #29](https://github.com/luoyetx/mini-caffe/issues/29)
+## Performance
+* [Why the speed in minicaffe is much worse than caffe with same prototxt #48](https://github.com/luoyetx/mini-caffe/issues/48)
+
 # multi-gpu
 * https://github.com/BVLC/caffe/blob/master/docs/multigpu.md
 
 # multi-thread
 * https://github.com/BVLC/caffe/issues/4595
 * https://github.com/luoyetx/mini-caffe/issues/54
+
+# multi CUDA Stream
+* [Use CUDA 7's per-thread default stream, with automatic syncing #2077](https://github.com/BVLC/caffe/pull/2077)
+* [Synchronous SGD via layer-wise parallelism #2219](https://github.com/BVLC/caffe/pull/2219)
 
 # log
 `GLOG_minloglevel`
