@@ -11,7 +11,14 @@ Whether Caccini, as he himself expressly asseverates in his prefaces, was the in
 * https://en.wikipedia.org/wiki/Johannes_Ciconia
 * https://www.gramophone.co.uk/review/the-saracen-and-the-dove
 
+# Alessandro Poglietti
+* https://en.wikipedia.org/wiki/Alessandro_Poglietti
 
+# Antonio Soler
+* https://en.wikipedia.org/wiki/Antonio_Soler
+
+# Johann Caspar Kerll
+* https://en.wikipedia.org/wiki/Johann_Caspar_Kerll
 
 -------
 # Danse
