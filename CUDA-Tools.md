@@ -52,6 +52,7 @@ nvprof --events all --metrics all <your application>
 ### `cudaStreamPerThread`
 * [CUDA stream per-thread and library behaviour](https://stackoverflow.com/questions/46244238/cuda-stream-per-thread-and-library-behaviour)
 * [3. Stream synchronization behavior](http://docs.nvidia.com/cuda/cuda-driver-api/stream-sync-behavior.html)
+* [CUDA per-thread and cudnn behaviour](https://devtalk.nvidia.com/default/topic/1023965/cuda-per-thread-and-cudnn-behaviour/)
 
 
 # `cuobjdump`
