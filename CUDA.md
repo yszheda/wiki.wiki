@@ -58,6 +58,7 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 * [__umul24](http://datamining.xmu.edu.cn/documentation/cuda4.1/group__CUDA__MATH__INTRINSIC__INT_g2b1446551e854d164e3d4aae25f94a3f.html)
 
 # CUDA Stream
+* [GPU Pro Tip: CUDA 7 Streams Simplify Concurrency](https://devblogs.nvidia.com/gpu-pro-tip-cuda-7-streams-simplify-concurrency/)
 * [Is there a maximum number of streams in CUDA?](https://stackoverflow.com/questions/3565793/is-there-a-maximum-number-of-streams-in-cuda)
 
 * [Does CPU waits for DEVICE to let it finish its kernel execution…?](https://stackoverflow.com/questions/12639552/does-cpu-waits-for-device-to-let-it-finish-its-kernel-execution)
@@ -66,6 +67,11 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 * [Wait for event in subsequent stream](https://stackoverflow.com/questions/27146253/wait-for-event-in-subsequent-stream)
 * [CUDA并发相关（流并发、主机设备并发）](http://blog.csdn.net/LIYUAN123ZHOUHUI/article/details/53842384)
 * [CUDA ---- Stream and Event](http://www.cnblogs.com/1024incn/p/5891051.html)
+## `--default-stream per-thread`
+* http://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#options-for-steering-cuda-compilation
+* https://github.com/BVLC/caffe/pull/2077
+* [Concurrency about default stream](https://devtalk.nvidia.com/default/topic/820443/concurrency-about-default-stream/)
+
 
 # vectorization
 * [CUDA Pro Tip: Increase Performance with Vectorized Memory Access](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-increase-performance-with-vectorized-memory-access/)
