@@ -49,10 +49,12 @@ nvprof --events all --metrics all <your application>
 * http://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#options-for-steering-cuda-compilation
 * https://github.com/BVLC/caffe/pull/2077
 * [Concurrency about default stream](https://devtalk.nvidia.com/default/topic/820443/concurrency-about-default-stream/)
+* [How to enable CUDA 7.0+ per-thread default stream in Visual Studio 2013?](https://stackoverflow.com/questions/34259948/how-to-enable-cuda-7-0-per-thread-default-stream-in-visual-studio-2013)
 ### `cudaStreamPerThread`
 * [CUDA stream per-thread and library behaviour](https://stackoverflow.com/questions/46244238/cuda-stream-per-thread-and-library-behaviour)
 * [3. Stream synchronization behavior](http://docs.nvidia.com/cuda/cuda-driver-api/stream-sync-behavior.html)
 * [CUDA per-thread and cudnn behaviour](https://devtalk.nvidia.com/default/topic/1023965/cuda-per-thread-and-cudnn-behaviour/)
+
 
 
 # `cuobjdump`
