@@ -45,6 +45,15 @@ nvprof --events all --metrics all <your application>
 ## `-use-fast-math`
 * [Does -use-fast-math option translate SP multiplications to intrinsics?](https://stackoverflow.com/questions/11507440/does-use-fast-math-option-translate-sp-multiplications-to-intrinsics)
 
+## `--default-stream per-thread`
+* http://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#options-for-steering-cuda-compilation
+* https://github.com/BVLC/caffe/pull/2077
+* [Concurrency about default stream](https://devtalk.nvidia.com/default/topic/820443/concurrency-about-default-stream/)
+### `cudaStreamPerThread`
+* [CUDA stream per-thread and library behaviour](https://stackoverflow.com/questions/46244238/cuda-stream-per-thread-and-library-behaviour)
+* [3. Stream synchronization behavior](http://docs.nvidia.com/cuda/cuda-driver-api/stream-sync-behavior.html)
+
+
 # `cuobjdump`
 * http://docs.nvidia.com/cuda/cuda-binary-utilities/index.html
 
