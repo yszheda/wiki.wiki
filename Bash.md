@@ -302,3 +302,9 @@ diff -rq dir1 dir2
 
 # `seq`
 * [sh shell for loop without seq](https://stackoverflow.com/questions/24897772/sh-shell-for-loop-without-seq)
+
+# Opened file & Process
+## `lsof`
+* [Linux process - find files open by a Linux process](https://alvinalexander.com/blog/post/linux-unix/determine-which-files-are-open-by-process-on-unix-linux-system)
+## `fuser`
+* [How can I determine what process has a file open in Linux?](https://superuser.com/questions/97844/how-can-i-determine-what-process-has-a-file-open-in-linux)
