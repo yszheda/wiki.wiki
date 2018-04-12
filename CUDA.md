@@ -67,10 +67,7 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 * [Wait for event in subsequent stream](https://stackoverflow.com/questions/27146253/wait-for-event-in-subsequent-stream)
 * [CUDA并发相关（流并发、主机设备并发）](http://blog.csdn.net/LIYUAN123ZHOUHUI/article/details/53842384)
 * [CUDA ---- Stream and Event](http://www.cnblogs.com/1024incn/p/5891051.html)
-## `--default-stream per-thread`
-* http://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#options-for-steering-cuda-compilation
-* https://github.com/BVLC/caffe/pull/2077
-* [Concurrency about default stream](https://devtalk.nvidia.com/default/topic/820443/concurrency-about-default-stream/)
+
 
 
 # vectorization
