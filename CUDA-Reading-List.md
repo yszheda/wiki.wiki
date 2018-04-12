@@ -1,5 +1,6 @@
 * http://docs.nvidia.com/cuda/cuda-c-best-practices-guide
 * http://www.icl.utk.edu/~mgates3/docs/cuda.html
+* https://people.maths.ox.ac.uk/gilesm/cuda/
 
 # nvidia devblogs reading list
 * https://devblogs.nvidia.com/parallelforall/tag/linear-algebra/
