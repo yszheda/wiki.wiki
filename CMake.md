@@ -73,6 +73,9 @@ make
 * https://cmake.org/cmake/help/v3.0/prop_tgt/LIBRARY_OUTPUT_NAME.html
 * [How do you rename a library filename in CMake?](https://stackoverflow.com/questions/31038963/how-do-you-rename-a-library-filename-in-cmake)
 
+# `LIST`
+* https://cmake.org/cmake/help/v3.0/command/list.html
+
 # ENV
 ## RPATH
 * [CMake RPATH handling](https://cmake.org/Wiki/CMake_RPATH_handling)
