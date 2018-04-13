@@ -69,6 +69,10 @@ make
 * [ [Cmake] Setting different compiler flags for Debug vs Release builds ](https://cmake.org/pipermail/cmake/2003-October/004395.html)
 * [Debug vs Release in CMAKE](https://stackoverflow.com/questions/7724569/debug-vs-release-in-cmake)
 
+# `LIBRARY_OUTPUT_NAME`
+* https://cmake.org/cmake/help/v3.0/prop_tgt/LIBRARY_OUTPUT_NAME.html
+* [How do you rename a library filename in CMake?](https://stackoverflow.com/questions/31038963/how-do-you-rename-a-library-filename-in-cmake)
+
 # ENV
 ## RPATH
 * [CMake RPATH handling](https://cmake.org/Wiki/CMake_RPATH_handling)
