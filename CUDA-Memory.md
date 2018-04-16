@@ -156,6 +156,11 @@ Use Unified Memory prefetching to move the data to the GPU after initializing it
 * [cuda之二维数组的高效内存管理（cudaMallocPitch/cudaMemcpy2D）](https://my.oschina.net/zzw922cn/blog/648189)
 * [GPU和CPU中二维数组的转换与应用（cudaMallocPitch与cudaMemcpy2D的用法](http://johnwaindinger.lofter.com/post/3a7245_2a83f9e)
 
+## cudaMemcpyDefault
+* [Caffe中的底层数学计算函数](https://xmfbit.github.io/2017/03/08/mathfunctions-in-caffe/)
+* [CUDA学习（九十九）](https://yq.aliyun.com/articles/494858)
+
+
 # Shared Memory Bank Conflict
 ## 32-Bit Strided Access
 ```c
