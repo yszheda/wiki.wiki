@@ -238,3 +238,30 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 ## `std::partial_sort`
 * http://en.cppreference.com/w/cpp/algorithm/partial_sort
 * [Use std::sort to find top N items in a std::vector](https://stackoverflow.com/questions/4391372/use-stdsort-to-find-top-n-items-in-a-stdvector)
+
+## Filter: `std::remove` / `std::remove_if` / `std::remove_copy_if` / `std::copy_if`
+* http://en.cppreference.com/w/cpp/algorithm/remove
+* http://www.cplusplus.com/reference/algorithm/remove_if/
+* [How to make std::vector from other vector with specific filter?](https://stackoverflow.com/questions/11028266/how-to-make-stdvector-from-other-vector-with-specific-filter)
+* [Efficient way to filter out elements from std::vector](https://stackoverflow.com/questions/46236447/efficient-way-to-filter-out-elements-from-stdvector)
+
+```cpp
+// Way #1
+std::remove_copy_if(
+  all_items.begin(), 
+  all_items.end(), 
+  std::back_inserter(filter_items),
+  [&bad_ids](const mystruct& item) { return std::find(bad_ids.begin(), bad_ids.end(), item.id) != bad_ids.end(); });
+
+// Way #2
+all_items.erase(
+  std::remove_if(
+    all_items.begin(), 
+    all_items.end(), 
+    [&bad_ids](const mystruct& item) { return std::find(bad_ids.begin(), bad_ids.end(), item.id) != bad_ids.end(); }), 
+  all_items.end());
+```
+
+* [Filter out elements from std::vector](https://codereview.stackexchange.com/questions/175713/filter-out-elements-from-stdvector)
+* [Filter std::vector of std::string's](https://stackoverflow.com/questions/13492025/filter-stdvector-of-stdstrings)
+* [C++ remove_if on a vector of objects](https://stackoverflow.com/questions/7958216/c-remove-if-on-a-vector-of-objects)
