@@ -1,10 +1,6 @@
 # template
 * https://github.com/wuye9036/CppTemplateTutorial
 
-# thread safe
-* [C++11 STL containers and thread safety](https://stackoverflow.com/questions/12931787/c11-stl-containers-and-thread-safety)
-* [std::shared_ptr thread safety](https://stackoverflow.com/questions/14482830/stdshared-ptr-thread-safety)
-
 
 # `istreambuf_iterator`
 ```
@@ -34,6 +30,8 @@ int main () {
 ```
 
 * http://www.cplusplus.com/reference/iterator/ostream_iterator/
+
+-----
 
 # Container
 
@@ -90,7 +88,7 @@ std::unordered_map<MyEnum, int, EnumClassHash> myMap;
 ## `std::queue`
 * [is std::queue thread safe with producer and multiple consumers](https://stackoverflow.com/questions/21302142/is-stdqueue-thread-safe-with-producer-and-multiple-consumers)
 
-
+-----
 
 # `std::iota`
 * http://en.cppreference.com/w/cpp/algorithm/iota
@@ -182,37 +180,50 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 # `std::function`
 * http://zh.cppreference.com/w/cpp/utility/functional/function
 
-# `std::thread`
+-----
+
+# Multi-thread
+
+## `std::thread`
 * [std::thread member function. Should class fields be accessed by this pointer?](https://stackoverflow.com/questions/38144297/stdthread-member-function-should-class-fields-be-accessed-by-this-pointer)
-## error: no type named ‘type’ in ‘class std::result_of<std::_Mem_fn
+### error: no type named ‘type’ in ‘class std::result_of<std::_Mem_fn
 * [c++11 Thread class how to use a class member function](https://stackoverflow.com/questions/21059115/c11-thread-class-how-to-use-a-class-member-function)
 * [/usr/include/c++/4.8/functional:1697:61: error: no type named ‘type’ in ‘class std::result_of<std::_Mem_fn<void](http://www.cnblogs.com/rebot/p/6802560.html)
 * [c++: error: no type named ‘type’ in ‘class std::result_of<void (*(std::unordered_map](https://stackoverflow.com/questions/28950835/c-error-no-type-named-type-in-class-stdresult-ofvoid-stdunordered)
 
-# `std::condition_variable`
+## `std::condition_variable`
 * http://en.cppreference.com/w/cpp/thread/condition_variable
 
-# `std::mutex`
+## `std::mutex`
 * [How can I use something like std::vector<std::mutex>?](https://stackoverflow.com/questions/16465633/how-can-i-use-something-like-stdvectorstdmutex)
 
 
+## thread safe
+* [C++11 STL containers and thread safety](https://stackoverflow.com/questions/12931787/c11-stl-containers-and-thread-safety)
+* [std::shared_ptr thread safety](https://stackoverflow.com/questions/14482830/stdshared-ptr-thread-safety)
 
-# `std::unique_ptr`
+-----
+
+# (Smart) Pointer
+
+## `std::unique_ptr`
 * http://en.cppreference.com/w/cpp/memory/unique_ptr
 * [C++ unique_ptr and map](https://stackoverflow.com/questions/3906295/c-unique-ptr-and-map)
 * [Why can I not push_back a unique_ptr into a vector?](https://stackoverflow.com/questions/3283778/why-can-i-not-push-back-a-unique-ptr-into-a-vector)
-## `release` `reset`
+### `release` `reset`
 * [Does unique_ptr::release() call the destructor?](https://stackoverflow.com/questions/25609457/does-unique-ptrrelease-call-the-destructor)
-## `std::make_unique`
+### `std::make_unique`
 * http://en.cppreference.com/w/cpp/memory/unique_ptr/make_unique
 
-# `std::ref`
+## `std::ref`
 * http://en.cppreference.com/w/cpp/utility/functional/ref
 * http://en.cppreference.com/w/cpp/utility/functional/reference_wrapper
 
-# `std::uintptr_t`
+## `std::uintptr_t`
 * http://www.cplusplus.com/reference/cstdint/
 * [What is uintptr_t data type](https://stackoverflow.com/questions/1845482/what-is-uintptr-t-data-type)
+
+-----
 
 # `std::chrono`
 * [Difference between std::system_clock and std::steady_clock?](https://stackoverflow.com/questions/13263277/difference-between-stdsystem-clock-and-stdsteady-clock)
@@ -222,7 +233,8 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 * [Is there any std::chrono thread safety guaranty even with multicore context?](https://stackoverflow.com/questions/10894504/is-there-any-stdchrono-thread-safety-guaranty-even-with-multicore-context)
 * [is clock_gettime() call atomic?](https://stackoverflow.com/questions/21427284/is-clock-gettime-call-atomic)
 
+# Algorithm
 
-# `std::partial_sort`
+## `std::partial_sort`
 * http://en.cppreference.com/w/cpp/algorithm/partial_sort
 * [Use std::sort to find top N items in a std::vector](https://stackoverflow.com/questions/4391372/use-stdsort-to-find-top-n-items-in-a-stdvector)
