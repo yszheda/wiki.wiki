@@ -61,6 +61,9 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 * [GPU Pro Tip: CUDA 7 Streams Simplify Concurrency](https://devblogs.nvidia.com/gpu-pro-tip-cuda-7-streams-simplify-concurrency/)
 * [Is there a maximum number of streams in CUDA?](https://stackoverflow.com/questions/3565793/is-there-a-maximum-number-of-streams-in-cuda)
 
+* [The behavior of stream 0 (default) and other streams](https://stackoverflow.com/questions/18443205/the-behavior-of-stream-0-default-and-other-streams)
+* [Get rid of busy waiting during asynchronous cuda stream executions](https://stackoverflow.com/questions/5107265/get-rid-of-busy-waiting-during-asynchronous-cuda-stream-executions)
+
 * [Does CPU waits for DEVICE to let it finish its kernel execution…?](https://stackoverflow.com/questions/12639552/does-cpu-waits-for-device-to-let-it-finish-its-kernel-execution)
 ## dependency
 * [cudaStreamWaitEvent does not seem to wait](https://stackoverflow.com/questions/15501699/cudastreamwaitevent-does-not-seem-to-wait)
