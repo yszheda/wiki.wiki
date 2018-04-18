@@ -64,6 +64,8 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 * [The behavior of stream 0 (default) and other streams](https://stackoverflow.com/questions/18443205/the-behavior-of-stream-0-default-and-other-streams)
 * [Get rid of busy waiting during asynchronous cuda stream executions](https://stackoverflow.com/questions/5107265/get-rid-of-busy-waiting-during-asynchronous-cuda-stream-executions)
 
+* [3. Stream synchronization behavior](http://docs.nvidia.com/cuda/cuda-runtime-api/stream-sync-behavior.html#stream-sync-behavior)
+
 * [Does CPU waits for DEVICE to let it finish its kernel execution…?](https://stackoverflow.com/questions/12639552/does-cpu-waits-for-device-to-let-it-finish-its-kernel-execution)
 ## dependency
 * [cudaStreamWaitEvent does not seem to wait](https://stackoverflow.com/questions/15501699/cudastreamwaitevent-does-not-seem-to-wait)
