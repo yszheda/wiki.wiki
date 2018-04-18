@@ -71,6 +71,8 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 * [CUDA并发相关（流并发、主机设备并发）](http://blog.csdn.net/LIYUAN123ZHOUHUI/article/details/53842384)
 * [CUDA ---- Stream and Event](http://www.cnblogs.com/1024incn/p/5891051.html)
 
+## `cudaStreamAddCallback`
+* [cuda streams: callback not getting called after stream execution](https://stackoverflow.com/questions/29566346/cuda-streams-callback-not-getting-called-after-stream-execution)
 
 
 # vectorization
