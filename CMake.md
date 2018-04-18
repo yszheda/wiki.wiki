@@ -51,6 +51,12 @@ find_program(CMAKE_AR NAMES ${GNU_MACHINE}-ar)
 * [CMake交叉编译](http://zhixinliu.com/2016/02/01/2016-02-01-cmake-cross-compile/)
 * [CMake交叉编译](http://blog.csdn.net/samssm/article/details/51479741)
 
+# install
+## `CMAKE_INSTALL_PREFIX`
+* [What is cmake equivalent of 'configure --prefix=DIR && make all install '?](https://stackoverflow.com/questions/6003374/what-is-cmake-equivalent-of-configure-prefix-dir-make-all-install)
+* [How to use CMAKE_INSTALL_PREFIX](https://stackoverflow.com/questions/6241922/how-to-use-cmake-install-prefix)
+* https://cmake.org/cmake/help/v3.0/variable/CMAKE_INSTALL_PREFIX.html
+
 # DEBUG RELEASE
 ```
 mkdir Release
