@@ -57,6 +57,10 @@ find_program(CMAKE_AR NAMES ${GNU_MACHINE}-ar)
 * [How to use CMAKE_INSTALL_PREFIX](https://stackoverflow.com/questions/6241922/how-to-use-cmake-install-prefix)
 * https://cmake.org/cmake/help/v3.0/variable/CMAKE_INSTALL_PREFIX.html
 
+# test
+* [CMake: Project structure with unit tests](https://stackoverflow.com/questions/14446495/cmake-project-structure-with-unit-tests)
+* https://cmake.org/Wiki/CMake/Testing_With_CTest
+
 # DEBUG RELEASE
 ```
 mkdir Release
