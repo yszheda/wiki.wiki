@@ -197,6 +197,10 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 ## `std::mutex`
 * [How can I use something like std::vector<std::mutex>?](https://stackoverflow.com/questions/16465633/how-can-i-use-something-like-stdvectorstdmutex)
 
+## `std::call_once`
+* http://en.cppreference.com/w/cpp/thread/call_once
+* [How to make sure a function is only called once](https://stackoverflow.com/questions/4173384/how-to-make-sure-a-function-is-only-called-once)
+
 
 ## thread safe
 * [C++11 STL containers and thread safety](https://stackoverflow.com/questions/12931787/c11-stl-containers-and-thread-safety)
