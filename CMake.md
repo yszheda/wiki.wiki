@@ -116,6 +116,11 @@ make
 # multi-line string
 * [How to split strings across multiple lines in CMake?](https://stackoverflow.com/questions/7637539/how-to-split-strings-across-multiple-lines-in-cmake)
 
+# `add_custom_command`
+* [CMake: How to run a add_custom_command before everything else](https://stackoverflow.com/questions/15972898/cmake-how-to-run-a-add-custom-command-before-everything-else/15973676#15973676)
+* [CMake add_custom_command not being run](https://stackoverflow.com/questions/2937128/cmake-add-custom-command-not-being-run/6785560#6785560)
+* [Run custom shell script with CMake](https://stackoverflow.com/questions/39960173/run-custom-shell-script-with-cmake)
+
 
 # Trouble shooting
 ## Link static library
