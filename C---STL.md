@@ -200,6 +200,10 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 ## `std::call_once`
 * http://en.cppreference.com/w/cpp/thread/call_once
 * [How to make sure a function is only called once](https://stackoverflow.com/questions/4173384/how-to-make-sure-a-function-is-only-called-once)
+* [std::call_once vs std::mutex for thread-safe initialization](https://stackoverflow.com/questions/26985370/stdcall-once-vs-stdmutex-for-thread-safe-initialization)
+* [std::once_flag and std::call_once implementation](https://codereview.stackexchange.com/questions/117468/stdonce-flag-and-stdcall-once-implementation/117826)
+* [Threadsafe lazy initialization: static vs std::call_once vs double checked locking](https://stackoverflow.com/questions/26013650/threadsafe-lazy-initialization-static-vs-stdcall-once-vs-double-checked-locki)
+* [Initialize once_flag?](https://stackoverflow.com/questions/19992661/initialize-once-flag)
 
 
 ## thread safe
