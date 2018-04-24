@@ -231,9 +231,11 @@ In `gdb`:
 
 
 # cast
-## const_cast
+## `const_cast`
 * http://en.cppreference.com/w/cpp/language/const_cast
 
+## `dynamic_cast`
+* [dynamic_cast from “void *”](https://stackoverflow.com/questions/4131091/dynamic-cast-from-void)
 
 # Preprocessor
 * https://gcc.gnu.org/onlinedocs/cpp/Macros.html
