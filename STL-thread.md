@@ -72,6 +72,8 @@ private:
 ```
 * http://coliru.stacked-crooked.com/a/66f8b2ee5f9d55e8
 
+* [C++11 : How to Stop or Terminate a Thread](http://thispointer.com/c11-how-to-stop-or-terminate-a-thread/)
+* [What is a valid way to stop a std::thread by an external signal?](https://stackoverflow.com/questions/34665619/what-is-a-valid-way-to-stop-a-stdthread-by-an-external-signal)
 
 # Trouble shooting
 ## terminate called without an active exception Program received signal SIGABRT, Aborted.
