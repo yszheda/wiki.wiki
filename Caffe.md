@@ -39,6 +39,12 @@
 * [Google glog rolling files](https://stackoverflow.com/questions/16439857/google-glog-rolling-files)
 * [How To Use Google Logging Library (glog)](https://hpc.nih.gov/development/glog.html)
 
+
+# google protobuf
+* https://github.com/google/protobuf
+* https://developers.google.com/protocol-buffers/docs/reference/cpp/google.protobuf.io.coded_stream
+* https://developers.google.com/protocol-buffers/docs/reference/cpp/google.protobuf.io.zero_copy_stream
+
 # Trouble-shooting
 ## [Build] undefined reference to `cv::imread`...
 
