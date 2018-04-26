@@ -20,6 +20,9 @@ Whether Caccini, as he himself expressly asseverates in his prefaces, was the in
 # Johann Caspar Kerll
 * https://en.wikipedia.org/wiki/Johann_Caspar_Kerll
 
+# Francesco Maria Veracini
+* https://en.wikipedia.org/wiki/Francesco_Maria_Veracini
+
 -------
 # Danse
 * https://en.wikipedia.org/wiki/Galliard
