@@ -78,9 +78,13 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 * [Concurrency of CUDA default stream with created streams](https://stackoverflow.com/questions/13331995/concurrency-of-cuda-default-stream-with-created-streams/29058674#29058674)
 
 ## `cudaStreamAddCallback`
+* http://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#stream-callbacks
 * [cuda streams: callback not getting called after stream execution](https://stackoverflow.com/questions/29566346/cuda-streams-callback-not-getting-called-after-stream-execution)
 * [CUDA Example: Stream Callbacks](http://www.stephenconover.com/cuda-example-stream-callbacks/)
+* [how can I use cudaStreamAddCallback() with a class member method?](https://stackoverflow.com/questions/17943295/how-can-i-use-cudastreamaddcallback-with-a-class-member-method)
 * https://github.com/sarvex/multicore/blob/fb6ce5e6814c1b63044e4a40573de8ad687e6a4b/Chapter6_GPU/memcpyTestCallback.cu
+* [Why does cudaStreamAddCallback serialize kernel execution and break concurrency?](https://devtalk.nvidia.com/default/topic/822942/why-does-cudastreamaddcallback-serialize-kernel-execution-and-break-concurrency-/?offset=9)
+
 
 # vectorization
 * [CUDA Pro Tip: Increase Performance with Vectorized Memory Access](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-increase-performance-with-vectorized-memory-access/)
