@@ -4,6 +4,12 @@
 # 启动参数
 * [Linux操作系统内核启动参数详细解析](https://yq.aliyun.com/articles/134701)
 
+# vDSO
+* http://man7.org/linux/man-pages/man7/vdso.7.html
+* http://lwn.net/Articles/446528/
+* https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_MRG/1.3/html/Realtime_Reference_Guide/sect-Realtime_Reference_Guide-System_calls-Virtual_dynamic_shared_object.html
+* http://www.linuxjournal.com/content/creating-vdso-colonels-other-chicken
+
 # System call
 ## `exec`
 * [Please explain exec() function and its family](https://stackoverflow.com/questions/4204915/please-explain-exec-function-and-its-family)
