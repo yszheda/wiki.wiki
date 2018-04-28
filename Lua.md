@@ -169,6 +169,20 @@
 * http://stackoverflow.com/questions/21416798/lua-global-variable-containing-path-to-current-file
 * http://lua-users.org/wiki/ModulesTutorial
 
+
+
+-------
+# Profiler
+* http://stackoverflow.com/questions/15725744/easy-lua-profiling
+* https://github.com/mindreframer/ProFi.lua
+* https://www.lua.org/wshop15/Musa2.pdf
+
+## Memory
+* http://hekad.readthedocs.io/en/v0.10.0/config/filters/mem_stats.html
+* http://code.matthewwild.co.uk/lua-getsize/file/fcb41eb42326/getsize.c
+* http://lua.2524044.n2.nabble.com/Tracking-memory-usage-td7642181.html
+
+-------
 # Trouble-shooting
 ## more than 60 upvalues
 * http://stackoverflow.com/questions/12045077/function-at-line-xxx-has-more-than-60-upvalues
