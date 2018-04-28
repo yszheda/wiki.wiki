@@ -63,7 +63,7 @@
 * * ***[[C GotW]]***
 * * ***[[google cppguide]]***
 
-* Lua
+* ***[[ Lua ]]***
 * * ***[[ [Lua]debug ]]***
 
 * ***[[Python Tips]]***
