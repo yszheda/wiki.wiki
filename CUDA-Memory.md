@@ -83,6 +83,10 @@
 * Use [`cudaMemGetInfo`](https://www.cs.cmu.edu/afs/cs/academic/class/15668-s11/www/cuda-doc/html/group__CUDART__MEMORY_gd5d6772f4b2f3355078ecd6059e6aa74.html) to query device memory.
 * [Default Pinned Memory Vs Zero-Copy Memory](https://stackoverflow.com/questions/5209214/default-pinned-memory-vs-zero-copy-memory)
 
+-----
+
+* [零复制(Zero Copy)(零拷贝内存)](https://www.jianshu.com/p/831edc17cd0d)
+
 ## Write-combining memory
 * Pinned memory is allocated as cacheable by default 
 * When allocated as write-combining memory, it frees up L1 and L2 cache resource usage.
