@@ -13,6 +13,8 @@
 
 * [CUDA and pointers to pointers](https://codeofhonour.blogspot.jp/2014/10/cuda-and-pointers-to-pointers.html)
 
+* [How is CUDA memory managed?](https://stackoverflow.com/questions/8684770/how-is-cuda-memory-managed)
+
 ## Texture Memory
 
 * [Texture Memory in CUDA | What is Texture Memory in CUDA programming](https://cuda-programming.blogspot.jp/2013/02/texture-memory-in-cuda-what-is-texture.html)
