@@ -63,6 +63,9 @@
 
 * [Is cudaHostRegister equivalent to mlock() system call?](https://stackoverflow.com/questions/10648849/is-cudahostregister-equivalent-to-mlock-system-call)
 
+
+* [cudaMemcpy too slow](https://stackoverflow.com/questions/7430003/cudamemcpy-too-slow)
+
 ## Mapped memory
 * The page-locked host memory can be mapped into the address space of the device using flag `cudaHostAllocMapped`
 * Hardware may not support this function
