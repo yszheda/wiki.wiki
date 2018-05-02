@@ -119,6 +119,9 @@ static const char *_cudaGetErrorEnum(cufftResult error)
 
 * https://github.com/tensorflow/tensorflow/issues/8928
 
+* [Accelerate Machine Learning with the cuDNN Deep Neural Network Library](https://devblogs.nvidia.com/accelerate-machine-learning-cudnn-deep-neural-network-library/)
+
+
 * [CUDNN学习笔记（1）](https://yq.aliyun.com/articles/497073?spm=a2c4e.11153940.blogcont497077.16.32ed11a3iJ2oBr)
 * [CUDNN学习笔记（2）](https://yq.aliyun.com/articles/497075?spm=a2c4e.11153940.blogcont497073.18.58e9e481qyrcRn)
 * [CUDNN学习笔记（3）](https://yq.aliyun.com/articles/497076?spm=a2c4e.11153940.blogcont497075.10.67336e01U1t9AK)
