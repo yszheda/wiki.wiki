@@ -118,3 +118,8 @@ static const char *_cudaGetErrorEnum(cufftResult error)
 * [Choosing Convolution Algo in cuDNN v2](https://devtalk.nvidia.com/default/topic/820974/choosing-convolution-algo-in-cudnn-v2/)
 
 * https://github.com/tensorflow/tensorflow/issues/8928
+
+* [CUDNN学习笔记（1）](https://yq.aliyun.com/articles/497073?spm=a2c4e.11153940.blogcont497077.16.32ed11a3iJ2oBr)
+* [CUDNN学习笔记（2）](https://yq.aliyun.com/articles/497075?spm=a2c4e.11153940.blogcont497073.18.58e9e481qyrcRn)
+* [CUDNN学习笔记（3）](https://yq.aliyun.com/articles/497076?spm=a2c4e.11153940.blogcont497075.10.67336e01U1t9AK)
+* [CUDNN学习笔记（4）](https://yq.aliyun.com/articles/497077?spm=a2c4e.11153940.blogcont497076.18.70b768a4WPQfeA)
