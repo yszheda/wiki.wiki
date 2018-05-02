@@ -24,6 +24,16 @@ grep 'processor' /proc/cpuinfo | sort -u | wc -l
 dmidecode -s processor-version
 ```
 
+## page size
+
+```
+getconf PAGESIZE
+getconf PAGE_SIZE
+```
+
+* [how is page size determined in virtual address space?](https://unix.stackexchange.com/questions/128213/how-is-page-size-determined-in-virtual-address-space)
+* [Linux Find Out Virtual Memory PAGESIZE](https://www.cyberciti.biz/faq/linux-check-the-size-of-pagesize/)
+
 # OOM Killer
 * [How to Configure the Linux Out-of-Memory Killer](http://www.oracle.com/technetwork/articles/servers-storage-dev/oom-killer-1911807.html)
 
