@@ -88,6 +88,16 @@ $ git bisect [start | bad | good]
 ```
 
 
+== Tag ==
+
+```
+$ git tag <tag name> <tag name>^{} -f -m "<new message>"
+```
+
+* [https://git-scm.com/book/en/v2/Git-Basics-Tagging]
+* [https://stackoverflow.com/questions/7813194/how-do-i-edit-an-existing-tag-message-in-git How do I edit an existing tag message in git?]
+
+
 == Merge ==
 
 * Policies:
