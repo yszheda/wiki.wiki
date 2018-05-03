@@ -88,6 +88,8 @@ $ git bisect [start | bad | good]
 ```
 
 
+* [https://stackoverflow.com/questions/5678699/creating-branches-on-an-empty-project-in-git Creating branches on an empty project in git]
+
 == Tag ==
 
 ```
@@ -380,6 +382,12 @@ git merge master
 git checkout master
 git reset --hard HEAD~3 # Go back 3 commits. You *will* lose uncommitted work.
 git checkout existingbranch
+```
+
+* [https://stackoverflow.com/questions/13969050/how-to-create-a-new-empty-branch-for-a-new-project How to create a new empty branch for a new project]
+```
+git checkout --orphan <branchname>
+git rm --cached -r .
 ```
 
 
