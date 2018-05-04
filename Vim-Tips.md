@@ -1,6 +1,7 @@
 # References
 * [Vim Reference](https://www.gitbook.com/book/learnbyexample/vim-reference/details)
 * [Vim resources](https://github.com/learnbyexample/scripting_course/blob/master/Vim_curated_resources.md)
+* [所需即所获：像 IDE 一样使用 vim](https://github.com/yangyangwithgnu/use_vim_as_ide)
 
 # Set off auto indentation
 * http://vim.wikia.com/wiki/Indenting_source_code#Methods_for_automatic_indentation
