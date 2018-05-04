@@ -90,6 +90,14 @@ $ git bisect [start | bad | good]
 
 * [https://stackoverflow.com/questions/5678699/creating-branches-on-an-empty-project-in-git Creating branches on an empty project in git]
 
+== Branch ==
+
+* [https://stackoverflow.com/questions/6591213/how-do-i-rename-a-local-git-branch How do I rename a local Git branch?]
+```
+# rename
+git branch -m <newname>
+```
+
 == Tag ==
 
 ```
