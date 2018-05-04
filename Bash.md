@@ -33,11 +33,17 @@
 # shell var in awk #
 * http://stackoverflow.com/questions/19075671/how-to-use-shell-variables-in-awk-script
 
-
-# grep only show filename #
+# `grep`
+## grep only show filename
 * http://stackoverflow.com/questions/5456120/how-to-only-get-file-name-with-linux-find
 * http://stackoverflow.com/questions/27161454/silver-searcher-how-to-return-filename-without-path
 * http://stackoverflow.com/questions/18713316/search-for-files-file-names-using-silver-searcher
+## surrounding lines
+* [grep a file, but show several surrounding lines?](https://stackoverflow.com/questions/9081/grep-a-file-but-show-several-surrounding-lines)
+```
+grep -B 3 -A 2 foo README.txt
+grep -C 3 foo README.txt
+```
 
 
 # array #
