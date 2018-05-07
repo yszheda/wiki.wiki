@@ -273,6 +273,10 @@ use_data(data, N);
 
 -----
 
+* [Unified Memory on Tesla P100 with CUDA 8.0](http://www.acceleware.com/blog/Unified-Memory-on-Tesla-P100-with-CUDA-8.0)
+
+-----
+
 * [CUDA学习（一百零二）](https://yq.aliyun.com/articles/494861)
 
 
