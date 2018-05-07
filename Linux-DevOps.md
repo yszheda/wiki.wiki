@@ -24,6 +24,10 @@ grep 'processor' /proc/cpuinfo | sort -u | wc -l
 dmidecode -s processor-version
 ```
 
+## CPU micro
+
+* [How to update CPU microcode in Linux](https://www.pcsuggest.com/update-cpu-microcode-in-linux/)
+
 ## page size
 
 ```
