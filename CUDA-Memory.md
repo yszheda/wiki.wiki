@@ -151,6 +151,11 @@ Use Unified Memory prefetching to move the data to the GPU after initializing it
 
 如果有足够的active warp，Unified Memory可以overlap data transfer和kernel execution。
 
+-----
+
+* http://on-demand.gputechconf.com/gtc/2017/presentation/s7285-nikolay-sakharnykh-unified-memory-on-pascal-and-volta.pdf
+
+
 # CUDA Array
 * [CUDA Array in CUDA | How to use CUDA Array in CUDA](https://cuda-programming.blogspot.jp/2013/02/cuda-array-in-cuda-how-to-use-cuda.html)
 * [[!] cudaArray vs. device pointer](https://stackoverflow.com/questions/14450029/cudaarray-vs-device-pointer)
