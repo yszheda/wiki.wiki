@@ -216,6 +216,51 @@ cudaMemAdvise(ptr, size, advice, processor)
 
 -----
 
+* [THE FUTURE OF UNIFIED MEMORY](http://www.danielwong.org/classes/_media/csee217_f17/unifiedmemory.pdf)
+
+> READ DUPLICATION
+> `cudaMemAdviseSetReadMostly`
+
+```cpp
+// Use when data is mostly read and occasionally written to
+
+init_data(data, N);
+cudaMemAdvise(data, N, cudaMemAdviseSetReadMostly, myGpuId);
+// Read-only copy will be created on GPU page fault
+mykernel<<<...>>>(data, N);
+// CPU reads will not page fault
+use_data(data, N);
+```
+
+```cpp
+// Prefetching creates read-duplicated copy of data and avoids page faults
+// Note: writes are allowed but will generate page fault and remapping
+
+
+init_data(data, N);
+cudaMemAdvise(data, N, cudaMemAdviseSetReadMostly, myGpuId);
+// Read-only copy will be created during prefetch
+cudaMemPrefetchAsync(data, N, myGpuId, cudaStreamLegacy);
+// GPU reads will not page fault
+mykernel<<<...>>>(data, N);
+// CPU reads will not page fault
+use_data(data, N);
+```
+
+
+
+> DIRECT MAPPING
+* `cudaMemAdviseSetPreferredLocation`
+* * Set preferred location to avoid migrations
+* * First access will page fault and establish mapping
+* `cudaMemAdviseSetAccessedBy`
+* * Pre-map data to avoid page faults
+* * First access will not page fault
+* * Actual data location can be anywhere
+
+
+-----
+
 * [CUDA学习（一百零二）](https://yq.aliyun.com/articles/494861)
 
 
