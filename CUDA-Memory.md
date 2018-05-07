@@ -258,6 +258,13 @@ use_data(data, N);
 * * First access will not page fault
 * * Actual data location can be anywhere
 
+-----
+
+* [Maximizing Unified Memory Performance in CUDA](https://devblogs.nvidia.com/maximizing-unified-memory-performance-cuda/)
+
+-----
+
+* [Beyond GPU Memory Limits with Unified Memory on Pascal](https://devblogs.nvidia.com/beyond-gpu-memory-limits-unified-memory-pascal/)
 
 -----
 
