@@ -29,8 +29,29 @@
 
 
 # `-march`
-* [GCC的参数-march=native是如何获取cpu类型和指令集的？](https://www.zhihu.com/question/20429157)
+* [gcc Manual: 3.17.16 Intel 386 and AMD x86-64 Options](https://gcc.gnu.org/onlinedocs/gcc-4.8.5/gcc/i386-and-x86-64-Options.html#i386-and-x86-64-Options)
 
+* [How to see which flags -march=native will activate?](https://stackoverflow.com/questions/5470257/how-to-see-which-flags-march-native-will-activate)
+```
+gcc -march=native -Q --help=target ...
+```
+
+```
+gcc -march=native -E -v - </dev/null 2>&1 | grep cc1
+```
+
+```
+gcc -march=native -Q --help=target | grep march
+```
+
+
+* [GCC的参数-march=native是如何获取cpu类型和指令集的？](https://www.zhihu.com/question/20429157)
+* https://en.wikipedia.org/wiki/CPUID
+* http://www.felixcloutier.com/x86/CPUID.html
+
+* [GCC -march-native slows down threaded code](https://stackoverflow.com/questions/40411390/gcc-march-native-slows-down-threaded-code)
+
+* [C/C++ tip: How to detect the processor type using compiler predefined macros](http://nadeausoftware.com/articles/2012/02/c_c_tip_how_detect_processor_type_using_compiler_predefined_macros)
 
 -------
 
