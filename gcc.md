@@ -1,4 +1,6 @@
 * [Program Library HOWTO](http://tldp.org/HOWTO/Program-Library-HOWTO/shared-libraries.html)
+* https://wiki.gentoo.org/wiki/GCC_optimization
+
 
 # `-rpath`
 * https://gcc.gnu.org/faq.html#rpath
