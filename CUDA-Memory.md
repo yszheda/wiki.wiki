@@ -277,6 +277,8 @@ use_data(data, N);
 
 -----
 
+* [Why is NVIDIA Pascal GPUs slow on running CUDA Kernels when using cudaMallocManaged](https://stackoverflow.com/questions/39782746/why-is-nvidia-pascal-gpus-slow-on-running-cuda-kernels-when-using-cudamallocmana)
+
 * [CUDA学习（一百零二）](https://yq.aliyun.com/articles/494861)
 
 
