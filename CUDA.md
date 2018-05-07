@@ -212,3 +212,14 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 * https://github.com/opencv/opencv/issues/7816
 * https://github.com/BVLC/caffe/issues/6281
 * [cudaErrorCudartUnloading (error 29) due to “driver shutting down”](https://stackoverflow.com/questions/40979060/cudaerrorcudartunloading-error-29-due-to-driver-shutting-down)
+
+## CUDA error 10 "invalid device ordinal" (when using `cudaMemAdvise`)
+
+* [How to specify GPU id for cudaMemAdviseSetPreferredLocation](https://stackoverflow.com/questions/41058748/how-to-specify-gpu-id-for-cudamemadvisesetpreferredlocation)
+```
+int device_id = 0, result = 0;
+cudaDeviceGetAttribute (&result, cudaDevAttrConcurrentManagedAccess, device_id);
+if (result) {
+    // Call cudaMemAdvise
+}
+```
