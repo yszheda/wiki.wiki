@@ -2,6 +2,12 @@
 
 * [Where do executables look for shared objects at runtime?](https://unix.stackexchange.com/questions/22926/where-do-executables-look-for-shared-objects-at-runtime)
 
+* [Linking with multiple versions of a library](https://stackoverflow.com/questions/3232822/linking-with-multiple-versions-of-a-library)
+
+# `prelink`
+* https://en.wikipedia.org/wiki/Prelink
+* [动态库优化——Prelink（预连接）技术](http://blog.csdn.net/jxgz_leo/article/details/52870225)
+
 # LD_PRELOAD #
 * http://yurichev.com/mirrors/LD_PRELOAD/lca2009.pdf
 * http://lilydjwg.is-programmer.com/2011/6/26/use-ld_preload-to-redirect-file-read-and-write.27558.html
@@ -12,3 +18,20 @@
 
 # `ldd`
 * [Hierarchical ldd(1)](https://stackoverflow.com/questions/1488527/hierarchical-ldd1)
+
+
+# glibc version
+* [How to check glibc version on Linux](http://ask.xmodulo.com/check-glibc-version-linux.html)
+
+# symbols in lib
+* [How do i find out what all symbols are exported from a shared object?](https://stackoverflow.com/questions/1237575/how-do-i-find-out-what-all-symbols-are-exported-from-a-shared-object)
+* [Find where is a shared library symbol defined on a live system / list all symbols exported on a system](https://unix.stackexchange.com/questions/103744/find-where-is-a-shared-library-symbol-defined-on-a-live-system-list-all-symbol)
+
+```
+nm -g /usr/lib/blah.a
+readelf -Ws /usr/lib/blah.so
+```
+
+```
+scanelf -l -s _ZN6Kopete6Global10PropertiesC2Ev | grep _ZN6Kopete6Global10PropertiesC2Ev
+```
