@@ -153,7 +153,70 @@ Use Unified Memory prefetching to move the data to the GPU after initializing it
 
 -----
 
-* http://on-demand.gputechconf.com/gtc/2017/presentation/s7285-nikolay-sakharnykh-unified-memory-on-pascal-and-volta.pdf
+* [unified-memory-on-pascal-and-volta](http://on-demand.gputechconf.com/gtc/2017/presentation/s7285-nikolay-sakharnykh-unified-memory-on-pascal-and-volta.pdf)
+
+>  When Is This Helpful?
+> * When it doesn’t matter how data moves to a processor
+> 1) Quick and dirty algorithm prototyping
+> 2) Iterative process with lots of data reuse, migration cost can be amortized
+> 3) Simplify application debugging
+> * When it’s difficult to isolate the working set
+> 1) Irregular or dynamic data structures, unpredictable access
+> 2) Data partitioning between multiple processors
+
+
+> Memory Oversubscription
+> * When you have large dataset and not enough physical memory
+> * Moving pieces by hand is error-prone and requires tuning for memory size
+> * Better to run slowly than get fail with out-of-memory error
+> * You can actually get high performance with Unified Memory!
+
+
+> System-Wide Atomics with Exclusive Access
+> * GPUs are very good at handling atomics from thousands of threads
+> * Makes sense to utilize atomics between GPUs or between CPU and GPU
+
+
+> The Unified Memory driver is doing intelligent things under the hood:
+> * Prefetching: migrate pages proactively to reduce number of faults
+> * Thrashing mitigation: heuristics to avoid frequent migration of shared pages
+> * Eviction: what pages to evict when we need to make the room for new ones
+
+
+> DRIVER PREFETCHING
+> * GPU architecture supports different page sizes
+> * Contiguous pages up to a larger page size are promoted to the larger size
+> * Driver prefetches whole regions if pages are accessed densely
+
+
+> ANTI-THRASHING POLICY
+> * Processors share the same page and frequently read or write to it
+
+
+> EVICTION ALGORITHM
+> * Driver keeps a single list of physical chunks of GPU memory
+> * Chunks from the front of the list are evicted first (LRU)
+> * A chunk is considered “in use” when it is fully-populated or migrated
+
+
+```cpp
+// Similar to move_pages() in Linux
+cudaMemPrefetchAsync(ptr, size, processor, stream)
+// Similar to madvise() in Linux
+cudaMemAdvise(ptr, size, advice, processor)
+```
+
+
+> Page Granularity Overhead
+* `cudaMallocManaged` alignment: 512B on Pascal/Volta, 4KB on Kepler/Maxwell
+* * Too many small allocations will use up many pages
+* `cudaMallocManaged` memory is moved at system page granularity
+* * For small allocations more data could be moved than necessary
+* Solution: use cached allocator or memory pools
+
+-----
+
+* [CUDA学习（一百零二）](https://yq.aliyun.com/articles/494861)
 
 
 # CUDA Array
