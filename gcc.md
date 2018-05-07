@@ -27,6 +27,11 @@
 * [getting error “recompile with -fPIC”](https://superuser.com/questions/557884/getting-error-recompile-with-fpic)
 * [how to recompile with -fPIC](https://stackoverflow.com/questions/13812185/how-to-recompile-with-fpic)
 
+
+# `-march`
+* [GCC的参数-march=native是如何获取cpu类型和指令集的？](https://www.zhihu.com/question/20429157)
+
+
 -------
 
 # `__cpuinit`
