@@ -247,6 +247,8 @@ In `gdb`:
 * [C++ Get name of type in template](https://stackoverflow.com/questions/1055452/c-get-name-of-type-in-template)
 * [How do I show the value of a #define at compile-time?](https://stackoverflow.com/questions/1562074/how-do-i-show-the-value-of-a-define-at-compile-time)
 
+* [How to print macro name in c or c++](https://stackoverflow.com/questions/16608696/how-to-print-macro-name-in-c-or-c)
+
 
 # Problem-shooting
 
