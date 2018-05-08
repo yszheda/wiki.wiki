@@ -3,9 +3,59 @@
 
 
 -----
+-----
 ### 15世纪
 
 * https://commons.wikimedia.org/wiki/Category:Early_Netherlandish_painters
 
 * [the Master of Flémalle](https://en.wikipedia.org/wiki/Robert_Campin)
 * * [罗伯特·坎平](https://zh.wikipedia.org/wiki/%E7%BD%97%E4%BC%AF%E7%89%B9%C2%B7%E5%9D%8E%E5%B9%B3)
+
+* [Hubert van Eyck](https://en.wikipedia.org/wiki/Hubert_van_Eyck)
+* [Jan van Eyck](https://en.wikipedia.org/wiki/Jan_van_Eyck)
+* * “Alsich kan（尽我所能）”
+* * 学者[Erwin Panofsky](https://en.wikipedia.org/wiki/Erwin_Panofsky)提出的disguised symbolism理论：http://refractory.unimelb.edu.au/tag/disguised-symbolism/
+
+* [Petrus Christus](https://en.wikipedia.org/wiki/Petrus_Christus)
+
+* [Rogier van der Weyden](https://en.wikipedia.org/wiki/Rogier_van_der_Weyden)
+
+-----
+
+* [Hans Memling](https://en.wikipedia.org/wiki/Hans_Memling)
+
+* [Gerard David](https://en.wikipedia.org/wiki/Gerard_David)
+
+-----
+
+北方画派
+
+* [Dieric Bouts](https://en.wikipedia.org/wiki/Dieric_Bouts)
+
+* [Geertgen tot Sint Jans](https://en.wikipedia.org/wiki/Geertgen_tot_Sint_Jans)
+* * [海特亨·托特·信·扬斯](https://zh.wikipedia.org/wiki/%E6%B5%B7%E7%89%B9%E4%BA%A8%C2%B7%E6%89%98%E7%89%B9%C2%B7%E4%BF%A1%C2%B7%E6%89%AC%E6%96%AF)
+
+-----
+
+* [Hugo van der Goes](https://en.wikipedia.org/wiki/Hugo_van_der_Goes)
+* * 影响了意大利画家[Domenico Ghirlandaio](https://en.wikipedia.org/wiki/Domenico_Ghirlandaio)
+
+* [Hieronymus Bosch](https://en.wikipedia.org/wiki/Hieronymus_Bosch)
+* * Pre-Surrealist
+
+-----
+-----
+### 16世纪
+
+"Italianizers" / "Romanists"
+
+* [Jan Gossaert](https://en.wikipedia.org/wiki/Jan_Gossaert)
+
+* [Bernard van Orley](https://en.wikipedia.org/wiki/Bernard_van_Orley)
+
+* [Antwerp Mannerism](https://en.wikipedia.org/wiki/Antwerp_Mannerism)
+* https://www.britannica.com/topic/Antwerp-Mannerists
+* * [Adriaen Isenbrandt](https://en.wikipedia.org/wiki/Adriaen_Isenbrandt)
+* * [Herri met de Bles](https://en.wikipedia.org/wiki/Herri_met_de_Bles)
+* * [Lancelot Blondeel](https://en.wikipedia.org/wiki/Lancelot_Blondeel)
+* * [Jan de Beer](https://en.wikipedia.org/wiki/Jan_de_Beer_(painter))
