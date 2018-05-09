@@ -21,6 +21,13 @@
 
 * [How to break when a specific exception type is thrown in GDB?](https://stackoverflow.com/questions/6835728/how-to-break-when-a-specific-exception-type-is-thrown-in-gdb)
 
+# break at assersion
+* [gdb Breakpoint on assert on in multithreaded C program](https://stackoverflow.com/questions/39399227/gdb-breakpoint-on-assert-on-in-multithreaded-c-program)
+```
+(gdb) b __assert_fail@plt
+```
+
+
 # syscall
 ```
 (gdb) catch syscall mmap
