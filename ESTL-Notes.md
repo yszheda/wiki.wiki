@@ -5,6 +5,8 @@
 
 # Iterators
 
+* [Three Guidelines for Effective Iterator Usage](http://www.drdobbs.com/cpp/three-guidelines-for-effective-iterator/184401406)
+
 ## Item 26. Prefer `iterator` to `const_iterator`, `reverse_iterator`, and `const_reverse_iterator`.
 
 some container member functions that take `iterator`s as parameters insist on `iterator`s: `const_iterator`s won't do.
