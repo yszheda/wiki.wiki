@@ -66,6 +66,9 @@
 
 * [cudaMemcpy too slow](https://stackoverflow.com/questions/7430003/cudamemcpy-too-slow)
 
+* [[!] Choosing Between Pinned and Non-Pinned Memory](https://www.cs.virginia.edu/~mwb7w/cuda_support/pinned_tradeoff.html)
+
+
 ## Mapped memory
 * The page-locked host memory can be mapped into the address space of the device using flag `cudaHostAllocMapped`
 * Hardware may not support this function
