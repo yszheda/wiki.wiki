@@ -15,3 +15,8 @@ Jetson Download Center](https://developer.nvidia.com/embedded/downloads#?tx=$pro
 ```
 cat /etc/nv_tegra_release
 ```
+
+# Trouble shooting
+## CUDA driver version is insufficient for CUDA runtime version
+* [TX1 CUDA insufficient driver version](https://devtalk.nvidia.com/default/topic/981653/cuda-insufficient-driver-version/)
+* [CUDA driver version is insufficient for CUDA runtime version](https://stackoverflow.com/questions/3253257/cuda-driver-version-is-insufficient-for-cuda-runtime-version)
