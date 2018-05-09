@@ -118,6 +118,10 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 * [Atomic float operations. especially add](https://devtalk.nvidia.com/default/topic/391295/cuda-programming-and-performance/atomic-float-operations-especially-add/)
 * [atomic read or write](https://devtalk.nvidia.com/default/topic/413970/atomic-read-or-write/)
 
+# `cudaSetDeviceFlags`
+* [Correct place to use cudaSetDeviceFlags?](https://stackoverflow.com/questions/47175958/correct-place-to-use-cudasetdeviceflags)
+
+
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
 * https://stackoverflow.com/questions/6153035/cuda-fails-when-freeing-memory-after-kernel-execution-error
