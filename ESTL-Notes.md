@@ -29,6 +29,8 @@ advance(i, distance<ConstIter>(i, ci));        // figure the distance between i 
 * [How to convert const_iterators to iterators using std::distance and std::advance](http://www.technical-recipes.com/2012/how-to-convert-const_iterators-to-iterators-using-stddistance-and-stdadvance/)
 * [What is the difference between const_iterator and non-const iterator in the C++ STL?](https://stackoverflow.com/questions/309581/what-is-the-difference-between-const-iterator-and-non-const-iterator-in-the-c)
 
+## Item 28. Understand how to use a `reverse_iterator`'s base iterator.
+
 
 ## Item 29. Consider `istreambuf_iterator`s for character-by-character input.
 
