@@ -34,6 +34,26 @@ advance(i, distance<ConstIter>(i, ci));        // figure the distance between i 
 ## Item 28. Understand how to use a `reverse_iterator`'s base iterator.
 
 
+```cpp
+vector<int> v;
+ 
+// put 1-5 in the vector
+for (int i = 1; i <= 5; ++i) {
+  v.push_back(i);
+}
+ 
+// make ri point to the 3
+vector<int>::reverse_iterator ri = find(v.rbegin(), v.rend(), 3);
+ 
+// make i the same as ri's base
+vector<int>::iterator i(ri.base());
+
+// erase the element pointed to by
+// ri; this should always compile
+v.erase((++ri).base());
+```
+
+
 ## Item 29. Consider `istreambuf_iterator`s for character-by-character input.
 
 > The `operator<<` functions on which `istream_iterato`rs depend perform formatted input, and that means they must undertake a fair amount of work on your behalf each time you call one. They have to create and destroy sentry objects (special `iostream` objects that perform setup and cleanup activities for each call to `operator<<`), they have to check stream flags that might affect their behavior (e.g.. skipws), they have to perform comprehensive checking for read errors, and. if they encounter a problem, they have to check the stream's exception mask to determine whether an exception should be thrown. Those are all important activities if you're performing formatted input, but if all you want to do is grab the next character from the input stream, it's overkill.
