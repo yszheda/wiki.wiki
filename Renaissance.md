@@ -1,5 +1,5 @@
-# 绘画
-## 尼德兰
+# 尼德兰
+## 绘画
 
 
 -----
@@ -96,7 +96,9 @@
 * [Wilhelm Worringer](https://en.wikipedia.org/wiki/Wilhelm_Worringer)《抽象与移情》
 
 
-## 德国
+# 德国
+## 绘画
+
 ### 15世纪
 #### 早期版画艺术
 * [Master E. S.](https://en.wikipedia.org/wiki/Master_E._S.)
@@ -128,4 +130,17 @@
 * [Hans von Aachen](https://en.wikipedia.org/wiki/Hans_von_Aachen)
 * [Adam Elsheimer](https://en.wikipedia.org/wiki/Adam_Elsheimer)
 
-## 法国
+# 法国
+## 绘画
+### [International Gothic](https://en.wikipedia.org/wiki/International_Gothic)
+* [Simone Martini](https://en.wikipedia.org/wiki/Simone_Martini)
+* [Maître du Parement de Narbonne](https://en.wikipedia.org/wiki/Master_of_the_Parement)
+* * Jean d'Orleans
+* * [Jean Bondol](https://en.wikipedia.org/wiki/Jean_Bondol)
+### 15世纪
+* [Limbourg brothers](https://en.wikipedia.org/wiki/Limbourg_brothers)
+* [Jean Fouquet](https://en.wikipedia.org/wiki/Jean_Fouquet)
+
+* 普洛文斯画派
+* * [Pierre de Luxembourg](https://en.wikipedia.org/wiki/Pierre_de_Luxembourg)
+* * Jacques Yverni
