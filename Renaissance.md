@@ -95,6 +95,16 @@
 * [Erwin Panofsky](https://en.wikipedia.org/wiki/Erwin_Panofsky)
 * [Wilhelm Worringer](https://en.wikipedia.org/wiki/Wilhelm_Worringer)《抽象与移情》
 
+## 雕塑
+* [Claus Sluter](https://en.wikipedia.org/wiki/Claus_Sluter)
+
+## 建筑
+* [Brussels Town Hall](https://en.wikipedia.org/wiki/Brussels_Town_Hall)
+* * [Jacob van Thienen](https://en.wikipedia.org/wiki/Jacob_van_Thienen)
+* * [Jan van Ruysbroeck](https://en.wikipedia.org/wiki/Jan_van_Ruysbroeck_(architect))
+* [Matheus de Layens](https://en.wikipedia.org/wiki/Matheus_de_Layens)
+* [Cornelis Floris](https://en.wikipedia.org/wiki/Cornelis_Floris_de_Vriendt)
+* [Pieter Coecke van Aelst](https://en.wikipedia.org/wiki/Pieter_Coecke_van_Aelst)
 
 # 德国
 ## 绘画
@@ -129,6 +139,19 @@
 
 * [Hans von Aachen](https://en.wikipedia.org/wiki/Hans_von_Aachen)
 * [Adam Elsheimer](https://en.wikipedia.org/wiki/Adam_Elsheimer)
+
+## 雕塑
+
+* [Hans Multscher](https://en.wikipedia.org/wiki/Hans_Multscher)
+* [Michael Pacher](https://en.wikipedia.org/wiki/Michael_Pacher)
+* [Bernt Notke](https://en.wikipedia.org/wiki/Bernt_Notke)
+* [Tilman Riemenschneider](https://en.wikipedia.org/wiki/Tilman_Riemenschneider)
+* [Peter Vischer the Elder](https://en.wikipedia.org/wiki/Peter_Vischer_the_Elder)
+* [Veit Stoss](https://en.wikipedia.org/wiki/Veit_Stoss)
+
+## 建筑
+* [Albrechtsburg](https://en.wikipedia.org/wiki/Albrechtsburg)
+
 
 # 法国
 ## 绘画
@@ -188,3 +211,19 @@
 * [Jean Cousin the Elder](https://en.wikipedia.org/wiki/Jean_Cousin_the_Elder)
 * [Étienne Delaune](https://en.wikipedia.org/wiki/%C3%89tienne_Delaune)
 * [Jacques I Androuet du Cerceau](https://en.wikipedia.org/wiki/Jacques_I_Androuet_du_Cerceau)
+
+## 雕塑
+* [Michel Colombe](https://en.wikipedia.org/wiki/Michel_Colombe)
+* 死亡题材创作
+* [Jean Goujon](https://en.wikipedia.org/wiki/Jean_Goujon)
+* [Germain Pilon](https://en.wikipedia.org/wiki/Germain_Pilon)
+
+## 建筑
+* [Château de Blois](https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Blois)
+* [Château de Chambord](https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord)
+* * [Domenico da Cortona](https://en.wikipedia.org/wiki/Domenico_da_Cortona)
+* [Château d'Anet](https://en.wikipedia.org/wiki/Ch%C3%A2teau_d%27Anet)
+* * [Philibert de l'Orme](https://en.wikipedia.org/wiki/Philibert_de_l%27Orme)
+
+* [Pierre Lescot](https://en.wikipedia.org/wiki/Pierre_Lescot)
+* [Jacques I Androuet du Cerceau](https://en.wikipedia.org/wiki/Jacques_I_Androuet_du_Cerceau)三本《建筑艺术论》
