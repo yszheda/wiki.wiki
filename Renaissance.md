@@ -76,3 +76,21 @@
 * * [Hieronymus Bosch](https://en.wikipedia.org/wiki/Hieronymus_Bosch)
 
 * [Marinus van Reymerswaele](https://en.wikipedia.org/wiki/Marinus_van_Reymerswaele)
+* [Pieter Aertsen](https://en.wikipedia.org/wiki/Pieter_Aertsen)
+* [Joachim Beuckelaer](https://en.wikipedia.org/wiki/Joachim_Beuckelaer)
+
+* [Joachim Patinir](https://en.wikipedia.org/wiki/Joachim_Patinir)将风景提到绘画主要地位的代表性画家
+
+* [Joos van Cleve](https://en.wikipedia.org/wiki/Joos_van_Cleve)
+* [Antonis Mor](https://en.wikipedia.org/wiki/Antonis_Mor)
+
+* [Pieter Bruegel the Elder](https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder)
+* [Pieter Brueghel the Younger](https://en.wikipedia.org/wiki/Pieter_Brueghel_the_Younger)
+* [Jan Brueghel the Elder](https://en.wikipedia.org/wiki/Jan_Brueghel_the_Elder)
+
+### 研究
+* [Jacob Burckhardt](https://en.wikipedia.org/wiki/Jacob_Burckhardt)《he Civilization of the Renaissance in Italy》
+* [Hippolyte Taine](https://en.wikipedia.org/wiki/Hippolyte_Taine)《艺术哲学》
+* [Hugh Honour](https://en.wikipedia.org/wiki/Hugh_Honour)&John Fleming《The Visual Arts: A History》
+* [Erwin Panofsky](https://en.wikipedia.org/wiki/Erwin_Panofsky)
+* [Wilhelm Worringer](https://en.wikipedia.org/wiki/Wilhelm_Worringer)《抽象与移情》
