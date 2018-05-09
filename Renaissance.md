@@ -94,3 +94,38 @@
 * [Hugh Honour](https://en.wikipedia.org/wiki/Hugh_Honour)&John Fleming《The Visual Arts: A History》
 * [Erwin Panofsky](https://en.wikipedia.org/wiki/Erwin_Panofsky)
 * [Wilhelm Worringer](https://en.wikipedia.org/wiki/Wilhelm_Worringer)《抽象与移情》
+
+
+## 德国
+### 15世纪
+#### 早期版画艺术
+* [Master E. S.](https://en.wikipedia.org/wiki/Master_E._S.)
+
+-----
+* [Martin Schongauer](https://en.wikipedia.org/wiki/Martin_Schongauer)
+* [Stefan Lochner](https://en.wikipedia.org/wiki/Stefan_Lochner)
+* [Konrad Witz](https://en.wikipedia.org/wiki/Konrad_Witz)
+* [Lucas Moser](https://en.wikipedia.org/wiki/Lucas_Moser)
+* [Michael Pacher](https://en.wikipedia.org/wiki/Michael_Pacher)
+* [Hans Pleydenwurff](https://en.wikipedia.org/wiki/Hans_Pleydenwurff)
+* [Michael Wolgemut](https://en.wikipedia.org/wiki/Michael_Wolgemut)
+
+### 16世纪
+* [Albrecht Dürer](https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer)
+* [Matthias Grünewald](https://en.wikipedia.org/wiki/Matthias_Gr%C3%BCnewald)
+* [Hans Burgkmair](https://en.wikipedia.org/wiki/Hans_Burgkmair)
+* [Hans Baldung](https://en.wikipedia.org/wiki/Hans_Baldung)
+
+-----
+* [多瑙河画派Donauschule](https://en.wikipedia.org/wiki/Danube_school)
+* * [Lucas Cranach the Elder](https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder)
+* * [Albrecht Altdorfer](https://en.wikipedia.org/wiki/Albrecht_Altdorfer) Andre Gide认为Altdorfer作品是“无功利性的”风景画
+* * [Wolf Huber](https://en.wikipedia.org/wiki/Wolf_Huber)
+
+* [Hans Holbein the Elder](https://en.wikipedia.org/wiki/Hans_Holbein_the_Elder)
+* [Hans Holbein the Younger](https://en.wikipedia.org/wiki/Hans_Holbein_the_Younger)
+
+* [Hans von Aachen](https://en.wikipedia.org/wiki/Hans_von_Aachen)
+* [Adam Elsheimer](https://en.wikipedia.org/wiki/Adam_Elsheimer)
+
+## 法国
