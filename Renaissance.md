@@ -59,3 +59,20 @@
 * * [Herri met de Bles](https://en.wikipedia.org/wiki/Herri_met_de_Bles)
 * * [Lancelot Blondeel](https://en.wikipedia.org/wiki/Lancelot_Blondeel)
 * * [Jan de Beer](https://en.wikipedia.org/wiki/Jan_de_Beer_(painter))
+
+* [Jan Mostaert](https://en.wikipedia.org/wiki/Jan_Mostaert)
+* “尼德兰小品画家之祖”[Lucas van Leyden](https://en.wikipedia.org/wiki/Lucas_van_Leyden)
+* [Jan van Scorel](https://en.wikipedia.org/wiki/Jan_van_Scorel)
+
+* [Maarten van Heemskerck](https://en.wikipedia.org/wiki/Maarten_van_Heemskerck)
+* [Pieter Coecke van Aelst](https://en.wikipedia.org/wiki/Pieter_Coecke_van_Aelst)
+* [Lambert Lombard](https://en.wikipedia.org/wiki/Lambert_Lombard)
+* [Jan Provoost](https://en.wikipedia.org/wiki/Jan_Provoost)
+* [Pieter Pourbus](https://en.wikipedia.org/wiki/Pieter_Pourbus)
+* [Frans Floris](https://en.wikipedia.org/wiki/Frans_Floris)
+
+* 独立风俗画主要创始人
+* * [Quentin Massys (Dutch: Quinten Matsijs) ](https://en.wikipedia.org/wiki/Quentin_Matsys)
+* * [Hieronymus Bosch](https://en.wikipedia.org/wiki/Hieronymus_Bosch)
+
+* [Marinus van Reymerswaele](https://en.wikipedia.org/wiki/Marinus_van_Reymerswaele)
