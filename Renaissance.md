@@ -144,3 +144,47 @@
 * 普洛文斯画派
 * * [Pierre de Luxembourg](https://en.wikipedia.org/wiki/Pierre_de_Luxembourg)
 * * Jacques Yverni
+
+* [Enguerrand Quarton](https://en.wikipedia.org/wiki/Enguerrand_Quarton)
+
+* [Nicolas Froment](https://en.wikipedia.org/wiki/Nicolas_Froment)
+* ["Master of St. Sebastian" Josse Lieferinxe](https://en.wikipedia.org/wiki/Josse_Lieferinxe)
+
+* 亚眠画派L'ecole d'Amiens
+* 缓和艺术L'Art de la Détente
+* * “穆兰画师”？[Jean Perréal](https://en.wikipedia.org/wiki/Jean_Perr%C3%A9al)
+
+* [Simon Marmion](https://en.wikipedia.org/wiki/Simon_Marmion)
+* [Jean Bourdichon](https://en.wikipedia.org/wiki/Jean_Bourdichon)
+
+### 16世纪
+#### [François I](https://en.wikipedia.org/wiki/Francis_I_of_France)
+* [Agnolo Bronzino](https://en.wikipedia.org/wiki/Bronzino)
+* 邀请了达芬奇和[Andrea del Sarto](https://en.wikipedia.org/wiki/Andrea_del_Sarto)
+* [Ecole de Fontainebleau](https://en.wikipedia.org/wiki/School_of_Fontainebleau)
+* 枫丹白露宫大量采用灰泥材料（stucco decoration）
+#### 意大利旅法画家
+* [Rosso Fiorentino](https://en.wikipedia.org/wiki/Rosso_Fiorentino)
+* [Francesco Primaticcio](https://en.wikipedia.org/wiki/Francesco_Primaticcio)
+* [Benvenuto Cellini](https://en.wikipedia.org/wiki/Benvenuto_Cellini)
+### [First School of Fontainebleau (from 1531)](https://en.wikipedia.org/wiki/School_of_Fontainebleau#First_School_of_Fontainebleau_(from_1531))
+* [Francesco Primaticcio](https://en.wikipedia.org/wiki/Francesco_Primaticcio)
+* [Niccolò dell'Abbate](https://en.wikipedia.org/wiki/Niccol%C3%B2_dell%27Abbate)
+
+### 法国肖像画派
+* [Jean Clouet](https://en.wikipedia.org/wiki/Jean_Clouet)
+* [François Clouet](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Clouet)
+* Dumonstier家族
+* * [Pierre Dumonstier I](https://en.wikipedia.org/wiki/Pierre_Dumonstier_I)
+
+
+### [Second School of Fontainebleau (from 1594)](https://en.wikipedia.org/wiki/School_of_Fontainebleau#Second_School_of_Fontainebleau_(from_1594))
+
+* [Martin Fréminet](https://en.wikipedia.org/wiki/Martin_Fr%C3%A9minet)
+* [Toussaint Dubreuil](https://en.wikipedia.org/wiki/Toussaint_Dubreuil)
+
+### 16世纪下半叶
+* [Antoine Caron](https://en.wikipedia.org/wiki/Antoine_Caron)
+* [Jean Cousin the Elder](https://en.wikipedia.org/wiki/Jean_Cousin_the_Elder)
+* [Étienne Delaune](https://en.wikipedia.org/wiki/%C3%89tienne_Delaune)
+* [Jacques I Androuet du Cerceau](https://en.wikipedia.org/wiki/Jacques_I_Androuet_du_Cerceau)
