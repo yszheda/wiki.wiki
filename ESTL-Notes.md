@@ -11,6 +11,24 @@ some container member functions that take `iterator`s as parameters insist on `i
 
 ## Item 27. Use distance and advance to convert a container's `const_iterator`s to `iterator`s.
 
+```cpp
+typedef deque<int> IntDeque;                   // convenience typedefs
+typedef lntDeque::iterator Iter;
+typedef lntDeque::const_iterator Constlter;
+
+Constlter ci;                                  // ci is a const_iterator
+// make ci point into d
+Iter i(d.begin());                             // initialize i to d.begin()
+advance(i, distance<ConstIter>(i, ci));        // figure the distance between i and ci (as const_iterators), then move i that distance
+```
+
+
+* http://www.cplusplus.com/reference/iterator/advance/
+* http://www.cplusplus.com/reference/iterator/distance/
+
+* [How to convert const_iterators to iterators using std::distance and std::advance](http://www.technical-recipes.com/2012/how-to-convert-const_iterators-to-iterators-using-stddistance-and-stdadvance/)
+* [What is the difference between const_iterator and non-const iterator in the C++ STL?](https://stackoverflow.com/questions/309581/what-is-the-difference-between-const-iterator-and-non-const-iterator-in-the-c)
+
 
 ## Item 29. Consider `istreambuf_iterator`s for character-by-character input.
 
