@@ -79,3 +79,7 @@ private:
 ## terminate called without an active exception Program received signal SIGABRT, Aborted.
 * [thread terminate called without an active exception](https://stackoverflow.com/questions/6257370/thread-terminate-called-without-an-active-exception)
 * [C++ terminate called without an active exception](https://stackoverflow.com/questions/7381757/c-terminate-called-without-an-active-exception)
+
+## `boost::condition_variable_any::~condition_variable_any` Assertion failed !pthread_mutex_destroy(&internal_mutex)
+* https://www.boost.org/doc/libs/1_51_0/boost/thread/pthread/condition_variable.hpp
+* [boost::mutex::~mutex(): Assertion `!pthread_mutex_destroy(&m)' failed](https://stackoverflow.com/questions/7817161/boostmutexmutex-assertion-pthread-mutex-destroym-failed)
