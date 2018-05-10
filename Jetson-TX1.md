@@ -1,13 +1,15 @@
 * https://developer.nvidia.com/embedded/develop/hardware
 * https://developer.nvidia.com/embedded/linux-tegra-archive
 
+* https://elinux.org/Jetson_TX1
 * https://elinux.org/Jetson/Installing_CUDA
 
 * [Jetson Download Center](https://developer.nvidia.com/embedded/downloads#?tx=$product,jetson_tx1$hardware,design,reference,physical,interface,thermal,testing,schematics)
 
 
 * [NVIDIA Jetson TK1学习与开发（七）：图文详解OpenCV在Jetson TK1上的安装和使用](https://blog.csdn.net/frd2009041510/article/details/42930113)
-
+* [Jetson TX1 开发教程（1）--配置与刷机](https://blog.csdn.net/jesse_mx/article/details/53315886)
+* [史上最全Jetson TX1使用介绍（干货 福利，不买慎入）](http://www.360doc.com/content/16/0816/12/35684338_583587763.shtml)
 
 # version
 * [How do I know what version of L4T my Jetson TK1 is running?](https://devtalk.nvidia.com/default/topic/860092/how-do-i-know-what-version-of-l4t-my-jetson-tk1-is-running-/)
