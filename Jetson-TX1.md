@@ -28,3 +28,6 @@ sudo ~/tegrastats
 ```
 
 * [nvidia-smi command not found... I'm obviously missing something](https://devtalk.nvidia.com/default/topic/1023581/jetson-tx1/nvidia-smi-command-not-found-i-m-obviously-missing-something/)
+
+## status == CUDNN_STATUS_SUCCESS (4 vs. 0)  CUDNN_STATUS_INTERNAL_ERROR
+需用root执行
