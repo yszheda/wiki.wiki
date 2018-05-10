@@ -130,3 +130,7 @@ make
 * [How to add libraries with relative path via TARGET_LINK_LIBRARIES?](https://stackoverflow.com/questions/33347837/how-to-add-libraries-with-relative-path-via-target-link-libraries)
 * [CMake: Convert relative path to absolute path, with build directory as current directory](https://stackoverflow.com/questions/39027269/cmake-convert-relative-path-to-absolute-path-with-build-directory-as-current-d)
 * [How do I tell CMake to link in a static library in the source directory?](https://stackoverflow.com/questions/14077611/how-do-i-tell-cmake-to-link-in-a-static-library-in-the-source-directory)
+
+## set_target_properties called with incorrect number of arguments.
+* [set_target_properties called with incorrect number of arguments?](https://stackoverflow.com/questions/3221996/set-target-properties-called-with-incorrect-number-of-arguments)
+* [Error “set_target_properties called with incorrect number of arguments” when building Blender as Python module on Mac OS X](https://stackoverflow.com/questions/37192723/error-set-target-properties-called-with-incorrect-number-of-arguments-when-bui)
