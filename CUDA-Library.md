@@ -114,8 +114,12 @@ static const char *_cudaGetErrorEnum(cufftResult error)
 
 # `CuDNN`
 * https://docs.nvidia.com/deeplearning/sdk/cudnn-developer-guide/index.html
+
+* [How to verify CuDNN installation?](https://stackoverflow.com/questions/31326015/how-to-verify-cudnn-installation)
+
 * [Convolutions with cuDNN](http://www.goldsborough.me/cuda/ml/cudnn/c++/2017/10/01/14-37-23-convolutions_with_cudnn/)
 * [Choosing Convolution Algo in cuDNN v2](https://devtalk.nvidia.com/default/topic/820974/choosing-convolution-algo-in-cudnn-v2/)
+
 
 * https://github.com/tensorflow/tensorflow/issues/8928
 
@@ -126,3 +130,5 @@ static const char *_cudaGetErrorEnum(cufftResult error)
 * [CUDNN学习笔记（2）](https://yq.aliyun.com/articles/497075?spm=a2c4e.11153940.blogcont497073.18.58e9e481qyrcRn)
 * [CUDNN学习笔记（3）](https://yq.aliyun.com/articles/497076?spm=a2c4e.11153940.blogcont497075.10.67336e01U1t9AK)
 * [CUDNN学习笔记（4）](https://yq.aliyun.com/articles/497077?spm=a2c4e.11153940.blogcont497076.18.70b768a4WPQfeA)
+
+## status == CUDNN_STATUS_SUCCESS (4 vs. 0)  CUDNN_STATUS_INTERNAL_ERROR
