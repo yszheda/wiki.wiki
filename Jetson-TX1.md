@@ -3,8 +3,7 @@
 
 * https://elinux.org/Jetson/Installing_CUDA
 
-* [
-Jetson Download Center](https://developer.nvidia.com/embedded/downloads#?tx=$product,jetson_tx1$hardware,design,reference,physical,interface,thermal,testing,schematics)
+* [Jetson Download Center](https://developer.nvidia.com/embedded/downloads#?tx=$product,jetson_tx1$hardware,design,reference,physical,interface,thermal,testing,schematics)
 
 
 * [NVIDIA Jetson TK1学习与开发（七）：图文详解OpenCV在Jetson TK1上的安装和使用](https://blog.csdn.net/frd2009041510/article/details/42930113)
@@ -20,3 +19,9 @@ cat /etc/nv_tegra_release
 ## CUDA driver version is insufficient for CUDA runtime version
 * [TX1 CUDA insufficient driver version](https://devtalk.nvidia.com/default/topic/981653/cuda-insufficient-driver-version/)
 * [CUDA driver version is insufficient for CUDA runtime version](https://stackoverflow.com/questions/3253257/cuda-driver-version-is-insufficient-for-cuda-runtime-version)
+## monitor
+```
+sudo ~/tegrastats
+```
+
+* [nvidia-smi command not found... I'm obviously missing something](https://devtalk.nvidia.com/default/topic/1023581/jetson-tx1/nvidia-smi-command-not-found-i-m-obviously-missing-something/)
