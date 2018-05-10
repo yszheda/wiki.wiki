@@ -33,3 +33,8 @@
 * http://man7.org/linux/man-pages/man3/pthread_setschedparam.3.html
 * [How to increase thread priority in pthreads?](https://stackoverflow.com/questions/3649281/how-to-increase-thread-priority-in-pthreads)
 * [Increasing thread priority in Linux](http://www.yonch.com/tech/82-linux-thread-priority)
+
+
+# Trouble shooting
+## undefined reference to symbol 'pthread_create@@GLIBC_2.17'
+* [Linker error: undefined reference to symbol 'pthread_rwlock_trywrlock@@GLIBC_2.2.5'](https://stackoverflow.com/questions/16257564/linker-error-undefined-reference-to-symbol-pthread-rwlock-trywrlockglibc-2-2)
