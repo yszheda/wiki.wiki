@@ -8,7 +8,9 @@
 
 
 * [NVIDIA Jetson TK1学习与开发（七）：图文详解OpenCV在Jetson TK1上的安装和使用](https://blog.csdn.net/frd2009041510/article/details/42930113)
+* [TX1刷机教程（安装caffe、cuda/cudnn)](https://blog.csdn.net/xiao__run/article/details/78776834)
 * [Jetson TX1 开发教程（1）--配置与刷机](https://blog.csdn.net/jesse_mx/article/details/53315886)
+* [Jetson TX1/TX2配置教程--拷贝离线安装包](https://blog.csdn.net/StefanSalvatore/article/details/78551109)
 * [史上最全Jetson TX1使用介绍（干货 福利，不买慎入）](http://www.360doc.com/content/16/0816/12/35684338_583587763.shtml)
 * [Jetson TX1/TX2配置教程](http://huchaowei.com/2017/04/19/TX1/)
 
