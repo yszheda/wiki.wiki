@@ -123,7 +123,7 @@
 * * ***[[RK3399]]***
 * * ***[[ALINX FPGA ZYNQ XC7Z 7010]]***
 * * ***[[Intel Movidius]]***
-* * ***[[Jetson TX1]]***
+* * ***[[Jetson TX1 TK1]]***
 
 
 * ***[[Python Tips]]***
