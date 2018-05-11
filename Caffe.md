@@ -114,3 +114,6 @@ sudo ln /dev/null /dev/raw1394
 * [would the instance of caffe running on gpu 1 with pythonlayer always take some memory of gpu 0? #5983](https://github.com/BVLC/caffe/issues/5983)
 * [GPU 0 is also used when running on other GPUs (#440 reocurred?) #2186](https://github.com/BVLC/caffe/issues/2186)
 * [GPU Memory Usage for Multiple GPUS #1399](https://github.com/BVLC/caffe/issues/1399)
+
+## classification.o: undefined reference to symbol '_ZN2cv6imreadERKNS_6StringEi'
+* USE OpenCV 3
