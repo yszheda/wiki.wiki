@@ -20,6 +20,51 @@
 cat /etc/nv_tegra_release
 ```
 
+# Performance
+## TX1
+* https://elinux.org/Jetson/TX1_Controlling_Performance
+
+```
+sudo su
+echo userspace > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
+echo userspace > /sys/devices/system/cpu/cpu1/cpufreq/scaling_governor
+echo userspace > /sys/devices/system/cpu/cpu2/cpufreq/scaling_governor
+echo userspace > /sys/devices/system/cpu/cpu3/cpufreq/scaling_governor
+cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq > /sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq
+cat /sys/devices/system/cpu/cpu1/cpufreq/scaling_max_freq > /sys/devices/system/cpu/cpu1/cpufreq/scaling_min_freq
+cat /sys/devices/system/cpu/cpu2/cpufreq/scaling_max_freq > /sys/devices/system/cpu/cpu2/cpufreq/scaling_min_freq
+cat /sys/devices/system/cpu/cpu3/cpufreq/scaling_max_freq > /sys/devices/system/cpu/cpu3/cpufreq/scaling_min_freq
+echo 0 > /sys/devices/system/cpu/cpuquiet/tegra_cpuquiet/enable
+for file in /sys/devices/system/cpu/cpu*/online; do
+ if [ `cat $file` -eq 0 ]; then
+ echo 1 > $file
+ fi
+done
+echo runnable > /sys/devices/system/cpu/cpuquiet/current_governor
+cat /sys/kernel/debug/clock/gpu_dvfs_t
+cat /sys/kernel/debug/clock/dvfs_table
+cat /sys/kernel/debug/clock/gbus/max >
+/sys/kernel/debug/clock/override.gbus/rate
+echo 1 > /sys/kernel/debug/clock/override.gbus/state
+```
+
+## TK1
+* https://elinux.org/Jetson/Performance
+```
+# Maximizing CPU performance
+echo 0 > /sys/devices/system/cpu/cpuquiet/tegra_cpuquiet/enable
+echo 1 > /sys/devices/system/cpu/cpu0/online
+echo 1 > /sys/devices/system/cpu/cpu1/online
+echo 1 > /sys/devices/system/cpu/cpu2/online
+echo 1 > /sys/devices/system/cpu/cpu3/online
+echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
+
+# Controlling GPU performance
+echo 852000000 > /sys/kernel/debug/clock/override.gbus/rate
+echo 1 > /sys/kernel/debug/clock/override.gbus/state
+```
+
+
 # Trouble shooting
 ## CUDA driver version is insufficient for CUDA runtime version
 * [TX1 CUDA insufficient driver version](https://devtalk.nvidia.com/default/topic/981653/cuda-insufficient-driver-version/)
