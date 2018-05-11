@@ -38,3 +38,20 @@ sudo ~/jetson_clocks.sh --show
 
 ## status == CUDNN_STATUS_SUCCESS (4 vs. 0)  CUDNN_STATUS_INTERNAL_ERROR
 需用root执行
+
+## TK1n安装libopencv4tegra
+```
+Depends: libavcodec54 (>= 6:9.1-1) but it is not installable or
+libavcodec-extra-54 (>= 6:9.16) but it is not installable
+Depends: libavformat54 (>= 6:9.1-1) but it is not installable
+Depends: libavutil52 (>= 6:9.1-1) but it is not installable
+Depends: libswscale2 (>= 6:9.1-1) but it is not installable
+E: Unable to correct problems, you have held broken packages.
+```
+
+* [unmet dependency of libopencv4tegra](https://devtalk.nvidia.com/default/topic/791387/embedded-systems/unmet-dependency-of-libopencv4tegra/)
+```
+sudo apt-add-repository universe
+```
+
+* [Incorrect configuration in OpenCV4Tegra debian packages and solution](https://devtalk.nvidia.com/default/topic/835118/embedded-systems/incorrect-configuration-in-opencv4tegra-debian-packages-and-solution/)
