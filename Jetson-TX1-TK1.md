@@ -80,16 +80,43 @@ echo 1 > /sys/kernel/debug/clock/override.gbus/state
 # Development
 ## zero-copy memory
 * [Zero Copy on Tegra K1](http://arrayfire.com/zero-copy-on-tegra-k1/)
+* [NVIDIA TX-1 的零拷贝(Zero Copy)和分页锁定内存(Pinned Memory)](http://s1nh.org/post/tx-1-zero-copy/)
 * [NVIDIA Tegra TK/X系列板子的零拷贝(zero copy)问题](https://zhuanlan.zhihu.com/p/28656176)
 
 * [Jetson TK1: Mobile Embedded Supercomputer Takes CUDA Everywhere](https://devblogs.nvidia.com/jetson-tk1-mobile-embedded-supercomputer-cuda-everywhere/)
 
-> Jetson TK1 supports the complete CUDA Toolkit version 6.0. Tegra K1 supports Unified Memory, however in contrast to current desktop / server GPUs, the memory on Tegra is **physically unified**. However, there are separate GPU and CPU caches. This just means that you need to use the ·cudaMallocManaged· API to allocate memory on Tegra K1, just like you do on Tesla and GeForce; you have the same programming model across all GPUs.
+> Jetson TK1 supports the complete CUDA Toolkit version 6.0. Tegra K1 supports Unified Memory, however in contrast to current desktop / server GPUs, the memory on Tegra is **physically unified**. However, there are separate GPU and CPU caches. This just means that you need to use the `cudaMallocManaged` API to allocate memory on Tegra K1, just like you do on Tesla and GeForce; you have the same programming model across all GPUs.
 
 
 * [OpenCV Performance TK1](https://devtalk.nvidia.com/default/topic/810053/jetson-tk1/opencv-performance-tk1/post/4479121/#4479121)
 * [Jetson TK1 latency too high](https://devtalk.nvidia.com/default/topic/781450/jetson-tk1-latency-too-high/)
+* [Zero-Copy and Managed memory on Jetson](https://devtalk.nvidia.com/default/topic/932957/zero-copy-and-managedmemory-%20on-jetson/)
 
+* [Zero-Copy and Managed memory on Jetson](https://devtalk.nvidia.com/default/topic/932957/zero-copy-and-managedmemory-%20on-jetson/)
+> On Tegra, GPU and CPU allocate memory from the same hardware.
+> The main difference is in sync and cache handling.
+>
+>
+> Sync:
+> * Unified: auto-sync via GPU driver
+> * Zero-copy: pinned memory, but may have slow access on some location.
+>
+>
+> Cache:
+> * Unified: YES
+> * Zero-copy: NO
+>
+>
+> We recommend Jetson user to use unified memory, and more information can be found here:
+> http://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#um-introduction
+
+* [Regarding Usage of Zero Copy on TX1 to improve performance](https://devtalk.nvidia.com/default/topic/922626/jetson-tx1/regarding-usage-of-zero-copy-on-tx1-to-improve-performance/)
+
+> Regarding the article http://arrayfire.com/zero-copy-on-tegra-k1/ from 2014 stating that zero-copy is faster than cudaMalloc, this article is mis-leading and generalizes the zero-copy case. This is not really accurate.
+>
+> Zero copy is only faster in some cases where the access pattern does not benefit from caches.
+>
+> Zero-Copy memory on Tegra is CPU and GPU uncached. So every access by the CUDA kernel goes to DRAM. So if the kernel repeatedly accesses the same memory location from then it is likely that the cudaMalloc memory is faster.
 
 
 # Trouble shooting
