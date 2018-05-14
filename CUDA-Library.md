@@ -132,3 +132,8 @@ static const char *_cudaGetErrorEnum(cufftResult error)
 * [CUDNN学习笔记（4）](https://yq.aliyun.com/articles/497077?spm=a2c4e.11153940.blogcont497076.18.70b768a4WPQfeA)
 
 ## status == CUDNN_STATUS_SUCCESS (4 vs. 0)  CUDNN_STATUS_INTERNAL_ERROR
+
+
+
+# TensorRT
+* [TensorRT简介](https://blog.csdn.net/fengbingchun/article/details/78469551?locationNum=6&fps=1)
