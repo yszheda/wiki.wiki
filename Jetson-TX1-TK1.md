@@ -119,6 +119,9 @@ echo 1 > /sys/kernel/debug/clock/override.gbus/state
 > Zero-Copy memory on Tegra is CPU and GPU uncached. So every access by the CUDA kernel goes to DRAM. So if the kernel repeatedly accesses the same memory location from then it is likely that the cudaMalloc memory is faster.
 
 
+* [Zero Copy vs Managed Memory in Tegra K/X](https://groups.google.com/forum/#!topic/arrayfire-users/2Cm0VrmG7wc)
+
+
 # Trouble shooting
 ## CUDA driver version is insufficient for CUDA runtime version
 * [TX1 CUDA insufficient driver version](https://devtalk.nvidia.com/default/topic/981653/cuda-insufficient-driver-version/)
