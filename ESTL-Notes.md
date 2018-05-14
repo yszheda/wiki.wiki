@@ -113,3 +113,77 @@ transform(values.begin(), values.end(), results.end(), transmogrify);
 > 6. `stable_sort`
 
 ## Item 32. Follow remove-like algorithms by erase if you really want to remove something.
+
+```cpp
+template<class ForwardIterator, class T>
+ForwardIterator remove(ForwardIterator first, ForwardIterator last, const T& value);
+```
+
+> because `remove` cannot know the container holding the elements on which it is operating, _it is not possible for `remove` to eliminate elements from a container_. That explains the otherwise baffling observation that removing elements from a container never changes the number of elements in the container
+> 
+> **`remove` doesn't "really" remove anything, because it can't.**
+>
+> Very briefly, `remove` moves elements in the range it's given until all the "unremoved" elements are at the front of the range (in the same relative order they were in originally). It returns an iterator pointing one past the last "unremoved" element.
+> The "removed" values aren't necessarily in v any longer at all. remove doesn't change the order of the elements in a range so that all the "removed" ones are at the end, it arranges for all the "unremoved" values to be at the beginning. Though the Standard doesn't require it, the elements beyond the new logical end of the range typically _retain their old values_.
+
+> You should follow `remove` by `erase` if you really want to remove something.
+
+```cpp
+vector<int> v;
+v.erase(remove(v.begin(), v.end(), 99), v.end());
+```
+> Passing remove's return value as the first argument to the range form of erase is so common, it's idiomatic. In fact, remove and erase are so closely allied, the two are merged in the _`list` member function `remove`_.
+>
+> `list::remove` really removes things
+>
+> for `list`s, calling the remove member function is more efficient than applying the erase-remove idiom.
+```cpp
+list<int> li; //create a list
+
+// put some values into it
+
+// eliminate all elements with value 99:
+// this really removes elements, so li's
+// size may change
+li.remove(99);
+```
+
+> `list::unique` really removes adjacent duplicates (also with greater efficiency than would erase-unique).
+
+## Item 33. Be wary of remove-like algorithms on containers of pointers.
+
+```cpp
+class Widget{
+public:
+…
+bool isCertified() const;
+}
+
+vector<Widget*> v;
+v.push_back(new Widget);
+
+// Memory LEAK!!
+v.erase( remove_if(v.begin(), v.end(), not1(mem_fun(&Widget::isCertified))), v.end());
+```
+
+
+```cpp
+// if *pWidget is an uncertified Widget,
+// delete the pointer and set it to null
+void delAndNullifyUncertified(Widget*& pWidget)
+{
+    if (!pWidget->isCertified()) {
+        delete pWidget;
+        pWidget = NULL;
+    }
+}
+
+// delete and set to null all ptrs to uncertified widgets
+for_each(v.begin(), v.end(),
+        delAndNullifyUncertified); 
+
+// eliminate null ptrs from v
+v.erase(remove(v.begin(), v.end(), static_cast<Widget*>(0)), v.end());
+```
+
+## Item 34. Note which algorithms expect sorted ranges.
