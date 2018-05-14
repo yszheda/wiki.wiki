@@ -122,6 +122,11 @@ echo 1 > /sys/kernel/debug/clock/override.gbus/state
 * [Zero Copy vs Managed Memory in Tegra K/X](https://groups.google.com/forum/#!topic/arrayfire-users/2Cm0VrmG7wc)
 
 
+# OpenCV
+* [Jetson/Computer Vision Performance](https://elinux.org/Jetson/Computer_Vision_Performance#Hardware_Acceleration_of_OpenCV)
+
+
+
 # Trouble shooting
 ## CUDA driver version is insufficient for CUDA runtime version
 * [TX1 CUDA insufficient driver version](https://devtalk.nvidia.com/default/topic/981653/cuda-insufficient-driver-version/)
