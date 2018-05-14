@@ -138,3 +138,8 @@ static const char *_cudaGetErrorEnum(cufftResult error)
 # TensorRT
 * [TensorRT简介](https://blog.csdn.net/fengbingchun/article/details/78469551?locationNum=6&fps=1)
 * https://developer.nvidia.com/tensorrt
+
+
+* [TensorRT 3.0在Jetson TX2部署实战](https://zhuanlan.zhihu.com/p/36207779)
+* [高性能深度学习支持引擎实战——TensorRT](https://yq.aliyun.com/articles/580307?utm_content=m_46063)
+* [入门必读！一堂来自NVIDIA的深度学习公开课](http://baijiahao.baidu.com/s?id=1562762102523402&wfr=spider&for=pc)
