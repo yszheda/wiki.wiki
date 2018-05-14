@@ -72,3 +72,5 @@ string fileData((istreambuf_iterator<char>(inputFile)), istreambuf_iterator<char
 
 # Algorithms
 ## Item 30. Make sure destination ranges are big enough.
+
+> When using `reserve` to improve the efficiency of a series of insertions, always remember that `reserve` increases only a container's `capacity`: the container's `size` remains unchanged. Even after calling `reserve`, you must use an insert iterator (e.g., one of the iterators returned from `back_inserter`, `front_inserter`, or `inserter`) with an algorithm when you want that algorithm to add new elements to a `vector` or `string`.
