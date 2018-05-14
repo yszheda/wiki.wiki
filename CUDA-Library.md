@@ -137,3 +137,4 @@ static const char *_cudaGetErrorEnum(cufftResult error)
 
 # TensorRT
 * [TensorRT简介](https://blog.csdn.net/fengbingchun/article/details/78469551?locationNum=6&fps=1)
+* https://developer.nvidia.com/tensorrt
