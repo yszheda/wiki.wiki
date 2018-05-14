@@ -5,6 +5,8 @@
 * https://github.com/LitLeo/OpenCUDA
 * https://github.com/eyalroz/cuda-api-wrappers/
 
+* https://devblogs.nvidia.com/tag/cudacasts/
+
 # nvidia devblogs reading list
 * https://devblogs.nvidia.com/parallelforall/tag/linear-algebra/
 * https://devblogs.nvidia.com/parallelforall/tag/parallel-programming/
