@@ -68,3 +68,7 @@ string fileData((istream_iterator<char>(inputFile)), istream_iterator<char>()};
 ifstream inputFile("interestingData.txt");
 string fileData((istreambuf_iterator<char>(inputFile)), istreambuf_iterator<char>());
 ```
+
+
+# Algorithms
+## Item 30. Make sure destination ranges are big enough.
