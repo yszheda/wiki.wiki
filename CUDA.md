@@ -1,4 +1,5 @@
 # Assembly
+* [CUDA Pro Tip: Understand Fat Binaries and JIT Caching](https://devblogs.nvidia.com/cuda-pro-tip-understand-fat-binaries-jit-caching/)
 ## FMAD
 * [FMAD on CUDA](https://codeyarns.com/2012/05/12/fmad-on-cuda/)
 * https://stackoverflow.com/questions/12011708/fmad-false-gives-good-performance
