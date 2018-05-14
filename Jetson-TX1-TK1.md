@@ -4,6 +4,8 @@
 * https://elinux.org/Jetson_TX1
 * https://elinux.org/Jetson/Installing_CUDA
 
+* http://www.jetsonhacks.com/
+
 * [Jetson Download Center](https://developer.nvidia.com/embedded/downloads#?tx=$product,jetson_tx1$hardware,design,reference,physical,interface,thermal,testing,schematics)
 
 
@@ -66,6 +68,13 @@ echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
 echo 852000000 > /sys/kernel/debug/clock/override.gbus/rate
 echo 1 > /sys/kernel/debug/clock/override.gbus/state
 ```
+
+
+# Development
+* [NVIDIA Tegra TK/X系列板子的零拷贝(zero copy)问题](https://zhuanlan.zhihu.com/p/28656176)
+
+
+
 
 
 # Trouble shooting
