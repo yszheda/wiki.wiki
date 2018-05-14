@@ -48,6 +48,9 @@ cat /sys/kernel/debug/clock/gbus/max >
 echo 1 > /sys/kernel/debug/clock/override.gbus/state
 ```
 
+
+* [NVIDIA Jetson TK1 CUDA performance](https://www.pugetsystems.com/labs/hpc/NVIDIA-Jetson-TK1-CUDA-performance-569/)
+
 ## TK1
 * https://elinux.org/Jetson/Performance
 ```
