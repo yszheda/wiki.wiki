@@ -78,9 +78,17 @@ echo 1 > /sys/kernel/debug/clock/override.gbus/state
 
 
 # Development
+## zero-copy memory
+* [Zero Copy on Tegra K1](http://arrayfire.com/zero-copy-on-tegra-k1/)
 * [NVIDIA Tegra TK/X系列板子的零拷贝(zero copy)问题](https://zhuanlan.zhihu.com/p/28656176)
 
+* [Jetson TK1: Mobile Embedded Supercomputer Takes CUDA Everywhere](https://devblogs.nvidia.com/jetson-tk1-mobile-embedded-supercomputer-cuda-everywhere/)
 
+> Jetson TK1 supports the complete CUDA Toolkit version 6.0. Tegra K1 supports Unified Memory, however in contrast to current desktop / server GPUs, the memory on Tegra is **physically unified**. However, there are separate GPU and CPU caches. This just means that you need to use the ·cudaMallocManaged· API to allocate memory on Tegra K1, just like you do on Tesla and GeForce; you have the same programming model across all GPUs.
+
+
+* [OpenCV Performance TK1](https://devtalk.nvidia.com/default/topic/810053/jetson-tk1/opencv-performance-tk1/post/4479121/#4479121)
+* [Jetson TK1 latency too high](https://devtalk.nvidia.com/default/topic/781450/jetson-tk1-latency-too-high/)
 
 
 
