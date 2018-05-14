@@ -74,3 +74,42 @@ string fileData((istreambuf_iterator<char>(inputFile)), istreambuf_iterator<char
 ## Item 30. Make sure destination ranges are big enough.
 
 > When using `reserve` to improve the efficiency of a series of insertions, always remember that `reserve` increases only a container's `capacity`: the container's `size` remains unchanged. Even after calling `reserve`, you must use an insert iterator (e.g., one of the iterators returned from `back_inserter`, `front_inserter`, or `inserter`) with an algorithm when you want that algorithm to add new elements to a `vector` or `string`.
+
+```c++
+vector<int> values;
+vector<int> results;
+
+results.reserve(results.size() + values.size());
+//write the results of the transmogrifications to uninitialized memory
+// behavior is undefined!
+transform(values.begin(), values.end(), results.end(), transmogrify);
+```
+
+## Item 31. Know your sorting options.
+* http://en.cppreference.com/w/cpp/algorithm/partial_sort
+* http://en.cppreference.com/w/cpp/algorithm/nth_element
+
+> In a stable sort, if two elements in a range have equivalent values, their relative positions are unchanged after sorting.
+> `partial_sort`, `nth_element` is not stable.
+
+* http://en.cppreference.com/w/cpp/algorithm/partition
+
+
+> * If you need to perform a full sort on a `vector`, `string`, `deque`, or `array`, you can use sort or `stable_sort`.
+> * If you have a `vector`, `string`, `deque`, or `array` and you need to put only the top n elements in order, `partial_sort` is available.
+> * If you have a `vector`, `string`, `deque`, or `array` and you need to identify the element at position n or you need to identify the top n elements without putting them in order. `nth_element` is at your beck and call.
+> * If you need to separate the elements of a standard sequence container or an array into those that do and do not satisfy some criterion, you're probably looking for `partition` or `stable_partition`.
+> * If your data is in a `list`, you can use `partition` and `stable_partition` directly, and you can use list-sort in place of `sort` and `stable_sort`. If you need the effects offered by `partial_sort` or `nth_element`, you'll have to approach the task indirectly.
+> * * One indirect approach is to copy the elements into a container with random access iterators, then apply the desired algorithm to that.
+> * * Another is to create a container of `list::iterator`s, use the algorithm on that container, then access the list elements via the iterators.
+> * * A third is to use the information in an ordered container of iterators to iteratively splice the list's elements into the positions you'd like them to be in.
+
+> resources (time and space) less->more
+> 1. `partition`
+> 2. `stable_partition`
+> 3. `nth_element`
+> 4. `partial_sort`
+> 5. `sort`
+> 6. `stable_sort`
+
+## Item 32. Follow remove-like algorithms by erase if you really want to remove something.
