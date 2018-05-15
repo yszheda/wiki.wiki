@@ -209,3 +209,25 @@ bool a5Exists = binary_search(v.begin(), v.end(), 5, greater<int>());
 * http://en.cppreference.com/w/cpp/algorithm/mismatch
 * http://en.cppreference.com/w/cpp/algorithm/lexicographical_compare
 * [stricmp() - Compare Strings without Case Sensitivity](https://www.ibm.com/support/knowledgecenter/en/ssw_ibm_i_71/rtref/stricmp.htm)
+
+## Item 36. Understand the proper implementation of `copy_if`.
+* http://en.cppreference.com/w/cpp/algorithm/copy
+* [Why there is no std::copy_if algorithm?](https://stackoverflow.com/questions/1448817/why-there-is-no-stdcopy-if-algorithm)
+* [are they adding copy_if to c++0x?](https://stackoverflow.com/questions/794320/are-they-adding-copy-if-to-c0x)
+
+```cpp
+template<typename Inputlterator,
+         typename Outputlterator,
+         typename Predicate>
+Outputlterator copy_if(Inputlterator begin,
+                       Inputlterator end,
+                       Outputlterator destBegin,
+                       Predicate p)
+{
+    while (begin != end) {
+        if (p(*begin)) *destBegin++ = *begin;
+        ++begin;
+    }
+    return destBegin;
+}
+```
