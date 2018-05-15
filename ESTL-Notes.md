@@ -249,3 +249,12 @@ Outputlterator copy_if(Inputlterator begin,
 cout << "The sum of the ints on the standard input is" << accumulate(istream_iterator<int>(cin), istream_iterator<int>(), 0);
 
 ```
+
+# Functors, Functor Classes, Functions, etc.
+
+## Item 38. Design functor classes for pass-by-value.
+> function pointers are passed by value.
+> STL function objects are modeled after function pointers, so the convention in the STL is that function objects, too, are passed by value (i.e. copied) when passed to and from functions.
+
+> * First, your function objects need to be small. Otherwise they will be too expensive to copy.
+> * Second, your function objects must be _monomorphic_ (i.e., not polymorphic) — they must not use virtual functions.
