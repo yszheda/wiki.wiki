@@ -98,6 +98,11 @@ $ git bisect [start | bad | good]
 git branch -m <newname>
 ```
 
+== Clone ==
+
+* [https://stackoverflow.com/questions/20359936/import-an-existing-git-project-into-gitlab Import an existing git project into GitLab?]
+* [https://stackoverflow.com/questions/3959924/whats-the-difference-between-git-clone-mirror-and-git-clone-bare What's the difference between git clone --mirror and git clone --bare]
+
 == Tag ==
 
 ```
