@@ -231,3 +231,7 @@ Outputlterator copy_if(Inputlterator begin,
     return destBegin;
 }
 ```
+
+## Item 37. Use `accumulate` or `for_each` to summarize ranges.
+* http://en.cppreference.com/w/cpp/algorithm/accumulate
+* http://en.cppreference.com/w/cpp/algorithm/for_each
