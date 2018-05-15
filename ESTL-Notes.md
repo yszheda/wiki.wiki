@@ -187,3 +187,22 @@ v.erase(remove(v.begin(), v.end(), static_cast<Widget*>(0)), v.end());
 ```
 
 ## Item 34. Note which algorithms expect sorted ranges.
+
+> If you pass a sorted range to an algorithm that also takes a comparison function, be sure that the comparison function you pass behaves the same as the one you used to sort the range.
+
+```cpp
+// create a vector, put some
+// data into it
+vector<int> v;
+
+// sort it into descending order
+sort(v.begin(), v.end(), greater<int>());
+
+// WRONG: search for a 5 in the vector, assuming it's sorted in ascending order!
+bool a5Exists = binary_search(v.begin(), v.end(), 5);
+
+// CORRECT: search for a 5, using greater as the comparison function
+bool a5Exists = binary_search(v.begin(), v.end(), 5, greater<int>());
+```
+
+## Item 35. Implement simple case-insensitive string comparisons via mismatch or lexicographical compare.
