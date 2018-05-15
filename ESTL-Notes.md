@@ -258,3 +258,28 @@ cout << "The sum of the ints on the standard input is" << accumulate(istream_ite
 
 > * First, your function objects need to be small. Otherwise they will be too expensive to copy.
 > * Second, your function objects must be _monomorphic_ (i.e., not polymorphic) — they must not use virtual functions.
+
+```cpp
+template <typename T>
+class BPFCImpl
+{
+public:
+    virtual void operator(const T& val) const;
+    virtual ~BPFCImpl();
+private:
+    Widget w;
+    int x;
+};
+
+template <typename T>
+class BPFC : public unary_functor<T,void>
+{
+public:
+    void operator()(const T& val) const
+    {
+        pImpl->operator(val); // forward it to BPFCImpl
+    }
+private:
+    BPFCImpl<T>* pImpl;
+};
+```
