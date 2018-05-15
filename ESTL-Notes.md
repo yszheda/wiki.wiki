@@ -285,3 +285,6 @@ private:
 ```
 
 ## Item 39. Make predicates pure functions.
+
+* A _predicate_ is a function that returns bool (or something that can be implicitly converted to bool).
+* A pure function is a function whose return value depends only on its parameters.
