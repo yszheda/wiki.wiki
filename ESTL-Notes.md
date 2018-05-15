@@ -206,3 +206,5 @@ bool a5Exists = binary_search(v.begin(), v.end(), 5, greater<int>());
 ```
 
 ## Item 35. Implement simple case-insensitive string comparisons via mismatch or lexicographical compare.
+* http://en.cppreference.com/w/cpp/algorithm/mismatch
+* http://en.cppreference.com/w/cpp/algorithm/lexicographical_compare
