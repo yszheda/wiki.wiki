@@ -235,3 +235,17 @@ Outputlterator copy_if(Inputlterator begin,
 ## Item 37. Use `accumulate` or `for_each` to summarize ranges.
 * http://en.cppreference.com/w/cpp/algorithm/accumulate
 * http://en.cppreference.com/w/cpp/algorithm/for_each
+
+* "numeric algorithms" in <numeric>
+* * `accumulate`
+* * `inner_product`
+* * `adjacent_difference`
+* * `partial_sum`
+
+```cpp
+// accumulate requires only input iterators, so you can use it even with istream_iterators and istreambuf_iterators
+
+// print the sum of the ints in cin
+cout << "The sum of the ints on the standard input is" << accumulate(istream_iterator<int>(cin), istream_iterator<int>(), 0);
+
+```
