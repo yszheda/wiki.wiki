@@ -283,3 +283,5 @@ private:
     BPFCImpl<T>* pImpl;
 };
 ```
+
+## Item 39. Make predicates pure functions.
