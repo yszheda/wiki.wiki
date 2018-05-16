@@ -20,6 +20,19 @@
 ## Pascal
 * https://en.wikipedia.org/wiki/Pascal_(microarchitecture)
 * https://images.nvidia.com/content/pdf/tesla/whitepaper/pascal-architecture-whitepaper.pdf
+
+### Pascal Streaming Multiprocessor
+> The GP100 SM is partitioned into two processing blocks, each having 32 single-precision CUDA Cores, an instruction buffer, a warp scheduler, and two dispatch units.
+>
+> threads across the GPU have access to more registers, and GP100 supports more threads, warps, and thread blocks in flight compared to prior GPU generations.
+
+> Each warp scheduler (one per processing block) is capable of dispatching two warp instructions per clock.
+
+### Support for FP16 Arithmetic Speeds Up Deep Learning
+> Note: In GP100, two FP16 operations can be performed using a single paired-operation instruction.
+
+
+
 ## Maxwell
 * https://en.wikipedia.org/wiki/Maxwell_(microarchitecture)
 * https://developer.nvidia.com/maxwell-compute-architecture
