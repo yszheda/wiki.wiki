@@ -299,3 +299,5 @@ private:
 * [deprecated] http://en.cppreference.com/w/cpp/utility/functional/mem_fun
 * [deprecated] http://en.cppreference.com/w/cpp/utility/functional/ptr_fun
 * [deprecated] http://en.cppreference.com/w/cpp/utility/functional/mem_fun_ref
+
+## Item 42. Make sure `less<T>` means `operator<`
