@@ -440,6 +440,15 @@ git config --global credential.helper 'cache --timeout 7200'
 
 * [https://stackoverflow.com/questions/8588768/git-push-username-password-how-to-avoid Git push: username, password, how to avoid?]
 
+-----
+
+* [https://stackoverflow.com/questions/6565357/git-push-requires-username-and-password Git push requires username and password]
+
+```
+git config credential.helper store
+```
+
+* https://git-scm.com/docs/git-credential-store
 
 === ssh ===
 
