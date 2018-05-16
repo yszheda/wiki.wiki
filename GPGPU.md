@@ -14,5 +14,9 @@
 * https://developer.nvidia.com/nccl
 
 # Architecture
+* [Hardware scheduler](https://devtalk.nvidia.com/default/topic/1025994/cuda-programming-and-performance/hardware-scheduler/)
 ## Pascal
 * https://en.wikipedia.org/wiki/Pascal_(microarchitecture)
+* https://images.nvidia.com/content/pdf/tesla/whitepaper/pascal-architecture-whitepaper.pdf
+## Volta
+* https://images.nvidia.com/content/volta-architecture/pdf/volta-architecture-whitepaper.pdf
