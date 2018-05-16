@@ -301,3 +301,91 @@ private:
 * [deprecated] http://en.cppreference.com/w/cpp/utility/functional/mem_fun_ref
 
 ## Item 42. Make sure `less<T>` means `operator<`
+
+
+# Programming with the STL
+
+## Item 43. Prefer algorithm calls to hand-written loops.
+> * Efficiency: Algorithms are often more efficient than the loops programmers produce.
+> * Correctness: Writing loops is more subject to errors than is calling algorithms.
+> * Maintainability: Algorithm calls often yield code that is clearer and more straightforward than the corresponding explicit loops.
+
+* http://en.cppreference.com/w/cpp/algorithm/transform
+
+## Item 44. Prefer member functions to algorithms with the same names.
+* First, the member functions are faster.
+* Second, they integrate better with the containers (especially the associative containers) than do the algorithms.
+
+> STL algorithms determine whether two objects have the same value by checking for equality, while associative containers use equivalence as their "sameness" test.
+
+> For the standard associative containers, then, choosing member functions over algorithms with the same names offers several benefits.
+> * First, you get logarithmic-time instead of linear-time performance.
+> * Second, you determine whether two values are "the same" using equivalence, which is the natural definition for associative containers.
+> * Third, when working with `map`s and `multimap`s, you automatically deal only with key values instead of with (key-value) pairs.
+
+> `std::list`:
+> * Each of the algorithms that `list` specializes (`remove`, `remove_if`, `unique`, `sort`, `merge`, and `reverse`) copies objects, but `list`-specific versions copy nothing: they simply manipulate the pointers connecting `list` nodes.
+> * `list`'s `remove`, `remove_if`, and `unique` member functions honestly get rid of elements: no subsequent call to `erase` is necessary.
+> * the `sort` algorithm can't be applied to `list`s. Being only bidirectional iterators, `list`'s iterators can't be passed to `sort`.
+> * the `merge` algorithm can't be applied to `list`s. The algorithm isn't permitted to modify its source ranges, but `list`-merge always modifies the `list`s it works on.
+
+## Item 45. Distinguish among `count`, `find`, `binary_search`, `lower_bound`, `upper_bound`, and `equal_range`.
+
+> If you have an unsorted range, your choices are `count` or `find`.
+
+> `count` and `find` algorithms both search using _equality_, while `binary_search`, `lower_bound`, `upper_bound`, and `equal_range` employ _equivalence_.
+
+> To test for the existence of a value in a sorted range, use `binary_search`.
+
+> If you have a sorted range and your question is, "Is it there, and if so, where is it?" you want `equal_range`.
+>
+> `equal_range` returns a pair of iterators, the first equal to the iterator `lower_bound` would return, the second equal to the one `upper_bound` would return (i.e., the one-past-the-end iterator for the range of values equivalent to the one searched for), equal_range, then, returns a pair of iterators that demarcate the range of values equivalent to the one you searched for.
+>
+> First, if the two iterators are the same, that means the range of objects is empty: the value wasn't found.
+
+```cpp
+vector<Widget> vw;
+sort(vw.begin(), vw.end());
+typedef vector<Widget>::iterator VWIter;  // convenience typedefs
+typedef pair<VWIter, VWIter> VWIterPair;
+
+VWIterPair p = equal_ range(vw.begin(), vw.end(), w);
+if (p.first != p.second) {
+// if equal_range didn’t return an empty range
+// found it, p.first points to the first one and p.second points to one past the last
+
+} else {
+// not found, both p.first and p.second point to the insertion location for the value searched for
+}
+```
+>
+> The second thing to note about equal_range's return value is that the distance between its iterators is equal to the number of objects in the range, i.e., the objects with a value equivalent to the one that was searched for.
+```cpp
+VWIterPair p = equal_range(vw.begin(), vw.end(), w);
+cout << "There are " << distance(p.first, p.second) << " elements in vw equivalent to w.";
+```
+
+
+> `lower_bound` answers the question: "Is it there? If so, where is the first copy, and if it's not, where would it go?"
+
+> `upper_bound` is also useful if you want to insert things into a sorted range so that objects with equivalent values are stored in the order in which they were inserted.
+
+```cpp
+class Person {
+    public:
+        const string& name() const;
+};
+
+struct PersonNameLess: public binary_function<Person, Person, bool> {
+    bool operator()(const Persons lhs, const Person& rhs) const
+    {
+        return lhs.name() < rhs.name();
+    }
+};
+
+list<Person> Ip;
+lp.sort(PersonNameLess());
+
+Person newPerson;
+lp.insert(upper_bound(lp.begin(), lp.end(), newPerson, PersonNameLess()), newPerson);
+```
