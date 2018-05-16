@@ -22,5 +22,9 @@
 * https://images.nvidia.com/content/pdf/tesla/whitepaper/pascal-architecture-whitepaper.pdf
 ## Maxwell
 * https://en.wikipedia.org/wiki/Maxwell_(microarchitecture)
+* https://developer.nvidia.com/maxwell-compute-architecture
 ## Kepler
 * https://en.wikipedia.org/wiki/Kepler_%28microarchitecture%29
+* https://www.nvidia.com/object/nvidia-kepler.html
+## Fermi
+* https://www.nvidia.com/content/PDF/fermi_white_papers/NVIDIA_Fermi_Compute_Architecture_Whitepaper.pdf
