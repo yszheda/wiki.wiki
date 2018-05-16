@@ -389,3 +389,11 @@ lp.sort(PersonNameLess());
 Person newPerson;
 lp.insert(upper_bound(lp.begin(), lp.end(), newPerson, PersonNameLess()), newPerson);
 ```
+
+
+## Item 46. Consider function objects instead of functions as algorithm parameters.
+
+## Item 47. Avoid producing write-only code.
+> write-only code: it's easy to write, but it's hard to read and understand.
+
+## Item 48. Always #include the proper headers.
