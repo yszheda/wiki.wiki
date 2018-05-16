@@ -42,6 +42,14 @@
 ## Maxwell
 * https://en.wikipedia.org/wiki/Maxwell_(microarchitecture)
 * https://developer.nvidia.com/maxwell-compute-architecture
+
+* [Maxwell: The Most Advanced CUDA GPU Ever Made](https://devblogs.nvidia.com/maxwell-most-advanced-cuda-gpu-ever-made/)
+> Each SMM provides eight texture units, one polymorph engine (geometry processing for graphics), and dedicated register file and shared memory.
+
+> there are now specialized integer instructions that can accelerate pointer arithmetic. These instructions are most efficient when data structures are a power of two in size, and here’s a tip provided by the Maxwell Tuning Guide:
+> > Note: As was already the recommended best practice, signed arithmetic should be preferred over unsigned arithmetic wherever possible for best throughput on SMM. The C language standard places more restrictions on overflow behavior for unsigned math, limiting compiler optimization opportunities.
+
+
 ## Kepler
 * https://en.wikipedia.org/wiki/Kepler_%28microarchitecture%29
 * https://www.nvidia.com/object/nvidia-kepler.html
