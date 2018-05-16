@@ -3,6 +3,10 @@
 ## Item 8. Never create containers of auto_ptrs.
 
 
+# Associative Containers
+
+
+
 # Iterators
 
 * [Three Guidelines for Effective Iterator Usage](http://www.drdobbs.com/cpp/three-guidelines-for-effective-iterator/184401406)
@@ -397,3 +401,10 @@ lp.insert(upper_bound(lp.begin(), lp.end(), newPerson, PersonNameLess()), newPer
 > write-only code: it's easy to write, but it's hard to read and understand.
 
 ## Item 48. Always #include the proper headers.
+* Almost all the containers are declared in headers of the same name, i.e., vector is declared in <vector>. list is declared in <list>, etc. The exceptions are `<set>` and `<map>`. `<set>` declares both `set` and `multiset`, and `<map>` declares both `map` and `multimap`.
+* All but four algorithms are declared in `<algorithm>`. The exceptions are `accumulate`, `inner_product`, `adjacent_difference`, and `partial_sum`. Those algorithms are declared in `<numeric>`.
+* Special kinds of iterators, including `istream_iterator`s and i`streambuf_iterator`s, are declared in `<iterator>`.
+* Standard functors (e.g., `less<T>`) and functor adapters (e.g., `not1`, `bind2nd`) are declared in `<functional>`.
+
+## Item 49. Learn to decipher STL-related compiler diagnostics.
+## Item 50. Familiarize yourself with STL-related web sites.
