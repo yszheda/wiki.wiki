@@ -15,8 +15,12 @@
 
 # Architecture
 * [Hardware scheduler](https://devtalk.nvidia.com/default/topic/1025994/cuda-programming-and-performance/hardware-scheduler/)
+## Volta
+* https://images.nvidia.com/content/volta-architecture/pdf/volta-architecture-whitepaper.pdf
 ## Pascal
 * https://en.wikipedia.org/wiki/Pascal_(microarchitecture)
 * https://images.nvidia.com/content/pdf/tesla/whitepaper/pascal-architecture-whitepaper.pdf
-## Volta
-* https://images.nvidia.com/content/volta-architecture/pdf/volta-architecture-whitepaper.pdf
+## Maxwell
+* https://en.wikipedia.org/wiki/Maxwell_(microarchitecture)
+## Kepler
+* https://en.wikipedia.org/wiki/Kepler_%28microarchitecture%29
