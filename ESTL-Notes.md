@@ -287,4 +287,15 @@ private:
 ## Item 39. Make predicates pure functions.
 
 * A _predicate_ is a function that returns bool (or something that can be implicitly converted to bool).
-* A pure function is a function whose return value depends only on its parameters.
+* A _pure function_ is a function whose return value depends only on its parameters.
+* A _predicate class_ is a functor class whose `operator()` function is a predicate, i.e., its `operator()` returns true or false. As you might expect, any place the STL expects a predicate, it will accept either a real predicate or an object of a predicate class.
+
+## Item 40. Make functor classes adaptable.
+* [deprecated]http://en.cppreference.com/w/cpp/utility/functional/ptr_fun
+* http://en.cppreference.com/w/cpp/utility/functional/unary_function
+* http://en.cppreference.com/w/cpp/utility/functional/binary_function
+
+## Item 41. Understand the reasons for ptr_fun, mem_fun, and mem_fun_ref.
+* [deprecated] http://en.cppreference.com/w/cpp/utility/functional/mem_fun
+* [deprecated] http://en.cppreference.com/w/cpp/utility/functional/ptr_fun
+* [deprecated] http://en.cppreference.com/w/cpp/utility/functional/mem_fun_ref
