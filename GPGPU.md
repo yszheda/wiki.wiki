@@ -31,7 +31,13 @@
 ### Support for FP16 Arithmetic Speeds Up Deep Learning
 > Note: In GP100, two FP16 operations can be performed using a single paired-operation instruction.
 
+### L1/L2 Cache Changes in GP100
+> A dedicated shared memory per SM means applications no longer need to select a preference of the L1/shared split for optimal performance– the full 64 KB per SM is always available for shared memory. 
 
+### Compute Preemption
+> The new Pascal GP100 Compute Preemption feature allows compute tasks running on the GPU to be interrupted at instruction-level granularity, and their context swapped to GPU DRAM. This permits other applications to be swapped in and run, followed by the original task’s context being swapped back in to continue execution where it left off.
+
+> In contrast, the Kepler GPU architecture only provided coarser-grained preemption at the level of a block of threads in a compute kernel. This blocklevel preemption required that all threads of a thread block complete before the hardware can context switch to a different context.
 
 ## Maxwell
 * https://en.wikipedia.org/wiki/Maxwell_(microarchitecture)
