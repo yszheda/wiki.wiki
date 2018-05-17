@@ -17,8 +17,12 @@
 * [Hardware scheduler](https://devtalk.nvidia.com/default/topic/1025994/cuda-programming-and-performance/hardware-scheduler/)
 ## Volta
 * https://images.nvidia.com/content/volta-architecture/pdf/volta-architecture-whitepaper.pdf
+
 ## Pascal
 * https://en.wikipedia.org/wiki/Pascal_(microarchitecture)
+
+-----
+
 * https://images.nvidia.com/content/pdf/tesla/whitepaper/pascal-architecture-whitepaper.pdf
 
 ### Pascal Streaming Multiprocessor
@@ -38,6 +42,10 @@
 > The new Pascal GP100 Compute Preemption feature allows compute tasks running on the GPU to be interrupted at instruction-level granularity, and their context swapped to GPU DRAM. This permits other applications to be swapped in and run, followed by the original task’s context being swapped back in to continue execution where it left off.
 
 > In contrast, the Kepler GPU architecture only provided coarser-grained preemption at the level of a block of threads in a compute kernel. This blocklevel preemption required that all threads of a thread block complete before the hardware can context switch to a different context.
+
+-----
+
+* [Preemption Improved: Fine-Grained Preemption for Time-Critical Tasks](https://www.anandtech.com/show/10325/the-nvidia-geforce-gtx-1080-and-1070-founders-edition-review/10)
 
 ## Maxwell
 * https://en.wikipedia.org/wiki/Maxwell_(microarchitecture)
