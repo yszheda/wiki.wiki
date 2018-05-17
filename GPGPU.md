@@ -57,5 +57,30 @@
 ## Kepler
 * https://en.wikipedia.org/wiki/Kepler_%28microarchitecture%29
 * https://www.nvidia.com/object/nvidia-kepler.html
+
 ## Fermi
 * https://www.nvidia.com/content/PDF/fermi_white_papers/NVIDIA_Fermi_Compute_Architecture_Whitepaper.pdf
+
+The key architectural highlights of Fermi are:
+* • Third Generation Streaming Multiprocessor (SM)
+* * o 32 CUDA cores per SM, 4x over GT200
+* * o 8x the peak double precision floating point performance over GT200
+* * o Dual Warp Scheduler simultaneously schedules and dispatches instructions
+* * from two independent warps
+* * o 64 KB of RAM with a configurable partitioning of shared memory and L1 cache
+* • Second Generation Parallel Thread Execution ISA
+* * o Unified Address Space with Full C++ Support
+* * o Optimized for OpenCL and DirectCompute
+* * o Full IEEE 754-2008 32-bit and 64-bit precision
+* * o Full 32-bit integer path with 64-bit extensions
+* * o Memory access instructions to support transition to 64-bit addressing
+* * o Improved Performance through Predication
+* • Improved Memory Subsystem
+* * o NVIDIA Parallel DataCacheTM hierarchy with Configurable L1 and Unified L2 Caches
+* * o First GPU with ECC memory support
+* * o Greatly improved atomic memory operation performance
+* • NVIDIA GigaThread Engine
+* * o 10x faster application context switching
+* * o Concurrent kernel execution
+* * o Out of Order thread block execution
+* * o Dual overlapped memory transfer engines
