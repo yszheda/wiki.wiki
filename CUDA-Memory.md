@@ -42,6 +42,14 @@
 
 * [CUDA streams, texture binding and async memcpy](https://stackoverflow.com/questions/12411896/cuda-streams-texture-binding-and-async-memcpy)
 ## Texture Object
+-----
+
+* [CUDA Pro Tip: Kepler Texture Objects Improve Performance and Flexibility](https://devblogs.nvidia.com/cuda-pro-tip-kepler-texture-objects-improve-performance-and-flexibility/)
+> * There is no need to know at compile time which textures will be used at run time, which enables much more dynamic execution and flexible programming
+> * texture objects only need to be instantiated once, and are not subject to the hardware limit of 128 texture references, so there is no need to continuously bind and unbind them. Using texture objects, the overhead of binding (up to 1 μs) and unbinding (up to 0.5 μs) textures is eliminated. What is not commonly known is that each outstanding texture reference that is bound when a kernel is launched incurs added launch latency—up to 0.5 μs per texture reference. This launch overhead persists even if the outstanding bound textures are not even referenced by the kernel. Again, using texture objects instead of texture references completely removes this overhead.
+
+-----
+
 * [Texture reference parameter in kernel function](https://devtalk.nvidia.com/default/topic/393184/texture-reference-parameter-in-kernel-function/)
 * [Is there a workaround to the inflexible use of texture references in CUDA](https://stackoverflow.com/questions/9710813/is-there-a-workaround-to-the-inflexible-use-of-texture-references-in-cuda)
 
