@@ -59,14 +59,17 @@
 * https://www.nvidia.com/object/nvidia-kepler.html
 
 ## Fermi
+* https://en.wikipedia.org/wiki/Fermi_(microarchitecture)
+
+-----
+
 * https://www.nvidia.com/content/PDF/fermi_white_papers/NVIDIA_Fermi_Compute_Architecture_Whitepaper.pdf
 
 The key architectural highlights of Fermi are:
 * • Third Generation Streaming Multiprocessor (SM)
 * * o 32 CUDA cores per SM, 4x over GT200
 * * o 8x the peak double precision floating point performance over GT200
-* * o Dual Warp Scheduler simultaneously schedules and dispatches instructions
-* * from two independent warps
+* * o Dual Warp Scheduler simultaneously schedules and dispatches instructions from two independent warps
 * * o 64 KB of RAM with a configurable partitioning of shared memory and L1 cache
 * • Second Generation Parallel Thread Execution ISA
 * * o Unified Address Space with Full C++ Support
@@ -76,7 +79,7 @@ The key architectural highlights of Fermi are:
 * * o Memory access instructions to support transition to 64-bit addressing
 * * o Improved Performance through Predication
 * • Improved Memory Subsystem
-* * o NVIDIA Parallel DataCacheTM hierarchy with Configurable L1 and Unified L2 Caches
+* * o NVIDIA Parallel DataCache hierarchy with Configurable L1 and Unified L2 Caches
 * * o First GPU with ECC memory support
 * * o Greatly improved atomic memory operation performance
 * • NVIDIA GigaThread Engine
@@ -84,3 +87,67 @@ The key architectural highlights of Fermi are:
 * * o Concurrent kernel execution
 * * o Out of Order thread block execution
 * * o Dual overlapped memory transfer engines
+
+
+> Each thread within a thread block executes an instance of the kernel, and has a thread ID within its thread block, program counter, registers, per-thread private memory, inputs, and output results. 
+>
+> In the CUDA parallel programming model, each thread has a per-thread private memory space used for register spills, function calls, and C automatic array variables. Each thread block has a per-Block shared memory space used for inter-thread communication, data sharing, and result sharing in parallel algorithms. Grids of thread blocks share results in Global Memory space after kernel-wide global synchronization. 
+
+> CUDA’s hierarchy of threads maps to a hierarchy of processors on the GPU;
+> a GPU executes one or more kernel grids; a streaming multiprocessor (SM) executes one or more thread blocks;
+> and CUDA cores and other execution units in the SM execute threads.
+> The SM executes threads in groups of 32 threads called a warp.
+
+### Third Generation Streaming Multiprocessor
+#### 512 High Performance CUDA cores
+* Each SM features 32 CUDA processors.
+* Each CUDA processor has a fully pipelined integer arithmetic logic unit (ALU) and floating point unit (FPU).
+* The Fermi architecture implements the new _IEEE 754-2008_ floating-point standard, providing the fused multiply-add (FMA) instruction for both single and double precision arithmetic. FMA improves over a multiply-add (MAD) instruction by doing the multiplication and addition with a single final rounding step, with no loss of precision in the addition. FMA is more accurate than performing the operations separately.
+#### 16 Load/Store Units
+> Each SM has 16 load/store units, allowing source and destination addresses to be calculated for sixteen threads per clock. Supporting units load and store the data at each address to cache or DRAM.
+#### Four Special Function Units
+> Special Function Units (SFUs) execute transcendental instructions such as sin, cosine, reciprocal, and square root. Each SFU executes one instruction per thread, per clock; a warp executes over eight clocks. The SFU pipeline is decoupled from the dispatch unit, allowing the dispatch unit to issue to other execution units while the SFU is occupied.
+#### Designed for Double Precision
+> up to 16 double precision fused multiply-add operations can be performed per SM, per clock
+#### Dual Warp Scheduler
+> Fermi’s dual warp scheduler selects two warps, and issues one instruction from each warp to a group of sixteen cores, sixteen load/store units, or four SFUs. Because warps execute independently, Fermi’s scheduler does not need to check for dependencies from within the instruction stream.
+#### 64 KB Configurable Shared Memory and L1 Cache
+
+### Second Generation Parallel Thread Execution ISA
+The primary goals of PTX are:
+*  Provide a stable ISA that spans multiple GPU generations
+*  Achieve full GPU performance in compiled applications
+*  Provide a machine-independent ISA for C, C++, Fortran, and other compiler targets.
+*  Provide a code distribution ISA for application and middleware developers
+*  Provide a common ISA for optimizing code generators and translators, which map PTX to specific target machines.
+*  Facilitate hand-coding of libraries and performance kernels
+*  Provide a scalable programming model that spans GPU sizes from a few cores to many parallel cores
+
+PTX 2.0 introduces several new features that greatly improve GPU programmability, accuracy, and performance:  full IEEE 32-bit floating point precision, unified address space for all variables and pointers, 64-bit addressing, and new instructions for OpenCL and DirectCompute. Most importantly, PTX 2.0 was specifically designed to provide full support for the C++ programming language.
+
+#### Unified Address Space enables Full C++ Support
+Fermi and the PTX 2.0 ISA implement a unified address space that unifies the three separate address spaces (thread private local, block shared, and global) for load and store operations.
+#### Optimized for OpenCL and DirectCompute
+#### IEEE 32-bit Floating Point Precision
+
+### Memory Subsystem Innovations
+#### NVIDIA Parallel DataCache with Configurable L1 and Unified L2 Cache
+> Traditional GPU architectures support a read-only "load" path for texture operations and a write-only "export" path for pixel data output. However, this approach is poorly suited to executing general purpose C or C++ thread programs that expect reads and writes to be ordered. (read after write hazard)
+>
+> The Fermi architecture addresses this challenge by implementing a single unified memory request path for loads and stores, with an L1 cache per SM multiprocessor and unified L2 cache that services all operations (load, store and texture). 
+#### First GPU with ECC Memory Support
+> Naturally occurring radiation can cause a bit stored in memory to be altered, resulting in a soft error. ECC technology detects and corrects single-bit soft errors before they affect the system. 
+
+> Fermi supports Single-Error Correct Double-Error Detect (SECDED) ECC codes that correct any single bit error in hardware as the data is accessed. In addition, SECDED ECC ensures that all double bit errors and many multi-bit errors are also be detected and reported so that the program can be re-run rather than being allowed to continue executing with bad data.
+
+> Fermi’s register files, shared memories, L1 caches, L2 cache, and DRAM memory are ECC protected.
+
+> Fermi supports industry standards for checking of data during transmission from chip to chip.
+#### Fast Atomic Memory Operations
+
+### GigaThread Thread Scheduler
+> At the chip level, a global work distribution engine schedules thread blocks to various SMs, while at the SM level, each warp scheduler distributes warps of 32 threads to its execution units.
+#### 10x Faster Application Context Switching
+> The Fermi pipeline is optimized to reduce the cost of an application context switch to below 25 microseconds
+#### Concurrent Kernel Execution
+> On the Fermi architecture, different kernels of the same CUDA context can execute concurrently, allowing maximum utilization of GPU resources. Kernels from different application contexts can still run sequentially with great efficiency thanks to the improved context switching performance.
