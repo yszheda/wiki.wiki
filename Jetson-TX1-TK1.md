@@ -28,6 +28,10 @@
 * [Jetson TX1/TX2配置教程](http://huchaowei.com/2017/04/19/TX1/)
 
 
+# Architecture
+* http://www.nvidia.in/object/tegra-whitepapers-in.html
+
+
 # CUDA
 * [CUDA Development for Jetson with NVIDIA Nsight Eclipse Edition](https://devblogs.nvidia.com/cuda-jetson-nvidia-nsight-eclipse-edition/)
 
