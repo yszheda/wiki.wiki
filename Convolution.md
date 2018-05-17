@@ -12,6 +12,11 @@
 
 * https://github.com/vdumoulin/conv_arithmetic
 
+# depthwise convolution
+* [为什么depthwise convolution 比 convolution更加耗时？](https://www.zhihu.com/question/265434464)
+
+
+
 # Winograd
 * https://www.encyclopediaofmath.org/index.php/Winograd_small_convolution_algorithm
 * [深度学习（十一）——Winograd（1）](http://blog.csdn.net/antkillerfarm/article/details/78769624)
