@@ -43,7 +43,10 @@
 * https://en.wikipedia.org/wiki/Maxwell_(microarchitecture)
 * https://developer.nvidia.com/maxwell-compute-architecture
 
+-----
+
 * [Maxwell: The Most Advanced CUDA GPU Ever Made](https://devblogs.nvidia.com/maxwell-most-advanced-cuda-gpu-ever-made/)
+
 > Each SMM provides eight texture units, one polymorph engine (geometry processing for graphics), and dedicated register file and shared memory.
 
 > there are now specialized integer instructions that can accelerate pointer arithmetic. These instructions are most efficient when data structures are a power of two in size, and here’s a tip provided by the Maxwell Tuning Guide:
@@ -53,6 +56,14 @@
 > Maxwell introduces native shared memory atomic operations for 32-bit integers and native shared memory 32-bit and 64-bit compare-and-swap (CAS), which can be used to implement other atomic functions with reduced overhead compared to the Fermi and Kepler methods. This should make it much more efficient to implement things like list and stack data structures shared by the threads of a block.
 
 > Maxwell increases the maximum active thread blocks per SM from 16 to 32. This should help improve occupancy of kernels running on small thread blocks (such as 64 threads per block).
+
+-----
+
+* [5 Things You Should Know About the New Maxwell GPU Architecture](https://devblogs.nvidia.com/5-things-you-should-know-about-new-maxwell-gpu-architecture/)
+
+1. The Heart of Maxwell: More Efficient Multiprocessors
+
+
 
 ## Kepler
 * https://en.wikipedia.org/wiki/Kepler_%28microarchitecture%29
@@ -151,3 +162,13 @@ Fermi and the PTX 2.0 ISA implement a unified address space that unifies the thr
 > The Fermi pipeline is optimized to reduce the cost of an application context switch to below 25 microseconds
 #### Concurrent Kernel Execution
 > On the Fermi architecture, different kernels of the same CUDA context can execute concurrently, allowing maximum utilization of GPU resources. Kernels from different application contexts can still run sequentially with great efficiency thanks to the improved context switching performance.
+
+-----
+
+* [NVIDIA Fermi Architecture](http://www.orangeowlsolutions.com/archives/388)
+* [Nvidia's 'Fermi' GPU architecture revealed](https://techreport.com/review/17670/nvidia-fermi-gpu-architecture-revealed)
+
+## Tesla
+* https://en.wikipedia.org/wiki/Tesla_(microarchitecture)
+
+* [NVIDIA GT200 GPU and Architecture Analysis - Page 8](https://www.beyond3d.com/content/reviews/51/8)
