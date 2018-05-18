@@ -4,6 +4,23 @@
 
 
 # Associative Containers
+## Item 19. Understand the difference between equality and equivalence.
+> * Operationally, the notion of equality is based on `operator==`.
+> * Equivalence is based on the relative ordering of object values in a sorted range.
+> In the general case, the comparison function for an associative container isn't `operator<` or even `less`, it's a user-defined predicate.
+
+> why the standard associative containers are based on equivalence instead of equality
+> * The standard associative containers are kept in sorted order, so each container must have a comparison function (`less`, by default) that defines how to keep things sorted.
+
+// TODO
+
+## Item 20. Specify comparison types for associative containers of pointers.
+
+> It applies equally well to containers of objects that act like pointers, e.g., smart pointers and iterators.
+
+
+## Item 21. Always have comparison functions return false for equal values.
+
 
 
 
