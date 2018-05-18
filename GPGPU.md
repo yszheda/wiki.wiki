@@ -53,6 +53,16 @@
 
 -----
 
+* [5 Things You Should Know About the New Maxwell GPU Architecture](https://devblogs.nvidia.com/5-things-you-should-know-about-new-maxwell-gpu-architecture/)
+
+> ### 1. The Heart of Maxwell: More Efficient Multiprocessors
+> #### Improved Instruction Scheduling
+> As with SMX, each SMM has four warp schedulers, but unlike SMX, all core SMM functional units are assigned to a particular scheduler, with no shared units.
+> #### Increased Occupancy for Existing Code
+
+
+-----
+
 * [Maxwell: The Most Advanced CUDA GPU Ever Made](https://devblogs.nvidia.com/maxwell-most-advanced-cuda-gpu-ever-made/)
 
 > Each SMM provides eight texture units, one polymorph engine (geometry processing for graphics), and dedicated register file and shared memory.
@@ -67,9 +77,8 @@
 
 -----
 
-* [5 Things You Should Know About the New Maxwell GPU Architecture](https://devblogs.nvidia.com/5-things-you-should-know-about-new-maxwell-gpu-architecture/)
-
-1. The Heart of Maxwell: More Efficient Multiprocessors
+* [Understanding CUDA scheduling](https://devtalk.nvidia.com/default/topic/743377/understanding-cuda-scheduling/)
+* [How do nVIDIA CC 2.1 GPU warp schedulers issue 2 instructions at a time for a warp?](https://stackoverflow.com/questions/9886002/how-do-nvidia-cc-2-1-gpu-warp-schedulers-issue-2-instructions-at-a-time-for-a-wa)
 
 
 
