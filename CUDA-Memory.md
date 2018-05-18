@@ -77,6 +77,14 @@
 * [[!] Choosing Between Pinned and Non-Pinned Memory](https://www.cs.virginia.edu/~mwb7w/cuda_support/pinned_tradeoff.html)
 
 
+* [`cudaHostAlloc`](http://horacio9573.no-ip.org/cuda/group__CUDART__MEMORY_g15a3871f15f8c38f5b7190946845758c.html)
+
+### Max pinned memory size
+* [How To Increase Ulimit Values in Redhat Linux ?](https://www.unixarena.com/2013/12/how-to-increase-ulimit-values-in-redhat.html)
+* [Pinned memory limit](https://devtalk.nvidia.com/default/topic/883675/cuda-programming-and-performance/pinned-memory-limit/1)
+* [CUDA and pinned (page locked) memory not page locked at all?](https://stackoverflow.com/questions/26888890/cuda-and-pinned-page-locked-memory-not-page-locked-at-all)
+
+
 ## Mapped memory
 * The page-locked host memory can be mapped into the address space of the device using flag `cudaHostAllocMapped`
 * Hardware may not support this function
