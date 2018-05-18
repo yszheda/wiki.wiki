@@ -20,8 +20,18 @@
 
 
 ## Item 21. Always have comparison functions return false for equal values.
+> return value of a comparison function indicates whether one value precedes another in the sort order defined by that function. Equal values never precede one another, so comparison functions should always return false for equal values.
 
+> * For `set` and `map`: duplicate copies in containers
+> * For `multiset` and `multimap`: copies cannot be idetified by `equal_range`, which identifies a range of _equivalent_ values
 
+> Technically speaking, comparison functions used to sort associative containers must define a “strict weak ordering” over the objects they compare.
+> > Refer to Austern's 《Generic Programming and the STL》
+
+## Item 22. Avoid in-place key modification in set and multiset.
+> programs that attempt to change the value of a key in these containers won't compile, because the elements in an object of type `map<K, V>` or `multi-map<K, V>` are of type `pair<const K, V>`.
+
+> if you do change an element in a `set` or `multiset`, you must be sure not to change a _key part_ — a part of the element that affects the sortedness of the container.
 
 
 # Iterators
