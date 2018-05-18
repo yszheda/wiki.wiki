@@ -117,6 +117,9 @@ max mmap bytes   =          0
 * [How do I enable reverse debugging on a multi-threaded program?](https://stackoverflow.com/questions/7517236/how-do-i-enable-reverse-debugging-on-a-multi-threaded-program)
 * [reverse-step multithread error](https://stackoverflow.com/questions/6625486/reverse-step-multithread-error)
 
+* [gdb: 5.5.2 Non-Stop Mode](http://www.sourceware.org/gdb/onlinedocs/gdb/Non_002dStop-Mode.html#Non_002dStop-Mode)
+* [cuda-gdb hangs](https://devtalk.nvidia.com/default/topic/528726/cuda-gdb/cuda-gdb-hangs/)
+
 
 # Trouble-shooting
 ## Could not attach to process. If your uid matches the uid of the target process, check the setting of /proc/sys/kernel/yama/ptrace_scope, or try again as the root user.
