@@ -59,20 +59,38 @@
 > #### Improved Instruction Scheduling
 > As with SMX, each SMM has four warp schedulers, but unlike SMX, all core SMM functional units are assigned to a particular scheduler, with no shared units.
 > #### Increased Occupancy for Existing Code
+> The register file size and the maximum number of concurrent warps in SMM are the same as in SMX (64k 32-bit registers and 64 warps, respectively), as is the maximum number of registers per thread (255).
+>
+> However the maximum number of active thread blocks per multiprocessor has been doubled over SMX to 32, which should result in an automatic occupancy improvement for kernels that use small thread blocks of 64 or fewer threads (assuming available registers and shared memory are not the occupancy limiter).
+> #### Reduced Arithmetic Instruction Latency
+
+> ### 2. Larger, Dedicated Shared Memory
+> A significant improvement in SMM is that it provides 64KB of dedicated shared memory per SM—unlike Fermi and Kepler, which partitioned the 64KB of memory between L1 cache and shared memory. 
+
+> ### 3. Fast Shared Memory Atomics
+> Maxwell provides native shared memory atomic operations for 32-bit integers and native shared memory 32-bit and 64-bit compare-and-swap (CAS), which can be used to implement other atomic functions.
+
+> ### 4. Support for Dynamic Parallelism
 
 
 -----
 
 * [Maxwell: The Most Advanced CUDA GPU Ever Made](https://devblogs.nvidia.com/maxwell-most-advanced-cuda-gpu-ever-made/)
 
-> Each SMM provides eight texture units, one polymorph engine (geometry processing for graphics), and dedicated register file and shared memory.
+> ### SMM: The Maxwell Multiprocessor
+> SMM uses a quadrant-based design with four 32-core processing blocks each with a dedicated warp scheduler capable of dispatching two instructions per clock. Each SMM provides eight texture units, one polymorph engine (geometry processing for graphics), and dedicated register file and shared memory.
 
 > there are now specialized integer instructions that can accelerate pointer arithmetic. These instructions are most efficient when data structures are a power of two in size, and here’s a tip provided by the Maxwell Tuning Guide:
 > > Note: As was already the recommended best practice, signed arithmetic should be preferred over unsigned arithmetic wherever possible for best throughput on SMM. The C language standard places more restrictions on overflow behavior for unsigned math, limiting compiler optimization opportunities.
 
+> ### Larger, Dedicated Shared Memory (96KB)
+
+> ### Larger L2 Cache
+
 > ### Shared Memory Atomics
 > Maxwell introduces native shared memory atomic operations for 32-bit integers and native shared memory 32-bit and 64-bit compare-and-swap (CAS), which can be used to implement other atomic functions with reduced overhead compared to the Fermi and Kepler methods. This should make it much more efficient to implement things like list and stack data structures shared by the threads of a block.
 
+> ### More Active Thread Blocks Per SM
 > Maxwell increases the maximum active thread blocks per SM from 16 to 32. This should help improve occupancy of kernels running on small thread blocks (such as 64 threads per block).
 
 -----
