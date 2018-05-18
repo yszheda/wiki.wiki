@@ -3,6 +3,36 @@
 ## Item 8. Never create containers of auto_ptrs.
 
 
+# `vector` and `string`
+
+## Item 13. Prefer `vector` and `string` to dynamically allocated arrays.
+
+> Many string implementations employ reference counting behind the scenes. a strategy that eliminates some unnecessary memory allocations and copying of characters and that can improve performance for many applications.
+>
+> Sutter's article. "Optimizations That Aren't (In a Multithreaded World)"
+
+## Item 14. Use reserve to avoid unnecessary reallocations.
+
+For `vector` and `string`, growth is handled by doing the moral equivalent of a realloc whenever more space is needed.
+1. Allocate a new block of memory that is some multiple of the container's current capacity. In most implementations, `vector` and `string` capacities grow by a factor of two each time. i.e. their capacity is doubled each time the container must be expanded.
+2. Copy all the elements from the container's old memory into its new memory.
+3. Destroy the objects in the old memory.
+4. Deallocate the old memory.
+
+The reserve member function allows you to minimize the number of reallocations that must be performed, thus avoiding the costs of real location and iterator/pointer/reference invalidation.
+
+* `size()` tells you how many elements are in the container. It does not tell you how much memory the container has allocated for the elements it holds.
+* `capacity()` tells you how many elements the container can hold in the memory it has already allocated. This is how many total elements the container can hold in that memory, not how many more elements it can hold.
+* `resize(size_t n)` forces the container to change to n the number of elements it holds. After the call to `resize`, `size` will return n.
+* `reserve(size_t n)` forces the container to change its capacity to at least n. provided n is no less than the current size. (If n is less than the current capacity, vector ignores the call and does nothing, string may reduce its capacity to the maximum of size() and n. but the string's size definitely remains unchanged.)
+
+
+two common ways to use reserve to avoid unneeded reallocations:
+* The first is applicable when you know exactly or approximately how many elements will ultimately end up in your container.
+* The second way is to reserve the maximum space you could ever need. then, once you've added all your data, trim off any excess capacity.
+
+
+
 # Associative Containers
 ## Item 19. Understand the difference between equality and equivalence.
 > * Operationally, the notion of equality is based on `operator==`.
@@ -32,6 +62,65 @@
 > programs that attempt to change the value of a key in these containers won't compile, because the elements in an object of type `map<K, V>` or `multi-map<K, V>` are of type `pair<const K, V>`.
 
 > if you do change an element in a `set` or `multiset`, you must be sure not to change a _key part_ — a part of the element that affects the sortedness of the container.
+
+> * If portability is not a concern, you want to change the value of an element in a `set` or `multiset`, and your STL implementation will let you get away with it. go ahead and do it. Just be sure not to change a key part of the element, i.e., a part of the element that could affect the sortedness of the container.
+> * If you value portability, assume that the elements in `set`s and `multiset`s cannot be modified, at least not without a cast.
+
+
+## Item 23. Consider replacing associative containers with sorted vectors.
+
+> Bottom line: storing data in a sorted vector is likely to consume less memory than storing the same data in a standard associative container, and searching a sorted vector via binary search is likely to be faster than searching a standard associative container when page faults are taken into account.
+
+## Item 24. Choose carefully between map::operator[] and map-insert when efficiency is important.
+
+> `map::operator[]` is designed to facilitate "add or update" functionality.
+
+```cpp
+// ADD
+
+map<int, Widget> m;
+m[1] = 1.50;
+
+// is functionally equivalent to this
+typedef map<int, Widget> IntWidgetMap;
+pair<lntWidgetMap::iterator, bool> result = m.insert(lntWidgetMap::value_type(1, Widget()));
+result.first->second = 1.50;
+
+//-----//
+
+// we'd be better off replacing our use of operator[] (including its attendant construction plus assignment) with a straightforward call to insert
+m.insert(lntWidgetMap::value_type(1,1.50));
+```
+
+```cpp
+// UPDATE
+
+// use operator[] to update k's value to be v
+m[k] = v;
+
+// use insert to update k's value to be v
+// this costs us a pair constructor and destructor
+m.insert(IntWidgetMap::value_type(k, v)).first->second = v;
+```
+
+```cpp
+template<typename MapType, typename KeyArgType, typename ValueArgtype>
+typename MapType::iterator efficientAddOrUpdate(MapType& m,
+        const KeyArgType& k,
+        const ValueArgtype& v)
+{
+    typename MapType::iterator Ib = m.lower_bound(k);
+    if (lb != m.end() && !(m.key_comp()(k, lb->first))) {
+        lb->second = v;
+        return Ib;
+    } else {
+        typedef typename MapType::value_type MVT;
+        return m.insert(lb, MVT(k, v));
+    }
+}
+```
+
+## Item 25. Familiarize yourself with the nonstandard hashed containers.
 
 
 # Iterators
