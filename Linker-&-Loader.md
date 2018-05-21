@@ -41,3 +41,4 @@ scanelf -l -s _ZN6Kopete6Global10PropertiesC2Ev | grep _ZN6Kopete6Global10Proper
 
 # `dlopen` / `dlclose`
 * [C++: dlclose doesn't unload the shared library](https://stackoverflow.com/questions/8792363/c-dlclose-doesnt-unload-the-shared-library)
+* [Preventing a DLL (or shared library) from being unloaded](https://forums.ni.com/t5/LabVIEW/Preventing-a-DLL-or-shared-library-from-being-unloaded/td-p/2167886)
