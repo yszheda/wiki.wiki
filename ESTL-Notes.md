@@ -32,6 +32,30 @@ two common ways to use reserve to avoid unneeded reallocations:
 * The second way is to reserve the maximum space you could ever need. then, once you've added all your data, trim off any excess capacity.
 
 
+## Item 15. Be aware of variations in string implementations.
+// TODO
+
+
+## Item 16. Know how to pass vector and string data to legacy APIs.
+
+```cpp
+vector<int> v;
+
+void doSomething(const int* pInts, size_t numlnts);
+
+if (!v.empty()) {
+    doSomething(&v[0], v.size());
+}
+```
+
+
+```cpp
+string s;
+
+void doSomething(const char *pString);
+
+doSomething(s.c_str());
+```
 
 # Associative Containers
 ## Item 19. Understand the difference between equality and equivalence.
