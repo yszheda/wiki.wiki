@@ -219,6 +219,9 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 * https://github.com/opencv/opencv/issues/7816
 * https://github.com/BVLC/caffe/issues/6281
 * [cudaErrorCudartUnloading (error 29) due to “driver shutting down”](https://stackoverflow.com/questions/40979060/cudaerrorcudartunloading-error-29-due-to-driver-shutting-down)
+* [freeing kernel memory leaked by nvidia driver](https://superuser.com/questions/1062929/freeing-kernel-memory-leaked-by-nvidia-driver)
+
+
 
 ## CUDA error 10 "invalid device ordinal" (when using `cudaMemAdvise`)
 
