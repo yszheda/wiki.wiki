@@ -220,7 +220,8 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 * https://github.com/BVLC/caffe/issues/6281
 * [cudaErrorCudartUnloading (error 29) due to “driver shutting down”](https://stackoverflow.com/questions/40979060/cudaerrorcudartunloading-error-29-due-to-driver-shutting-down)
 * [freeing kernel memory leaked by nvidia driver](https://superuser.com/questions/1062929/freeing-kernel-memory-leaked-by-nvidia-driver)
-
+* [CUDA de-initialization](https://github.com/kaldi-asr/kaldi/issues/2178)
+* [出现这个错误是在程序成功运行之后出现的，也就是说，所有的功能可以正常实现，最后报了这个错误。经过不断尝试，找到原因由于加载模型时。这些变量定义全局变量，导致上面的问题。详细原因暂时没有思路。](https://blog.csdn.net/jobbofhe/article/details/79386160)
 
 
 ## CUDA error 10 "invalid device ordinal" (when using `cudaMemAdvise`)
