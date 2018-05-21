@@ -145,3 +145,38 @@ static const char *_cudaGetErrorEnum(cufftResult error)
 * [TensorRT 3.0在Jetson TX2部署实战](https://zhuanlan.zhihu.com/p/36207779)
 * [高性能深度学习支持引擎实战——TensorRT](https://yq.aliyun.com/articles/580307?utm_content=m_46063)
 * [入门必读！一堂来自NVIDIA的深度学习公开课](http://baijiahao.baidu.com/s?id=1562762102523402&wfr=spider&for=pc)
+
+
+# static link CUDA libs
+
+* [How to link host code with a static CUDA library after separable compilation?](https://stackoverflow.com/questions/16289086/how-to-link-host-code-with-a-static-cuda-library-after-separable-compilation)
+
+cuDNN静态链接CMake范例：
+```
+target_link_libraries(${OUTPUT_LIBRARY_NAME}
+    dl
+    rt
+    pthread
+    /usr/local/cuda/lib64/libcurand_static.a
+    /usr/local/cuda/lib64/libcublas_static.a
+    /usr/local/cuda/lib64/libcudnn_static.a
+    /usr/local/cuda/lib64/libculibos.a
+    /usr/local/cuda/lib64/libcudart_static.a
+    )
+```
+
+
+## undefined reference to `culibosInit'
+* `culibos`
+* [CUDNN Static Linking Error](https://devtalk.nvidia.com/default/topic/1032775/cuda-programming-and-performance/cudnn-static-linking-error/post/5254368/)
+
+## undefined reference to `shm_unlink' / undefined reference to `shm_open'
+* `-lrt`
+* [undefined reference 'shm_open', already add -lrt flag here](https://stackoverflow.com/questions/9923495/undefined-reference-shm-open-already-add-lrt-flag-here)
+## undefined reference to `__cudaUnregisterFatBinary'
+* `libcudart_static.a`在其他CUDA lib后面链接
+* [CUDA 6.0 Linking error: undefined reference to `__cudaUnregisterFatBinary'](https://stackoverflow.com/questions/23936170/cuda-6-0-linking-error-undefined-reference-to-cudaunregisterfatbinary)
+## undefined reference to `dlopen'
+* `-ldl`
+* [How do I deal with “undefined reference to dlopen” errors while compiling and using OpenFST on Ubuntu?](https://askubuntu.com/questions/454443/how-do-i-deal-with-undefined-reference-to-dlopen-errors-while-compiling-and-us)
+* [Linux c++ error: undefined reference to 'dlopen'](https://stackoverflow.com/questions/956640/linux-c-error-undefined-reference-to-dlopen)
