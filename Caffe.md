@@ -117,3 +117,19 @@ sudo ln /dev/null /dev/raw1394
 
 ## classification.o: undefined reference to symbol '_ZN2cv6imreadERKNS_6StringEi'
 * USE OpenCV 3
+
+## Check failed: registry.count(type) == 1 (0 vs. 1) Unknown layer type: Input (known types: )
+
+
+* [Can't build as a library #2799](https://github.com/BVLC/caffe/issues/2799)
+
+```
+-Wl,--whole-archive libcaffe.a -Wl,--no-whole-archive
+```
+
+* [C++ global variable not initialized when linked through static libraries, but OK when compiled with source](https://stackoverflow.com/questions/9459980/c-global-variable-not-initialized-when-linked-through-static-libraries-but-ok)
+* [How to solve Unknown layer type in Caffe IOS.?](https://stackoverflow.com/questions/31218110/how-to-solve-unknown-layer-type-in-caffe-ios)
+
+### CMake
+* [C/cmake - how to add a linker flag to an (unused) library when the library is specified in TARGET_LINK_LIBRARIES?](https://stackoverflow.com/questions/17470350/c-cmake-how-to-add-a-linker-flag-to-an-unused-library-when-the-library-is-sp)
+* [specifying link flags for only one static lib while linking executable](https://stackoverflow.com/questions/5693405/specifying-link-flags-for-only-one-static-lib-while-linking-executable)
