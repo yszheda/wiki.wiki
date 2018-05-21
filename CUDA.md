@@ -230,6 +230,8 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 * [cuda call fails in destructor](https://stackoverflow.com/questions/35815597/cuda-call-fails-in-destructor)
 * [CUDA streams destruction and CudaDeviceReset](https://stackoverflow.com/questions/16979982/cuda-streams-destruction-and-cudadevicereset/16982503?noredirect=1#comment24536013_16982503)
 
+* [Proper use of cudaDeviceReset()](https://stackoverflow.com/questions/11608350/proper-use-of-cudadevicereset)
+
 * [Trouble launching CUDA kernels from static initialization code](https://stackoverflow.com/questions/24869167/trouble-launching-cuda-kernels-from-static-initialization-code/24883665#24883665)
 
 > There is an internally generated routine (__cudaRegisterFatBinary) which must be run to load and register kernels, textures and statically defined device symbols contained in the fatbin payload of any runtime API program with the CUDA driver API before the kernel can be called without error. 
