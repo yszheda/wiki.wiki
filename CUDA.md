@@ -222,6 +222,12 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 * [freeing kernel memory leaked by nvidia driver](https://superuser.com/questions/1062929/freeing-kernel-memory-leaked-by-nvidia-driver)
 * [CUDA de-initialization](https://github.com/kaldi-asr/kaldi/issues/2178)
 * [出现这个错误是在程序成功运行之后出现的，也就是说，所有的功能可以正常实现，最后报了这个错误。经过不断尝试，找到原因由于加载模型时。这些变量定义全局变量，导致上面的问题。详细原因暂时没有思路。](https://blog.csdn.net/jobbofhe/article/details/79386160)
+* [Ubuntu挂起后cuda和GPU不能使用，运行a = mx.nd.array([1,2,3], mx.gpu())就报错e == cudaErrorCudartUnloading，必须重启，有人遇到过吗？](https://discuss.gluon.ai/t/topic/3340)
+* [Trace for function name from the output of cuda-memcheck](https://php.wekeepcoding.com/article/14472884/Trace+for+function+name+from+the+output+of+cuda-memcheck)
+* [cudaError_t 77 : "an illegal memory access was encountered" returned from 'cudaFree(p.first.pointer)'](https://groups.google.com/forum/#!topic/kaldi-help/czhQcr-PV-E)
+
+
+
 
 
 ## CUDA error 10 "invalid device ordinal" (when using `cudaMemAdvise`)
