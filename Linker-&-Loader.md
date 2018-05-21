@@ -35,3 +35,9 @@ readelf -Ws /usr/lib/blah.so
 ```
 scanelf -l -s _ZN6Kopete6Global10PropertiesC2Ev | grep _ZN6Kopete6Global10PropertiesC2Ev
 ```
+
+# exit / `atexit` / `__run_exit_handlers`
+* [What would you use an exit handler for?](https://stackoverflow.com/questions/7262300/what-would-you-use-an-exit-handler-for)
+
+# `dlopen` / `dlclose`
+* [C++: dlclose doesn't unload the shared library](https://stackoverflow.com/questions/8792363/c-dlclose-doesnt-unload-the-shared-library)
