@@ -125,6 +125,12 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 * [Correct place to use cudaSetDeviceFlags?](https://stackoverflow.com/questions/47175958/correct-place-to-use-cudasetdeviceflags)
 
 
+# `__cudaRegisterFatBinary`
+* [what are the parameters for __cudaRegisterFatBinary and __cudaRegisterFunction functions?](https://stackoverflow.com/questions/6392407/what-are-the-parameters-for-cudaregisterfatbinary-and-cudaregisterfunction-f)
+
+
+
+
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
 * https://stackoverflow.com/questions/6153035/cuda-fails-when-freeing-memory-after-kernel-execution-error
