@@ -221,7 +221,7 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 * [CUDA - Using __constant__ variables and cudaMemcpyFromSymbol](https://stackoverflow.com/questions/35110540/cuda-using-constant-variables-and-cudamemcpyfromsymbol)
 * [__constant__ memory which is device-side only (avoiding cudaMemcpyToSymbol)](https://devtalk.nvidia.com/default/topic/1014292/cuda-programming-and-performance/__constant__-memory-which-is-device-side-only-avoiding-cudamemcpytosymbol-/)
 
-## Program hit cudaErrorCudartUnloading (error 29) due to "driver shutting down" on CUDA API call to cudaFree.
+## `Program hit cudaErrorCudartUnloading (error 29) due to "driver shutting down" on CUDA API call to cudaFree.`
 * https://github.com/opencv/opencv/issues/7816
 * https://github.com/BVLC/caffe/issues/6281
 * [cudaErrorCudartUnloading (error 29) due to “driver shutting down”](https://stackoverflow.com/questions/40979060/cudaerrorcudartunloading-error-29-due-to-driver-shutting-down)
@@ -246,6 +246,12 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 
 * [Global static destructors called when a dynamic library is unloaded?](http://compgroups.net/comp.lang.c++.moderated/global-static-destructors-called-when/363808)
 
+* https://github.com/NVlabs/SASSI/issues/4
+
+
+
+* [CUDA: Why is it not possible to define static global member functions?](https://stackoverflow.com/questions/18551859/cuda-why-is-it-not-possible-to-define-static-global-member-functions)
+* [Why is there no support for static class members?](https://devtalk.nvidia.com/default/topic/573203/why-is-there-no-support-for-static-class-members-/?offset=4)
 
 ## CUDA error 10 "invalid device ordinal" (when using `cudaMemAdvise`)
 
