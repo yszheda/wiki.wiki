@@ -222,6 +222,25 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 * [__constant__ memory which is device-side only (avoiding cudaMemcpyToSymbol)](https://devtalk.nvidia.com/default/topic/1014292/cuda-programming-and-performance/__constant__-memory-which-is-device-side-only-avoiding-cudamemcpytosymbol-/)
 
 ## `Program hit cudaErrorCudartUnloading (error 29) due to "driver shutting down" on CUDA API call to cudaFree.`
+
+```cpp
+
+  int gpu_num;
+  cudaError_t err = cudaGetDeviceCount(&gpu_num);
+  if (err == cudaErrorCudartUnloading) {
+      return;
+  }
+
+  std::call_once(flag, []() {
+    std::atexit([](){
+      // Call CUDA APIs to clean up
+    });
+  });
+
+```
+
+
+
 * https://github.com/opencv/opencv/issues/7816
 * https://github.com/BVLC/caffe/issues/6281
 * [cudaErrorCudartUnloading (error 29) due to “driver shutting down”](https://stackoverflow.com/questions/40979060/cudaerrorcudartunloading-error-29-due-to-driver-shutting-down)
