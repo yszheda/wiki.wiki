@@ -40,5 +40,11 @@ scanelf -l -s _ZN6Kopete6Global10PropertiesC2Ev | grep _ZN6Kopete6Global10Proper
 * [What would you use an exit handler for?](https://stackoverflow.com/questions/7262300/what-would-you-use-an-exit-handler-for)
 
 # `dlopen` / `dlclose`
+* https://linux.die.net/man/3/dlopen
+
 * [C++: dlclose doesn't unload the shared library](https://stackoverflow.com/questions/8792363/c-dlclose-doesnt-unload-the-shared-library)
 * [Preventing a DLL (or shared library) from being unloaded](https://forums.ni.com/t5/LabVIEW/Preventing-a-DLL-or-shared-library-from-being-unloaded/td-p/2167886)
+
+* [What exactly does `-rdynamic` do and when exactly is it needed?](https://stackoverflow.com/questions/36692315/what-exactly-does-rdynamic-do-and-when-exactly-is-it-needed)
+
+* http://www.tldp.org/HOWTO/Program-Library-HOWTO/dl-libraries.html
