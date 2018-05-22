@@ -102,8 +102,12 @@ sudo ln /dev/null /dev/raw1394
 ## cannot find -lopenblas
 * [“/usr/bin/ld: cannot find -lopenblas” error in Caffe compilation](https://stackoverflow.com/questions/32353509/usr-bin-ld-cannot-find-lopenblas-error-in-caffe-compilation)
 
-## Check failed: status == CUDNN_STATUS_SUCCESS (8 vs. 0) CUDNN_STATUS_EXECUTION_FAILED
+## `Check failed: status == CUDNN_STATUS_SUCCESS (8 vs. 0) CUDNN_STATUS_EXECUTION_FAILED`
 * https://github.com/BVLC/caffe/issues/2197
+
+## `Program hit cudaErrorCudartUnloading (error 29) due to "driver shutting down" on CUDA API call to cudaFree.`
+* https://github.com/BVLC/caffe/issues/6281
+
 
 ## CUDA: invalid device ordinal
 * [CUDA: invalid device ordinal](https://stackoverflow.com/questions/22175825/cuda-invalid-device-ordinal)
@@ -121,7 +125,7 @@ sudo ln /dev/null /dev/raw1394
 ## static library
 * [linux下用cmake对caffe静态编译时-static-libstdc++参数无效的问题](https://cloud.tencent.com/developer/article/1011595)
 
-## Check failed: registry.count(type) == 1 (0 vs. 1) Unknown layer type: Input (known types: )
+## `Check failed: registry.count(type) == 1 (0 vs. 1) Unknown layer type: Input (known types: )`
 
 
 * [Can't build as a library #2799](https://github.com/BVLC/caffe/issues/2799)
