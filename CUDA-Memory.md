@@ -332,3 +332,7 @@ float data = shared[BaseIndex + s * tid];
 * [Is there a CUDA smart pointer?](https://stackoverflow.com/questions/16509414/is-there-a-cuda-smart-pointer)
 * https://github.com/dzitkowskik/CUDA-smart-pointers
 * [How to check where pointers lead](https://devtalk.nvidia.com/default/topic/410771/how-to-check-where-pointers-lead/)
+
+# `cudaMemset`
+* [Is cudaMemset actually "asynchronous"?](https://devtalk.nvidia.com/default/topic/908431/cuda-programming-and-performance/is-cudamemset-actually-quot-asynchronous-quot-/)
+* ["unspecified launch failure" but "No CUDA-MEMCHECK"](https://devtalk.nvidia.com/default/topic/908210/?comment=4772387)
