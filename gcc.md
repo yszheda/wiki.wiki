@@ -29,6 +29,9 @@
 * [getting error “recompile with -fPIC”](https://superuser.com/questions/557884/getting-error-recompile-with-fpic)
 * [how to recompile with -fPIC](https://stackoverflow.com/questions/13812185/how-to-recompile-with-fpic)
 
+# `-rdynamic`
+* [How would a loaded library function call a symbol in the main application?](https://stackoverflow.com/questions/392416/how-would-a-loaded-library-function-call-a-symbol-in-the-main-application)
+
 
 # `-march`
 * [gcc Manual: 3.17.16 Intel 386 and AMD x86-64 Options](https://gcc.gnu.org/onlinedocs/gcc-4.8.5/gcc/i386-and-x86-64-Options.html#i386-and-x86-64-Options)
