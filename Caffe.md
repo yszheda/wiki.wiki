@@ -118,6 +118,9 @@ sudo ln /dev/null /dev/raw1394
 ## classification.o: undefined reference to symbol '_ZN2cv6imreadERKNS_6StringEi'
 * USE OpenCV 3
 
+## static library
+* [linux下用cmake对caffe静态编译时-static-libstdc++参数无效的问题](https://cloud.tencent.com/developer/article/1011595)
+
 ## Check failed: registry.count(type) == 1 (0 vs. 1) Unknown layer type: Input (known types: )
 
 
