@@ -249,7 +249,7 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 * [Global static destructors called when a dynamic library is unloaded?](http://compgroups.net/comp.lang.c++.moderated/global-static-destructors-called-when/363808)
 
 * https://github.com/NVlabs/SASSI/issues/4
-
+* https://github.com/arrayfire/arrayfire/pull/170
 
 
 * [CUDA: Why is it not possible to define static global member functions?](https://stackoverflow.com/questions/18551859/cuda-why-is-it-not-possible-to-define-static-global-member-functions)
