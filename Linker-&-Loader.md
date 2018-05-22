@@ -60,3 +60,6 @@ scanelf -l -s _ZN6Kopete6Global10PropertiesC2Ev | grep _ZN6Kopete6Global10Proper
 * [What is the use of _start() in C?](https://stackoverflow.com/questions/29694564/what-is-the-use-of-start-in-c)
 * [Compiling without libc](https://stackoverflow.com/questions/2548486/compiling-without-libc)
 * [A Whirlwind Tutorial on Creating Really Teensy ELF Executables for Linux](http://www.muppetlabs.com/~breadbox/software/tiny/teensy.html)
+
+# Trouble shooting
+## failed to map segment from shared object: Operation not permitted
