@@ -45,6 +45,7 @@ scanelf -l -s _ZN6Kopete6Global10PropertiesC2Ev | grep _ZN6Kopete6Global10Proper
 
 # exit / `atexit` / `__run_exit_handlers`
 * [What would you use an exit handler for?](https://stackoverflow.com/questions/7262300/what-would-you-use-an-exit-handler-for)
+* [When is a function registered with atexit() called](https://stackoverflow.com/questions/13586451/when-is-a-function-registered-with-atexit-called)
 
 # `dlopen` / `dlclose`
 * https://linux.die.net/man/3/dlopen
