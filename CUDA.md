@@ -240,6 +240,8 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 
 * [When cuda driver will be unloaded in cuda program?](https://devtalk.nvidia.com/default/topic/922654/when-cuda-driver-will-be-unloaded-in-cuda-program-/)
 
+* [Cuda Run time library unload](https://devtalk.nvidia.com/default/topic/1019780/?comment=5191690)
+
 * [Trouble launching CUDA kernels from static initialization code](https://stackoverflow.com/questions/24869167/trouble-launching-cuda-kernels-from-static-initialization-code/24883665#24883665)
 
 > There is an internally generated routine (__cudaRegisterFatBinary) which must be run to load and register kernels, textures and statically defined device symbols contained in the fatbin payload of any runtime API program with the CUDA driver API before the kernel can be called without error. 
