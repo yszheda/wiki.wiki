@@ -280,6 +280,8 @@ $ git push origin :refs/heads/v2.0
 
 == Submodule ==
 
+* [https://yq.aliyun.com/articles/27002 Git Submodule使用完整教程]
+
 === Remove Submodule ===
 
 1. Delete the relevant section from the `.gitmodules` file.
