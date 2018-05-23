@@ -244,8 +244,9 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 
 ### CUDA APIs within destructor
 
-* [cuda call fails in destructor](https://stackoverflow.com/questions/35815597/cuda-call-fails-in-destructor)
+* [When cuda driver will be unloaded in cuda program?](https://devtalk.nvidia.com/default/topic/922654/when-cuda-driver-will-be-unloaded-in-cuda-program-/)
 
+* [cuda call fails in destructor](https://stackoverflow.com/questions/35815597/cuda-call-fails-in-destructor)
 > From _community wiki_
 >
 > Your code is unknowingly relying on undefined behaviour (the order of destruction of translation unit objects) and there is no real workaround other than to explicitly control and lifespan of objects containing CUDA runtime API calls in their destructor, or simply avoid using those API calls in destructors altogether.
@@ -260,19 +261,19 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 >
 > To be clear, I should have said "The placement of CUDA calls in constructors and destructors of a global object outside of main scope will lead to problematic behavior. " Use of CUDA in other class methods may be possible (assuming e.g these methods don't get called by constructors/destructors, etc.)
 
-
-
-* [CUDA streams destruction and CudaDeviceReset](https://stackoverflow.com/questions/16979982/cuda-streams-destruction-and-cudadevicereset/16982503?noredirect=1#comment24536013_16982503)
-
-* [Proper use of cudaDeviceReset()](https://stackoverflow.com/questions/11608350/proper-use-of-cudadevicereset)
-
-* [When cuda driver will be unloaded in cuda program?](https://devtalk.nvidia.com/default/topic/922654/when-cuda-driver-will-be-unloaded-in-cuda-program-/)
-
-* [Cuda Run time library unload](https://devtalk.nvidia.com/default/topic/1019780/?comment=5191690)
-
 * [Trouble launching CUDA kernels from static initialization code](https://stackoverflow.com/questions/24869167/trouble-launching-cuda-kernels-from-static-initialization-code/24883665#24883665)
 
-> There is an internally generated routine (__cudaRegisterFatBinary) which must be run to load and register kernels, textures and statically defined device symbols contained in the fatbin payload of any runtime API program with the CUDA driver API before the kernel can be called without error. 
+> From _talonmies_
+>
+> There is an internally generated routine (__cudaRegisterFatBinary) which must be run to load and register kernels, textures and statically defined device symbols contained in the fatbin payload of any runtime API program with the CUDA driver API before the kernel can be called without error.
+
+* [Cuda Run time library unload](https://devtalk.nvidia.com/default/topic/1019780/?comment=5191690)
+> For instance, can I have my class maintain certain variables/handles that will force cuda run time library to stay loaded.
+>
+> No. It is a bad design practice to put calls to the CUDA runtime API in constructors that may run before main and destructors that may run after main.
+
+
+* [Proper use of cudaDeviceReset()](https://stackoverflow.com/questions/11608350/proper-use-of-cudadevicereset)
 
 -----
 
@@ -286,9 +287,19 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 ### Do not call CUDA API in dctor of static/global classes
 * [CUDA de-initialization](https://github.com/kaldi-asr/kaldi/issues/2178)
 
-
 ### skip checking `cudaErrorCudartUnloading`
 * https://github.com/arrayfire/arrayfire/pull/170
+
+### Have a seperate de-initialisation / finalize method which calls CUDA API
+
+* [CUDA streams destruction and CudaDeviceReset](https://stackoverflow.com/questions/16979982/cuda-streams-destruction-and-cudadevicereset/16982503?noredirect=1#comment24536013_16982503)
+> From _talonmies_
+>
+> The obvious answer is don't put CUDA API calls in the destructor. In your class you have an explicit intialisation method not called through the constructor, so why not have an explicit de-initialisation method as well? That way scope becomes a non-issue
+
+
+* https://github.com/apache/incubator-mxnet/issues/4219
+* * `MXNotifyShutdown` (https://github.com/apache/incubator-mxnet/blob/master/src/c_api/c_api.cc)
 
 
 ### register exit function after CUDA driver is loaded
