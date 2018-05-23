@@ -39,3 +39,6 @@
 
 # Linux
 * [Linux下用文件IO的方式操作GPIO（/sys/class/gpio）](http://blog.sina.com.cn/s/blog_7880d3350102w2um.html)
+
+## udev
+* [Allow non-root user to read/write /dev files](https://unix.stackexchange.com/questions/111593/allow-non-root-user-to-read-write-dev-files)
