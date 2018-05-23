@@ -223,6 +223,76 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 
 ## `Program hit cudaErrorCudartUnloading (error 29) due to "driver shutting down" on CUDA API call to cudaFree.`
 
+### related bug reports
+* https://github.com/BVLC/caffe/issues/6281
+* [cudaErrorCudartUnloading (error 29) due to “driver shutting down”](https://stackoverflow.com/questions/40979060/cudaerrorcudartunloading-error-29-due-to-driver-shutting-down)
+* https://github.com/opencv/opencv/issues/7816
+
+* [出现这个错误是在程序成功运行之后出现的，也就是说，所有的功能可以正常实现，最后报了这个错误。经过不断尝试，找到原因由于加载模型时。这些变量定义全局变量，导致上面的问题。详细原因暂时没有思路。](https://blog.csdn.net/jobbofhe/article/details/79386160)
+
+* [Trace for function name from the output of cuda-memcheck](https://php.wekeepcoding.com/article/14472884/Trace+for+function+name+from+the+output+of+cuda-memcheck)
+
+* https://github.com/NVlabs/SASSI/issues/4
+
+-----
+
+* [freeing kernel memory leaked by nvidia driver](https://superuser.com/questions/1062929/freeing-kernel-memory-leaked-by-nvidia-driver)
+
+* [Ubuntu挂起后cuda和GPU不能使用，运行a = mx.nd.array([1,2,3], mx.gpu())就报错e == cudaErrorCudartUnloading，必须重启，有人遇到过吗？](https://discuss.gluon.ai/t/topic/3340)
+
+* [cudaError_t 77 : "an illegal memory access was encountered" returned from 'cudaFree(p.first.pointer)'](https://groups.google.com/forum/#!topic/kaldi-help/czhQcr-PV-E)
+
+### CUDA APIs within destructor
+
+* [cuda call fails in destructor](https://stackoverflow.com/questions/35815597/cuda-call-fails-in-destructor)
+
+> From _community wiki_
+>
+> Your code is unknowingly relying on undefined behaviour (the order of destruction of translation unit objects) and there is no real workaround other than to explicitly control and lifespan of objects containing CUDA runtime API calls in their destructor, or simply avoid using those API calls in destructors altogether.
+>
+> In detail:
+>
+> The CUDA front end invoked by nvcc silently adds a lot of boilerplate code and translation unit scope objects which perform CUDA context setup and teardown. That code must run before any API calls which rely on a CUDA context can be executed. If your object containing CUDA runtime API calls in its destructor invokes the API after the context is torn down, your code may fail with a runtime error. C++ doesn't define the order of destruction when objects fall out of scope. Your singleton or object needs to be destroyed before the CUDA context is torn down, but there is no guarantee that will occur. This is effectively undefined behaviour.
+
+> From _Robert Crovella_
+>
+> The placement of CUDA calls in a global object outside of main scope will lead to problematic behavior. See [here](https://stackoverflow.com/questions/24869167/trouble-launching-cuda-kernels-from-static-initialization-code). Although that description mostly focuses on kernel calls in such a class/object, the hazard applies to any CUDA call, as you have discovered.
+>
+> To be clear, I should have said "The placement of CUDA calls in constructors and destructors of a global object outside of main scope will lead to problematic behavior. " Use of CUDA in other class methods may be possible (assuming e.g these methods don't get called by constructors/destructors, etc.)
+
+
+
+* [CUDA streams destruction and CudaDeviceReset](https://stackoverflow.com/questions/16979982/cuda-streams-destruction-and-cudadevicereset/16982503?noredirect=1#comment24536013_16982503)
+
+* [Proper use of cudaDeviceReset()](https://stackoverflow.com/questions/11608350/proper-use-of-cudadevicereset)
+
+* [When cuda driver will be unloaded in cuda program?](https://devtalk.nvidia.com/default/topic/922654/when-cuda-driver-will-be-unloaded-in-cuda-program-/)
+
+* [Cuda Run time library unload](https://devtalk.nvidia.com/default/topic/1019780/?comment=5191690)
+
+* [Trouble launching CUDA kernels from static initialization code](https://stackoverflow.com/questions/24869167/trouble-launching-cuda-kernels-from-static-initialization-code/24883665#24883665)
+
+> There is an internally generated routine (__cudaRegisterFatBinary) which must be run to load and register kernels, textures and statically defined device symbols contained in the fatbin payload of any runtime API program with the CUDA driver API before the kernel can be called without error. 
+
+-----
+
+* [Global static destructors called when a dynamic library is unloaded?](http://compgroups.net/comp.lang.c++.moderated/global-static-destructors-called-when/363808)
+* [CUDA: Why is it not possible to define static global member functions?](https://stackoverflow.com/questions/18551859/cuda-why-is-it-not-possible-to-define-static-global-member-functions)
+* [Why is there no support for static class members?](https://devtalk.nvidia.com/default/topic/573203/why-is-there-no-support-for-static-class-members-/?offset=4)
+
+
+## Solutions
+
+### Do not call CUDA API in dctor of static/global classes
+* [CUDA de-initialization](https://github.com/kaldi-asr/kaldi/issues/2178)
+
+
+### skip checking `cudaErrorCudartUnloading`
+* https://github.com/arrayfire/arrayfire/pull/170
+
+
+### register exit function after CUDA driver is loaded
+
 ```cpp
 
   int gpu_num;
@@ -241,38 +311,6 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 
 
 
-* https://github.com/opencv/opencv/issues/7816
-* https://github.com/BVLC/caffe/issues/6281
-* [cudaErrorCudartUnloading (error 29) due to “driver shutting down”](https://stackoverflow.com/questions/40979060/cudaerrorcudartunloading-error-29-due-to-driver-shutting-down)
-* [freeing kernel memory leaked by nvidia driver](https://superuser.com/questions/1062929/freeing-kernel-memory-leaked-by-nvidia-driver)
-* [CUDA de-initialization](https://github.com/kaldi-asr/kaldi/issues/2178)
-* [出现这个错误是在程序成功运行之后出现的，也就是说，所有的功能可以正常实现，最后报了这个错误。经过不断尝试，找到原因由于加载模型时。这些变量定义全局变量，导致上面的问题。详细原因暂时没有思路。](https://blog.csdn.net/jobbofhe/article/details/79386160)
-* [Ubuntu挂起后cuda和GPU不能使用，运行a = mx.nd.array([1,2,3], mx.gpu())就报错e == cudaErrorCudartUnloading，必须重启，有人遇到过吗？](https://discuss.gluon.ai/t/topic/3340)
-* [Trace for function name from the output of cuda-memcheck](https://php.wekeepcoding.com/article/14472884/Trace+for+function+name+from+the+output+of+cuda-memcheck)
-* [cudaError_t 77 : "an illegal memory access was encountered" returned from 'cudaFree(p.first.pointer)'](https://groups.google.com/forum/#!topic/kaldi-help/czhQcr-PV-E)
-
-### CUDA APIs within destructor
-* [cuda call fails in destructor](https://stackoverflow.com/questions/35815597/cuda-call-fails-in-destructor)
-* [CUDA streams destruction and CudaDeviceReset](https://stackoverflow.com/questions/16979982/cuda-streams-destruction-and-cudadevicereset/16982503?noredirect=1#comment24536013_16982503)
-
-* [Proper use of cudaDeviceReset()](https://stackoverflow.com/questions/11608350/proper-use-of-cudadevicereset)
-
-* [When cuda driver will be unloaded in cuda program?](https://devtalk.nvidia.com/default/topic/922654/when-cuda-driver-will-be-unloaded-in-cuda-program-/)
-
-* [Cuda Run time library unload](https://devtalk.nvidia.com/default/topic/1019780/?comment=5191690)
-
-* [Trouble launching CUDA kernels from static initialization code](https://stackoverflow.com/questions/24869167/trouble-launching-cuda-kernels-from-static-initialization-code/24883665#24883665)
-
-> There is an internally generated routine (__cudaRegisterFatBinary) which must be run to load and register kernels, textures and statically defined device symbols contained in the fatbin payload of any runtime API program with the CUDA driver API before the kernel can be called without error. 
-
-* [Global static destructors called when a dynamic library is unloaded?](http://compgroups.net/comp.lang.c++.moderated/global-static-destructors-called-when/363808)
-
-* https://github.com/NVlabs/SASSI/issues/4
-* https://github.com/arrayfire/arrayfire/pull/170
-
-
-* [CUDA: Why is it not possible to define static global member functions?](https://stackoverflow.com/questions/18551859/cuda-why-is-it-not-possible-to-define-static-global-member-functions)
-* [Why is there no support for static class members?](https://devtalk.nvidia.com/default/topic/573203/why-is-there-no-support-for-static-class-members-/?offset=4)
 
 ## CUDA error 10 "invalid device ordinal" (when using `cudaMemAdvise`)
 
