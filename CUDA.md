@@ -281,6 +281,10 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 * [CUDA: Why is it not possible to define static global member functions?](https://stackoverflow.com/questions/18551859/cuda-why-is-it-not-possible-to-define-static-global-member-functions)
 * [Why is there no support for static class members?](https://devtalk.nvidia.com/default/topic/573203/why-is-there-no-support-for-static-class-members-/?offset=4)
 
+## loaded shared lib
+* /lib64/libcuda.so
+* /lib64/libnvidia-fatbinaryloader.so
+
 
 ## Solutions
 
