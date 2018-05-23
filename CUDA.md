@@ -309,19 +309,12 @@ template <> void cpp_axpy<double>(double* x, double* y, int len) { axpy(x,y,len)
 ### register exit function after CUDA driver is loaded
 
 ```cpp
+int gpu_num;
+cudaError_t err = cudaGetDeviceCount(&gpu_num);
 
-  int gpu_num;
-  cudaError_t err = cudaGetDeviceCount(&gpu_num);
-  if (err == cudaErrorCudartUnloading) {
-      return;
-  }
-
-  std::call_once(flag, []() {
-    std::atexit([](){
-      // Call CUDA APIs to clean up
-    });
-  });
-
+std::atexit([](){
+    // Call CUDA APIs to clean up
+});
 ```
 
 
