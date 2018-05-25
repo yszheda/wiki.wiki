@@ -2,6 +2,16 @@
 * https://github.com/wuye9036/CppTemplateTutorial
 
 
+
+
+# Program initialization / exit
+* http://en.cppreference.com/w/cpp/language/storage_duration
+* http://en.cppreference.com/w/cpp/utility/program/exit
+## `std::atexit`
+* http://en.cppreference.com/w/cpp/utility/program/atexit
+* https://stackoverflow.com/questions/10702980/atexit-function
+
+
 # `istreambuf_iterator`
 ```
 std::ifstream stream("mona-lisa.raw", std::ios::in | std::ios::binary);
@@ -179,6 +189,7 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 
 # `std::function`
 * http://zh.cppreference.com/w/cpp/utility/functional/function
+
 
 -----
 
