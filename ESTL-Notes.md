@@ -1,3 +1,10 @@
+# Containers
+
+## Item 4. Call `empty` instead of checking `size()` against zero.
+> `empty` is a constant-time operation for all standard containers, but for some `list` implementations, `size` takes linear time.
+
+## Item 5. Prefer range member functions to their single-element counterparts.
+
 ## Item 7. When using containers of newed pointers, remember to delete the pointers before the container is destroyed. ##
 
 ## Item 8. Never create containers of `auto_ptr`s.
