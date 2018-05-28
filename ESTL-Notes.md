@@ -1,6 +1,6 @@
 ## Item 7. When using containers of newed pointers, remember to delete the pointers before the container is destroyed. ##
 
-## Item 8. Never create containers of auto_ptrs.
+## Item 8. Never create containers of `auto_ptr`s.
 
 
 # `vector` and `string`
@@ -33,7 +33,7 @@ two common ways to use reserve to avoid unneeded reallocations:
 
 
 ## Item 15. Be aware of variations in string implementations.
-// TODO
+
 
 
 ## Item 16. Know how to pass vector and string data to legacy APIs.
@@ -54,8 +54,50 @@ string s;
 
 void doSomething(const char *pString);
 
+// This works even if the string is of length zero.
 doSomething(s.c_str());
 ```
+
+```cpp
+// C API: this function takes a pointer to an array of at most arraySize
+// chars and writes data to it. It returns the number of chars written,
+// which is never more than maxNumChars.
+size_t fillString(char 'pArray, size_t arraySize);
+// create a vector whose size is maxNumChars
+vector<char> vc(maxNumChars);
+size_t charsWritten = fillString(&vc[0], vc.size());
+string s(vc.begin(), vc.begin()+charsWritten);
+```
+
+## Item 17. Use "the swap trick" to trim excess capacity.
+
+```cpp
+// shrink-to-fit
+
+class Contestant {...};
+vector<Contestant> contestants;
+vector<Contestant>(contestants).swap(contestants);
+
+// "make the capacity as small as this implementation is willing to make it given the current size of the container."
+string s;
+// make s large, then erase most of its character
+string(s).swap(s); // do a "shrink-to-fit" on s
+```
+
+```cpp
+vector<Contestant> v;
+string s;
+// use v and s
+vector<Contestant>().swap(v); //clear v and minimize its capacity
+string().swap(s); // clear s and minimize its capacity
+```
+
+## Item 18. Avoid using `vector<bool>`.
+
+what should you use when you need a `vector<bool>`?
+* `deque<bool>` is an STL container that really contains `bool`s.
+* bitset. If you can live without iterators and dynamic changes in size, you'll probably find that a bit-set will serve you well.
+
 
 # Associative Containers
 ## Item 19. Understand the difference between equality and equivalence.
