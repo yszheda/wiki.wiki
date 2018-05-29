@@ -8,6 +8,10 @@
 
 * [Linking with multiple versions of a library](https://stackoverflow.com/questions/3232822/linking-with-multiple-versions-of-a-library)
 
+# Position Independent Code
+* [Position Independent Code and x86-64 libraries](https://www.technovelty.org/c/position-independent-code-and-x86-64-libraries.html)
+
+
 # Loader
 * [Understanding ld-linux.so.2](https://www.cs.virginia.edu/~dww4s/articles/ld_linux.html)
 
