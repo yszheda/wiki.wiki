@@ -38,7 +38,14 @@ reverted into the Windows-like strict criteria.
 $ gcc -fPIC <source files> -l <libraries> -Wl,--no-undefined -o <shlib output filename>
 ```
 ## Chap.7 Locating the Libraries
-
+### Build Time Library Location Rules
+```
+$ gcc -shared <list of object files> -Wl,-soname,libfoo.so.1 -o libfoo.so.1.0.0
+```
+### Linux Runtime Dynamic Library Location Rules
+#### Preloaded Libraries
+* By setting the `LD_PRELOAD` environment variable.
+* Through the `/etc/ld.so.preload` file.
 
 
 
