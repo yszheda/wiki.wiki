@@ -47,6 +47,9 @@ $ gcc -shared <list of object files> -Wl,-soname,libfoo.so.1 -o libfoo.so.1.0.0
 * By setting the `LD_PRELOAD` environment variable.
 * Through the `/etc/ld.so.preload` file.
 #### `rpath`
+> Nowadays, both `rpath` and `runpath` are available, but `runpath` is given higher regard in the runtime search
+priority list. Only in the absence of its younger sibling `runpath` (`DT_RUNPATH` field), the `rpath` (`DT_RPATH` field) remains the search path information of the highest priority for the Linux loader. If, however, the `runpath` (`DT_RUNPATH`) field of the ELF binary is non-empty, the `rpath` is ignored.
+
 ```
 $ gcc -Wl,-R/home/milan/projects/ -lmilanlibrary
 ```
@@ -54,6 +57,68 @@ $ gcc -Wl,-R/home/milan/projects/ -lmilanlibrary
 ```
 $ export LD_RUN_PATH=/home/milan/projects:$LD_RUN_PATH
 ```
+
+> Finally, the `rpath` of the binary may be modified after the fact, by running the `chrpath` utility program. One
+notable drawback of the chrpath is that it can’t modify the `rpath` beyond its already existing string length. More
+precisely, `chrpath` can modify and delete/empty the `DT_RPATH` field, but cannot insert it or extend it to a longer string.
+>
+> The way to examine the binary file for the value of the `DT_RPATH` field is to examine the binary’s ELF header (such
+as running `readelf -d` or `objdump -f`).
+
+#### `LD_LIBRARY_PATH` Environment Variable
+> When the `rpath` (`DT_RPATH`) value is not set, this path supplied this way is used as the highest priority search
+path information.
+
+#### `runpath`
+
+```
+# -Wl: prefix required when invoking linker indirectly, through gcc instead of directly invoking ld
+# -R: run path linker flag
+# --enable-new-dtags: both rpath and runpath set to the same string value
+$ gcc -Wl,-R /home/milan/projects/ -Wl,--enable-new-dtags -lmilanlibrary
+```
+
+```
+$ patchelf --set-rpath <one or more paths> <executable>
+```
+
+#### [ldconfig](http://linux.die.net/man/8/ldconfig) Cache
+#### The Default Library Paths (`/lib` and `/usr/lib`)
+> Please notice that the path `/usr/local/lib` does _not_ belong to this category.
+
+#### Priority Scheme Summary
+* http://linux.die.net/man/1/ld
+
+> When `RUNPATH` field is specified (i.e. `DT_RUNPATH` is non-empty)
+> 1. `LD_LIBRARY_PATH`
+> 2. `runpath` (`DT_RUNPATH` field)
+> 3. `ld.so.cache`
+> 4. default library paths (`/lib` and `/usr/lib`)
+
+> In the absence of `RUNPATH` (i.e. `DT_RUNPATH` is empty string)
+> 1. `RPATH` of the loaded binary, followed by the `RPATH` of the binary, which loads it all the way up to either the executable or the dynamic library which loads all of them
+> 2. `LD_LIBRARY_PATH`
+> 3. `ld.so.cache`
+> 4. default library paths (`/lib` and `/usr/lib`)
+
+
+### Windows Runtime Dynamic Library Location Rules
+* http://msdn.microsoft.com/en-us/library/windows/desktop/ms682586(v=vs.85).aspx
+
+> The Windows runtime dynamic library search priority schemes:
+> * The Windows Store applications (Windows 8) have the different set of rules than the Windows Desktop Applications.
+> * Whether the DLL of the same name is already loaded in the memory.
+> * Whether the DLL belongs to the group of known DLLs for the given version of Windows OS.
+
+## Chap.8 Designing Dynamic Libraries: Advanced Topics
+#### Which Symbols Are Likely to Suffer from Address Translation?
+> It is almost a no-brainer that the functions and variables declared `static` (in the C language sense, as in relevant only for the file in which they reside) are out of danger. Indeed, since only the nearby instructions need to access these
+symbols, all the accesses can be implemented by supplying the relative address offsets.
+> In fact, _only the functions and variables whose symbols are exported by the dynamic library_ are guaranteed
+to suffer from the negative effects of the address translation. In fact, when the linker knows that a certain symbol
+is exported, it implements all the accesses via the absolute addresses. The address translation then renders such
+instructions unusable.
+
 
 
 
