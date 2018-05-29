@@ -133,7 +133,20 @@ constant and known at link time.
 
 #### Lazy Binding
 
-#### Rules and Limitations of the Recursive Chain of Dynamic Linking
+## Chap.9 Handling Duplicate Symbols When Linking In Dynamic Libraries
+### Location, Location, Location: Code Priority Zoning Rules
+#### First Level Priority Symbols: Client Binary Symbols
+#### Second Level Priority Symbols: Dynamic Library Visible Symbols
+#### Third Level Priority (Unprioritized, Noncompeting) Symbols
+
+// TODO
+
+### Interesting Scenario: Singleton in Static Library
+// TODO
+
+> The ultimate solution to the problem would be to host the singleton class in a dynamic library.
+
+## Chap.10 Dynamic Libraries Versioning
 
 
 
