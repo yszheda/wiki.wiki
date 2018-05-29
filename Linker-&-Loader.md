@@ -46,7 +46,14 @@ $ gcc -shared <list of object files> -Wl,-soname,libfoo.so.1 -o libfoo.so.1.0.0
 #### Preloaded Libraries
 * By setting the `LD_PRELOAD` environment variable.
 * Through the `/etc/ld.so.preload` file.
+#### `rpath`
+```
+$ gcc -Wl,-R/home/milan/projects/ -lmilanlibrary
+```
 
+```
+$ export LD_RUN_PATH=/home/milan/projects:$LD_RUN_PATH
+```
 
 
 
