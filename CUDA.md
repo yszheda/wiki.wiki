@@ -125,7 +125,11 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 * [Correct place to use cudaSetDeviceFlags?](https://stackoverflow.com/questions/47175958/correct-place-to-use-cudasetdeviceflags)
 
 
-# `__cudaRegisterFatBinary`
+# CUDA Launch
+* [CUDA: Forgetting kernel launch configuration does not result in NVCC compiler warning or error](https://stackoverflow.com/questions/44285347/cuda-forgetting-kernel-launch-configuration-does-not-result-in-nvcc-compiler-wa)
+* [CUDA kernel launch parameters explained right?](https://stackoverflow.com/questions/19240658/cuda-kernel-launch-parameters-explained-right)
+
+## `__cudaRegisterFatBinary`
 * [what are the parameters for __cudaRegisterFatBinary and __cudaRegisterFunction functions?](https://stackoverflow.com/questions/6392407/what-are-the-parameters-for-cudaregisterfatbinary-and-cudaregisterfunction-f)
 
 
