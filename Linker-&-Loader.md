@@ -1,5 +1,7 @@
 * [Linux x86 Program Start Up or - How the heck do we get to main()?](http://dbp-consulting.com/tutorials/debugging/linuxProgramStartup.html)
 
+* [Beginner's Guide to Linkers](http://www.lurklurk.org/linkers/linkers.html)
+
 -----
 
 // TODO
