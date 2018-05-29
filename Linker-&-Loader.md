@@ -126,7 +126,14 @@ section inserted by the linker into the body of the binary.
 ### Linker-Loader Coordination Implementation Techniques
 #### Load Time Relocation (LTR)
 
+#### Position Independent Code (PIC)
+> The special twist in the solution is that the symbol addresses are kept in a so-called **global offset table (GOT)**
+for which the linker reserves a dedicated `.got` section. The distance between the `.text` section and `.got` section is
+constant and known at link time.
 
+#### Lazy Binding
+
+#### Rules and Limitations of the Recursive Chain of Dynamic Linking
 
 
 
