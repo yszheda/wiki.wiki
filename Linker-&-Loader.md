@@ -119,6 +119,15 @@ to suffer from the negative effects of the address translation. In fact, when th
 is exported, it implements all the accesses via the absolute addresses. The address translation then renders such
 instructions unusable.
 
+### Linker-Loader Coordination
+> In general, the exchange of information between the linker and the loader happens through the specific `.rel.dyn`
+section inserted by the linker into the body of the binary.
+
+### Linker-Loader Coordination Implementation Techniques
+#### Load Time Relocation (LTR)
+
+
+
 
 
 
