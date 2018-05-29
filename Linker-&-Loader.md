@@ -4,6 +4,26 @@
 
 -----
 
+# Advanced C and C++ Compiling
+## Chap.6 Designing Dynamic Libraries: Basics
+### Static Initialization Order Fiasco
+* SOLUTION 1: Provide the custom implementation of the `_init()` method, a standard method called immediately when the dynamic library is loaded, in which a class static method instantiates the object, thus forcing initialization by the construction. Consequently, the custom implementation of the standard `_fini()`, a standard method called immediately before the dynamic library is unloaded, may be provided in which the object deallocation may be completed.
+* SOLUTION 2: Replace direct access to such object with a call to a custom function. Such function will contain a static instance of the C++ class, and will return the reference to it. Before the first access, a variable declared static will be constructed, ensuring that its initialization will happen before the first actual call. The GNU compiler as well as the C++11 standard guarantees that this solution is thread safe.
+### Designing the Application Binary Interface
+#### Guideline #1: Implement the Dynamic Library ABI as a Set of C-style Functions
+#### Guideline #2: Provide the Header File Carrying the Complete ABI Declaration
+#### Guideline #3: Use Widely-Supported Standard C Keywords
+#### Guideline #4: Use a Class Factory Mechanism (C++) or Module (C)
+
+
+
+
+
+
+
+
+-----
+
 // TODO
 
 * [Where do executables look for shared objects at runtime?](https://unix.stackexchange.com/questions/22926/where-do-executables-look-for-shared-objects-at-runtime)
