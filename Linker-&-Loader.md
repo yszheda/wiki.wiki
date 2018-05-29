@@ -14,9 +14,30 @@
 #### Guideline #2: Provide the Header File Carrying the Complete ABI Declaration
 #### Guideline #3: Use Widely-Supported Standard C Keywords
 #### Guideline #4: Use a Class Factory Mechanism (C++) or Module (C)
-
-
-
+#### Guideline #5: Export Only the Really Important Symbols
+#### Guideline #6: Use Namespaces to Avoid Symbol Naming Collision
+### Exporting the Linux Dynamic Library Symbols
+#### The Symbol Export Control at Build Time
+1. (affecting the whole body of code)
+```
+-fvisibility compiler flag
+```
+2. (affecting individual symbols only)
+```
+__attribute__ ((visibility("<default | hidden>")))
+```
+3. (affecting individual symbols or a group of symbols)
+```
+#pragma GCC visibility [push | pop]
+```
+### --no-undefined Linker Flag
+> Passing the `--no-undefined` flag to the `gcc` linker will result with the unsuccessful build if each and every symbol
+is not resolved at build time. This way, the Linux default of tolerating the presence of unresolved symbols is effectively
+reverted into the Windows-like strict criteria.
+```
+$ gcc -fPIC <source files> -l <libraries> -Wl,--no-undefined -o <shlib output filename>
+```
+## Chap.7 Locating the Libraries
 
 
 
