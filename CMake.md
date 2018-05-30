@@ -134,3 +134,6 @@ make
 ## set_target_properties called with incorrect number of arguments.
 * [set_target_properties called with incorrect number of arguments?](https://stackoverflow.com/questions/3221996/set-target-properties-called-with-incorrect-number-of-arguments)
 * [Error “set_target_properties called with incorrect number of arguments” when building Blender as Python module on Mac OS X](https://stackoverflow.com/questions/37192723/error-set-target-properties-called-with-incorrect-number-of-arguments-when-bui)
+
+## "/usr/include/opencv-3.1.0-dev/opencv"non-existent path
+* [解决"/usr/include/opencv-3.1.0-dev/opencv"non-existent path问题](https://blog.csdn.net/sunyoop/article/details/79940885)
