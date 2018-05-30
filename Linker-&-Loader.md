@@ -147,6 +147,16 @@ constant and known at link time.
 > The ultimate solution to the problem would be to host the singleton class in a dynamic library.
 
 ## Chap.10 Dynamic Libraries Versioning
+### Gradation of Versions and their Impact on Backwards Compatibility
+#### Major Version Code Changes
+* A substantial change in provided runtime functionality, such as the complete elimination of a previously supported feature, substantial change of requirements for a feature to be supported, etc.
+* Inability of the client binary to link against the dynamic library due to a changed ABI, such as removed functions or whole interfaces, changed exported function signatures, reordered structure or class layout, etc.
+* Completely changed paradigms in maintaining the running process or changes requiring the major infrastructure changes.
+#### Minor Version Code Changes
+> The code changes that qualify for the increment of dynamic library minor version numbers typically do not impose recompiling/relinking of the client binaries, nor cause substantially changed runtime behavior.
+#### Patch Version
+> Code changes that are mostly of internal scope, which neither cause any change in the ABI interface nor bring a substantial functionality change typically qualify for the “patch” status.
+
 
 
 
