@@ -157,6 +157,40 @@ constant and known at link time.
 #### Patch Version
 > Code changes that are mostly of internal scope, which neither cause any change in the ABI interface nor bring a substantial functionality change typically qualify for the “patch” status.
 
+### Linux Dynamic Library Versioning Schemes
+#### Linux Soname-based Versioning Scheme
+#### Linux Symbol Versioning Scheme
+> In this scheme, the text files known as version scripts featuring a fairly simple syntax are passed to the linker during the linking stage, which the linker inserts into the ELF sections (`.gnu.version` and similar ones) specialized in carrying the symbol versioning information.
+##### The Basic Implementation Ingredients
+###### Linker Version Script
+`simpleVersionScript `:
+```
+LIBSIMPLE_1.0 {
+global:
+first_function; second_function;
+local:
+*;
+};
+```
+
+`$ gcc -shared simple.o -Wl,--version-script,simpleVersionScript -o libsimple.so.1.0.0`
+
+###### .symver Assembler Directive
+```
+__asm__(".symver list_occupancy_1_0, list_occupancy@MYLIBVERSION_1.0");
+unsigned long list_occupancy_1_0(struct List* pStart)
+{
+// here we scan the list, and return the number of elements
+return nElements;
+}
+
+__asm__(".symver list_occupancy_2_0, list_occupancy@@MYLIBVERSION_2.0");
+unsigned long list_occupancy_2_0(struct List* pStart)
+{
+// here we scan the list, but now return the total number of bytes
+return nElements*sizeof(struct List);
+}
+```
 
 
 
