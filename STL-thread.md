@@ -16,6 +16,8 @@
 * [C++0x thread interruption](https://stackoverflow.com/questions/2790346/c0x-thread-interruption)
 * [How to interrupt a waiting C++0x thread?](https://stackoverflow.com/questions/2845704/how-to-interrupt-a-waiting-c0x-thread/2845837#2845837)
 * [How do I terminate a thread in C++11?](https://stackoverflow.com/questions/12207684/how-do-i-terminate-a-thread-in-c11)
+* [abort, terminate or exit?](https://stackoverflow.com/questions/2820285/abort-terminate-or-exit)
+* [How to terminate a C++ std::thread?](http://www.bo-yang.net/2017/11/19/cpp-kill-detached-thread)
 
 
 # `std::thread::native_handle`
