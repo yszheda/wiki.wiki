@@ -192,6 +192,11 @@ return nElements*sizeof(struct List);
 }
 ```
 
+## Chap.11 Dynamic Libraries: Miscellaneous Topics
+
+
+
+
 
 
 
