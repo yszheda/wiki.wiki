@@ -195,6 +195,133 @@ return nElements*sizeof(struct List);
 ## Chap.11 Dynamic Libraries: Miscellaneous Topics
 
 
+## Chap.12 Linux Toolbox
+### Safer `ldd` Alternatives
+
+```
+$ objdump -p /path/to/program | grep NEEDED
+```
+```
+$ readelf -d /path/to/program | grep NEEDED
+```
+
+### `nm`
+
+* www.thegeekstuff.com/2012/03/linux-nm-command/
+
+```
+# lists only the symbols in the dynamic section (i.e., exported/visible symbols of a shared library).
+$ nm -D <path-to-binary>
+
+# lists the symbols in demangled format
+$ nm -C <path-to-binary>
+
+# search for a symbol in multitude of binaries located in the same folder
+$ nm -A <library-folder-path>/* | grep symbol-name
+
+# list the library’s undefined symbols
+$ nm -u <path-to-binary>
+```
+
+### `objdump`
+* http://linux.die.net/man/1/objdump
+
+```
+# Parsing ELF Header
+$ objdump -f
+
+# list the available sections
+$ objdump -h
+
+# Listing All Symbols
+# `nm <path-to-binary>`
+$ objdump -t <path-to-binary>
+
+# Listing Dynamic Symbols Only
+# `nm -D <path-to-binary>`
+$ objdump -T <path-to-binary>
+
+# `nm -C <path-to-binary>`
+$ objdump -C <path-to-binary>
+
+# examines the dynamic section (useful for finding `DT_RPATH` and/or `DT_RUNPATH` settings)
+$ objdump -p <path-to-binary>
+
+# Examining Relocation Section
+$ objdump -R <path-to-binary>
+
+# Examining Data Section
+$ objdump -s -j <section name> <path-to-binary>
+```
+
+### `readelf`
+* http://linux.die.net/man/1/readelf
+
+```
+# nm <path-to-binary>
+$ readelf --symbols
+
+# `nm -D <path-to-binary>`
+$ readelf --dyn-syms
+
+# examines the dynamic section (useful for finding DT_RPATH and/or DT_RUNPATH settings)
+$ readelf -d
+
+# Examining the Relocation Section
+$ readelf -r
+
+# Examining the Data Section
+$ readelf -x
+
+# Listing and Examining Segments
+$ readelf --segments
+
+# Detecting the Debug Build
+$ readelf --debug-dump=line <binary file path>| wc -l
+if readelf --debug-dump=line $1 > /dev/null; then echo "$1 is built for debug"; fi
+```
+
+### Deployment Phase Tools
+#### `chrpath`
+* http://linux.die.net/man/1/chrpath
+#### `patchelf`
+* http://nixos.org/patchelf.html
+#### `strip`
+* http://linux.die.net/man/1/strip
+#### `ldconfig`
+* http://linux.die.net/man/8/ldconfig
+
+### Runtime Analysis Tools
+#### `strace`
+#### `addr2line`
+If (and if only) the binary is built for debug (by passing the-g -O0 compiler flags)
+```
+$ addr2line -C -f -e /usr/mylibs/libxyz.so 0000d8cc6
+```
+#### `gdb`
+
+### Static Library Tools
+#### `ar`
+
+```
+# Creating the Static Library
+$ ar -rcs <library name> <list of object files>
+
+# Listing the Static Library Object Files
+$ ar -t <library name>
+
+# Deleting an Object File from the Static Library
+$ ar -d <library name> <object file to remove>
+
+# Adding the New Object File to the Static Library
+$ ar -r <library name> <object file to append>
+
+# Restoring the Order of Object Files
+$ ar -m -b <object file before> <library name> <object file to move>
+```
+
+## Chap.13 Linux How To’s
+
 
 
 
