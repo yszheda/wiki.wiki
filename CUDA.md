@@ -340,3 +340,4 @@ if (result) {
 * https://github.com/BVLC/caffe/issues/4169
 * https://github.com/NVIDIA/caffe/issues/226
 * https://github.com/my89/SituationCrf/issues/3
+* https://github.com/BVLC/caffe/issues/2417
