@@ -29,9 +29,25 @@ address of the code (`.text`) section. Coincidentally, this program memory addre
 #### The Role of `__libc_start_main( )` Function
 * Starts up the program’s threading.
 * Calls the `_init()` function, which performs initializations required to be completed before the `main()` function starts.
+The GCC compiler through the `__attribute__ ((constructor))` keyword supports custom design of the routines you may want to be completed before your program starts.
+* Registers the `_fini()` and `_rtld_fini()` functions to be called to cleanup after the program terminates. Typically, the action of `_fini()` is inverse to the actions of the `_init()` function.
+The GCC compiler, through the `__attribute__ ((destructor))` keyword, supports custom design of the routines you may want to complete before your program starts.
+#### Functions Calling Conventions
+* [“Calling Conventions Demystified” by Nemanja Trifunovic](www.codeproject.com/Articles/1388/Calling-Conventions-Demystified)
+* [The History of Calling Conventions](http://blogs.msdn.com/b/oldnewthing/archive/2004/01/02/47184.aspx)
 
+## Chap.4 The Impact of Reusing Concept
 
-
+## Chap.5 Working with Static Libraries
+### Specific Rules of Linking Static Libraries
+Linking static libraries in Linux adheres to the following set of rules:
+* Linking static libraries happens sequentially, one static library by one.
+* Linking static libraries starts from the last static library on the list of static libraries passed to the linker (from command line or through the makefile), and goes backwards, toward the first library on the list.
+* The linker searches the static libraries in detail, and of all the object files contained in the static library it links in only the object file, which contains symbols that are really needed by the client binary.
+### Static Libraries Issues on 64-bit Linux
+* Linking the static library into the executable does not differ from doing the same thing on 32-bit Linux.
+* However, linking the static library into the shared library requires that the static library be built with either the `-fPIC` compiler flag (suggested by the compiler’s error printout) or with the `-mcmodel=large` compiler flag.
+The truth is that the use of `-fPIC` flag is not the decisive factor of whether the static or dynamic library will be created; it is the `-shared` linker flag.
 
 
 ## Chap.6 Designing Dynamic Libraries: Basics
