@@ -129,6 +129,7 @@
 * ***[[Python Tips]]***
 * * ***[[Scrapy Tips]]***
 * * ***[[pip]]***
+* * ***[[Anaconda]]***
 
 * ***[[MySQL]]***
 
