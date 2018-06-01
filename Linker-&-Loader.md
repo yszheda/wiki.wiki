@@ -321,7 +321,88 @@ $ ar -m -b <object file before> <library name> <object file to move>
 ```
 
 ## Chap.13 Linux How To’s
+### Debugging the Linking
+`LD_DEBUG`
+### Determining the Binary File Type
+* `file`
+* `$ readelf -h <path-of-binary> | grep Type`
+* * EXEC (executable file)
+* * DYN (shared object file)
+* * REL (relocatable file)
+* `$ objdump -f <path-of-binary>`
+* * EXEC_P (executable file)
+* * DYNAMIC (shared object file)
+* * No type indicated, in the case of an object file
+### Determining the Binary File Entry Point
+#### Determining the Executable Entry Point
+* `$ readelf -h <path-of-binary> | grep Entry`
+* `$ objdump -f <path-of-binary> | grep start`
+#### Determining the Dynamic Library Entry Point
+`LD_DEBUG=files gdb <exe>`
+#### List Symbols
+* `nm`
+* `readelf`
+* `objdump`
+### List and Examine Sections
+#### Listing the Available Sections
+* `$ readelf -S <path-to-binary>`
+* `$ objdump -t <path-to-binary>`
+#### Examining Specific Sections
+##### Examining the Dynamic Section
+* `$ readelf -d <path-to-binary>`
+* `$ objdump -p <path-to-binary>`
+###### Determining Whether Dynamic Library is PIC or LTR
+`pic_or_ltr.sh`:
+```
+if readelf -d $1 | grep TEXTREL > /dev/null; \
+then echo "library is LTR, built without the -fPIC flag"; \
+else echo "library was built with -fPIC flag"; fi
+```
+##### Examining the Relocation Section
+* `$ readelf -r <path-to-binary>`
+* `$ objdump -R <path-to-binary>`
+##### Examining the Data Section
+* `$ readelf -x <section name> <path-to-binary>`
+* `$ objdump -s -j <section name> <path-to-binary>`
 
+### List and Examine Segments
+* `$ readelf --segments <path-to-binary>`
+* `$ objdump -p <path-to-binary>`
+
+### Disassembling the Code
+#### Disassembling the Binary File
+* `$ objdump -d <path-to-binary>`
+* * `$ objdump -d -M intel <path-to-binary>`
+* * `$ objdump -d -M intel -S <path-to-binary>`
+* * `$ objdump -d -S -M intel -j .plt <path-to-binary>`
+#### Disassembling the Running Process
+
+### Identifying the Debug Build
+`$ readelf --debug-dump=line <path-to-binary>`
+
+### Listing Load-time Dependencies
+* `$ ldd <path-to-binary>`
+* `$ objdump -p /path/to/program | grep NEEDED`
+* `$ readelf -d /path/to/program | grep NEEDED`
+
+### Listing the Libraries Known to the Loader
+`$ ldconfig -p`
+
+### Listing Dynamically Linked Libraries
+#### `strace`
+* `open()`
+* `mmap()` Whenever a shared library is mentioned, typically the few output lines below the `mmap()` call reveals
+the loading address.
+#### `LD_DEBUG` Environment Variable
+`LD_DEBUG=files`
+#### `/proc/<ID>/maps` File
+#### `lsof`
+* http://linux.die.net/man/8/lsof
+```
+$ lsof -p `pgrep firefox`
+```
+#### Programmatic Way
+`dl_iterate_phdr()`
 
 
 
