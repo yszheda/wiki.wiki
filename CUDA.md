@@ -337,3 +337,6 @@ if (result) {
 
 ## an illegal memory access was encountered
 * https://github.com/nicehash/nheqminer/issues/223
+* https://github.com/BVLC/caffe/issues/4169
+* https://github.com/NVIDIA/caffe/issues/226
+* https://github.com/my89/SituationCrf/issues/3
