@@ -18,6 +18,19 @@ executable format. In addition to supporting the most recent ELF binary executab
 compatibility by supporting several other binary formats. If the ELF format is identified, the focus of action moves into
 the `load_elf_binary` function (file `fs/binfmt_elf.c`).
 
+### Executing Program Entry Point
+#### The Loader Finds the Entry Point
+> After loading the program (i.e. preparing the program blueprint and copying the necessary sections to the memory for
+its execution), the loader takes a quick look at the value of e_entry field from the ELF header. This value contains the
+program memory address from which the execution will start.
+> Disassembling the executable binary file typically shows that the e_entry value carries nothing less than the first
+address of the code (`.text`) section. Coincidentally, this program memory address typically denotes the origin of the
+`_start` function.
+#### The Role of `__libc_start_main( )` Function
+* Starts up the program’s threading.
+* Calls the `_init()` function, which performs initializations required to be completed before the `main()` function starts.
+
+
 
 
 
