@@ -5,6 +5,22 @@
 -----
 
 # Advanced C and C++ Compiling
+## Chap.2 Simple Program Lifetime Stages
+### Executable File Properties
+* crt0 is the “plain vanilla” entry point, the first part of program code that gets executed under the control of kernel.
+* crt1 is the more modern startup routine with support for tasks to be completed before the main function gets executed and after the program terminates.
+
+## Chap.3 Program Execution Stages
+### Kernel Role
+Regardless of which particular exec-type function is chosen, each of them ultimately makes a call to the `sys_execve` function, which starts the actual job of executing the program.
+The immediate next step (which happens in function `search_binary_handler` (file `fs/exec.c`) is to identify the
+executable format. In addition to supporting the most recent ELF binary executable format, Linux provides backwards
+compatibility by supporting several other binary formats. If the ELF format is identified, the focus of action moves into
+the `load_elf_binary` function (file `fs/binfmt_elf.c`).
+
+
+
+
 ## Chap.6 Designing Dynamic Libraries: Basics
 ### Static Initialization Order Fiasco
 * SOLUTION 1: Provide the custom implementation of the `_init()` method, a standard method called immediately when the dynamic library is loaded, in which a class static method instantiates the object, thus forcing initialization by the construction. Consequently, the custom implementation of the standard `_fini()`, a standard method called immediately before the dynamic library is unloaded, may be provided in which the object deallocation may be completed.
