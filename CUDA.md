@@ -334,3 +334,5 @@ if (result) {
     // Call cudaMemAdvise
 }
 ```
+
+## an illegal memory access was encountered
