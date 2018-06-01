@@ -336,3 +336,4 @@ if (result) {
 ```
 
 ## an illegal memory access was encountered
+* https://github.com/nicehash/nheqminer/issues/223
