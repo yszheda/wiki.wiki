@@ -137,3 +137,8 @@ make
 
 ## "/usr/include/opencv-3.1.0-dev/opencv"non-existent path
 * [解决"/usr/include/opencv-3.1.0-dev/opencv"non-existent path问题](https://blog.csdn.net/sunyoop/article/details/79940885)
+
+## CUDA nvcc redefinition of argument 'std'
+* [CMake 3.x + CUDA - compilation busted](https://stackoverflow.com/questions/34137744/cmake-3-x-cuda-compilation-busted)
+* https://github.com/ComputationalRadiationPhysics/alpaka/pull/189
+* [nvcc fatal : redefinition of argument 'compiler-bindir'](https://devtalk.nvidia.com/default/topic/1026540/cuda-setup-and-installation/nvcc-fatal-redefinition-of-argument-compiler-bindir-/)
