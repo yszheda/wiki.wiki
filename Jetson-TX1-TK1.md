@@ -138,6 +138,19 @@ echo 1 > /sys/kernel/debug/clock/override.gbus/state
 
 * [Zero Copy vs Managed Memory in Tegra K/X](https://groups.google.com/forum/#!topic/arrayfire-users/2Cm0VrmG7wc)
 
+## Unified Memory
+> From https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#um-requirements
+>
+> K.1.1. System Requirements
+> Unified Memory has two basic requirements:
+> * a GPU with SM architecture 3.0 or higher (Kepler class or newer)
+> * a 64-bit host application and non-embedded operating system (Linux, Windows, macOS)
+
+
+* [Data transfer between CPU and GPU on Jetson TK1?](https://devtalk.nvidia.com/default/topic/898086/?comment=4733920)
+* [GPU Direct RDMA for Jetson TK1](https://devtalk.nvidia.com/default/topic/912470/?comment=4802579)
+* [Jetson Tegra TX1 Shared Memory](https://stackoverflow.com/questions/38108031/jetson-tegra-tx1-shared-memory)
+
 
 # OpenCV
 * [Jetson/Computer Vision Performance](https://elinux.org/Jetson/Computer_Vision_Performance#Hardware_Acceleration_of_OpenCV)
