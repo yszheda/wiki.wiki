@@ -67,6 +67,14 @@
 # __aeabi_unwind_cpp_pr0
 * https://stackoverflow.com/questions/9561481/error-linking-to-libgcc-a-when-cross-compiling-for-android-but-symbols-exists
 
+
+# DRM
+* https://en.wikipedia.org/wiki/Direct_Rendering_Manager
+* [Linux DRM KMS 驱动简介](https://blog.csdn.net/yangkuanqaz85988/article/details/48689521)
+* [Linux DRM Graphic 显示简单介绍](https://blog.csdn.net/yangkuanqaz85988/article/details/48657615)
+
+
+
 # clean linux kernel
 ## Ubuntu
 * [ubuntu清除多余内核](http://www.cnblogs.com/xiangzi888/archive/2012/03/18/2404926.html)
