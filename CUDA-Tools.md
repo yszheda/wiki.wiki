@@ -57,8 +57,9 @@ nvprof --events all --metrics all <your application>
 
 
 
-# `cuobjdump`
-* http://docs.nvidia.com/cuda/cuda-binary-utilities/index.html
+# `cuobjdump` `nvdisasm` `nvprune`
+* https://docs.nvidia.com/cuda/cuda-binary-utilities/index.html
+
 
 # `NSight`
 * https://stackoverflow.com/questions/16272368/cuda-perfomance-profiling-with-nvidia-nsight-in-vs2010-nvreport-report-file
