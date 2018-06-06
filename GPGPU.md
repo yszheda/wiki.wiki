@@ -1,3 +1,5 @@
+* [Kernel mode GPGPU usage](https://stackoverflow.com/questions/21852428/kernel-mode-gpgpu-usage)
+
 # GPUDirect
 * https://developer.nvidia.com/gpudirect
 * [Developing a Linux Kernel Module using GPUDirect RDMA](http://docs.nvidia.com/cuda/gpudirect-rdma/)
