@@ -75,6 +75,22 @@ nvprof --events all --metrics all <your application>
 * [Where can I find nvidia-smi.exe utility](https://devtalk.nvidia.com/default/topic/488454/where-can-i-find-nvidia-smi-exe-utility/)
 * [Useful nvidia-smi Queries](http://nvidia.custhelp.com/app/answers/detail/a_id/3751/~/useful-nvidia-smi-queries)
 
+* [nvidia-smi: Control Your GPUs](https://www.microway.com/hpc-tech-tips/nvidia-smi_control-your-gpus/)
+
+* [Using multi-threaded programs with multiple GPUs in EXCLUSIVE_PROCESS compute mode](https://devtalk.nvidia.com/default/topic/764384/using-multi-threaded-programs-with-multiple-gpus-in-exclusive_process-compute-mode/)
+* [How to prevent two CUDA programs from interfering](https://stackoverflow.com/questions/13900078/how-to-prevent-two-cuda-programs-from-interfering)
+* [https://stackoverflow.com/questions/31731535/switch-cuda-compute-mode-to-default-mode](https://stackoverflow.com/questions/31731535/switch-cuda-compute-mode-to-default-mode)
+
+```
+nvidia-smi  --query | grep 'Compute Mode'
+sudo nvidia-smi -c $i
+# i=0 Default
+# i=1 Exclusive_Thread
+# i=2 Prohibited 
+# i=3 Exclusive_Process
+```
+
+
 # NVML
 * [Increase Performance with GPU Boost and K80 Autoboost](https://devblogs.nvidia.com/increase-performance-gpu-boost-k80-autoboost/)
 * [CUDA Pro Tip: Increase Application Performance with NVIDIA GPU Boost](https://devblogs.nvidia.com/cuda-pro-tip-increase-application-performance-nvidia-gpu-boost/)
