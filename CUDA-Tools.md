@@ -60,6 +60,9 @@ nvprof --events all --metrics all <your application>
 # `cuobjdump` `nvdisasm` `nvprune`
 * https://docs.nvidia.com/cuda/cuda-binary-utilities/index.html
 
+# `nvidia-xconfig`
+* [X server on NVIDIA card with no screen](https://superuser.com/questions/1278256/x-server-on-nvidia-card-with-no-screen)
+
 
 # `NSight`
 * https://stackoverflow.com/questions/16272368/cuda-perfomance-profiling-with-nvidia-nsight-in-vs2010-nvreport-report-file
