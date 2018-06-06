@@ -145,6 +145,10 @@ block size超过限制大小
 
 * https://stackoverflow.com/questions/13994799/cuda-invalid-argument-error-on-second-kernel
 
+## Driver/library version mismatch
+* [NVIDIA NVML Driver/library version mismatch](https://stackoverflow.com/questions/43022843/nvidia-nvml-driver-library-version-mismatch)
+
+
 ## misaligned address
 * https://stackoverflow.com/questions/37323053/misaligned-address-in-cuda
 
