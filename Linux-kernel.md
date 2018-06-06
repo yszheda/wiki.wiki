@@ -72,7 +72,8 @@
 * https://en.wikipedia.org/wiki/Direct_Rendering_Manager
 * [Linux DRM KMS 驱动简介](https://blog.csdn.net/yangkuanqaz85988/article/details/48689521)
 * [Linux DRM Graphic 显示简单介绍](https://blog.csdn.net/yangkuanqaz85988/article/details/48657615)
-
+* [Linux graphic subsytem(1)_概述](http://www.wowotech.net/graphic_subsystem/graphic_subsystem_overview.html)
+* [Linux graphic subsystem(2)_DRI介绍](http://www.wowotech.net/linux_kenrel/dri_overview.html)
 
 
 # clean linux kernel
