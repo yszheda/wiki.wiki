@@ -23,6 +23,23 @@ Whether Caccini, as he himself expressly asseverates in his prefaces, was the in
 # Francesco Maria Veracini
 * https://en.wikipedia.org/wiki/Francesco_Maria_Veracini
 
+# Giusepe Scarani
+
+# Dario Castello
+* https://en.wikipedia.org/wiki/Dario_Castello
+
+# Biagio Marini
+* https://en.wikipedia.org/wiki/Biagio_Marini
+
+# Marco Uccellini
+* https://en.wikipedia.org/wiki/Marco_Uccellini
+
+# Giovanni Picchi
+* https://en.wikipedia.org/wiki/Giovanni_Picchi
+
+# Giovanni Girolamo Kapsperger
+* https://en.wikipedia.org/wiki/Giovanni_Girolamo_Kapsperger
+
 -------
 # Danse
 * https://en.wikipedia.org/wiki/Galliard
