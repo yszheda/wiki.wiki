@@ -138,6 +138,15 @@ echo 1 > /sys/kernel/debug/clock/override.gbus/state
 
 * [Zero Copy vs Managed Memory in Tegra K/X](https://groups.google.com/forum/#!topic/arrayfire-users/2Cm0VrmG7wc)
 
+
+* [CUDA Zero Copy On TX1](https://devtalk.nvidia.com/default/topic/998962/jetson-tx1/cuda-zero-copy-on-tx1/1)
+
+> `cudaHostRegister()` is not supported on ARM platforms.
+> This is because the caching attribute of an existing allocation can't be changed on the fly.
+>
+> If required, please use `cudaHostAlloc()` with the flag `cudaHostAllocMapped` to allocate device-mapped host-accessible memory.
+
+
 ## Unified Memory
 > From https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#um-requirements
 >
