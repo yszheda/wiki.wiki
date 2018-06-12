@@ -180,6 +180,8 @@ sudo ~/jetson_clocks.sh --show
 * [GPU usage monitoring on TX1](https://devtalk.nvidia.com/default/topic/928386/gpu-usage-monitoring-on-tx1/)
 * [Tx2 with jetpack 3.1 , GPU utilization issue for video encoding MSENC/NVENC](https://devtalk.nvidia.com/default/topic/1024771/tx2-with-jetpack-3-1-gpu-utilization-issue-for-video-encoding-msenc-nvenc/)
 
+* [Tegra Stats Utility](https://docs.nvidia.com/drive/archive/4.1.8.0L/nvvib_docs/index.html#page/NVIDIA%20Vibrante%20Linux%20DPX%20Development%20Guide/Utilities/AppendixTegraStats.html)
+
 * https://elinux.org/Jetson/TX1_Controlling_Performance
 
 ## status == CUDNN_STATUS_SUCCESS (4 vs. 0)  CUDNN_STATUS_INTERNAL_ERROR
