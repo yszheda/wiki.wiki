@@ -248,6 +248,21 @@ In `gdb`:
 * [How do I show the value of a #define at compile-time?](https://stackoverflow.com/questions/1562074/how-do-i-show-the-value-of-a-define-at-compile-time)
 
 * [How to print macro name in c or c++](https://stackoverflow.com/questions/16608696/how-to-print-macro-name-in-c-or-c)
+## `__FILE__`
+* [__FILE__ macro shows full path](https://stackoverflow.com/questions/8487986/file-macro-shows-full-path)
+
+```c
+#include <string.h>
+
+#define __FILENAME__ (strrchr(__FILE__, '/') ? strrchr(__FILE__, '/') + 1 : __FILE__)
+```
+
+
+
+* [[CMake] __FILE__ relative path](https://cmake.org/pipermail/cmake/2011-December/048281.html)
+* [CMake: Convert relative path to absolute path, with build directory as current directory](https://stackoverflow.com/questions/39027269/cmake-convert-relative-path-to-absolute-path-with-build-directory-as-current-d)
+* [Getting base name of the source file at compile time](https://stackoverflow.com/questions/237542/getting-base-name-of-the-source-file-at-compile-time)
+* [How do I use __FILE__ and __LINE__ as default parameters in a constructor in c++?](https://stackoverflow.com/questions/11497438/how-do-i-use-file-and-line-as-default-parameters-in-a-constructor-in-c/11497549#11497549)
 
 
 # Problem-shooting
