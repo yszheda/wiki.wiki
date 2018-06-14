@@ -347,5 +347,9 @@ if (result) {
 * https://github.com/BVLC/caffe/issues/2417
 * https://github.com/BVLC/caffe/issues/5058
 
+* https://github.com/BVLC/caffe/issues/6345
+> this error has been reported several times, usually being resolved as the GPU's fault, not Caffe's.
+
+
 * [Illegal Memory Access on cudaDeviceSynchronize](https://stackoverflow.com/questions/28289312/illegal-memory-access-on-cudadevicesynchronize)
 * [Unspecified launch failure on Memcpy](https://stackoverflow.com/questions/27277365/unspecified-launch-failure-on-memcpy/27278218?s=1|0.3183#27278218)
