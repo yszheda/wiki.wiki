@@ -346,3 +346,6 @@ if (result) {
 * https://github.com/my89/SituationCrf/issues/3
 * https://github.com/BVLC/caffe/issues/2417
 * https://github.com/BVLC/caffe/issues/5058
+
+* [Illegal Memory Access on cudaDeviceSynchronize](https://stackoverflow.com/questions/28289312/illegal-memory-access-on-cudadevicesynchronize)
+* [Unspecified launch failure on Memcpy](https://stackoverflow.com/questions/27277365/unspecified-launch-failure-on-memcpy/27278218?s=1|0.3183#27278218)
