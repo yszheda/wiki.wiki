@@ -361,6 +361,23 @@ if (result) {
 >
 > Some more information, depending on your driver version, you get different crash error. So at I got 381.22 driver version, I got illegal memory error, but at 375.66 I get unspecified launch failure.
 
+> From derubm
+>
+> Illegal memory access error is in case of Nvidia cards happen due to having a card running on max overclocked memory on Power state 2. When your miner does switch to P0 state for whatever reason, memory gets an additional 200 mhz and can (or will) get unstable, which causes this error.
+
+> From [GPU Performance State Interface](https://docs.nvidia.com/gameworks/content/gameworkslibrary/coresdk/nvapi/group__gpupstate.html)
+>
+>             P-States are GPU active/executing performance capability states.
+>             They range from P0 to P15, with P0 being the highest performance state,
+>             and P15 being the lowest performance state. Each P-State, if available,
+>             maps to a performance level. Not all P-States are available on a given system.
+>             The definition of each P-States are currently as follow:
+>             - P0/P1 - Maximum 3D performance
+>             - P2/P3 - Balanced 3D performance-power
+>             - P8 - Basic HD video playback
+>             - P10 - DVD playback
+>             - P12 - Minimum idle power consumption
+
 
 * [XID Errors](https://docs.nvidia.com/deploy/xid-errors/index.html)
 * https://github.com/NVIDIA/nvidia-docker/wiki/CUDA#requirements
@@ -398,3 +415,7 @@ if (result) {
 
 
 * [NVRM Xid error 59 with Kepler card (CUDA) on 4th PCIe 3.0 port](https://devtalk.nvidia.com/default/topic/524306/nvrm-xid-error-59-with-kepler-card-cuda-on-4th-pcie-3-0-port/)
+
+* [How to Squeeze Some Extra Performance Mining Ethereum on Nvidia](https://cryptomining-blog.com/7341-how-to-squeeze-some-extra-performance-mining-ethereum-on-nvidia/)
+* [nvidia-smi GPU performance measure does not make sense](https://stackoverflow.com/questions/30663524/nvidia-smi-gpu-performance-measure-does-not-make-sense)
+* [nvidia-smi Volatile GPU-Utilization explanation?](https://stackoverflow.com/questions/40937894/nvidia-smi-volatile-gpu-utilization-explanation/40938696#40938696)
