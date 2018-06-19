@@ -364,3 +364,34 @@ if (result) {
 
 * [XID Errors](https://docs.nvidia.com/deploy/xid-errors/index.html)
 * https://github.com/NVIDIA/nvidia-docker/wiki/CUDA#requirements
+
+* https://github.com/ethereum-mining/ethminer/issues/128
+* https://github.com/ethereum-mining/ethminer/issues/94
+
+> GTX1060 +150/+500/65%TDP @ 23-24MHs
+>
+> 1. Try Update Drivers.
+> Download and install the latests.
+>
+> 2. Try Update Ethminer.
+> Download (or beter build) the latest.
+>
+> 3. Try use -U for CUDA devices.
+> CUDA Hardware Test Launch Command:
+> ethminer -RH -U -S eu1.ethermine.org:4444 -FS us1.ethermine.org:4444 -O 0x7013275311fc37ccc1e40193D75086293eCb43A4.issue128
+>
+> 4. Try to change P2 State and Power managment mode.
+> You can use NVidiaProfileInspectorDmW.
+> For the best mining hashrate choose from sector "5 - Common":
+>
+> CUDA - Force P2 State (Set to "Off")
+> Power managment mode (Set to "Prefer maximum performance")
+>
+> 5. Try Tweak Win10.
+> You can use Windows10MiningTweaksDmW (#695).
+>
+> 6. Try Optimize/Overclock GPUs.
+> You can use MSI Afterburner for GPU OverClock/Optimize.
+>
+> 7. Try use a WatchDog
+> You can use ETHminerWatchDogDmW (#735).
