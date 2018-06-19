@@ -265,6 +265,33 @@ In `gdb`:
 * [How do I use __FILE__ and __LINE__ as default parameters in a constructor in c++?](https://stackoverflow.com/questions/11497438/how-do-i-use-file-and-line-as-default-parameters-in-a-constructor-in-c/11497549#11497549)
 
 
+# OS-specified macros
+* [How to check if the current operating system is Windows, Linux, or OSX?](https://stackoverflow.com/questions/3898778/how-to-check-if-the-current-operating-system-is-windows-linux-or-osx)
+* [Which Cross Platform Preprocessor Defines? (__WIN32__ or __WIN32 or WIN32 )?](https://stackoverflow.com/questions/2989810/which-cross-platform-preprocessor-defines-win32-or-win32-or-win32)
+* [用宏区分操作系统和编译器](http://www.itfuns.com/589.html)
+* [Macros for GCC/G++ to differentiate Linux and Mac OSX?](https://stackoverflow.com/questions/2565979/macros-for-gcc-g-to-differentiate-linux-and-mac-osx)
+
+```
+$ touch dummy.hxx
+$ cpp -dM ./dummy.hxx
+#define __DBL_MIN_EXP__ (-1021)
+#define __FLT_MIN__ 1.17549435e-38F
+#define __CHAR_BIT__ 8
+#define __WCHAR_MAX__ 2147483647
+#define __DBL_DENORM_MIN__ 4.9406564584124654e-324
+#define __FLT_EVAL_METHOD__ 0
+#define __DBL_MIN_10_EXP__ (-307)
+#define __FINITE_MATH_ONLY__ 0
+#define __SHRT_MAX__ 32767
+#define __LDBL_MAX__ 1.18973149535723176502e+4932L
+#define __UINTMAX_TYPE__ long unsigned int
+#define __linux 1
+#define __unix 1
+#define __linux__ 1
+...
+```
+
+
 # Problem-shooting
 
 ## enum to string
