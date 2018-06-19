@@ -353,3 +353,9 @@ if (result) {
 
 * [Illegal Memory Access on cudaDeviceSynchronize](https://stackoverflow.com/questions/28289312/illegal-memory-access-on-cudadevicesynchronize)
 * [Unspecified launch failure on Memcpy](https://stackoverflow.com/questions/27277365/unspecified-launch-failure-on-memcpy/27278218?s=1|0.3183#27278218)
+
+
+------
+* https://github.com/ethereum-mining/ethminer/issues/72
+* [XID Errors](https://docs.nvidia.com/deploy/xid-errors/index.html)
+* https://github.com/NVIDIA/nvidia-docker/wiki/CUDA#requirements
