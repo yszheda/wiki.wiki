@@ -357,5 +357,10 @@ if (result) {
 
 ------
 * https://github.com/ethereum-mining/ethminer/issues/72
+> From rizwansarwar 
+>
+> Some more information, depending on your driver version, you get different crash error. So at I got 381.22 driver version, I got illegal memory error, but at 375.66 I get unspecified launch failure.
+
+
 * [XID Errors](https://docs.nvidia.com/deploy/xid-errors/index.html)
 * https://github.com/NVIDIA/nvidia-docker/wiki/CUDA#requirements
