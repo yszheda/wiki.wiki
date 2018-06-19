@@ -395,3 +395,6 @@ if (result) {
 >
 > 7. Try use a WatchDog
 > You can use ETHminerWatchDogDmW (#735).
+
+
+* [NVRM Xid error 59 with Kepler card (CUDA) on 4th PCIe 3.0 port](https://devtalk.nvidia.com/default/topic/524306/nvrm-xid-error-59-with-kepler-card-cuda-on-4th-pcie-3-0-port/)
