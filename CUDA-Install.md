@@ -55,3 +55,6 @@ yum install kmod-nvidia nvidia-x11-drv
 * https://pleiades.ucsc.edu/hyades/DKMS_on_CentOS_7
 
 * [Unable to install driver 375.66 on CentOS 7](https://devtalk.nvidia.com/default/topic/1012901/unable-to-install-driver-375-66-on-centos-7/?offset=5)
+* [Heads up: 375.26 build breaks after recent commits to kernel](https://devtalk.nvidia.com/default/topic/982667/heads-up-375-26-build-breaks-after-recent-commits-to-kernel/)
+* http://rglinuxtech.com/?p=1834
+* [Nvidia proprietary driver compile fail on kernels >4.9.x - patch.](https://forums-archive.eveonline.com/default.aspx?g=posts&t=510830)
