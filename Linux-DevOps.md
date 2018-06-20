@@ -62,6 +62,13 @@ echo username:new_password | chpasswd
 * [How to configure pkexec?](https://askubuntu.com/questions/287845/how-to-configure-pkexec)
 * https://www.freedesktop.org/software/polkit/docs/0.105/pkexec.1.html
 
+
+# `dmesg`
+* [Convert dmesg timestamp to custom date format](https://stackoverflow.com/questions/13890789/convert-dmesg-timestamp-to-custom-date-format)
+* [convert dmesg timestamp to date time](https://fordodone.com/2015/11/06/convert-dmesg-timestamp-to-date-time/)
+* [How to make dmesg timestamp human readable](https://linuxaria.com/article/how-to-make-dmesg-timestamp-human-readable)
+
+
 # Printer
 * https://wiki.archlinux.org/index.php/CUPS
 * [Using Network Printers](http://localhost:631/help/network.html)
