@@ -166,6 +166,11 @@ Use Unified Memory prefetching to move the data to the GPU after initializing it
 
 -----
 
+* [Managed Memory: Belated Comments on Implementation](http://www.cudahandbook.com/2017/08/managed-memory-belated-comments-on-implementation/)
+* [Managed Memory and Segmentation](http://www.cudahandbook.com/2017/08/managed-memory-and-segmentation/)
+
+-----
+
 > * Issues related to “transfer/execution overlap”:
 > * * Pages from managed allocations touched by CPU migrated back to GPU before any kernel launch
 > * * * Consequence: there is no kernel execution/data transfer overlap in that stream 
