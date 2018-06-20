@@ -1,9 +1,15 @@
+* [NVIDIA Accelerated Linux Graphics Driver README and Installation Guide](http://us.download.nvidia.com/XFree86/Linux-x86_64/381.22/README/index.html)
+
+
 * [Installing and testing CUDA in Ubuntu 14.04](https://askubuntu.com/questions/451672/installing-and-testing-cuda-in-ubuntu-14-04)
 * [How can I install CUDA on Ubuntu 16.04?](https://askubuntu.com/questions/799184/how-can-i-install-cuda-on-ubuntu-16-04)
 * [How to install NVIDIA.run?](https://askubuntu.com/questions/149206/how-to-install-nvidia-run)
 * [Ubuntu 16.04 安装英伟达（Nvidia）显卡驱动](https://gist.github.com/dangbiao1991/7825db1d17df9231f4101f034ecd5a2b)
 * [Ubuntu 16.04 安装 NVIDIA CUDA Toolkit 7.5](https://gist.github.com/dangbiao1991/2c895917ea888ce33af8c1c72444b7bf)
 * [Ubuntu 16.04 nvidia安装](http://www.cnblogs.com/MimiSnowing/p/5655054.html)
+
+# Driver List
+* https://www.nvidia.com/Download/Find.aspx?lang=en-us
 
 # Trouble shooting
 ## The system is running in low-graphics mode
@@ -58,3 +64,7 @@ yum install kmod-nvidia nvidia-x11-drv
 * [Heads up: 375.26 build breaks after recent commits to kernel](https://devtalk.nvidia.com/default/topic/982667/heads-up-375-26-build-breaks-after-recent-commits-to-kernel/)
 * http://rglinuxtech.com/?p=1834
 * [Nvidia proprietary driver compile fail on kernels >4.9.x - patch.](https://forums-archive.eveonline.com/default.aspx?g=posts&t=510830)
+
+
+
+* [CUDA 8 downgrades the driver 384.59 to 375.26](https://devtalk.nvidia.com/default/topic/1021752/cuda-setup-and-installation/cuda-8-downgrades-the-driver-384-59-to-375-26/)
