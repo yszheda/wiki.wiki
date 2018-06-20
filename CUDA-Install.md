@@ -53,3 +53,5 @@ yum install kmod-nvidia nvidia-x11-drv
 * https://github.com/negativo17/nvidia-driver/issues/19#issuecomment-294179636
 * [Unable to install Nvidia driver *linux-x86_64-378.13 on kernel 4.10.10-200.fc25.x86_64](https://devtalk.nvidia.com/default/topic/1005246/linux/unable-to-install-nvidia-driver-linux-x86_64-378-13-on-kernel-4-10-10-200-fc25-x86_64/)
 * https://pleiades.ucsc.edu/hyades/DKMS_on_CentOS_7
+
+* [Unable to install driver 375.66 on CentOS 7](https://devtalk.nvidia.com/default/topic/1012901/unable-to-install-driver-375-66-on-centos-7/?offset=5)
