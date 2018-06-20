@@ -35,6 +35,8 @@
 # Memory-mapped IO
 * [What is the difference between DMA and memory-mapped IO?](https://stackoverflow.com/questions/3851677/what-is-the-difference-between-dma-and-memory-mapped-io)
 
+# IOMMU
+* https://en.wikipedia.org/wiki/Input%E2%80%93output_memory_management_unit
 
 
 # Linux
