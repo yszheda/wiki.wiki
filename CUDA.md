@@ -419,3 +419,7 @@ if (result) {
 * [How to Squeeze Some Extra Performance Mining Ethereum on Nvidia](https://cryptomining-blog.com/7341-how-to-squeeze-some-extra-performance-mining-ethereum-on-nvidia/)
 * [nvidia-smi GPU performance measure does not make sense](https://stackoverflow.com/questions/30663524/nvidia-smi-gpu-performance-measure-does-not-make-sense)
 * [nvidia-smi Volatile GPU-Utilization explanation?](https://stackoverflow.com/questions/40937894/nvidia-smi-volatile-gpu-utilization-explanation/40938696#40938696)
+
+
+* [Frequent compositor crashes with 384+](https://devtalk.nvidia.com/default/topic/1025550/frequent-compositor-crashes-with-384-/)
+* [GTX 970 with KDE/KWIN :NVRM: Xid (PCI:0000:01:00): 31, Ch 00000028, engmask 0000...](https://devtalk.nvidia.com/default/topic/1025701/linux/gtx-970-with-kde-kwin-nvrm-xid-pci-0000-01-00-31-ch-00000028-engmask-0000-/1)
