@@ -46,3 +46,8 @@ yum install kmod-nvidia nvidia-x11-drv
 
 ## NVIDIA(0): Failed to initialize the nvidia kernel module
 * [(EE) NVIDIA(0): Failed to initialize the nvidia kernel module](https://www.linuxquestions.org/questions/slackware-14/ee-nvidia-0-failed-to-initialize-the-nvidia-kernel-module-250076/)
+
+## nvidia-drm-priv.h linux/fence.h not found
+* [375.39 has compile errors on Fedora 25 running 4.10.10 kernel targeting GTX1070](https://devtalk.nvidia.com/default/topic/1005455/375-39-has-compile-errors-on-fedora-25-running-4-10-10-kernel-targeting-gtx1070/)
+* [Linux 4.9-git(rc1) - 375.10 build errors](https://devtalk.nvidia.com/default/topic/972761/linux-4-9-git-rc1-375-10-build-errors/)
+* https://github.com/negativo17/nvidia-driver/issues/19#issuecomment-294179636
