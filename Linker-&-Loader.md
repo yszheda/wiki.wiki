@@ -520,3 +520,6 @@ scanelf -l -s _ZN6Kopete6Global10PropertiesC2Ev | grep _ZN6Kopete6Global10Proper
 
 # Trouble shooting
 ## failed to map segment from shared object: Operation not permitted
+
+## restore `/lib64/ld-linux-x86-64.so`
+* [CentOS 7 /lib64被重命名后的解决](https://www.linuxidc.com/Linux/2017-01/139826.htm)
