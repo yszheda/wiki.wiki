@@ -68,6 +68,11 @@ echo username:new_password | chpasswd
 * [convert dmesg timestamp to date time](https://fordodone.com/2015/11/06/convert-dmesg-timestamp-to-date-time/)
 * [How to make dmesg timestamp human readable](https://linuxaria.com/article/how-to-make-dmesg-timestamp-human-readable)
 
+* [How can I see dmesg output as it changes?](https://unix.stackexchange.com/questions/95842/how-can-i-see-dmesg-output-as-it-changes)
+```
+$ dmesg -wH
+```
+
 
 # Printer
 * https://wiki.archlinux.org/index.php/CUPS
