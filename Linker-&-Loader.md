@@ -523,3 +523,5 @@ scanelf -l -s _ZN6Kopete6Global10PropertiesC2Ev | grep _ZN6Kopete6Global10Proper
 
 ## restore `/lib64/ld-linux-x86-64.so`
 * [CentOS 7 /lib64被重命名后的解决](https://www.linuxidc.com/Linux/2017-01/139826.htm)
+* [How to recover after deleting the symbolic link libc.so.6?](https://stackoverflow.com/questions/12249547/how-to-recover-after-deleting-the-symbolic-link-libc-so-6)
+* [What is /lib64/ld-linux-x86-64.so.2 and why can it be used to execute file?](https://unix.stackexchange.com/questions/400621/what-is-lib64-ld-linux-x86-64-so-2-and-why-can-it-be-used-to-execute-file)
