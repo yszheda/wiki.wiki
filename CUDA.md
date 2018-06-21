@@ -423,3 +423,6 @@ if (result) {
 
 * [Frequent compositor crashes with 384+](https://devtalk.nvidia.com/default/topic/1025550/frequent-compositor-crashes-with-384-/)
 * [GTX 970 with KDE/KWIN :NVRM: Xid (PCI:0000:01:00): 31, Ch 00000028, engmask 0000...](https://devtalk.nvidia.com/default/topic/1025701/linux/gtx-970-with-kde-kwin-nvrm-xid-pci-0000-01-00-31-ch-00000028-engmask-0000-/1)
+
+## NVRM Xid Graphics SM Warp Exception on : MMU Fault
+* [Error: Graphics SM Warp Exception on (GPC 1, TPC 0): Out Of Range Address (Xid 13/Xid 43)](https://devtalk.nvidia.com/default/topic/987301/error-graphics-sm-warp-exception-on-gpc-1-tpc-0-out-of-range-address-xid-13-xid-43-/?offset=1)
