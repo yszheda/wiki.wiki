@@ -15,11 +15,17 @@
 * [GDB: break if variable equal value](https://stackoverflow.com/questions/14390256/gdb-break-if-variable-equal-value)
 
 # catch exception
+
+* https://sourceware.org/gdb/onlinedocs/gdb/Set-Catchpoints.html
+
 ```
 (gdb) catch throw
 ```
 
 * [How to break when a specific exception type is thrown in GDB?](https://stackoverflow.com/questions/6835728/how-to-break-when-a-specific-exception-type-is-thrown-in-gdb)
+
+* [How to remove catchpoint in gdb](https://stackoverflow.com/questions/31069780/how-to-remove-catchpoint-in-gdb)
+
 
 # break at assersion
 * [gdb Breakpoint on assert on in multithreaded C program](https://stackoverflow.com/questions/39399227/gdb-breakpoint-on-assert-on-in-multithreaded-c-program)
