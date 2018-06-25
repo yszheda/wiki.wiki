@@ -15,3 +15,6 @@
 # Singleton
 * [C++ and The Perils of Double-Checked Locking: Part I](http://www.drdobbs.com/cpp/c-and-the-perils-of-double-checked-locki/184405726)
 * [C++ and the Perils of Double-Checked Locking: Part II](http://www.drdobbs.com/cpp/c-and-the-perils-of-double-checked-locki/184405772)
+
+* [Thread safe lazy construction of a singleton in C++](https://stackoverflow.com/questions/6915/thread-safe-lazy-construction-of-a-singleton-in-c)
+* [Dynamic Initialization and Destruction with Concurrency](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2008/n2513.html)
