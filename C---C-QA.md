@@ -422,3 +422,9 @@ template <typename T> std::string to_string(const T& n)
     return stm.str();
 }
 ```
+
+## terminate called after throwing an instance of 'std::system_error' what(): Enable multithreading to use std::thread: Operation not permitted
+* [C++ Threads, std::system_error - operation not permitted? [duplicate]](https://stackoverflow.com/questions/17274032/c-threads-stdsystem-error-operation-not-permitted)
+```
+-pthread
+```
