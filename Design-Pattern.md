@@ -18,3 +18,19 @@
 
 * [Thread safe lazy construction of a singleton in C++](https://stackoverflow.com/questions/6915/thread-safe-lazy-construction-of-a-singleton-in-c)
 * [Dynamic Initialization and Destruction with Concurrency](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2008/n2513.html)
+
+* [Implementing a Thread-safe Singleton with C++11](http://www.nuonsoft.com/blog/2012/10/21/implementing-a-thread-safe-singleton-with-c11/comment-page-1/)
+* [Singleton with private destructor using std::unique_ptr](https://stackoverflow.com/questions/19274058/singleton-with-private-destructor-using-stdunique-ptr)
+
+## Meyers Singleton
+* [How is Meyers' implementation of a Singleton actually a Singleton](https://stackoverflow.com/questions/17712001/how-is-meyers-implementation-of-a-singleton-actually-a-singleton)
+* [深入理解函数内静态局部变量初始化](http://www.cnblogs.com/william-cheung/p/4831085.html)
+* [Is Meyers' implementation of the Singleton pattern thread safe?](https://stackoverflow.com/questions/1661529/is-meyers-implementation-of-the-singleton-pattern-thread-safe)
+
+* [Thread-Safe Initialization of a Singleton](http://www.modernescpp.com/index.php/thread-safe-initialization-of-a-singleton)
+* [Thread-Safe Initialization of Data](http://www.modernescpp.com/index.php/thread-safe-initialization-of-data)
+
+* [C++中多线程与Singleton的那些事儿](https://www.tuicool.com/articles/6fQFnuv)
+* [c++11如何实现单例模式？](https://www.zhihu.com/question/50533404)
+* [C++中多线程与Singleton的那些事儿](http://www.cnblogs.com/liyuan989/p/4264889.html)
+* [C++函数内的静态变量初始化以及线程安全问题？](https://www.zhihu.com/question/267013757)
