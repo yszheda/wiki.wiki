@@ -22,6 +22,8 @@
 * [Implementing a Thread-safe Singleton with C++11](http://www.nuonsoft.com/blog/2012/10/21/implementing-a-thread-safe-singleton-with-c11/comment-page-1/)
 * [Singleton with private destructor using std::unique_ptr](https://stackoverflow.com/questions/19274058/singleton-with-private-destructor-using-stdunique-ptr)
 
+* https://wiki.osdev.org/C++
+
 ## Meyers Singleton
 * [How is Meyers' implementation of a Singleton actually a Singleton](https://stackoverflow.com/questions/17712001/how-is-meyers-implementation-of-a-singleton-actually-a-singleton)
 * [深入理解函数内静态局部变量初始化](http://www.cnblogs.com/william-cheung/p/4831085.html)
