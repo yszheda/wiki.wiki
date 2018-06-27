@@ -24,6 +24,11 @@
 * https://stackoverflow.com/questions/4543720/is-it-possible-to-specialize-a-template-using-a-member-enum
 * https://stackoverflow.com/questions/22721201/specializations-only-for-c-template-function-with-enum-non-type-template-param
 
+# Copy elision
+* https://en.cppreference.com/w/cpp/language/copy_elision
+* https://en.wikipedia.org/wiki/Copy_elision
+
+
 # lambda
 ## recursive
 cannot use `auto`
