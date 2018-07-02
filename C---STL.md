@@ -41,6 +41,15 @@ int main () {
 
 * http://www.cplusplus.com/reference/iterator/ostream_iterator/
 
+# `stringstream`
+* http://www.cplusplus.com/reference/sstream/ostringstream/
+
+
+# `snprintf` / `vsnprintf`
+* http://www.cplusplus.com/reference/cstdio/vsnprintf/
+* http://www.cplusplus.com/reference/cstdio/snprintf/
+* [std::string formatting like sprintf](https://stackoverflow.com/questions/2342162/stdstring-formatting-like-sprintf)
+
 -----
 
 # Container
