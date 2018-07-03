@@ -12,6 +12,10 @@
 * [修饰模式](https://zh.wikipedia.org/wiki/%E4%BF%AE%E9%A5%B0%E6%A8%A1%E5%BC%8F)
 -----
 
+# Reactor
+* https://en.wikipedia.org/wiki/Reactor_pattern
+
+
 # Singleton
 * [C++ and The Perils of Double-Checked Locking: Part I](http://www.drdobbs.com/cpp/c-and-the-perils-of-double-checked-locki/184405726)
 * [C++ and the Perils of Double-Checked Locking: Part II](http://www.drdobbs.com/cpp/c-and-the-perils-of-double-checked-locki/184405772)
