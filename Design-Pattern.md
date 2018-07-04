@@ -14,8 +14,11 @@
 
 # Reactor / Proactor
 * https://en.wikipedia.org/wiki/Reactor_pattern
+* https://en.wikipedia.org/wiki/Proactor_pattern
+* [为何 Boost 的 Asio 要使用 Proactor 模式实现？](https://www.zhihu.com/question/22064431)
 * [两种高性能 I/O 设计模式 Reactor 和 Proactor](http://www.cnblogs.com/daoluanxiaozi/p/3274925.html)
 * [网络编程：Reactor与Proactor的概念](http://www.cnblogs.com/dawen/archive/2011/05/18/2050358.html)
+
 
 
 # Singleton
