@@ -465,3 +465,12 @@ User root
 * [https://stackoverflow.com/questions/1558719/using-a-remote-repository-with-non-standard-port Using a remote repository with non-standard port]
 * [http://www.cnblogs.com/jackluo/p/4157183.html  window下 配置gitlab ssh非端口22端口]
 * [http://www.tldp.org/LDP/solrhe/Securing-Optimizing-Linux-RH-Edition-v1.3/chap15sec121.html Configure the /etc/ssh/ssh_config file]
+
+=== bash auto-complete: `Unknown option: --list-cmds=list-mainporcelain,others,nohelpers,alias,list-complete,config` ===
+* [https://stackoverflow.com/questions/12399002/how-to-configure-git-bash-command-line-completion How to configure git bash command line completion?]
+
+```
+source /etc/bash_completion.d/git
+# or
+source /usr/share/bash-completion/completions/git
+```
