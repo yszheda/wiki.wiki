@@ -12,8 +12,10 @@
 * [修饰模式](https://zh.wikipedia.org/wiki/%E4%BF%AE%E9%A5%B0%E6%A8%A1%E5%BC%8F)
 -----
 
-# Reactor
+# Reactor / Proactor
 * https://en.wikipedia.org/wiki/Reactor_pattern
+* [两种高性能 I/O 设计模式 Reactor 和 Proactor](http://www.cnblogs.com/daoluanxiaozi/p/3274925.html)
+* [网络编程：Reactor与Proactor的概念](http://www.cnblogs.com/dawen/archive/2011/05/18/2050358.html)
 
 
 # Singleton
