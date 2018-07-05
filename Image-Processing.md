@@ -58,3 +58,8 @@
 # Dark Field & Bright Field
 * http://public.wsu.edu/~omoto/papers/Fig1.html
 * [Dark-field microscopy](https://en.wikipedia.org/wiki/Dark-field_microscopy)
+
+# NMS
+* https://github.com/rbgirshick/py-faster-rcnn/blob/master/lib/nms/nms_kernel.cu
+* https://github.com/tensorflow/tensorflow/issues/7511
+* [NVIDIA CUDA, GPU Computing, and Parallelized Computer Vision Algorithms](https://blog.kevinlin.info/nvidia-cuda-gpu-computing-and-computer-vision/)
