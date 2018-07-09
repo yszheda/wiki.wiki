@@ -32,3 +32,8 @@
 
 # NMS
 * [NMS——非极大值抑制](http://blog.csdn.net/shuzfan/article/details/52711706)
+
+# LSTM
+* [谷歌大脑科学家亲解 LSTM：一个关于“遗忘”与“记忆”的故事](https://www.leiphone.com/news/201701/UIlrDBnwiqoQUbqB.html)
+* [LSTM模型与前向反向传播算法](http://www.cnblogs.com/pinard/p/6519110.html)
+* https://developer.nvidia.com/discover/lstm
