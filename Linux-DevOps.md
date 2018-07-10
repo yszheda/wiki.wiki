@@ -141,6 +141,18 @@ exec /bin/bash
 ```
 
 
+# file encoding
+* [How to change character encoding of a text file on Linux](http://ask.xmodulo.com/change-character-encoding-text-file-linux.html)
+
+```
+$ file --mime-encoding filename
+$ iconv -f old_encoding -t new_encoding filename
+```
+
+* [How to Convert Files to UTF-8 Encoding in Linux](https://www.tecmint.com/convert-files-to-utf-8-encoding-in-linux/)
+
+
+
 # Trouble-shooting
 ## device not accepting address
 * [How to fix "device not accepting address" error](https://paulphilippov.com/articles/how-to-fix-device-not-accepting-address-error)
