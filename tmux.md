@@ -12,6 +12,23 @@
 
 * [Sharing Terminal Sessions With Tmux And Screen](https://www.howtoforge.com/sharing-terminal-sessions-with-tmux-and-screen)
 
+
+# split
+* [How do I equally balance tmux(1) split panes?](https://unix.stackexchange.com/questions/32986/how-do-i-equally-balance-tmux1-split-panes)
+
+```
+# Vertically
+select-layout even-vertical
+<C-b> <M-2>
+
+# Horizontally
+select-layout even-horizontal
+<C-b> <M-1>
+```
+
+* [Tmux - dynamically split vertically and horizontally based on # of commands?](https://superuser.com/questions/686600/tmux-dynamically-split-vertically-and-horizontally-based-on-of-commands)
+
+
 # Trouble shooting
 ## protocol version mismatch
 * [protocol version mismatch (client 8, server 6) when trying to upgrade](https://unix.stackexchange.com/questions/122238/protocol-version-mismatch-client-8-server-6-when-trying-to-upgrade)
