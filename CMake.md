@@ -52,10 +52,29 @@ find_program(CMAKE_AR NAMES ${GNU_MACHINE}-ar)
 * [CMake交叉编译](http://blog.csdn.net/samssm/article/details/51479741)
 
 # install
+* https://cmake.org/cmake/help/v3.0/command/install.html
+* [[7] CMake总结 - 4 INSTALL](https://blog.csdn.net/yangfeng2014/article/details/50638601)
 ## `CMAKE_INSTALL_PREFIX`
 * [What is cmake equivalent of 'configure --prefix=DIR && make all install '?](https://stackoverflow.com/questions/6003374/what-is-cmake-equivalent-of-configure-prefix-dir-make-all-install)
 * [How to use CMAKE_INSTALL_PREFIX](https://stackoverflow.com/questions/6241922/how-to-use-cmake-install-prefix)
 * https://cmake.org/cmake/help/v3.0/variable/CMAKE_INSTALL_PREFIX.html
+## filter
+* [Regex in CMake install command](https://stackoverflow.com/questions/20796048/regex-in-cmake-install-command)
+```
+cmake_minimum_required(VERSION 2.8)
+project(foo)
+
+install(
+    DIRECTORY
+    "./src"
+    DESTINATION
+    "include/foo"
+    FILES_MATCHING
+    PATTERN
+    "*.hpp"
+)
+```
+
 
 # test
 * [CMake: Project structure with unit tests](https://stackoverflow.com/questions/14446495/cmake-project-structure-with-unit-tests)
