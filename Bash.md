@@ -44,6 +44,9 @@
 grep -B 3 -A 2 foo README.txt
 grep -C 3 foo README.txt
 ```
+## exclude dir
+* [recursive grep: exclude specific directories](https://superuser.com/questions/66715/recursive-grep-exclude-specific-directories)
+* [How can I exclude directories from grep -R?](https://stackoverflow.com/questions/6565471/how-can-i-exclude-directories-from-grep-r)
 
 
 # array #
