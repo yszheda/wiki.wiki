@@ -76,6 +76,12 @@ install(
 ```
 
 
+# regex
+* escape `.` by `\\.`
+
+* [CMake: escaping symbols inside a variable, in regular expressions](https://stackoverflow.com/questions/13569660/cmake-escaping-symbols-inside-a-variable-in-regular-expressions)
+
+
 # test
 * [CMake: Project structure with unit tests](https://stackoverflow.com/questions/14446495/cmake-project-structure-with-unit-tests)
 * https://cmake.org/Wiki/CMake/Testing_With_CTest
