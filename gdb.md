@@ -127,6 +127,10 @@ max mmap bytes   =          0
 * [cuda-gdb hangs](https://devtalk.nvidia.com/default/topic/528726/cuda-gdb/cuda-gdb-hangs/)
 
 
+# core
+* [Using gdb to look at core files](https://web.eecs.umich.edu/~sugih/pointers/gdb_core.html)
+* [Core dump file analysis](https://stackoverflow.com/questions/5115613/core-dump-file-analysis)
+
 # Trouble-shooting
 ## Could not attach to process. If your uid matches the uid of the target process, check the setting of /proc/sys/kernel/yama/ptrace_scope, or try again as the root user.
 
