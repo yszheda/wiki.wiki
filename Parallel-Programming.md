@@ -446,6 +446,9 @@ Termination at time t, must satisfy:
 # linux cross-process locking
 * [How do you make a cross-process locking in Linux (C/C++)?](https://unix.stackexchange.com/questions/20756/how-do-you-make-a-cross-process-locking-in-linux-c-c)
 * [How to create a single instance application in C or C++](https://stackoverflow.com/questions/5339200/how-to-create-a-single-instance-application-in-c-or-c)
+* [mutex attribute PTHREAD_PROCESS_SHARED inverts logic?](https://stackoverflow.com/questions/17809231/mutex-attribute-pthread-process-shared-inverts-logic)
 * http://linux.die.net/man/2/fcntl
 * http://linux.die.net/man/2/semget
 * http://linux.die.net/man/2/semop
+
+* [关于在 Linux 下多个不相干的进程互斥访问同一片共享内存的问题](https://www.cnblogs.com/my_life/articles/4538299.html)
