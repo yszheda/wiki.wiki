@@ -440,3 +440,12 @@ Termination at time t, must satisfy:
 * * Sequential: O(n + m)
 * * Parallel with n processors: O(logn)
 
+
+-----
+
+# linux cross-process locking
+* [How do you make a cross-process locking in Linux (C/C++)?](https://unix.stackexchange.com/questions/20756/how-do-you-make-a-cross-process-locking-in-linux-c-c)
+* [How to create a single instance application in C or C++](https://stackoverflow.com/questions/5339200/how-to-create-a-single-instance-application-in-c-or-c)
+* http://linux.die.net/man/2/fcntl
+* http://linux.die.net/man/2/semget
+* http://linux.die.net/man/2/semop
