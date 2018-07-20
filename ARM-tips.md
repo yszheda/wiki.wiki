@@ -33,6 +33,9 @@ getconf LONG_BIT
 
 -------
 # Architect
+## register
+* [What are SP (stack) and LR in ARM?](https://stackoverflow.com/questions/8236959/what-are-sp-stack-and-lr-in-arm)
+
 ## GIC (Generic Interrupt Controller)
 * [Linux 中断(irq)控制器以及device tree设置](http://www.aichengxu.com/linux/8488943.htm)
 * [linux kernel的中断子系统之（七）：GIC代码分析](http://www.wowotech.net/linux_kenrel/gic_driver.html)
