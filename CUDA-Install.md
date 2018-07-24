@@ -68,3 +68,8 @@ yum install kmod-nvidia nvidia-x11-drv
 
 
 * [CUDA 8 downgrades the driver 384.59 to 375.26](https://devtalk.nvidia.com/default/topic/1021752/cuda-setup-and-installation/cuda-8-downgrades-the-driver-384-59-to-375-26/)
+
+## NVRM: RmInitAdapter failed
+* [NVRM: RmInitAdapter failed](https://stackoverflow.com/questions/46107222/nvrm-rminitadapter-failed)
+* [NVRM: RmInitAdapter failed! with Gigabyte GTX 750 on Kubuntu and Arch](https://devtalk.nvidia.com/default/topic/776693/nvrm-rminitadapter-failed-with-gigabyte-gtx-750-on-kubuntu-and-arch/)
+* [GTX 1080 Throwing Bad TLP PCIe Bus Errors](https://forums.geforce.com/default/topic/957456/geforce-drivers/gtx-1080-throwing-bad-tlp-pcie-bus-errors/post/4969345/#4969345)
