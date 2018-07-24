@@ -459,7 +459,11 @@ $ lsof -p `pgrep firefox`
 
 * [Where do executables look for shared objects at runtime?](https://unix.stackexchange.com/questions/22926/where-do-executables-look-for-shared-objects-at-runtime)
 
+# version
+
 * [Linking with multiple versions of a library](https://stackoverflow.com/questions/3232822/linking-with-multiple-versions-of-a-library)
+* [Version numbers in shared object files](https://stackoverflow.com/questions/5760111/version-numbers-in-shared-object-files)
+* [7.2 Libtool’s versioning system](https://www.gnu.org/software/libtool/manual/html_node/Libtool-versioning.html)
 
 # Position Independent Code
 * [Position Independent Code and x86-64 libraries](https://www.technovelty.org/c/position-independent-code-and-x86-64-libraries.html)
