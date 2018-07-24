@@ -162,6 +162,7 @@
 * ***[[Linux Network Tools]]***
 * ***[[Linux kernel]]***
 * ***[[Linker \& Loader]]***
+* ***[[Advanced C and CPP Compiling Notes]]***
 * ***[[Software Testing]]***
 
 * Game
