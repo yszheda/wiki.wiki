@@ -58,6 +58,12 @@ gcc -march=native -Q --help=target | grep march
 
 * [C/C++ tip: How to detect the processor type using compiler predefined macros](http://nadeausoftware.com/articles/2012/02/c_c_tip_how_detect_processor_type_using_compiler_predefined_macros)
 
+
+# `-soname`
+* [What is the 'soname' option for building shared libraries for?](https://stackoverflow.com/questions/12637841/what-is-the-soname-option-for-building-shared-libraries-for)
+* [How does linker find shared library without SONAME](https://stackoverflow.com/questions/4071962/how-does-linker-find-shared-library-without-soname)
+
+
 -------
 
 # `__cpuinit`
