@@ -161,7 +161,7 @@
 * ***[[Linux Network Tips]]***
 * ***[[Linux Network Tools]]***
 * ***[[Linux kernel]]***
-* ***[[Linker &#38; Loader]]***
+* ***[[Linker \%26 Loader]]***
 * ***[[Advanced C and CPP Compiling Notes]]***
 * ***[[Software Testing]]***
 
