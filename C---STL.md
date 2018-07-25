@@ -2,6 +2,7 @@
 * https://github.com/wuye9036/CppTemplateTutorial
 
 
+-----
 
 
 # Program initialization / exit
@@ -11,8 +12,11 @@
 * http://en.cppreference.com/w/cpp/utility/program/atexit
 * https://stackoverflow.com/questions/10702980/atexit-function
 
+-----
 
-# `istreambuf_iterator`
+# IO
+
+#$ `istreambuf_iterator`
 ```
 std::ifstream stream("mona-lisa.raw", std::ios::in | std::ios::binary);
 std::vector<uint8_t> contents((std::istreambuf_iterator<char>(stream)), std::istreambuf_iterator<char>());
@@ -21,7 +25,7 @@ std::vector<uint8_t> contents((std::istreambuf_iterator<char>(stream)), std::ist
 * [How to read a binary file into a vector of unsigned chars](https://stackoverflow.com/questions/15138353/how-to-read-a-binary-file-into-a-vector-of-unsigned-chars)
 * [how to efficiently read a binary file into a vector C++](https://stackoverflow.com/questions/28707928/how-to-efficiently-read-a-binary-file-into-a-vector-c)
 
-# `ostream_iterator`
+## `ostream_iterator`
 ```cpp
 // ostream_iterator example
 #include <iostream>     // std::cout
@@ -41,11 +45,11 @@ int main () {
 
 * http://www.cplusplus.com/reference/iterator/ostream_iterator/
 
-# `stringstream`
+## `stringstream`
 * http://www.cplusplus.com/reference/sstream/ostringstream/
 
 
-# `snprintf` / `vsnprintf`
+## `snprintf` / `vsnprintf`
 * http://www.cplusplus.com/reference/cstdio/vsnprintf/
 * http://www.cplusplus.com/reference/cstdio/snprintf/
 * [std::string formatting like sprintf](https://stackoverflow.com/questions/2342162/stdstring-formatting-like-sprintf)
