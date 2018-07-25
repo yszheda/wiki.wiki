@@ -16,7 +16,7 @@
 
 # IO
 
-#$ `istreambuf_iterator`
+## `istreambuf_iterator`
 ```
 std::ifstream stream("mona-lisa.raw", std::ios::in | std::ios::binary);
 std::vector<uint8_t> contents((std::istreambuf_iterator<char>(stream)), std::istreambuf_iterator<char>());
@@ -44,6 +44,20 @@ int main () {
 ```
 
 * http://www.cplusplus.com/reference/iterator/ostream_iterator/
+
+## `streambuf`
+
+### `rdbuf`
+* https://en.cppreference.com/w/cpp/io/basic_ios/rdbuf
+* http://www.cplusplus.com/reference/ios/ios/rdbuf/
+
+### `pubsetbuf`
+* http://www.cplusplus.com/reference/streambuf/streambuf/pubsetbuf/
+* https://en.cppreference.com/w/cpp/io/basic_streambuf/pubsetbuf
+
+### `sgetn`
+* http://www.cplusplus.com/reference/streambuf/streambuf/sgetn/
+* https://en.cppreference.com/w/cpp/io/basic_streambuf/sputn
 
 ## `stringstream`
 * http://www.cplusplus.com/reference/sstream/ostringstream/
