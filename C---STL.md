@@ -59,6 +59,17 @@ int main () {
 * http://www.cplusplus.com/reference/streambuf/streambuf/sgetn/
 * https://en.cppreference.com/w/cpp/io/basic_streambuf/sputn
 
+## `std::ios::tie`
+* http://www.cplusplus.com/reference/ios/ios/tie/
+* [What is the meaning of writing cin.tie (false) in C++?](https://www.quora.com/What-is-the-meaning-of-writing-cin-tie-false-in-C++)
+* https://en.cppreference.com/w/cpp/io/basic_istream
+* [Why do we need to tie std::cin and std::cout?](https://stackoverflow.com/questions/14052627/why-do-we-need-to-tie-stdcin-and-stdcout)
+
+## `sync_with_stdio`
+* http://www.cplusplus.com/reference/ios/ios_base/sync_with_stdio/
+* https://en.cppreference.com/w/cpp/io/ios_base/sync_with_stdio
+* [cin.tie与sync_with_stdio加速输入输出](http://www.hankcs.com/program/cpp/cin-tie-with-sync_with_stdio-acceleration-input-and-output.html)
+
 ## `stringstream`
 * http://www.cplusplus.com/reference/sstream/ostringstream/
 
