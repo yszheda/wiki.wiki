@@ -143,6 +143,14 @@ max mmap bytes   =          0
 ulimit -c unlimited
 ```
 
+# log
+```
+(gdb) set logging on
+Copying output to gdb.txt
+(gdb) set logging off
+Done logging to gdb.txt
+```
+
 
 # Trouble-shooting
 ## Could not attach to process. If your uid matches the uid of the target process, check the setting of /proc/sys/kernel/yama/ptrace_scope, or try again as the root user.
