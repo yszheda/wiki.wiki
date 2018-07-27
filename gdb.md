@@ -136,6 +136,14 @@ max mmap bytes   =          0
 * [Using gdb to look at core files](https://web.eecs.umich.edu/~sugih/pointers/gdb_core.html)
 * [Core dump file analysis](https://stackoverflow.com/questions/5115613/core-dump-file-analysis)
 
+* http://en.linuxreviews.org/HOWTO_enable_core-dumps
+* https://stackoverflow.com/questions/2919378/how-to-enable-core-dump-in-my-linux-c-program
+
+```
+ulimit -c unlimited
+```
+
+
 # Trouble-shooting
 ## Could not attach to process. If your uid matches the uid of the target process, check the setting of /proc/sys/kernel/yama/ptrace_scope, or try again as the root user.
 
