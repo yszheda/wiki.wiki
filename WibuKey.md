@@ -56,7 +56,8 @@ wku64 test
 | 正确加密狗 | 正常使用 |
 | 没有加密狗 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
 | 错误公司码 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
-| 错误公司码 | `WkbOpen2`: `ERROR_NOT_DEFINED` |
-| 错误产品码 |  |
-| 许可证过期 |  |
+| 错误公司码 | `WkbOpen2`: `ERROR_NOT_DEFINED:17` |
+| 错误产品码 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
+| 错误产品码 | `WkbOpen2`: `ERROR_NOT_DEFINED:17` |
+| 许可证过期 | 正常使用 |
 | 次数限制 | 正常使用 |
