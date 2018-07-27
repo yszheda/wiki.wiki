@@ -426,3 +426,8 @@ if (result) {
 
 ## NVRM Xid Graphics SM Warp Exception on : MMU Fault
 * [Error: Graphics SM Warp Exception on (GPC 1, TPC 0): Out Of Range Address (Xid 13/Xid 43)](https://devtalk.nvidia.com/default/topic/987301/error-graphics-sm-warp-exception-on-gpc-1-tpc-0-out-of-range-address-xid-13-xid-43-/?offset=1)
+
+## `CUDNN_STATUS_MAPPING_ERROR`
+* https://github.com/keras-team/keras/issues/2124
+* https://github.com/chainer/chainer/issues/3060
+* [Check failed: status == CUBLAS_STATUS_SUCCESS (11 vs. 0) CUBLAS_STATUS_MAPPING_ERROR](http://www.voidcn.com/article/p-dgxzrrrl-nh.html)
