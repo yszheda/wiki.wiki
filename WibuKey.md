@@ -27,6 +27,8 @@ wku64 test
 
 # 现象及错误码
 
+## 单进程单线程
+
 | 现象 | 错误码 |
 | --- | ---    |
 | 没有加密狗 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
@@ -34,3 +36,16 @@ wku64 test
 | 错误公司码 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
 | 错误产品码 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
 | 许可证过期 | 正常使用 |
+| 次数限制 | 正常使用 |
+
+## 单进程多线程
+
+| 现象 | 错误码 |
+| --- | ---    |
+| 没有加密狗 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
+| 错误公司码 |  |
+| 错误产品码 |  |
+| 许可证过期 |  |
+| 次数限制 | `WkbCrypt2`: `WKB_ERROR_INVALID_HANDLE` |
+
+## 多进程
