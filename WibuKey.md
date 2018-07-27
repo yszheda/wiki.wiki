@@ -29,7 +29,7 @@ wku64 test
 
 ## 单进程单线程
 
-| 现象 | 错误码 |
+| 现象 | API: 错误码 |
 | --- | ---    |
 | 正确加密狗 | 正常使用 |
 | 没有加密狗 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
@@ -41,7 +41,7 @@ wku64 test
 
 ## 单进程多线程
 
-| 现象 | 错误码 |
+| 现象 | API: 错误码 |
 | --- | ---    |
 | 没有加密狗 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
 | 错误公司码 |  |
@@ -51,7 +51,7 @@ wku64 test
 
 ## 多进程
 
-| 现象 | 错误码 |
+| 现象 | API: 错误码 |
 | --- | ---    |
 | 正确加密狗 | 正常使用 |
 | 没有加密狗 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
