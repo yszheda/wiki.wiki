@@ -24,3 +24,13 @@ wku64 version
 ```
 wku64 test
 ```
+
+# 现象及错误码
+
+| 现象 | 错误码 |
+| --- | ---    |
+| 没有加密狗 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
+| 没有加密狗 | `WkbCrypt2`: `WKB_ERROR_SERIAL_NOT_FOUND` |
+| 错误公司码 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
+| 错误产品码 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
+| 许可证过期 | 正常使用 |
