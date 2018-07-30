@@ -37,7 +37,7 @@ wku64 test
 | 错误公司码 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
 | 错误产品码 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
 | 许可证过期 | `WkbCrypt2`: `WKB_ERROR_OUT_OF_DATE` |
-| 次数限制 | 正常使用 |
+| 次数限制 | `WkbCrypt2`: `WKB_ERROR_BOXLIMIT_IS_ZERO` |
 
 ## 单进程多线程
 
@@ -60,4 +60,4 @@ wku64 test
 | 错误产品码 | `WkbOpen2`: `WKB_ERROR_ENTRY_NOT_FOUND` |
 | 错误产品码 | `WkbOpen2`: `ERROR_NOT_DEFINED:17` |
 | 许可证过期 | `WkbCrypt2`: `WKB_ERROR_OUT_OF_DATE` |
-| 次数限制 | 正常使用 |
+| 次数限制 | `WkbCrypt2`: `WKB_ERROR_BOXLIMIT_IS_ZERO` |
