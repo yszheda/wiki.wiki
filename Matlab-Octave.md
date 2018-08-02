@@ -1,6 +1,11 @@
 * [Octave简要语法记录](http://jinpf.github.io/2016/04/19/Octave-Tutorial/)
 * [Octave快速入门 ](http://blog.sina.com.cn/s/blog_61f013b80101ngga.html)
 
+# Array
+## `repmat`
+* https://ww2.mathworks.cn/help/matlab/ref/repmat.html
+
+
 # Matrix
 ## filter
 * [How can I filter the negative value?](https://cn.mathworks.com/matlabcentral/answers/36041-how-can-i-filter-the-negative-value)
