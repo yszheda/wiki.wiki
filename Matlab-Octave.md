@@ -1,6 +1,12 @@
 * [Octave简要语法记录](http://jinpf.github.io/2016/04/19/Octave-Tutorial/)
 * [Octave快速入门 ](http://blog.sina.com.cn/s/blog_61f013b80101ngga.html)
 
+# `fix`
+> Y = fix(X) 将 X 的每个元素朝零方向四舍五入为最近的整数。对于正方向的 X，fix 的行为与 floor 相同。对于负方向的 X，fix 的行为与 ceil 相同。
+
+* https://ww2.mathworks.cn/help/matlab/ref/fix.html
+
+
 # Array
 ## `repmat`
 * https://ww2.mathworks.cn/help/matlab/ref/repmat.html
