@@ -129,6 +129,32 @@ make
 * https://cmake.org/cmake/help/v3.0/module/FindCUDA.html
 * [How to build CUDA programs using CMake](https://codeyarns.com/2013/09/13/how-to-build-cuda-programs-using-cmake/)
 
+-----
+
+* [Building CUDA object files using cmake](https://stackoverflow.com/questions/13073717/building-cuda-object-files-using-cmake)
+
+```
+# CMakeLists.txt for G4CU project                                                                                                                                                                          
+project(test-cuda-thrust-gdb)
+
+# required cmake version                                                                                                                                                                                   
+cmake_minimum_required(VERSION 2.8)
+
+# packages                                                                                                                                                                                                 
+find_package(CUDA)
+
+# nvcc flags                                                                                                                                                                                               
+set(CUDA_NVCC_FLAGS ${CUDA_NVCC_FLAGS};-gencode arch=compute_20,code=sm_20)
+
+cuda_compile(HELPER_O helper.cu)
+cuda_compile(DRIVER_O driver.cu OPTIONS -G)
+
+cuda_add_executable(driver ${HELPER_O} ${DRIVER_O})
+```
+
+* [CMake如何编译CUDA(.cu)源文件](https://www.mobibrw.com/2018/10312)
+
+
 # OpenCV
 * [CMake Linking Path](https://stackoverflow.com/questions/20441580/cmake-linking-path)
 * [Crosscompiling with cmake for ARM with OpenCV](https://stackoverflow.com/questions/23111123/crosscompiling-with-cmake-for-arm-with-opencv)
