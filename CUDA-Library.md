@@ -115,6 +115,25 @@ static const char *_cudaGetErrorEnum(cufftResult error)
 # `CuDNN`
 * https://docs.nvidia.com/deeplearning/sdk/cudnn-developer-guide/index.html
 
+-----
+> `CUDNN_CONVOLUTION_FWD_PREFER_FASTEST`
+>
+> In this configuration, the routine `cudnnGetConvolutionForwardAlgorithm()` will return the fastest algorithm regardless how much workspace is needed to execute it.
+>
+> `CUDNN_CONVOLUTION_FWD_SPECIFY_​WORKSPACE_LIMIT`
+>
+> In this configuration, the routine `cudnnGetConvolutionForwardAlgorithm()` will return the fastest algorithm that fits within the memory limit that the user provided.
+
+> `CUDNN_STATUS_EXECUTION_FAILED`
+>
+> The GPU program failed to execute. This is usually caused by a failure to launch some cuDNN kernel on the GPU, which can occur for multiple reasons.
+>
+> To correct: check that the hardware, an appropriate version of the driver, and the cuDNN library are correctly installed.
+>
+> Otherwise, this may indicate a internal error/bug in the library.
+
+-----
+
 * [How to verify CuDNN installation?](https://stackoverflow.com/questions/31326015/how-to-verify-cudnn-installation)
 
 * [Convolutions with cuDNN](http://www.goldsborough.me/cuda/ml/cudnn/c++/2017/10/01/14-37-23-convolutions_with_cudnn/)
