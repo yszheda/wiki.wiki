@@ -431,3 +431,6 @@ if (result) {
 * https://github.com/keras-team/keras/issues/2124
 * https://github.com/chainer/chainer/issues/3060
 * [Check failed: status == CUBLAS_STATUS_SUCCESS (11 vs. 0) CUBLAS_STATUS_MAPPING_ERROR](http://www.voidcn.com/article/p-dgxzrrrl-nh.html)
+
+## `CUDNN_STATUS_EXECUTION_FAILED`
+* https://github.com/BVLC/caffe/issues/2197
