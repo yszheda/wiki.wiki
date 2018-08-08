@@ -430,3 +430,14 @@ template <typename T> std::string to_string(const T& n)
 ```
 
 ## malloc(): memory corruption:
+
+## ‘itoa’ was not declared in this scope
+
+* [itoa not declared in this scope](https://www.experts-exchange.com/questions/25881812/itoa-not-declared-in-this-scope.html)
+
+```c
+sprintf(aval,"%d",ival);
+```
+
+* [error: `itoa` was not declared in this scope](https://stackoverflow.com/questions/6462938/error-itoa-was-not-declared-in-this-scope)
+* [Error:‘itoa’ was not declared in this scope [duplicate]](https://stackoverflow.com/questions/11063413/error-itoa-was-not-declared-in-this-scope)
