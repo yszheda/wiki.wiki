@@ -128,6 +128,7 @@ make
 * [Building CUDA object files using cmake](https://stackoverflow.com/questions/13073717/building-cuda-object-files-using-cmake)
 * https://cmake.org/cmake/help/v3.0/module/FindCUDA.html
 * [How to build CUDA programs using CMake](https://codeyarns.com/2013/09/13/how-to-build-cuda-programs-using-cmake/)
+* [CMake: how to add cuda to existing project](https://stackoverflow.com/questions/18273760/cmake-how-to-add-cuda-to-existing-project)
 
 -----
 
