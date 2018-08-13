@@ -151,6 +151,12 @@ Copying output to gdb.txt
 Done logging to gdb.txt
 ```
 
+# print
+* [Print multiple variables with one command in GDB](https://stackoverflow.com/questions/1882857/print-multiple-variables-with-one-command-in-gdb)
+
+```
+print {var1,var2,var3,var4}
+```
 
 # Trouble-shooting
 ## Could not attach to process. If your uid matches the uid of the target process, check the setting of /proc/sys/kernel/yama/ptrace_scope, or try again as the root user.
