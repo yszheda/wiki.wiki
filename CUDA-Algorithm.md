@@ -5,6 +5,9 @@
 * https://github.com/knotman90/cuStreamComp/blob/master/src/cuCompactor.cuh
 * https://github.com/Aman-Sachan-asach/CUDA-Stream-Compaction
 
+* https://github.com/cudpp/cudpp/blob/master/src/cudpp/kernel/compact_kernel.cuh
+* https://github.com/cudpp/cudpp/blob/master/src/cudpp/app/compact_app.cu
+* https://github.com/cudpp/cudpp/blob/master/src/cudpp/kernel/compact_kernel.cuh
 
 # Histogram
 * [About warp voting function](https://stackoverflow.com/questions/10557254/about-warp-voting-function)
