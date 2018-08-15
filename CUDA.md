@@ -112,6 +112,8 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 * [gist: sleeepyjack/cuda_atomic_agg_inc.cuh](https://gist.github.com/sleeepyjack/9ff972b93e630a3a218b60a9744cb289)
 * [How does warp work with atomic operation?](https://stackoverflow.com/questions/20726299/how-does-warp-work-with-atomic-operation)
 
+* [How to use atomicCAS for multiple variables with conditionals in CUDA](https://stackoverflow.com/questions/19363066/how-to-use-atomiccas-for-multiple-variables-with-conditionals-in-cuda)
+
 # Mutex / Lock
 * [Cuda atomics change flag](https://stackoverflow.com/questions/18963293/cuda-atomics-change-flag/)
 * [Try to use lock and unlock in CUDA](https://devtalk.nvidia.com/default/topic/1014009/cuda-programming-and-performance/try-to-use-lock-and-unlock-in-cuda/)
