@@ -42,6 +42,16 @@
 # `ldd`
 * [Hierarchical ldd(1)](https://stackoverflow.com/questions/1488527/hierarchical-ldd1)
 
+# static library
+* [How can I force linking with a static library when a shared library of same name is present](https://stackoverflow.com/questions/4500158/how-can-i-force-linking-with-a-static-library-when-a-shared-library-of-same-name)
+
+```
+g++ -o main main.cpp -Wl,-Bstatic -lmath -Wl,-Bdynamic
+```
+
+```
+g++ -o main main.cpp -l:libmath.a
+```
 
 # glibc version
 * [How to check glibc version on Linux](http://ask.xmodulo.com/check-glibc-version-linux.html)
