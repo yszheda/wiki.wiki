@@ -63,3 +63,15 @@ error: use of ‘get_factorial’ before deduction of ‘auto’
 * [std::async function template](http://www.stdthread.co.uk/doc/headers/future/async.html)
 * http://zh.cppreference.com/w/cpp/thread/async
 * [（原创）用C++11的std::async代替线程的创建](http://www.cnblogs.com/qicosmos/p/3534211.html)
+
+# `constexpr`
+* [Is it possible to use std::string in a constexpr?](https://stackoverflow.com/questions/27123306/is-it-possible-to-use-stdstring-in-a-constexpr)
+
+```cpp
+constexpr char constString[] = "constString";
+
+constexpr auto constString = "constString";
+
+// C++17
+constexpr std::string_view sv = "hello, world";
+```
