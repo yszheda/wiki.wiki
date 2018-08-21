@@ -49,6 +49,13 @@ error: use of ‘get_factorial’ before deduction of ‘auto’
 * https://stackoverflow.com/questions/31135178/c-array-of-char-using-unique-ptr
 * https://stackoverflow.com/questions/37875781/unique-ptr-to-char-conversion
 
+* [How do I use a custom deleter with a std::unique_ptr member?](https://stackoverflow.com/questions/19053351/how-do-i-use-a-custom-deleter-with-a-stdunique-ptr-member)
+
+## error: static assertion failed with "constructed with null function pointer deleter"
+* [unique_ptr is not getting init with default deleter](https://stackoverflow.com/questions/17906325/unique-ptr-is-not-getting-init-with-default-deleter)
+
+-----
+
 # thread
 * https://github.com/forhappy/Cplusplus-Concurrency-In-Practice
 * [std::thread::join](http://en.cppreference.com/w/cpp/thread/thread/join)
