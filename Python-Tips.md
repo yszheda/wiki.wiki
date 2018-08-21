@@ -553,3 +553,10 @@ inspect.getmembers(object[, predicate])
 * [matplotlib subplots 设置总图的标题](http://blog.csdn.net/o1101574955/article/details/74058812)
 * [In Matplotlib, what does the argument mean in fig.add_subplot(111)?](https://stackoverflow.com/questions/3584805/in-matplotlib-what-does-the-argument-mean-in-fig-add-subplot111)
 * [pylab_examples example code: subplots_demo.py](https://matplotlib.org/examples/pylab_examples/subplots_demo.html)
+
+
+# C / C++
+* [Python实例浅谈之三Python与C/C++相互调用](https://www.cnblogs.com/apexchu/p/5015961.html)
+* https://docs.python.org/2/extending/extending.html
+* [如何实现 C/C++ 与 Python 的通信？](https://www.zhihu.com/question/23003213)
+* http://www.swig.org/
