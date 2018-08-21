@@ -182,3 +182,8 @@ struct GpuTimer
 
 * https://stackoverflow.com/questions/7876624/timing-cuda-operations
 * https://github.com/thrust/thrust/blob/master/examples/include/timer.h
+
+# Smart Pointer
+* [Is there a CUDA smart pointer?](https://stackoverflow.com/questions/16509414/is-there-a-cuda-smart-pointer)
+* https://github.com/dzitkowskik/CUDA-smart-pointers
+* [Use of unique_ptr and cudaMalloc](https://stackoverflow.com/questions/47383386/use-of-unique-ptr-and-cudamalloc)
