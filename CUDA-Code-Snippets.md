@@ -188,3 +188,57 @@ struct GpuTimer
 * https://github.com/dzitkowskik/CUDA-smart-pointers
 * [Use of unique_ptr and cudaMalloc](https://stackoverflow.com/questions/47383386/use-of-unique-ptr-and-cudamalloc)
 * https://github.com/BaderLab/ecuda/blob/master/include/ecuda/ptr/unique_ptr.hpp
+
+```cpp
+#include <cuda.h>
+#include <cuda_runtime.h>
+
+#define CUDA_CHECK(call) \
+    do { \
+        cudaError_t error; \
+        if ((error = (call)) != cudaSuccess) {\
+            fprintf(stderr, "CUDA error %s at %s:%d\n", cudaGetErrorString(error), __FILE__, __LINE__); \
+            exit(1); \
+        } \
+    } while (0)
+
+
+template <typename T, typename Deleter>
+using unique_ptr_temp = std::unique_ptr<T, Deleter>;
+
+// template <typename T>
+// void device_ptr_deleter(T* ptr)
+// {
+//     CUDA_CHECK(cudaFree(ptr));
+// }
+//
+// template <typename T>
+// void host_ptr_deleter(T* ptr)
+// {
+//     CUDA_CHECK(cudaFreeHost(ptr));
+// }
+
+template <typename T>
+struct device_ptr_deleter {
+    void operator()(T* ptr) {
+        CUDA_CHECK(cudaFree(ptr));
+    }
+};
+
+template <typename T>
+struct host_ptr_deleter {
+    void operator()(T* ptr) {
+        CUDA_CHECK(cudaFreeHost(ptr));
+    }
+};
+
+template <typename T>
+// using unique_ptr_device = unique_ptr_temp<T, decltype(device_ptr_deleter<T>)>;
+// using unique_ptr_device = std::unique_ptr<T[], decltype(device_ptr_deleter<T>)>;
+using unique_ptr_device = std::unique_ptr<T[], device_ptr_deleter<T>>;
+
+template <typename T>
+// using unique_ptr_host = unique_ptr_temp<T, decltype(host_ptr_deleter<T>)>;
+// using unique_ptr_host = std::unique_ptr<T[], decltype(host_ptr_deleter<T>)>;
+using unique_ptr_host = std::unique_ptr<T[], host_ptr_deleter<T>>;
+```
