@@ -158,6 +158,10 @@ Done logging to gdb.txt
 print {var1,var2,var3,var4}
 ```
 
+# build id
+* [当debug信息单独存放为一个文件时使用gdb调试CoreDump](https://blog.csdn.net/caspiansea/article/details/45767613)
+
+
 # Trouble-shooting
 ## Could not attach to process. If your uid matches the uid of the target process, check the setting of /proc/sys/kernel/yama/ptrace_scope, or try again as the root user.
 
