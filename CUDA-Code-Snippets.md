@@ -187,3 +187,4 @@ struct GpuTimer
 * [Is there a CUDA smart pointer?](https://stackoverflow.com/questions/16509414/is-there-a-cuda-smart-pointer)
 * https://github.com/dzitkowskik/CUDA-smart-pointers
 * [Use of unique_ptr and cudaMalloc](https://stackoverflow.com/questions/47383386/use-of-unique-ptr-and-cudamalloc)
+* https://github.com/BaderLab/ecuda/blob/master/include/ecuda/ptr/unique_ptr.hpp
