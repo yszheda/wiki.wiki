@@ -13,6 +13,19 @@
 ## `Mat` to vector
 * [Convert Mat to Array/Vector in OpenCV](https://stackoverflow.com/questions/26681713/convert-mat-to-array-vector-in-opencv)
 * [Convert Mat to vector <float> and Vector<float> to mat in opencv](https://stackoverflow.com/questions/20980723/convert-mat-to-vector-float-and-vectorfloat-to-mat-in-opencv)
+## `Mat.at`
+* [How to use Mat.at<Internal type>(i,j)?](http://answers.opencv.org/question/16357/how-to-use-matatinternal-typeij/)
+* https://docs.opencv.org/2.4/modules/core/doc/basic_structures.html#id7
+```cpp
+Mat_<double> M(20,20);
+for(int i = 0; i < M.rows; i++)
+    for(int j = 0; j < M.cols; j++)
+        M(i,j) = 1./(i+j+1);
+Mat E, V;
+eigen(M,E,V);
+cout << E.at<double>(0,0)/E.at<double>(M.rows-1,0);
+```
+
 
 # `CV::sum`
 * http://docs.opencv.org/2.4/modules/core/doc/operations_on_arrays.html
