@@ -436,3 +436,6 @@ if (result) {
 
 ## `CUDNN_STATUS_EXECUTION_FAILED`
 * https://github.com/BVLC/caffe/issues/2197
+
+## warning: Cuda API error detected: cudaMemcpy returned (0xb)
+* [cudaGetLastError returned (0xb)](https://stackoverflow.com/questions/22360493/cudagetlasterror-returned-0xb)
