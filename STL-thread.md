@@ -63,6 +63,39 @@ void append_with_manual_lock(std::string const& extra)
 }
 ```
 
+* * [Multithreading in C++0x part 7: Locking multiple mutexes without deadlock](https://www.justsoftwaresolutions.co.uk/threading/multithreading-in-c++0x-part-7-locking-multiple-mutexes.html)
+
+```cpp
+class account
+{
+    std::mutex m;
+    currency_value balance;
+public:
+
+    friend void transfer(account& from,account& to,
+              currency_value amount)
+  {
+    std::lock(from.m,to.m);
+    std::lock_guard<std::mutex> lock_from(from.m,std::adopt_lock);
+    std::lock_guard<std::mutex> lock_to(to.m,std::adopt_lock);
+    from.balance -= amount;
+    to.balance += amount;
+  }
+
+
+  friend void transfer(account& from,account& to,
+              currency_value amount)
+{
+    std::unique_lock<std::mutex> lock_from(from.m,std::defer_lock);
+    std::unique_lock<std::mutex> lock_to(to.m,std::defer_lock);
+    std::lock(lock_from,lock_to);
+    from.balance -= amount;
+    to.balance += amount;
+}
+};
+```
+
+* * [Multithreading in C++0x part 8: Futures, Promises and Asynchronous Function Calls](https://www.justsoftwaresolutions.co.uk/threading/multithreading-in-c++0x-part-8-futures-and-promises.html)
 
 -----
 
