@@ -34,6 +34,35 @@ int main()
 }
 ```
 
+* * [Multithreading in C++0x part 4: Protecting Shared Data](https://www.justsoftwaresolutions.co.uk/threading/multithreading-in-c++0x-part-4-protecting-shared-data.html)
+
+```cpp
+// Exception Safety and Mutexes
+std::mutex m;
+std::string s;
+
+void append_with_lock_guard(std::string const& extra)
+{
+    std::lock_guard<std::mutex> lk(m);
+    s+=extra;
+}
+
+void append_with_manual_lock(std::string const& extra)
+{
+    m.lock();
+    try
+    {
+        s+=extra;
+        m.unlock();
+    }
+    catch(...)
+    {
+        m.unlock();
+        throw;
+    }
+}
+```
+
 
 -----
 
