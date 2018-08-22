@@ -8,6 +8,35 @@
 * [MULTI-THREADED PROGRAMMING WITH C++11 - PART A](http://www.bogotobogo.com/cplusplus/multithreaded4_cplusplus11.php)
 
 -----
+
+* Multithreading in C++0x Series
+* * [Multithreading in C++0x part 2: Starting Threads with Function Objects and Arguments](https://www.justsoftwaresolutions.co.uk/threading/multithreading-in-c++0x-part-2-function-objects-and-arguments.html)
+* * [Multithreading in C++0x part 3: Starting Threads with Member Functions and Reference Arguments](https://www.justsoftwaresolutions.co.uk/threading/multithreading-in-c++0x-part-3.html)
+
+```cpp
+#include <thread>
+#include <iostream>
+
+class SayHello
+{
+public:
+    void greeting(std::string const& message) const
+    {
+        std::cout<<message<<std::endl;
+    }
+};
+
+int main()
+{
+    std::shared_ptr<SayHello> p(new SayHello);
+    std::thread t(&SayHello::greeting,p,"goodbye");
+    t.join();
+}
+```
+
+
+-----
+
 * [Why using more threads makes it slower than using less threads](https://unix.stackexchange.com/questions/80424/why-using-more-threads-makes-it-slower-than-using-less-threads)
 * [Reusing thread in loop c++](https://stackoverflow.com/questions/26516683/reusing-thread-in-loop-c)
 
