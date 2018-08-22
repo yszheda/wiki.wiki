@@ -49,9 +49,16 @@ error: use of ‘get_factorial’ before deduction of ‘auto’
 * https://stackoverflow.com/questions/31135178/c-array-of-char-using-unique-ptr
 * https://stackoverflow.com/questions/37875781/unique-ptr-to-char-conversion
 
-* [How do I use a custom deleter with a std::unique_ptr member?](https://stackoverflow.com/questions/19053351/how-do-i-use-a-custom-deleter-with-a-stdunique-ptr-member)
+## custom deleter
 
-## error: static assertion failed with "constructed with null function pointer deleter"
+* [How do I use a custom deleter with a std::unique_ptr member?](https://stackoverflow.com/questions/19053351/how-do-i-use-a-custom-deleter-with-a-stdunique-ptr-member)
+* [Using custom deleter with std::shared_ptr](https://stackoverflow.com/questions/12340810/using-custom-deleter-with-stdshared-ptr)
+* [Shared pointer with deleter](https://stackoverflow.com/questions/31530324/shared-pointer-with-deleter)
+
+### error: too many arguments for class template "std::shared_ptr"
+* [std::shared_ptr passing the deletor](https://stackoverflow.com/questions/18632978/stdshared-ptr-passing-the-deletor)
+
+### error: static assertion failed with "constructed with null function pointer deleter"
 * [unique_ptr is not getting init with default deleter](https://stackoverflow.com/questions/17906325/unique-ptr-is-not-getting-init-with-default-deleter)
 
 -----
