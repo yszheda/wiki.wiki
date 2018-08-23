@@ -49,6 +49,14 @@ error: use of ‘get_factorial’ before deduction of ‘auto’
 * https://stackoverflow.com/questions/31135178/c-array-of-char-using-unique-ptr
 * https://stackoverflow.com/questions/37875781/unique-ptr-to-char-conversion
 
+
+* [shared_ptr to an array : should it be used?](https://stackoverflow.com/questions/13061979/shared-ptr-to-an-array-should-it-be-used)
+* [shared_ptr to an array](https://stackoverflow.com/questions/44950439/shared-ptr-to-an-array)
+```cpp
+td::shared_ptr<int> sp( new int[10], std::default_delete<int[]>() );
+```
+
+
 ## custom deleter
 
 * [How do I use a custom deleter with a std::unique_ptr member?](https://stackoverflow.com/questions/19053351/how-do-i-use-a-custom-deleter-with-a-stdunique-ptr-member)
