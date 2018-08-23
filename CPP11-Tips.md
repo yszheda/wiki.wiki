@@ -55,6 +55,7 @@ error: use of ‘get_factorial’ before deduction of ‘auto’
 ```cpp
 td::shared_ptr<int> sp( new int[10], std::default_delete<int[]>() );
 ```
+* [shared_ptr<> to an array custom deleter (with make_shared)](https://stackoverflow.com/questions/44986083/shared-ptr-to-an-array-custom-deleter-with-make-shared)
 
 
 ## custom deleter
