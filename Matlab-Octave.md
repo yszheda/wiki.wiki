@@ -28,6 +28,9 @@
 ## unique
 * https://cn.mathworks.com/help/matlab/ref/unique.html
 
+## `squeeze`
+* https://ww2.mathworks.cn/help/matlab/ref/squeeze.html
+
 
 # script
 ## `pause`
