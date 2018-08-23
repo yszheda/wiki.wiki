@@ -184,6 +184,8 @@ struct GpuTimer
 * https://github.com/thrust/thrust/blob/master/examples/include/timer.h
 
 # Smart Pointer
+* [Bringing CUDA into the year 2011: C++11 smart pointers with CUDA, CUB, nccl, streams, and CUDA Unified Memory Management with CUB and CUBLAS](https://ernestyalumni.wordpress.com/2017/09/28/bringing-cuda-into-the-year-2011-c11-smart-pointers-with-cuda-cub-nccl-streams-and-cuda-unified-memory-management-with-cub-and-cublas/#more-747)
+
 * [Is there a CUDA smart pointer?](https://stackoverflow.com/questions/16509414/is-there-a-cuda-smart-pointer)
 * https://github.com/dzitkowskik/CUDA-smart-pointers
 * [Use of unique_ptr and cudaMalloc](https://stackoverflow.com/questions/47383386/use-of-unique-ptr-and-cudamalloc)
