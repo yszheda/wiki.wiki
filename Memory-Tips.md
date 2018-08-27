@@ -10,6 +10,27 @@
 ## 4 Virtual Memory
 ### 4.1 Simplest Address Translation
 ### 4.2 Multi-Level Page Tables
+> page tree walking
+
+> It is therefore good for performance and scalability if the memory needed by the page table trees is as small as possible. The ideal case for this is to place the used memory close together in the virtual address space; the actual physical addresses used do not matter.
+
+### 4.3 Optimizing Page Table Access
+> Prefetching code or data through software or hardware could implicitly prefetch entries for the TLB if the address is on another page. This cannot be allowed for hardware prefetching because the hardware could initiate page table walks that are invalid. Programmers therefore cannot rely on hardware prefetching to prefetch TLB entries. It has to be done explicitly using prefetch instructions.
+// TODO
+
+#### 4.3.1 Caveats Of Using A TLB
+> The TLB is a processor-core global resource. All threads and processes executed on the processor core use the same TLB.
+
+> * The TLB is flushed whenever the page table tree is changed.
+> * The tags for the TLB entries are extended to additionally and uniquely identify the page table tree they refer to.
+
+> Flushing the TLB is effective but expensive.
+>
+> One possibility to optimize the cache flushes is to individually invalidate TLB entries.
+>
+> A much better solution is to extend the tag used for the TLB access. If, in addition to the part of the virtual address, a unique identifier for each page table tree (i.e., a process’s address space) is added, the TLB does not have to be completely flushed at all.
+> The only issue with this scheme is that the number of bits available for the TLB tag is severely limited, while the number of address spaces is not. This means some identifier reuse is necessary.
+
 
 
 # SRAM DRAM
