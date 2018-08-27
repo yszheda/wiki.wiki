@@ -35,8 +35,10 @@
 2. Reduce the number of TLB entries needed by moving data which is used at the same time to fewer pages.
 
 ### 4.4 Impact Of Virtualization
+> Instead, the VMM creates its own page table tree for each guest domain and hands out memory using these data structures. The good thing is that access to the administrative information of the page table tree can be controlled.
 
-
+> Intel has **Extended Page Tables (EPTs)** and AMD calls it **Nested Page Tables (NPTs)**. Basically both technologies have the page tables of the guest OSes produce “host virtual addresses” from the “guest virtual address”. The host virtual addresses must then be further translated, using the perdomain EPT/NPT trees, into actual physical addresses.
+> This will allow memory handling at almost the speed of the no-virtualization case since most VMM entries for memory handling are removed. It also reduces the memory use of the VMM since now only one page table tree for each domain (as opposed to process) has to be maintained.
 
 
 
