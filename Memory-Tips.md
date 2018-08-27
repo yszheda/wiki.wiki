@@ -40,6 +40,13 @@
 > Intel has **Extended Page Tables (EPTs)** and AMD calls it **Nested Page Tables (NPTs)**. Basically both technologies have the page tables of the guest OSes produce “host virtual addresses” from the “guest virtual address”. The host virtual addresses must then be further translated, using the perdomain EPT/NPT trees, into actual physical addresses.
 > This will allow memory handling at almost the speed of the no-virtualization case since most VMM entries for memory handling are removed. It also reduces the memory use of the VMM since now only one page table tree for each domain (as opposed to process) has to be maintained.
 
+> Overall, programmers must be aware that, with virtualization used, the cost of cache misses (instruction, data, or TLB) is even higher than without virtualization. Any optimization which reduces this work will pay off even more in virtualized environments.
+
+## 5 NUMA Support
+### 5.1 NUMA Hardware
+
+
+
 
 
 
