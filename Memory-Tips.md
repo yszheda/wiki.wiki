@@ -45,7 +45,7 @@
 ## 5 NUMA Support
 ### 5.1 NUMA Hardware
 
-
+### 5.2 OS Support for NUMA
 
 
 
