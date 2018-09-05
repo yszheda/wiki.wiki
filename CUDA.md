@@ -20,6 +20,12 @@
 * [Can CUDA use SIMD extensions?](https://stackoverflow.com/questions/5238743/can-cuda-use-simd-extensions)
 * [Performance in CUDA](https://stackoverflow.com/questions/13611261/performance-in-cuda)
 
+
+# `printf`
+* https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#formatted-output
+* [printf inside CUDA __global__ function](https://stackoverflow.com/questions/2173771/printf-inside-cuda-global-function)
+
+
 # Math API
 * [Integer min/max in CUDA](https://stackoverflow.com/questions/29978155/integer-min-max-in-cuda)
 ## type conversion
