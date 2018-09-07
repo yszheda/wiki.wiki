@@ -244,3 +244,7 @@ template <typename T>
 // using unique_ptr_host = std::unique_ptr<T[], decltype(host_ptr_deleter<T>)>;
 using unique_ptr_host = std::unique_ptr<T[], host_ptr_deleter<T>>;
 ```
+
+# Interesting repos
+* https://github.com/jkehne/cuda-malloc-hook
+* https://github.com/jkehne/GPUswap
