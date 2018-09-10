@@ -23,3 +23,19 @@
 * Invalidate Acknowledge: A CPU receiving an “invalidate” message must respond with an “invalidate acknowledge” message after removing the specified data from its cache.
 * Read Invalidate: The “read invalidate” message contains the physical address of the cache line to be read, while at the same time directing other caches to remove the data. A “read invalidate” message requires both a “read response” and a set of “invalidate acknowledge” messages in reply.
 * Writeback: The “writeback” message contains both the address and the data to be written back to memory (and perhaps “snooped” into other CPUs’ caches along the way). This message permits caches to eject lines in the “modified” state as needed to make room for other data.
+
+### B.2.3 MESI State Diagram
+
+### B.2.4 MESI Protocol Example
+
+## B.3 Stores Result in Unnecessary Stalls
+### B.3.1 Store Buffers
+> With the addition of these store buffers, CPU 0 can simply record its write in its store buffer and continue executing. When the cache line does finally make its way from CPU 1 to CPU 0, the data will be moved from the store buffer to the cache line.
+
+-----
+
+* Quick Quiz B.7: But if the main purpose of store buffers is to hide acknowledgment latencies in multiprocessor cache-coherence protocols, why do uniprocessors also have store buffers?
+
+Because memory is much slower than is cache on uniprocessors, store buffers on uniprocessors can help to hide write-miss latencies.
+
+-----
