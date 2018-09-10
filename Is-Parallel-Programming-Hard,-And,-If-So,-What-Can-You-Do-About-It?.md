@@ -68,3 +68,33 @@ a “read memory barrier” marks only the invalidate queue and a “write memor
 > 3. All of a given CPU’s loads preceding a read memory barrier (`smp_rmb()`) will be perceived by all CPUs to precede any loads following that read memory barrier.
 > 4. All of a given CPU’s stores preceding a write memory barrier (`smp_wmb()`) will be perceived by all CPUs to precede any stores following that write memory barrier.
 > 5. All of a given CPU’s accesses (loads and stores) preceding a full memory barrier (`smp_mb()`) will be perceived by all CPUs to precede any accesses following that memory barrier.
+
+// TODO: examples
+
+## B.7 Memory-Barrier Instructions For Specific CPUs
+### B.7.3 ARMv7-A/R
+1. DMB (data memory barrier) causes the specified type of operations to appear to have completed before any subsequent operations of the same type. In addition, ARM allows cache coherence to have one of three scopes: single processor, a subset of the processors (“inner”) and global (“outer”).
+2. DSB (data synchronization barrier) causes the specified type of operations to actually complete before any subsequent operations (of any type) are executed.
+3. ISB (instruction synchronization barrier) flushes the CPU pipeline, so that all instructions following the ISB are fetched only after the ISB completes.
+
+>ARM also implements control dependencies, so that if a conditional branch depends on a load, then any store executed after that conditional branch will be ordered after the load. However, loads following the conditional branch will not be guaranteed to be ordered unless there is an ISB instruction between the branch and the load.
+
+### B.7.4 IA64
+> IA64 offers a weak consistency model, so that in absence of explicit memory-barrier instructions, IA64 is within its rights to arbitrarily reorder memory references.
+
+* memory-fence instruction: `mf`
+
+### B.7.9 x86
+
+
+
+## B.8 Are Memory Barriers Forever?
+
+## B.9 Advice to Hardware Designers
+> problems:
+> 1. I/O devices that ignore cache coherence.
+> 2. External busses that fail to transmit cache-coherence data.
+> 3. Device interrupts that ignore cache coherence.
+> 4. Inter-processor interrupts (IPIs) that ignore cache coherence.
+> 5. Context switches that get ahead of cache coherence.
+> 6. Overly kind simulators and emulators.
