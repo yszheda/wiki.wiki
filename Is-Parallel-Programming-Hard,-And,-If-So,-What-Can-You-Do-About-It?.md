@@ -39,3 +39,8 @@
 Because memory is much slower than is cache on uniprocessors, store buffers on uniprocessors can help to hide write-miss latencies.
 
 -----
+
+> These store buffers are local to a given CPU or, on systems with hardware multithreading, local to a given core. Either way, a given CPU is permitted to access only the store buffer assigned to it.
+
+
+### B.3.2 Store Forwarding
