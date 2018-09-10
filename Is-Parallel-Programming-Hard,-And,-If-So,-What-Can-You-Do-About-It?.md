@@ -44,3 +44,27 @@ Because memory is much slower than is cache on uniprocessors, store buffers on u
 
 
 ### B.3.2 Store Forwarding
+“store forwarding”: each CPU refers to (or “snoops”) its store buffer as well as its cache when performing loads. In other words, a given CPU’s stores are directly forwarded to its subsequent loads, without having to pass through the cache.
+### B.3.3 Store Buffers and Memory Barriers
+> The memory barrier `smp_mb()` will cause the CPU to flush its store buffer before applying each subsequent store to its variable’s cache line. The CPU could either simply stall until the store buffer was empty before proceeding, or it could use the store buffer to hold subsequent stores until all of the prior entries in the store buffer had been applied.
+
+## B.4 Store Sequences Result in Unnecessary Stalls
+each store buffer must be relatively small + memory barrier -> the CPU must once again wait for invalidations to complete in order to drain its store buffer before it can continue executing
+### B.4.1 Invalidate Queues
+> the CPU need not actually invalidate the cache line before sending the acknowledgement. It could instead queue the invalidate message with the understanding that the message will be processed before the CPU sends any further messages regarding that cache line.
+### B.4.2 Invalidate Queues and Invalidate Acknowledge
+> A CPU with an invalidate queue may acknowledge an invalidate message as soon as it is placed in the queue, instead of having to wait until the corresponding line is actually invalidated. Of course, the CPU must refer to its invalidate queue when preparing to transmit invalidation messages—if an entry for the corresponding cache line is in the invalidate queue, the CPU cannot immediately transmit the invalidate message; it must instead wait until the invalidate-queue entry has been processed.
+### B.4.3 Invalidate Queues and Memory Barriers
+
+## B.5 Read and Write Memory Barriers
+a “read memory barrier” marks only the invalidate queue and a “write memory barrier” marks only the store buffer, while a full-fledged memory barrier does both.
+
+## B.6 Example Memory-Barrier Sequences
+### B.6.1 Ordering-Hostile Architecture
+> This hardware must obey the following ordering constraints:
+>
+> 1. Each CPU will always perceive its own memory accesses as occurring in program order.
+> 2. CPUs will reorder a given operation with a store only if the two operations are referencing different locations.
+> 3. All of a given CPU’s loads preceding a read memory barrier (`smp_rmb()`) will be perceived by all CPUs to precede any loads following that read memory barrier.
+> 4. All of a given CPU’s stores preceding a write memory barrier (`smp_wmb()`) will be perceived by all CPUs to precede any stores following that write memory barrier.
+> 5. All of a given CPU’s accesses (loads and stores) preceding a full memory barrier (`smp_mb()`) will be perceived by all CPUs to precede any accesses following that memory barrier.
