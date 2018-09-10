@@ -2,6 +2,8 @@
 * [ [!]Autotools Mythbuster ](https://autotools.io/index.html)
 * [The new guide of the conversation in Autoconf and Make](https://www.edwardrosten.com/code/autoconf/)
 
+* [理解 configure 脚本](https://zhuanlan.zhihu.com/p/32369152)
+
 # `AC_SUBST`
 * https://stackoverflow.com/questions/30462230/ac-subst-macro-usage-in-makefile-am-subdirs
 
