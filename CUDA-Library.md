@@ -15,6 +15,10 @@
 ## example
 * https://github.com/jbmulligan/quip/blob/30c22dd7b9f29f9debbdd3a600665439029070b8/libsrc/cuda/cuda_npp.cpp
 
+# CUB
+* http://nvlabs.github.io/cub/
+* https://github.com/NVlabs/cub
+
 # cuFFT
 ## cufftPlan2d
 * [4.1: cufftPlan2d(): X & Y params reversed?](https://devtalk.nvidia.com/default/topic/508501/4-1-cufftplan2d-x-38-y-params-reversed-/)
