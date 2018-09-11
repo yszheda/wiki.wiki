@@ -20,6 +20,10 @@
 * https://github.com/kpzhang93/MTCNN_face_detection_alignment
 * [MTCNN人脸及特征点检测---代码应用详解（基于ncnn架构）](http://blog.csdn.net/fuwenyan/article/details/77573755)
 
+## FDDB
+* https://github.com/hualitlc/MTCNN-on-FDDB-Dataset
+* https://github.com/itlab-vision/FDDB/tree/master/fddb_evaluate
+
 # Mini-Caffe
 * https://github.com/luoyetx/mini-caffe
 * [【C++版】采用mini-caffe框架实现的人脸对齐源码下载，mini-caffe框架介绍](http://www.thinkface.cn/thread-4567-1-1.html)
