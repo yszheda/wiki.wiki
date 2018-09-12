@@ -249,3 +249,4 @@ using unique_ptr_host = std::unique_ptr<T[], host_ptr_deleter<T>>;
 * https://github.com/NervanaSystems/maxas
 * https://github.com/jkehne/cuda-malloc-hook
 * https://github.com/jkehne/GPUswap
+* https://github.com/canonizer/libgpuvm
