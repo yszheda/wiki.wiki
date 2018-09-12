@@ -43,6 +43,33 @@
 
 # Dynamic Parallelism
 * [Adaptive Parallel Computation with CUDA Dynamic Parallelism](https://devblogs.nvidia.com/introduction-cuda-dynamic-parallelism/)
+* [CUDA Dynamic Parallelism API and Principles](https://devblogs.nvidia.com/cuda-dynamic-parallelism-api-principles/)
+
+> A child grid inherits from the parent grid certain attributes and limits, such as the L1 cache / shared memory configuration and stack size. 
+
+> Grids launched with dynamic parallelism are fully nested. This means that child grids always complete before the parent grids that launch them, even if there is no explicit synchronization
+
+```cpp
+void threadBlockDeviceSynchronize(void) {
+  __syncthreads();
+  if(threadIdx.x == 0) {
+    cudaDeviceSynchronize();
+  }
+  __syncthreads();
+}
+```
+
+> This means that if the parent writes to a location, and then launches a child grid, the child is guaranteed to see the value actually written by the parent. Similarly, if the child writes a memory location, and the parent performs synchronization, the parent is guaranteed to see the value written by the child. This also means that if several child grids are executed sequentially (for example in the same stream), then any writes performed by earlier child grids are seen by child grids started later, even if no synchronization has occurred between them.
+
+> Note that the view of global memory is not consistent when the kernel launch construct is executed. 
+_To avoid race conditions, memory which can be read by the child should not be written by the parent after kernel launch but before explicit synchronization._
+
+> Passing Pointers to Child Grids
+| Can be passed | Cannot be passed |
+| * global memory (incl. `__device__` variables and malloc’ed memory) | * shared memory (`__shared__` variables) |
+| * zero-copy host memory | * local memory (incl. stack variables) |
+| * constant memory (inherited and not writeable) | |
+
 
 
 
