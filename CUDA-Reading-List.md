@@ -41,6 +41,12 @@
 
 ----
 
+# Dynamic Parallelism
+* [Adaptive Parallel Computation with CUDA Dynamic Parallelism](https://devblogs.nvidia.com/introduction-cuda-dynamic-parallelism/)
+
+
+
+
 # C++11
 * https://devblogs.nvidia.com/parallelforall/tag/c11/
 * https://github.com/klmr/cpp11-range/
