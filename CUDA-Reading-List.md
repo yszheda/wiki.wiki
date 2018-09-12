@@ -65,11 +65,19 @@ void threadBlockDeviceSynchronize(void) {
 _To avoid race conditions, memory which can be read by the child should not be written by the parent after kernel launch but before explicit synchronization._
 
 > Passing Pointers to Child Grids
+
 | Can be passed | Cannot be passed |
+ ------------- | -------------
 | * global memory (incl. `__device__` variables and malloc’ed memory) | * shared memory (`__shared__` variables) |
 | * zero-copy host memory | * local memory (incl. stack variables) |
 | * constant memory (inherited and not writeable) | |
 
+> Recursion Depth and Device Limits
+>
+> * _nesting depth_, which is the deepest nesting level of recursive grid launches, with kernels launched from the host having depth 0;
+> * _synchronization depth_, which is the deepest nesting level at which cudaDeviceSynchronize() is called.
+
+* [A CUDA Dynamic Parallelism Case Study: PANDA](https://devblogs.nvidia.com/a-cuda-dynamic-parallelism-case-study-panda/)
 
 
 
