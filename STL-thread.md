@@ -197,3 +197,4 @@ private:
 * https://github.com/android-ndk/ndk/issues/151
 * https://github.com/ARM-software/ComputeLibrary/issues/12
 * https://gcc.gnu.org/bugzilla/show_bug.cgi?id=62100
+* https://gcc.gnu.org/ml/gcc-help/2010-05/msg00029.html
