@@ -188,3 +188,8 @@ private:
 ## `boost::condition_variable_any::~condition_variable_any` Assertion failed !pthread_mutex_destroy(&internal_mutex)
 * https://www.boost.org/doc/libs/1_51_0/boost/thread/pthread/condition_variable.hpp
 * [boost::mutex::~mutex(): Assertion `!pthread_mutex_destroy(&m)' failed](https://stackoverflow.com/questions/7817161/boostmutexmutex-assertion-pthread-mutex-destroym-failed)
+
+
+## `std::thread` pure virtual method called
+* https://gcc.gnu.org/bugzilla/show_bug.cgi?id=42734
+* [Why does this simple std::thread example not work?](https://stackoverflow.com/questions/6485705/why-does-this-simple-stdthread-example-not-work/6485728#6485728)
