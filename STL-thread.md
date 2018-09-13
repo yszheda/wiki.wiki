@@ -193,3 +193,7 @@ private:
 ## `std::thread` pure virtual method called
 * https://gcc.gnu.org/bugzilla/show_bug.cgi?id=42734
 * [Why does this simple std::thread example not work?](https://stackoverflow.com/questions/6485705/why-does-this-simple-stdthread-example-not-work/6485728#6485728)
+* [Raspberry Pi C++11 std::thread: pure virtual method called](https://askubuntu.com/questions/612452/raspberry-pi-c11-stdthread-pure-virtual-method-called)
+* https://github.com/android-ndk/ndk/issues/151
+* https://github.com/ARM-software/ComputeLibrary/issues/12
+* https://gcc.gnu.org/bugzilla/show_bug.cgi?id=62100
