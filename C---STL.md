@@ -72,7 +72,10 @@ int main () {
 
 ## `stringstream`
 * http://www.cplusplus.com/reference/sstream/ostringstream/
-
+* [What should I use instead of sscanf?](https://stackoverflow.com/questions/1033207/what-should-i-use-instead-of-sscanf)
+* [C++ using std::sscanf and std::string](https://stackoverflow.com/questions/32676414/c-using-stdsscanf-and-stdstring)
+* [C++: const char * to stringstream](https://stackoverflow.com/questions/5188140/c-const-char-to-stringstream)
+* http://www.cplusplus.com/reference/cstdio/sscanf/
 
 ## `snprintf` / `vsnprintf`
 * http://www.cplusplus.com/reference/cstdio/vsnprintf/
