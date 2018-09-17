@@ -19,6 +19,13 @@ rsync -avreH --progress 'ssh -p Port' root@remoteip:/remotepath/ /localpath/
 * [Rsync使用非ssh默认端口从远程服务器同步文件到本地](http://blog.csdn.net/donglynn/article/details/53997163)
 * [rsync 端口更换(默认873)](http://www.jb51.net/article/18557.htm)
 
+# `--remove-source-files`
+* [RSYNC Does Not Delete Source Directories](https://superuser.com/questions/676671/rsync-does-not-delete-source-directories)
+* [How to delete empty source directories when moving folders with rsync?](https://serverfault.com/questions/384110/how-to-delete-empty-source-directories-when-moving-folders-with-rsync)
+* [Linux / Unix rsync: Delete Source File After Transfer](https://www.cyberciti.biz/faq/linux-unix-bsd-appleosx-rsync-delete-file-after-transfer/)
+* [Move files and delete directories with rsync?](https://unix.stackexchange.com/questions/78375/move-files-and-delete-directories-with-rsync)
+
+
 # Optimize
 * [rsync的几种优化应用方案](http://blog.csdn.net/onlyforcloud/article/details/46971101)
 * [rsync速度优化](http://www.huilog.com/?p=592)
