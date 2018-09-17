@@ -80,6 +80,13 @@ int main () {
 * [stringstream, string, and char* conversion confusion](https://stackoverflow.com/questions/1374468/stringstream-string-and-char-conversion-confusion)
 * [Getting char* array from c++ stringstream ostringstream](https://stackoverflow.com/questions/29802574/getting-char-array-from-c-stringstream-ostringstream)
 
+
+* [How do you clear a stringstream variable?](https://stackoverflow.com/questions/20731/how-do-you-clear-a-stringstream-variable)
+```cpp
+std::stringstream().swap(m); // swap m with a default constructed stringstream
+```
+
+
 ## `snprintf` / `vsnprintf`
 * http://www.cplusplus.com/reference/cstdio/vsnprintf/
 * http://www.cplusplus.com/reference/cstdio/snprintf/
