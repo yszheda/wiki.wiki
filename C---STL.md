@@ -77,6 +77,9 @@ int main () {
 * [C++: const char * to stringstream](https://stackoverflow.com/questions/5188140/c-const-char-to-stringstream)
 * http://www.cplusplus.com/reference/cstdio/sscanf/
 
+* [stringstream, string, and char* conversion confusion](https://stackoverflow.com/questions/1374468/stringstream-string-and-char-conversion-confusion)
+* [Getting char* array from c++ stringstream ostringstream](https://stackoverflow.com/questions/29802574/getting-char-array-from-c-stringstream-ostringstream)
+
 ## `snprintf` / `vsnprintf`
 * http://www.cplusplus.com/reference/cstdio/vsnprintf/
 * http://www.cplusplus.com/reference/cstdio/snprintf/
