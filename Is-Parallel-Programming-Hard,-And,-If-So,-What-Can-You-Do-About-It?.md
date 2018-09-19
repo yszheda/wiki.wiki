@@ -1,3 +1,7 @@
+# Chapter 7. Locking
+
+
+
 # Appendix B. Why Memory Barriers?
 ## B.1 Cache Structure
 
