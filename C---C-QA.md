@@ -441,3 +441,7 @@ sprintf(aval,"%d",ival);
 
 * [error: `itoa` was not declared in this scope](https://stackoverflow.com/questions/6462938/error-itoa-was-not-declared-in-this-scope)
 * [Error:‘itoa’ was not declared in this scope [duplicate]](https://stackoverflow.com/questions/11063413/error-itoa-was-not-declared-in-this-scope)
+
+## ‘std::stringstream’ has no member named ‘swap’
+* [Move or swap a stringstream](https://stackoverflow.com/questions/27152263/move-or-swap-a-stringstream)
+* [C++ compiler does not recognize std::stringstream::swap](https://stackoverflow.com/questions/24429441/c-compiler-does-not-recognize-stdstringstreamswap)
