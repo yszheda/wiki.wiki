@@ -84,6 +84,9 @@ int main () {
 * [How do you clear a stringstream variable?](https://stackoverflow.com/questions/20731/how-do-you-clear-a-stringstream-variable)
 ```cpp
 std::stringstream().swap(m); // swap m with a default constructed stringstream
+
+// Workaround gcc bug of not supporting `stringstream` swap and move
+m.str(std::string());
 ```
 
 
