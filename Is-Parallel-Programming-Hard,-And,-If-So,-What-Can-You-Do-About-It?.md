@@ -70,6 +70,11 @@ Quick Quiz 7.18: Does it ever make sense to have an exclusive lock acquisition i
 
 
 
+### 7.4 Lock-Based Existence Guarantees
+
+
+
+
 # Appendix B. Why Memory Barriers?
 ## B.1 Cache Structure
 
