@@ -1,5 +1,10 @@
 # Chapter 7. Locking
 
+## 7.1 Staying Alive
+### 7.1.1 Deadlock
+#### 7.1.1.1 Locking Hierarchies
+#### 7.1.1.2 Local Locking Hierarchies
+
 
 
 # Appendix B. Why Memory Barriers?
