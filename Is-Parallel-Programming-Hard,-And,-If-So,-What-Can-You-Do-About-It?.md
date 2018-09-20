@@ -4,6 +4,8 @@
 ### 7.1.1 Deadlock
 #### 7.1.1.1 Locking Hierarchies
 #### 7.1.1.2 Local Locking Hierarchies
+#### 7.1.1.3 Layered Locking Hierarchies
+
 
 
 
