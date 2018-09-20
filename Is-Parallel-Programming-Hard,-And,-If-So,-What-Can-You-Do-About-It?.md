@@ -5,6 +5,28 @@
 #### 7.1.1.1 Locking Hierarchies
 #### 7.1.1.2 Local Locking Hierarchies
 #### 7.1.1.3 Layered Locking Hierarchies
+#### 7.1.1.4 Locking Hierarchies and Pointers to Locks
+#### 7.1.1.5 Conditional Locking
+
+> `spin_trylock()` primitive acquires the lock immediately if the lock is available (returning non-zero), and otherwise returns zero without acquiring the lock.
+
+-----
+
+> “livelock” if no thread makes any forward progress or “starvation” if some threads make forward progress but others do not
+
+-----
+
+#### 7.1.1.6 Acquire Needed Locks First
+
+> two-phase locking, has seen long production use in transactional database systems. In the first phase of a two-phase locking transaction, locks are acquired but not released. Once all needed locks have been acquired, the transaction enters the second phase, where locks are released, but not acquired.
+>
+> This locking approach allows databases to provide serializability guarantees for their transactions, in other words, to guarantee that all values seen and produced by the transactions are consistent with some global ordering of all the transactions.
+
+#### 7.1.1.7 Single-Lock-at-a-Time Designs
+
+#### 7.1.1.8 Signal/Interrupt Handlers
+
+> The trick is to block signals (or disable interrupts, as the case may be) when acquiring any lock that might be acquired within an interrupt handler. Furthermore, if holding such a lock, it is illegal to attempt to acquire any lock that is ever acquired outside of a signal handler without blocking signals.
 
 
 
