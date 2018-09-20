@@ -75,6 +75,8 @@ Quick Quiz 7.18: Does it ever make sense to have an exclusive lock acquisition i
 
 
 
+
+
 # Appendix B. Why Memory Barriers?
 ## B.1 Cache Structure
 
