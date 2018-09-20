@@ -74,6 +74,11 @@ Quick Quiz 7.18: Does it ever make sense to have an exclusive lock acquisition i
 
 
 
+# Chapter 8. Data Ownership
+
+
+
+
 
 
 
