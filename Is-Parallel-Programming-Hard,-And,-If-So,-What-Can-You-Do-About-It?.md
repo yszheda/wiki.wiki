@@ -27,7 +27,46 @@
 #### 7.1.1.8 Signal/Interrupt Handlers
 
 > The trick is to block signals (or disable interrupts, as the case may be) when acquiring any lock that might be acquired within an interrupt handler. Furthermore, if holding such a lock, it is illegal to attempt to acquire any lock that is ever acquired outside of a signal handler without blocking signals.
+>
+> Unfortunately, blocking and unblocking signals can be expensive in some operating systems, notably including Linux, so performance concerns often mean that locks acquired in signal handlers are only acquired in signal handlers, and that lockless synchronization mechanisms are used to communicate between application code and signal handlers.
 
+### 7.1.2 Livelock and Starvation
+
+> Livelock and starvation are serious issues in software transactional memory implementations, and so the concept of _contention manager_ has been introduced to encapsulate these issues. In the case of locking, simple exponential backoff can often address livelock and starvation. The idea is to introduce exponentially increasing delays before each retry.
+
+### 7.1.3 Unfairness
+### 7.1.4 Inefficiency
+
+## 7.2 Types of Locks
+### 7.2.1 Exclusive Locks
+
+-----
+
+Quick Quiz 7.18: Does it ever make sense to have an exclusive lock acquisition immediately followed by a release of that same lock, that is, an empty critical section?
+
+> the semantics of exclusive locks have two components:
+> * (1) the familiar data-protection semantic and
+> * (2) a messaging semantic, where releasing a given lock notifies a waiting acquisition of that same lock. An empty critical section uses the messaging component without the data-protection component.
+
+-----
+
+### 7.2.2 Reader-Writer Locks
+
+> Reader-writer locks permit any number of readers to hold the lock concurrently on the one hand or a single writer to hold the lock on the other. In theory, then, reader-writer locks should allow excellent scalability for data that is read often and written rarely. In practice, the scalability will depend on the reader-writer lock implementation.
+
+### 7.2.3 Beyond Reader-Writer Locks
+
+> policy: VAX/VMS distributed lock manager (DLM)
+
+### 7.2.4 Scoped Locking
+
+> However, RAII locking also has a dark side. RAII makes it quite difficult to encapsulate lock acquisition and release, for example, in iterators.
+
+## 7.3 Locking Implementation Issues
+### 7.3.1 Sample Exclusive-Locking Implementation Based on Atomic Exchange
+
+### 7.3.2 Other Exclusive-Locking Implementations
+* ticket lock
 
 
 
