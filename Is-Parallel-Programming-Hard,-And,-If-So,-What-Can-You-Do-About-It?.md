@@ -73,6 +73,11 @@ Quick Quiz 7.18: Does it ever make sense to have an exclusive lock acquisition i
 ### 7.4 Lock-Based Existence Guarantees
 
 
+### 7.5 Locking: Hero or Villain?
+
+
+
+
 
 # Chapter 8. Data Ownership
 
