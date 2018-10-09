@@ -84,3 +84,13 @@ unpack .run file ./cuda*.run –tar mxvf
 copy InstallUtils.pm to /usr/lib/x86_64-linux-gnu/perl-base
 export $PERL5LIB
 ```
+
+## [Debian, gcc6, CUDA8] Unsupported compiler
+* [CUDA incompatible with my gcc version](https://stackoverflow.com/questions/6622454/cuda-incompatible-with-my-gcc-version)
+* https://www.udacity.com/wiki/cs344/troubleshoot-gcc47
+
+```
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/local/bin/gcc-5.4.0 60 --slave /usr/bin/g++ g++ /usr/local/bin/g++-5.4.0
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 40 --slave /usr/bin/g++ g++ /usr/bin/g++-6
+sudo update-alternatives --config gcc
+```
