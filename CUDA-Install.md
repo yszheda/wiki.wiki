@@ -73,3 +73,14 @@ yum install kmod-nvidia nvidia-x11-drv
 * [NVRM: RmInitAdapter failed](https://stackoverflow.com/questions/46107222/nvrm-rminitadapter-failed)
 * [NVRM: RmInitAdapter failed! with Gigabyte GTX 750 on Kubuntu and Arch](https://devtalk.nvidia.com/default/topic/776693/nvrm-rminitadapter-failed-with-gigabyte-gtx-750-on-kubuntu-and-arch/)
 * [GTX 1080 Throwing Bad TLP PCIe Bus Errors](https://forums.geforce.com/default/topic/957456/geforce-drivers/gtx-1080-throwing-bad-tlp-pcie-bus-errors/post/4969345/#4969345)
+
+## [Debian]Can't locate InstallUtils.pm in @INC (you may need to install the InstallUtils module)
+* [Can't locate InstallUtils.pm in @INC](https://devtalk.nvidia.com/default/topic/983777/cuda-setup-and-installation/can-t-locate-installutils-pm-in-inc/)
+* [CUDA 8.0 on Debian](https://devtalk.nvidia.com/default/topic/968656/cuda-8-0-on-debian/)
+* [Install CUDA on Debian](https://devtalk.nvidia.com/default/topic/992023/install-cuda-on-debian/)
+
+```
+unpack .run file ./cuda*.run –tar mxvf
+copy InstallUtils.pm to /usr/lib/x86_64-linux-gnu/perl-base
+export $PERL5LIB
+```
