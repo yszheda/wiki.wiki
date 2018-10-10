@@ -35,6 +35,10 @@ eigen(M,E,V);
 cout << E.at<double>(0,0)/E.at<double>(M.rows-1,0);
 ```
 
+## load Mat
+* [Efficiently load a large Mat into memory in OpenCV](https://stackoverflow.com/questions/32332920/efficiently-load-a-large-mat-into-memory-in-opencv/32357875#32357875)
+
+
 # Depth Image
 * http://answers.opencv.org/question/90699/depth-image/
 * [OpenCV: How to visualize a depth image](https://stackoverflow.com/questions/13840013/opencv-how-to-visualize-a-depth-image)
