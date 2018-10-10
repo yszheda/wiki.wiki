@@ -31,6 +31,10 @@
 ## `squeeze`
 * https://ww2.mathworks.cn/help/matlab/ref/squeeze.html
 
+## boolean matrix to numeric
+* [Convert logical values into numeric values](https://ww2.mathworks.cn/matlabcentral/answers/151414-convert-logical-values-into-numeric-values)
+
+
 
 # script
 ## `pause`
