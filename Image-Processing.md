@@ -69,3 +69,7 @@
 # opencv resize
 * https://en.wikipedia.org/wiki/Bilinear_interpolation
 * [Comparison of OpenCV Interpolation Algorithms](http://tanbakuchi.com/posts/comparison-of-openv-interpolation-algorithms/)
+
+# stdfilt
+* https://ww2.mathworks.cn/help/images/ref/stdfilt.html
+* https://github.com/sai19/Matlab2Opencv/blob/master/stdfilt.cpp
