@@ -26,6 +26,11 @@ eigen(M,E,V);
 cout << E.at<double>(0,0)/E.at<double>(M.rows-1,0);
 ```
 
+# Depth Image
+* http://answers.opencv.org/question/90699/depth-image/
+* [OpenCV: How to visualize a depth image](https://stackoverflow.com/questions/13840013/opencv-how-to-visualize-a-depth-image)
+
+
 
 # `CV::sum`
 * http://docs.opencv.org/2.4/modules/core/doc/operations_on_arrays.html
