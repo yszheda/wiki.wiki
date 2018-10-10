@@ -179,6 +179,16 @@ print -color -depsc test.eps
 * [How to save plots as colorful .eps in octave](https://stackoverflow.com/questions/20598761/how-to-save-plots-as-colorful-eps-in-octave/20607246)
 
 
+## `save`
+* [Change the file from .mat to .txt](https://superuser.com/questions/163718/change-the-file-from-mat-to-txt)
+```
+save('newfile.txt', 'var1, 'var2', ..., '-ascii')
+```
+
+* [How to convert a .mat file into tab separated .txt file?](https://ww2.mathworks.cn/matlabcentral/answers/179966-how-to-convert-a-mat-file-into-tab-separated-txt-file)
+* [from .mat to .txt](https://ww2.mathworks.cn/matlabcentral/answers/8902-from-mat-to-txt)
+
+
 # User Interactive Operations
 * [MATLAB:交互式命令](http://blog.sina.com.cn/s/blog_4d66c6ca0100jgdp.html)
 ## output
