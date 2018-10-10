@@ -7,6 +7,15 @@
 
 # `Mat`
 * [What is the best practise for passing cv::Mats around](http://answers.opencv.org/question/14798/what-is-the-best-practise-for-passing-cvmats-around/)
+
+* [Filter OpenCV Mat for NAN values](https://stackoverflow.com/questions/41759247/filter-opencv-mat-for-nan-values)
+* [OpenCV cv::Mat set if](https://stackoverflow.com/questions/23573311/opencv-cvmat-set-if)
+
+```
+cv::Mat mask = M == 0;
+M.setTo(0.5, mask);
+```
+
 ## array to `Mat`
 * [How to convert C++ array to opencv Mat](https://stackoverflow.com/questions/44453088/how-to-convert-c-array-to-opencv-mat)
 * [initialize an OpenCV Mat with an 2D array](https://stackoverflow.com/questions/12139402/initialize-an-opencv-mat-with-an-2d-array)
