@@ -318,6 +318,8 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 * [Is it possible to read infinity or NaN values using input streams?](https://stackoverflow.com/questions/11420263/is-it-possible-to-read-infinity-or-nan-values-using-input-streams)
 * https://en.cppreference.com/w/cpp/string/basic_string/stof
 
+* [How to deal with NaN's when reading in a csv file in C++](https://stackoverflow.com/questions/3441486/how-to-deal-with-nans-when-reading-in-a-csv-file-in-c)
+* [ifstream: Skip reading lines containing NaN](https://stackoverflow.com/questions/32707655/ifstream-skip-reading-lines-containing-nan)
 
 
 # Algorithm
