@@ -311,6 +311,15 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 * [Is there any std::chrono thread safety guaranty even with multicore context?](https://stackoverflow.com/questions/10894504/is-there-any-stdchrono-thread-safety-guaranty-even-with-multicore-context)
 * [is clock_gettime() call atomic?](https://stackoverflow.com/questions/21427284/is-clock-gettime-call-atomic)
 
+
+# Finite Num
+* https://en.cppreference.com/w/cpp/numeric/math/isnan
+* https://en.cppreference.com/w/cpp/numeric/math/isinf
+* [Is it possible to read infinity or NaN values using input streams?](https://stackoverflow.com/questions/11420263/is-it-possible-to-read-infinity-or-nan-values-using-input-streams)
+* https://en.cppreference.com/w/cpp/string/basic_string/stof
+
+
+
 # Algorithm
 
 ## `std::partial_sort`
