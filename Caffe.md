@@ -45,6 +45,12 @@
 * https://developers.google.com/protocol-buffers/docs/reference/cpp/google.protobuf.io.coded_stream
 * https://developers.google.com/protocol-buffers/docs/reference/cpp/google.protobuf.io.zero_copy_stream
 
+## from google import protobuf ImportError: No module named google
+* https://github.com/googlesamples/assistant-sdk-python/issues/8
+* https://github.com/tensorflow/tensorflow/issues/6341
+
+
+
 # Trouble-shooting
 ## [Build] undefined reference to `cv::imread`...
 
