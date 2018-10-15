@@ -6,6 +6,13 @@
 * [How can I get perf to find symbols in my program](https://stackoverflow.com/questions/10933408/how-can-i-get-perf-to-find-symbols-in-my-program)
 * [linux perf: how to interpret and find hotspots](https://stackoverflow.com/questions/7031210/linux-perf-how-to-interpret-and-find-hotspots)
 
+# Without sudo
+* [Run perf without root-rights](https://superuser.com/questions/980632/run-perf-without-root-rights)
+```
+sudo sh -c 'echo 1 >/proc/sys/kernel/perf_event_paranoid'
+sudo sh -c 'echo kernel.perf_event_paranoid=1 > /etc/sysctl.d/local.conf'
+```
+
 # Documents
 * http://www.brendangregg.com/perf.html
 
