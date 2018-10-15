@@ -5,6 +5,17 @@
 
 * [Is it possible to use OpenMP library with Android NDK?](https://stackoverflow.com/questions/6375028/is-it-possible-to-use-openmp-library-with-android-ndk)
 
+# Ranged for
+* [How do I parallelize a for loop through a C++ std::list using OpenMP?](https://stackoverflow.com/questions/8691459/how-do-i-parallelize-a-for-loop-through-a-c-stdlist-using-openmp)
+* [Using OpenMP with C++11 range-based for loops?](https://stackoverflow.com/questions/17848521/using-openmp-with-c11-range-based-for-loops)
+
+
+# cancel
+* [How to process return in OpenMP parallel code?](https://stackoverflow.com/questions/41886513/how-to-process-return-in-openmp-parallel-code)
+* [breaking out of structured block in openmp](https://stackoverflow.com/questions/15858499/breaking-out-of-structured-block-in-openmp)
+* [`#pragma omp cancel`](https://www.ibm.com/support/knowledgecenter/en/SSXVZZ_16.1.0/com.ibm.xlcpp161.lelinux.doc/compiler_ref/prag_omp_cancel.html)
+
+
 # Profile
 * [How to profile OpenMP bottlenecks](https://stackoverflow.com/questions/7181078/how-to-profile-openmp-bottlenecks)
 * [How can I profile C++ code running in Linux?](https://stackoverflow.com/questions/375913/how-can-i-profile-c-code-running-in-linux/378024#378024)
