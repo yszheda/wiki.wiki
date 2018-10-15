@@ -4,6 +4,18 @@
 
 * [理解 configure 脚本](https://zhuanlan.zhihu.com/p/32369152)
 
+# Debug / Release Build
+* [GNU autotools: Debug/Release targets?](https://stackoverflow.com/questions/4553735/gnu-autotools-debug-release-targets)
+
+```
+$ mkdir debug
+$ mkdir release
+$ cd debug && /path/to/configure --prefix=/dbg \
+   CPPFLAGS=-DDEBUG CXXFLAGS="-g -O0" && make && make install
+$ cd ../release && /path/to/configure CPPFLAGS=-DNDEBUG && make && make install
+```
+
+
 # `AC_SUBST`
 * https://stackoverflow.com/questions/30462230/ac-subst-macro-usage-in-makefile-am-subdirs
 
