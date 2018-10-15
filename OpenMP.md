@@ -14,6 +14,7 @@
 * [How to process return in OpenMP parallel code?](https://stackoverflow.com/questions/41886513/how-to-process-return-in-openmp-parallel-code)
 * [breaking out of structured block in openmp](https://stackoverflow.com/questions/15858499/breaking-out-of-structured-block-in-openmp)
 * [`#pragma omp cancel`](https://www.ibm.com/support/knowledgecenter/en/SSXVZZ_16.1.0/com.ibm.xlcpp161.lelinux.doc/compiler_ref/prag_omp_cancel.html)
+* [OpenMP: Cancel and cancellation points](http://jakascorner.com/blog/2016/08/omp-cancel.html)
 
 
 # Profile
