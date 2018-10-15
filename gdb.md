@@ -26,6 +26,13 @@
 
 * [How to remove catchpoint in gdb](https://stackoverflow.com/questions/31069780/how-to-remove-catchpoint-in-gdb)
 
+## catch `std::bad_alloc`
+* [Tip of the day: Finding the source of a bad_alloc exception](http://agateau.com/2009/tip-of-the-day-finding-the-source-of-a-bad_alloc-exception/)
+
+```
+b 'std::bad_alloc::bad_alloc()'
+```
+
 
 # break at assersion
 * [gdb Breakpoint on assert on in multithreaded C program](https://stackoverflow.com/questions/39399227/gdb-breakpoint-on-assert-on-in-multithreaded-c-program)
