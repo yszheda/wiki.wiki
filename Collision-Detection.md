@@ -3,6 +3,13 @@
 * https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch29.html
 * https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch33.html
 
+* https://devblogs.nvidia.com/thinking-parallel-part-ii-tree-traversal-gpu/
+
+
+# BVH
+* https://en.wikipedia.org/wiki/Bounding_volume_hierarchy
+
+
 # AABB
 * https://en.wikipedia.org/wiki/Minimum_bounding_box#Axis-aligned_minimum_bounding_box
 * [What is AABB - Collision detection?](https://stackoverflow.com/questions/22512319/what-is-aabb-collision-detection)
