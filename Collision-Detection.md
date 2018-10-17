@@ -13,6 +13,11 @@
 * [OBB vs OBB Collision Detection](https://gamedev.stackexchange.com/questions/25397/obb-vs-obb-collision-detection)
 * https://en.wikipedia.org/wiki/Hyperplane_separation_theorem
 
+## SIMD for OBB intersection checking
+* https://github.com/juj/MathGeoLib/blob/master/src/Geometry/OBB.h
+* https://github.com/juj/MathGeoLib/blob/master/src/Geometry/OBB.cpp#L2445
+
+
 
 # GPU
 * https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch32.html
