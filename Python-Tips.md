@@ -570,5 +570,7 @@ inspect.getmembers(object[, predicate])
 ```
 python -m pdb myscript.py
 ```
-*https://github.com/lmmx/devnotes/wiki/Debugging-Python-SegFault-with-gdb
+* https://github.com/lmmx/devnotes/wiki/Debugging-Python-SegFault-with-gdb
 * https://docs.python.org/2.0/lib/module-pdb.html
+
+* [How can I get python stack trace information using GDB?](https://askubuntu.com/questions/175412/how-can-i-get-python-stack-trace-information-using-gdb)
