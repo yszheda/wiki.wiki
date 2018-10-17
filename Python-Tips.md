@@ -565,3 +565,10 @@ inspect.getmembers(object[, predicate])
 # Debug
 * https://wiki.python.org/moin/DebuggingWithGdb
 * https://devguide.python.org/gdb/
+
+* [Catching segfault with debugger in Python](https://stackoverflow.com/questions/28108851/catching-segfault-with-debugger-in-python)
+```
+python -m pdb myscript.py
+```
+*https://github.com/lmmx/devnotes/wiki/Debugging-Python-SegFault-with-gdb
+* https://docs.python.org/2.0/lib/module-pdb.html
