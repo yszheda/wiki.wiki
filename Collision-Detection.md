@@ -11,6 +11,7 @@
 
 # OBB
 * [OBB vs OBB Collision Detection](https://gamedev.stackexchange.com/questions/25397/obb-vs-obb-collision-detection)
+* https://en.wikipedia.org/wiki/Hyperplane_separation_theorem
 
 
 # GPU
