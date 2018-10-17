@@ -560,3 +560,8 @@ inspect.getmembers(object[, predicate])
 * https://docs.python.org/2/extending/extending.html
 * [如何实现 C/C++ 与 Python 的通信？](https://www.zhihu.com/question/23003213)
 * http://www.swig.org/
+
+
+# Debug
+* https://wiki.python.org/moin/DebuggingWithGdb
+* https://devguide.python.org/gdb/
