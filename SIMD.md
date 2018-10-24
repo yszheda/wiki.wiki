@@ -46,6 +46,53 @@ inline bool isAllZeros(__m128i xmm) {
 ## Shuffle
 * [_mm_shuffle](https://software.intel.com/en-us/forums/intel-c-compiler/topic/309988)
 
+## Matrix Multiplication
+* [Efficient 4x4 matrix vector multiplication with SSE: horizontal add and dot product - what's the point?](https://stackoverflow.com/questions/14967969/efficient-4x4-matrix-vector-multiplication-with-sse-horizontal-add-and-dot-prod)
+```
+__m128 m4x4v_colSSE(const __m128 cols[4], const __m128 v) {
+  __m128 u1 = _mm_shuffle_ps(v,v, _MM_SHUFFLE(0,0,0,0));
+  __m128 u2 = _mm_shuffle_ps(v,v, _MM_SHUFFLE(1,1,1,1));
+  __m128 u3 = _mm_shuffle_ps(v,v, _MM_SHUFFLE(2,2,2,2));
+  __m128 u4 = _mm_shuffle_ps(v,v, _MM_SHUFFLE(3,3,3,3));
+
+  __m128 prod1 = _mm_mul_ps(u1, cols[0]);
+  __m128 prod2 = _mm_mul_ps(u2, cols[1]);
+  __m128 prod3 = _mm_mul_ps(u3, cols[2]);
+  __m128 prod4 = _mm_mul_ps(u4, cols[3]);
+
+  return _mm_add_ps(_mm_add_ps(prod1, prod2), _mm_add_ps(prod3, prod4));
+}
+
+__m128 m4x4v_rowSSE3(const __m128 rows[4], const __m128 v) {
+  __m128 prod1 = _mm_mul_ps(rows[0], v);
+  __m128 prod2 = _mm_mul_ps(rows[1], v);
+  __m128 prod3 = _mm_mul_ps(rows[2], v);
+  __m128 prod4 = _mm_mul_ps(rows[3], v);
+
+  return _mm_hadd_ps(_mm_hadd_ps(prod1, prod2), _mm_hadd_ps(prod3, prod4));
+}
+
+__m128 m4x4v_rowSSE4(const __m128 rows[4], const __m128 v) {
+  __m128 prod1 = _mm_dp_ps (rows[0], v, 0xFF);
+  __m128 prod2 = _mm_dp_ps (rows[1], v, 0xFF);
+  __m128 prod3 = _mm_dp_ps (rows[2], v, 0xFF);
+  __m128 prod4 = _mm_dp_ps (rows[3], v, 0xFF);
+
+  return _mm_shuffle_ps(_mm_movelh_ps(prod1, prod2), _mm_movelh_ps(prod3, prod4),  _MM_SHUFFLE(2, 0, 2, 0));
+}  
+```
+
+* [Efficient 4x4 matrix multiplication (C vs assembly)](https://stackoverflow.com/questions/18499971/efficient-4x4-matrix-multiplication-c-vs-assembly?rq=1)
+
+* https://gist.github.com/rygorous/4172889
+
+## dot product
+* https://www.felixcloutier.com/x86/DPPS.html
+* [_mm_dp_ps](https://msdn.microsoft.com/en-us/library/bb514054(v=vs.120).aspx)
+* [Dot product performance with SSE instructions](https://stackoverflow.com/questions/37879678/dot-product-performance-with-sse-instructions)
+* [How to use the SSE 4.1 DPPS instruction (dot product packed single)](http://masm32.com/board/index.php?topic=2956.0)
+
+
 ## Macro in C / C++
 * [How to detect SSE/SSE2/AVX/AVX2/AVX-512/AVX-128-FMA/KCVI availability at compile-time?](https://stackoverflow.com/questions/28939652/how-to-detect-sse-sse2-avx-avx2-avx-512-avx-128-fma-kcvi-availability-at-compile)
 ```
