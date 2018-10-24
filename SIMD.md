@@ -4,6 +4,7 @@
 * https://www.cs.uaf.edu/2006/fall/cs301/lecture/11_17_sse.html
 * [A practical guide to SSE SIMD with C++](http://sci.tuomastonteri.fi/programming/sse)
 
+---
 
 * [Comparisons for Streaming SIMD Extensions](http://www.csbi.mit.edu/technology/intel_cce/doc/main_cls/mergedProjects/intref_cls/common/intref_sse_comparison.htm)
 * [SSE: convert __m128 to float](https://stackoverflow.com/questions/14367553/sse-convert-m128-to-float)
