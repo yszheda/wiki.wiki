@@ -43,3 +43,19 @@ inline bool isAllZeros(__m128i xmm) {
 
 ## Shuffle
 * [_mm_shuffle](https://software.intel.com/en-us/forums/intel-c-compiler/topic/309988)
+
+## Macro in C / C++
+* [How to detect SSE/SSE2/AVX/AVX2/AVX-512/AVX-128-FMA/KCVI availability at compile-time?](https://stackoverflow.com/questions/28939652/how-to-detect-sse-sse2-avx-avx2-avx-512-avx-128-fma-kcvi-availability-at-compile)
+```
+$ gcc -mavx2 -dM -E - < /dev/null | egrep "SSE|AVX" | sort
+#define __AVX__ 1
+#define __AVX2__ 1
+#define __SSE__ 1
+#define __SSE2__ 1
+#define __SSE2_MATH__ 1
+#define __SSE3__ 1
+#define __SSE4_1__ 1
+#define __SSE4_2__ 1
+#define __SSE_MATH__ 1
+#define __SSSE3__ 1
+```
