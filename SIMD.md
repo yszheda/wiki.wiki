@@ -4,6 +4,8 @@
 * https://www.cs.uaf.edu/2006/fall/cs301/lecture/11_17_sse.html
 * [A practical guide to SSE SIMD with C++](http://sci.tuomastonteri.fi/programming/sse)
 
+* [SSE: mind the gap!](https://fgiesen.wordpress.com/2016/04/03/sse-mind-the-gap/)
+
 ---
 
 * [Comparisons for Streaming SIMD Extensions](http://www.csbi.mit.edu/technology/intel_cce/doc/main_cls/mergedProjects/intref_cls/common/intref_sse_comparison.htm)
