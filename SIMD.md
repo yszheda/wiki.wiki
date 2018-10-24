@@ -23,3 +23,20 @@ inline float get_fourth(const __m128 vec){return _mm_cvtss_f32(_mm_shuffle_ps(ve
 ```
 * https://stackoverflow.com/questions/14367553/sse-convert-m128-to-float
 * [Correct way of storing __m128 in an array/vector, to iterate without having to load/store from/to scalar float](https://stackoverflow.com/questions/39909446/correct-way-of-storing-m128-in-an-array-vector-to-iterate-without-having-to-l)
+
+### Check zero
+* [Check whether __m128i is zero?](https://stackoverflow.com/questions/30696708/check-whether-m128i-is-zero)
+
+* [Check XMM register for all zeroes](https://stackoverflow.com/questions/10175711/check-xmm-register-for-all-zeroes)
+```
+// SSE4.1
+_mm_testz_si128
+// SE2-compatible
+inline bool isAllZeros(__m128i xmm) {
+    return _mm_movemask_epi8(_mm_cmpeq_epi8(xmm, _mm_setzero_si128())) == 0xFFFF;
+}
+```
+
+* [SSE Intrinsics: Fastest way to test for all 0s or 1s?](https://stackoverflow.com/questions/16017171/sse-intrinsics-fastest-way-to-test-for-all-0s-or-1s)
+
+* [Testing equality between two __m128i variables](https://stackoverflow.com/questions/26880863/testing-equality-between-two-m128i-variables)
