@@ -2,7 +2,7 @@
 
 # SSE
 * https://www.cs.uaf.edu/2006/fall/cs301/lecture/11_17_sse.html
-* [_mm_shuffle](https://software.intel.com/en-us/forums/intel-c-compiler/topic/309988)
+
 
 * [Comparisons for Streaming SIMD Extensions](http://www.csbi.mit.edu/technology/intel_cce/doc/main_cls/mergedProjects/intref_cls/common/intref_sse_comparison.htm)
 * [SSE: convert __m128 to float](https://stackoverflow.com/questions/14367553/sse-convert-m128-to-float)
@@ -40,3 +40,6 @@ inline bool isAllZeros(__m128i xmm) {
 * [SSE Intrinsics: Fastest way to test for all 0s or 1s?](https://stackoverflow.com/questions/16017171/sse-intrinsics-fastest-way-to-test-for-all-0s-or-1s)
 
 * [Testing equality between two __m128i variables](https://stackoverflow.com/questions/26880863/testing-equality-between-two-m128i-variables)
+
+## Shuffle
+* [_mm_shuffle](https://software.intel.com/en-us/forums/intel-c-compiler/topic/309988)
