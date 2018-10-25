@@ -20,6 +20,9 @@
 * [`#pragma omp cancel`](https://www.ibm.com/support/knowledgecenter/en/SSXVZZ_16.1.0/com.ibm.xlcpp161.lelinux.doc/compiler_ref/prag_omp_cancel.html)
 * [OpenMP: Cancel and cancellation points](http://jakascorner.com/blog/2016/08/omp-cancel.html)
 
+# Thread Pool
+* [Performance with thread pooling in OpenMP](https://software.intel.com/en-us/forums/intel-moderncode-for-parallel-architectures/topic/624017)
+
 
 # Profile
 * [How to profile OpenMP bottlenecks](https://stackoverflow.com/questions/7181078/how-to-profile-openmp-bottlenecks)
