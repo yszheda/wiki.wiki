@@ -13,6 +13,23 @@
 * [How do I parallelize a for loop through a C++ std::list using OpenMP?](https://stackoverflow.com/questions/8691459/how-do-i-parallelize-a-for-loop-through-a-c-stdlist-using-openmp)
 * [Using OpenMP with C++11 range-based for loops?](https://stackoverflow.com/questions/17848521/using-openmp-with-c11-range-based-for-loops)
 
+```
+#pragma omp parallel
+{
+   #pragma omp single
+   {
+      for (auto x : stl_container)
+      {
+         #pragma omp task
+         {
+            // Do something with x, e.g.
+            compute(x);
+         }
+      }
+   }
+}
+```
+
 
 # cancel
 * [How to process return in OpenMP parallel code?](https://stackoverflow.com/questions/41886513/how-to-process-return-in-openmp-parallel-code)
