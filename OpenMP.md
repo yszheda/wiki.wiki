@@ -5,6 +5,10 @@
 
 * [Is it possible to use OpenMP library with Android NDK?](https://stackoverflow.com/questions/6375028/is-it-possible-to-use-openmp-library-with-android-ndk)
 
+# version
+* [How to check the version of OpenMP on Linux](https://stackoverflow.com/questions/1304363/how-to-check-the-version-of-openmp-on-linux)
+
+
 # Ranged for
 * [How do I parallelize a for loop through a C++ std::list using OpenMP?](https://stackoverflow.com/questions/8691459/how-do-i-parallelize-a-for-loop-through-a-c-stdlist-using-openmp)
 * [Using OpenMP with C++11 range-based for loops?](https://stackoverflow.com/questions/17848521/using-openmp-with-c11-range-based-for-loops)
