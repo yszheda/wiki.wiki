@@ -22,7 +22,7 @@
 
 # Thread Pool
 * [Performance with thread pooling in OpenMP](https://software.intel.com/en-us/forums/intel-moderncode-for-parallel-architectures/topic/624017)
-
+* [Advanced OpenMP](https://www.linuxjournal.com/content/advanced-openmp)
 
 # Profile
 * [How to profile OpenMP bottlenecks](https://stackoverflow.com/questions/7181078/how-to-profile-openmp-bottlenecks)
