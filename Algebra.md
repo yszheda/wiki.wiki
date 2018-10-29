@@ -1,3 +1,5 @@
+* [Introduction to Applied Linear Algebra – Vectors, Matrices, and Least Squares](https://web.stanford.edu/~boyd/vmls/)
+
 
 * [Jacobian matrix and determinant](https://en.wikipedia.org/wiki/Jacobian_matrix_and_determinant)
 * [Jacobian](http://mathworld.wolfram.com/Jacobian.html)
