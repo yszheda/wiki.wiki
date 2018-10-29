@@ -128,6 +128,14 @@ grep -C 3 foo README.txt
 * https://stackoverflow.com/questions/762348/how-can-i-exclude-all-permission-denied-messages-from-find
 ## depth ##
 http://stackoverflow.com/questions/4509624/how-to-limit-depth-for-recursive-file-list
+## OR / AND pattern
+* [How to combine 2 -name conditions in find?](https://unix.stackexchange.com/questions/50612/how-to-combine-2-name-conditions-in-find)
+* [find -name “*.xyz” -o -name “*.abc” -exec to Execute on all found files, not just the last suffix specified](https://stackoverflow.com/questions/8887972/find-name-xyz-o-name-abc-exec-to-execute-on-all-found-files-not-jus)
+```
+find . \( -name "*.xyz" -o -name "*.abc" \)
+```
+
+
 
 # `dirname` #
 * http://stackoverflow.com/questions/242538/unix-shell-script-find-out-which-directory-the-script-file-resides
