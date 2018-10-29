@@ -152,6 +152,13 @@ $ iconv -f old_encoding -t new_encoding filename
 * [How to Convert Files to UTF-8 Encoding in Linux](https://www.tecmint.com/convert-files-to-utf-8-encoding-in-linux/)
 
 
+# smb
+* [How do I grep a file in a smb mount point without using mount or fstab?](https://unix.stackexchange.com/questions/109291/how-do-i-grep-a-file-in-a-smb-mount-point-without-using-mount-or-fstab)
+* [Where can I find the mount point for SMB shares in 13.04?](https://askubuntu.com/questions/343205/where-can-i-find-the-mount-point-for-smb-shares-in-13-04)
+
+```
+/run/user/<username>/gvfs
+```
 
 # Trouble-shooting
 ## device not accepting address
