@@ -25,6 +25,17 @@ rsync -avreH --progress 'ssh -p Port' root@remoteip:/remotepath/ /localpath/
 * [Linux / Unix rsync: Delete Source File After Transfer](https://www.cyberciti.biz/faq/linux-unix-bsd-appleosx-rsync-delete-file-after-transfer/)
 * [Move files and delete directories with rsync?](https://unix.stackexchange.com/questions/78375/move-files-and-delete-directories-with-rsync)
 
+# filter
+* [Complex includes/excludes with rsync](https://serverfault.com/questions/150269/complex-includes-excludes-with-rsync)
+* [Using Rsync filter to include/exclude files](https://stackoverflow.com/questions/35364075/using-rsync-filter-to-include-exclude-files)
+* [How to use Rsync to copy only specific subdirectories (same names in several directories)](https://stackoverflow.com/questions/15687755/how-to-use-rsync-to-copy-only-specific-subdirectories-same-names-in-several-dir)
+* [How to copy all folders that contain a specific file](https://askubuntu.com/questions/988267/how-to-copy-all-folders-that-contain-a-specific-file)
+* [rsync filter file rules for subpath](https://serverfault.com/questions/414358/rsync-filter-file-rules-for-subpath)
+* [Rsync filter: copying one pattern only](https://unix.stackexchange.com/questions/2161/rsync-filter-copying-one-pattern-only)
+
+# `--files-from`
+* [How to rsync only a specific list of files?](https://stackoverflow.com/questions/16647476/how-to-rsync-only-a-specific-list-of-files)
+
 
 # Optimize
 * [rsync的几种优化应用方案](http://blog.csdn.net/onlyforcloud/article/details/46971101)
