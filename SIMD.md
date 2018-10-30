@@ -1,6 +1,8 @@
 * [Are different mmx, sse and avx versions complementary or supersets of each other?](https://stackoverflow.com/questions/31490853/are-different-mmx-sse-and-avx-versions-complementary-or-supersets-of-each-other)
 
 # SSE
+![Converting to Streaming SIMD Extensions Chart](https://goo.gl/images/h6aysB)
+
 * https://www.cs.uaf.edu/2006/fall/cs301/lecture/11_17_sse.html
 * [A practical guide to SSE SIMD with C++](http://sci.tuomastonteri.fi/programming/sse)
 
