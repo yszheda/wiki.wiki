@@ -112,3 +112,16 @@ $ gcc -mavx2 -dM -E - < /dev/null | egrep "SSE|AVX" | sort
 #define __SSE_MATH__ 1
 #define __SSSE3__ 1
 ```
+
+
+# 《Intel® 64 and IA-32 Architectures Optimization Reference Manual》
+## Chap.4
+### 4.2 CONSIDERATIONS FOR CODE CONVERSION TO SIMD PROGRAMMING
+> To use any of the SIMD technologies optimally, you must evaluate the following situations in your code:
+> * Fragments that are computationally intensive
+> * Fragments that are executed often enough to have an impact on performance
+> * Fragments that with little data-dependent control flow
+> * Fragments that require floating-point computations
+> * Fragments that can benefit from moving data 16 bytes at a time
+> * Fragments of computation that can coded using fewer instructions
+> * Fragments that require help in using the cache hierarchy efficiently
