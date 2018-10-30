@@ -49,6 +49,7 @@ inline bool isAllZeros(__m128i xmm) {
 
 ## Shuffle
 * [_mm_shuffle](https://software.intel.com/en-us/forums/intel-c-compiler/topic/309988)
+* [SSE Shuffle](http://www.tommesani.com/index.php/component/content/article/2-simd/62-sse-shuffle.html)
 
 ## Matrix Multiplication
 * [Efficient 4x4 matrix vector multiplication with SSE: horizontal add and dot product - what's the point?](https://stackoverflow.com/questions/14967969/efficient-4x4-matrix-vector-multiplication-with-sse-horizontal-add-and-dot-prod)
