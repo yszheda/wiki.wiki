@@ -125,3 +125,77 @@ $ gcc -mavx2 -dM -E - < /dev/null | egrep "SSE|AVX" | sort
 > * Fragments that can benefit from moving data 16 bytes at a time
 > * Fragments of computation that can coded using fewer instructions
 > * Fragments that require help in using the cache hierarchy efficiently
+
+#### 4.2.1 Identifying Hot Spots
+#### 4.2.2 Determine If Code Benefits by Conversion to SIMD Execution
+
+### 4.4 STACK AND DATA ALIGNMENT
+#### 4.4.1 Alignment and Contiguity of Data Access Patterns
+##### 4.4.1.1 Using Padding to Align Data
+##### 4.4.1.2 Using Arrays to Make Data Contiguous
+#### 4.4.2 Stack Alignment For 128-bit SIMD Technologies
+* Functions that use Streaming SIMD Extensions or Streaming SIMD Extensions 2 data need to provide a 16-byte aligned stack frame.
+* `__M128*` parameters need to be aligned to 16-byte boundaries, possibly creating “holes” (due to padding) in the argument block.
+#### 4.4.3 Data Alignment for MMX Technology
+```
+/* Make newp a pointer to a 64-bit aligned array of NUM_ELEMENTS 64-bit elements. */
+double *p, *newp;
+p = (double*)malloc (sizeof(double)*(NUM_ELEMENTS+1));
+newp = (p+7) & (~0x7);
+```
+#### 4.4.4 Data Alignment for 128-bit data
+##### 4.4.4.1 Compiler-Supported Alignment
+###### Alignment by `F32vec4` or `__m128` Data Types
+###### `__declspec(align(16))` specifications
+###### Alignment by Using a UNION Structure
+```
+union {
+float f[400];
+__m128 m[100];
+} buffer;
+```
+```
+struct __declspec(align(16)) my_m128
+{
+float f[4];
+};
+```
+```
+class my_m128 {
+union {
+__m128 m;
+float f[4];
+};
+};
+```
+###### Alignment by Using __m64 or DOUBLE Data
+
+### 4.5 IMPROVING MEMORY UTILIZATION
+#### 4.5.1 Data Structure Layout
+> The recommended way for computing data in **AoS** format is to swizzle each set of elements to **SoA** format before processing it using SIMD technologies. Swizzling can either be done dynamically during program execution or statically when the data structures are generated.
+
+> Note that SoA can have the disadvantage of requiring more independent memory stream references. This can require the use of more prefetches, additional address generation calculations, as well as having a greater impact on DRAM page access efficiency.
+
+```
+NumOfGroups = NumOfVertices/SIMDwidth
+typedef struct{
+float x[SIMDwidth];
+float y[SIMDwidth];
+float z[SIMDwidth];
+} VerticesCoordList;
+typedef struct{
+int a[SIMDwidth];
+int b[SIMDwidth];
+int c[SIMDwidth];
+. . .
+} VerticesColorList;
+VerticesCoordList VerticesCoord[NumOfGroups];
+VerticesColorList VerticesColor[NumOfGroups];
+```
+
+The hybrid SoA approach ensures:
+* Data is organized to enable more efficient vertical SIMD computation
+* Simpler/less address generation than AoS
+* Fewer streams, which reduces DRAM page misses
+* Use of fewer prefetches, due to fewer streams
+* Efficient cache line packing of data elements that are used concurrently.
