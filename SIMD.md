@@ -88,6 +88,7 @@ __m128 m4x4v_rowSSE4(const __m128 rows[4], const __m128 v) {
 ```
 
 * [Efficient 4x4 matrix multiplication (C vs assembly)](https://stackoverflow.com/questions/18499971/efficient-4x4-matrix-multiplication-c-vs-assembly?rq=1)
+* [SIMD matrix multiplication](https://codereview.stackexchange.com/questions/101144/simd-matrix-multiplication)
 
 * https://gist.github.com/rygorous/4172889
 
