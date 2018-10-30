@@ -92,6 +92,10 @@ __m128 m4x4v_rowSSE4(const __m128 rows[4], const __m128 v) {
 
 * https://gist.github.com/rygorous/4172889
 
+## `_MM_TRANSPOSE4_PS`
+* [矩阵交集的宏](https://msdn.microsoft.com/zh-cn/library/5hah127h(v=vs.110).aspx)
+
+
 ## dot product
 * https://www.felixcloutier.com/x86/DPPS.html
 * [_mm_dp_ps](https://msdn.microsoft.com/en-us/library/bb514054(v=vs.120).aspx)
