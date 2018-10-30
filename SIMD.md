@@ -179,15 +179,14 @@ float f[4];
 ```
 NumOfGroups = NumOfVertices/SIMDwidth
 typedef struct{
-float x[SIMDwidth];
-float y[SIMDwidth];
-float z[SIMDwidth];
+  float x[SIMDwidth];
+  float y[SIMDwidth];
+  float z[SIMDwidth];
 } VerticesCoordList;
 typedef struct{
-int a[SIMDwidth];
-int b[SIMDwidth];
-int c[SIMDwidth];
-. . .
+  int a[SIMDwidth];
+  int b[SIMDwidth];
+  int c[SIMDwidth];
 } VerticesColorList;
 VerticesCoordList VerticesCoord[NumOfGroups];
 VerticesColorList VerticesColor[NumOfGroups];
@@ -199,3 +198,82 @@ The hybrid SoA approach ensures:
 * Fewer streams, which reduces DRAM page misses
 * Use of fewer prefetches, due to fewer streams
 * Efficient cache line packing of data elements that are used concurrently.
+
+#### 4.5.2 Strip-Mining
+> First introduced for vectorizers, this technique consists of the generation of code when each vector operation is done for a size less than or equal to the maximum vector length on a given vector machine. By fragmenting a large loop into smaller segments or strips, this technique transforms the loop structure by:
+> * Increasing the temporal and spatial locality in the data cache if the data are reusable in different passes of an algorithm.
+> * Reducing the number of iterations of the loop by a factor of the length of each “vector,” or number of operations being performed per SIMD operation.
+
+#### 4.5.3 Loop Blocking
+```
+// A. Original Loop
+float A[MAX, MAX], B[MAX, MAX]
+for (i=0; i< MAX; i++) {
+  for (j=0; j< MAX; j++) {
+    A[i,j] = A[i,j] + B[j, i];
+  }
+}
+// B. Transformed Loop after Blocking
+float A[MAX, MAX], B[MAX, MAX];
+for (i=0; i< MAX; i+=block_size) {
+  for (j=0; j< MAX; j+=block_size) {
+    for (ii=i; ii<i+block_size; ii++) {
+      for (jj=j; jj<j+block_size; jj++) {
+        A[ii,jj] = A[ii,jj] + B[jj, ii];
+      }
+    }
+  }
+}
+```
+> If `MAX` is huge, loop blocking can also help reduce the penalty from DTLB (data translation look-aside buffer) misses. In addition to improving the cache/memory performance, this optimization technique also saves external bus bandwidth.
+
+
+### 4.6 INSTRUCTION SELECTION
+One barrier to SIMD computation can be the existence of data-dependent branches. Conditional moves can be used to eliminate data-dependent branches.
+
+```
+// High-level code:
+__declspec(align(16)) short A[MAX_ELEMENT], B[MAX_ELEMENT], C[MAX_ELEMENT],
+  D[MAX_ELEMENT], E[MAX_ELEMENT];
+for (i=0; i<MAX_ELEMENT; i++) {
+  if (A[i] > B[i]) {
+    C[i] = D[i];
+  } else {
+    C[i] = E[i];
+  }
+}
+```
+
+```
+; MMX assembly code processes 4 short values per iteration:
+xor       eax, eax
+top_of_loop:
+movq      mm0, [A + eax]
+pcmpgtw   xmm0, [B + eax]; Create compare mask
+movq      mm1, [D + eax]
+pand      mm1, mm0; Drop elements where A<B
+pandn     mm0, [E + eax] ; Drop elements where A>B
+por       mm0, mm1; Create single word
+movq      [C + eax], mm0
+add       eax, 8
+cmp       eax, MAX_ELEMENT*2
+jle       top_of_loop
+```
+
+```
+; SSE4.1 assembly processes 8 short values per iteration:
+xor       eax, eax
+top_of_loop:
+movdqq    xmm0, [A + eax]
+pcmpgtw   pcmpgtwxmm0, [B + eax]; Create compare mask
+movdqa    xmm1, [E + eax]
+pblendv   xmm1, [D + eax], xmm0;
+movdqa    [C + eax], xmm1;
+add       eax, 16
+cmp       eax, MAX_ELEMENT*2
+jle       top_of_loop
+```
+
+#### 4.6.1 SIMD Optimizations and Microarchitectures
+> Recommendation: When targeting code generation for Intel Core Solo and Intel Core Duo processors, favor instructions consisting of two μ ops over those with more than two μ ops.
+> Recommendation: With the proliferation of 128-bit SIMD hardware in Intel Core microarchitecture and Enhanced Intel Core microarchitecture, integer SIMD code written using MMX instructions should consider more efficient implementations using 128-bit SIMD instructions.
