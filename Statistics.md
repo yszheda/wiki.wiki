@@ -1,5 +1,6 @@
 * https://en.wikipedia.org/wiki/Skewness
 * https://en.wikipedia.org/wiki/Kurtosis
+* https://en.wikipedia.org/wiki/Coefficient_of_variation
 
 ------
 
