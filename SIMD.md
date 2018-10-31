@@ -144,6 +144,7 @@ static void transpose_4x4_ver1(__m128 & v0, __m128 & v1, __m128 v2, __m128 v3)
 * [_mm_dp_ps](https://msdn.microsoft.com/en-us/library/bb514054(v=vs.120).aspx)
 * [Dot product performance with SSE instructions](https://stackoverflow.com/questions/37879678/dot-product-performance-with-sse-instructions)
 * [How to use the SSE 4.1 DPPS instruction (dot product packed single)](http://masm32.com/board/index.php?topic=2956.0)
+* [Faster Dot Product, Kill, Kill!](http://ok-cleek.com/blogs/?p=20540)
 
 * [Intel AVX: 256-bits version of dot product for double precision floating point variables](https://stackoverflow.com/questions/10454150/intel-avx-256-bits-version-of-dot-product-for-double-precision-floating-point-v)
 
