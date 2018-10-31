@@ -93,10 +93,15 @@ __m128 m4x4v_rowSSE4(const __m128 rows[4], const __m128 v) {
 * [C code loop performance](https://stackoverflow.com/questions/9992054/c-code-loop-performance?lq=1)
 
 * [4x4 float matrix multiplication using SSE intrinsics](http://fhtr.blogspot.com/2010/02/4x4-float-matrix-multiplication-using.html)
+* [SSE matrix-matrix multiplication](https://stackoverflow.com/questions/40313434/sse-matrix-matrix-multiplication)
 
 * https://gist.github.com/rygorous/4172889
 
-## `_MM_TRANSPOSE4_PS`
+## transpose
+* [How to transpose a 16×16 byte matrix using SSE](http://pzemtsov.github.io/2014/10/01/how-to-transpose-a-16x16-matrix.html)
+* [A better 8x8 bytes matrix transpose with SSE?](https://stackoverflow.com/questions/42162270/a-better-8x8-bytes-matrix-transpose-with-sse)
+
+### `_MM_TRANSPOSE4_PS`
 * [矩阵交集的宏](https://msdn.microsoft.com/zh-cn/library/5hah127h(v=vs.110).aspx)
 * [_MM_TRANSPOSE4_PS causes compiler errors in GCC?](https://stackoverflow.com/questions/25360355/mm-transpose4-ps-causes-compiler-errors-in-gcc)
 * https://gist.github.com/reinsteam/d12f65c6b02613ae7218
