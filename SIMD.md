@@ -88,7 +88,11 @@ __m128 m4x4v_rowSSE4(const __m128 rows[4], const __m128 v) {
 ```
 
 * [Efficient 4x4 matrix multiplication (C vs assembly)](https://stackoverflow.com/questions/18499971/efficient-4x4-matrix-multiplication-c-vs-assembly?rq=1)
+* [How do I achieve the theoretical maximum of 4 FLOPs per cycle?](https://stackoverflow.com/questions/8389648/how-do-i-achieve-the-theoretical-maximum-of-4-flops-per-cycle?lq=1)
 * [SIMD matrix multiplication](https://codereview.stackexchange.com/questions/101144/simd-matrix-multiplication)
+* [C code loop performance](https://stackoverflow.com/questions/9992054/c-code-loop-performance?lq=1)
+
+* [4x4 float matrix multiplication using SSE intrinsics](http://fhtr.blogspot.com/2010/02/4x4-float-matrix-multiplication-using.html)
 
 * https://gist.github.com/rygorous/4172889
 
@@ -135,6 +139,12 @@ static void transpose_4x4_ver1(__m128 & v0, __m128 & v1, __m128 v2, __m128 v3)
 * [_mm_dp_ps](https://msdn.microsoft.com/en-us/library/bb514054(v=vs.120).aspx)
 * [Dot product performance with SSE instructions](https://stackoverflow.com/questions/37879678/dot-product-performance-with-sse-instructions)
 * [How to use the SSE 4.1 DPPS instruction (dot product packed single)](http://masm32.com/board/index.php?topic=2956.0)
+
+* [Intel AVX: 256-bits version of dot product for double precision floating point variables](https://stackoverflow.com/questions/10454150/intel-avx-256-bits-version-of-dot-product-for-double-precision-floating-point-v)
+
+
+## abs
+* [How to absolute 2 double or 4 floats using SSE instruction set? (Up to SSE4)](https://stackoverflow.com/questions/5508628/how-to-absolute-2-double-or-4-floats-using-sse-instruction-set-up-to-sse4)
 
 
 ## Macro in C / C++
