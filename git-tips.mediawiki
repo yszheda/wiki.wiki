@@ -474,3 +474,7 @@ source /etc/bash_completion.d/git
 # or
 source /usr/share/bash-completion/completions/git
 ```
+
+=== HTTP Basic: Access denied ===
+* https://gitlab.com/gitlab-com/support-forum/issues/3508
+* https://gitlab.com/gitlab-org/gitlab-ce/issues/21246
