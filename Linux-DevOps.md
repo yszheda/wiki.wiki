@@ -160,6 +160,13 @@ $ iconv -f old_encoding -t new_encoding filename
 /run/user/<username>/gvfs
 ```
 
+
+# `sysctl`
+* [POSIX queues and msg_max](https://stackoverflow.com/questions/10558721/posix-queues-and-msg-max)
+* http://man7.org/linux/man-pages/man7/mq_overview.7.html
+
+
+
 # Trouble-shooting
 ## device not accepting address
 * [How to fix "device not accepting address" error](https://paulphilippov.com/articles/how-to-fix-device-not-accepting-address-error)
