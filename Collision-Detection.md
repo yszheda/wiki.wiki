@@ -33,7 +33,7 @@
 * https://devblogs.nvidia.com/thinking-parallel-part-ii-tree-traversal-gpu/
 
 # Real-Time Collision Detection
-## Chap.3
+## Chapter 3 A Math and Geometry Primer
 ### 3.8 Polyhedra
 * **simplex**
 * * A d-simplex is the convex hull of d+1 affinely independent points in d-dimensional space.
@@ -47,3 +47,15 @@
 * **supporting plane**
 
 * **separating plane**
+* **separating axis**
+* * For two nonintersecting convex sets, it can be shown that a separating axis (or plane) always exists.
+
+* The surface of a polyhedron is often referred to as a 2-**manifold**.
+
+### 3.9 Computing Convex Hulls
+#### 3.9.1 Andrew’s Algorithm
+#### 3.9.2 The Quickhull Algorithm
+works in both 2D and 3D
+
+### 3.10 Voronoi Regions
+Given a set S of points in the plane, the Voronoi region of a point P in S is defined as the set of points in the plane closer to (or as close to) P than to any other points in S.
