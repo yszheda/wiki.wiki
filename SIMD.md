@@ -1,6 +1,10 @@
 * [Are different mmx, sse and avx versions complementary or supersets of each other?](https://stackoverflow.com/questions/31490853/are-different-mmx-sse-and-avx-versions-complementary-or-supersets-of-each-other)
 
+# Tutorials
+
 * [How to Write Fast Numerical Code 263-2300 (ETH, CS)](https://www.inf.ethz.ch/personal/markusp/teaching/263-2300-ETH-spring11/course.html)
+* [Software Grundlagen HPC](http://apfel.mathematik.uni-ulm.de/~lehn/sghpc/)
+* [GEMM: From Pure C to SSE Optimized Micro Kernels](http://apfel.mathematik.uni-ulm.de/~lehn/sghpc/gemm/)
 
 # SSE
 ![Converting to Streaming SIMD Extensions Chart](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/comjnl/51/6/10.1093/comjnl/bxm099/2/m_bxm09907.gif?Expires=2147483647&Signature=F-xVqgD5LrzyQPi9uKareje7TuWnLsX3dLCe18YMLT-g4Lsvf8~V6eCxnqvSKITERVKoKNnoAElPMMxEzdT-HQDB-M9TuOP7ot~ESlKE1au3ZXXtVBv6IrNvNMwL7ktoyFF5wOflttpfHiXo-6B46yht8lhLLCm9VSYACRMhpBUFqWjx5mG6WKf7bgS0G8KkTsKEO7FS6L0VubuZu86VT--svgdlXdPNEfKqc6yTsY7QhWPWN9yck6e9NW8jjWCQ3Zd-sC7OKjl3p7vhAKPX0e-LalZPPGsaUIsxRirIccAnHuHHuuGfpzxWN8BmhZ-jK5OGyfaFP6y2jnp-fM38tA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA)
