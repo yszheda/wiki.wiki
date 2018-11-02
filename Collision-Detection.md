@@ -38,5 +38,12 @@
 * **simplex**
 * * A d-simplex is the convex hull of d+1 affinely independent points in d-dimensional space.
 
-* **supporting point**
+* **supporting point (extreme points)**
 * * P is a supporting point of C if for a given direction d it holds that `$$d·P = max { d · V : V ∈ C }$$`; that is, P is a point for which `$$d·P$$` is maximal.
+
+* **support mapping (support function)**
+* * A support mapping (or support function) is a function, SC(d), associated with a convex set C that maps the direction d into a supporting point of C.
+
+* **supporting plane**
+
+* **separating plane**
