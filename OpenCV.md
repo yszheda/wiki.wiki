@@ -22,6 +22,17 @@ M.setTo(0.5, mask);
 ## `Mat` to vector
 * [Convert Mat to Array/Vector in OpenCV](https://stackoverflow.com/questions/26681713/convert-mat-to-array-vector-in-opencv)
 * [Convert Mat to vector <float> and Vector<float> to mat in opencv](https://stackoverflow.com/questions/20980723/convert-mat-to-vector-float-and-vectorfloat-to-mat-in-opencv)
+* [Converting a row of cv::Mat to std::vector](https://stackoverflow.com/questions/9790124/converting-a-row-of-cvmat-to-stdvector)
+
+```
+// Pointer to the i-th row
+const double* p = mat.ptr<double>(i);
+
+// Copy data to a vector.  Note that (p + mat.cols) points to the
+// end of the row.
+std::vector<double> vec(p, p + mat.cols);
+```
+
 ## `Mat.at`
 * [How to use Mat.at<Internal type>(i,j)?](http://answers.opencv.org/question/16357/how-to-use-matatinternal-typeij/)
 * https://docs.opencv.org/2.4/modules/core/doc/basic_structures.html#id7
