@@ -24,6 +24,12 @@
 * https://stackoverflow.com/questions/4543720/is-it-possible-to-specialize-a-template-using-a-member-enum
 * https://stackoverflow.com/questions/22721201/specializations-only-for-c-template-function-with-enum-non-type-template-param
 
+
+# `.template`
+* [Leading typename, “dot template,” and why they are necessary.](https://makecleanandmake.com/2015/07/20/leading-typename-dot-template-and-why-they-are-necessary/)
+* [When do we need a .template construct](https://stackoverflow.com/questions/3499101/when-do-we-need-a-template-construct)
+
+
 # Copy elision
 * https://en.cppreference.com/w/cpp/language/copy_elision
 * https://en.wikipedia.org/wiki/Copy_elision
