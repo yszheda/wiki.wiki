@@ -59,3 +59,59 @@ works in both 2D and 3D
 
 ### 3.10 Voronoi Regions
 Given a set S of points in the plane, the Voronoi region of a point P in S is defined as the set of points in the plane closer to (or as close to) P than to any other points in S.
+
+### 3.11 Minkowski Sum and Difference
+* The Minkowski difference is important from a collision detection perspective because two point sets A and B collide (that is, have one or more points in common) if and only if their Minkowski difference C (C = A - B) contains the origin.
+* computing the minimum distance between A and B is equivalent to computing the minimum distance between C and the origin.
+
+* The Minkowski difference of two objects is also sometimes referred to as the _translational configuration space obstacle_ (or TCSO). Queries on the TCSO are said to be performed in _configuration space_.
+
+## Chapter 4 Bounding Volumes
+### 4.1 Desirable BV Characteristics
+Desirable properties for bounding volumes include:
+* ● Inexpensive intersection tests
+* ● Tight fitting
+* ● Inexpensive to compute
+* ● Easy to rotate and transform
+* ● Use little memory
+
+### 4.2 Axis-aligned Bounding Boxes (AABBs)
+#### 4.2.1 AABB-AABB Intersection
+#### 4.2.2 Computing and Updating AABBs
+For updating or reconstructing the AABB, there are four common strategies:
+* ● Utilizing a fixed-size loose AABB that always encloses the object
+* ● Computing a tight dynamic reconstruction from the original point set
+* ● Computing a tight dynamic reconstruction using hill climbing
+* ● Computing an approximate dynamic reconstruction from the rotated AABB
+#### 4.2.3 AABB from the Object Bounding Sphere
+#### 4.2.4 AABB Reconstructed from Original Point Set
+#### 4.2.5 AABB from Hill-climbing Vertices of the Object Representation
+#### 4.2.6 AABB Recomputed from Rotated AABB
+
+### 4.3 Spheres
+#### 4.3.1 Sphere-sphere Intersection
+#### 4.3.2 Computing a Bounding Sphere
+#### 4.3.3 Bounding Sphere from Direction of Maximum Spread
+principal component analysis (PCA)
+#### 4.3.4 Bounding Sphere Through Iterative Refinement
+#### 4.3.5 The Minimum Bounding Sphere
+Welzl’s algorithm
+
+### 4.4 Oriented Bounding Boxes (OBBs)
+#### 4.4.2 Making the Separating-axis Test Robust
+#### 4.4.3 Computing a Tight OBB
+// TODO
+#### 4.4.4 Optimizing PCA-based OBBs
+// TODO
+#### 4.4.5 Brute-force OBB Fitting
+
+### 4.5 Sphere-swept Volumes (SSVs)
+* sphere-swept points (SSPs): spheres
+* sphere-swept lines (SSLs): capsules (capped cylinders or spherocylinders)
+* sphere-swept rectangles (SSRs): lozenges
+#### 4.5.1 Sphere-swept Volume Intersection
+#### 4.5.2 Computing Sphere-swept Bounding Volumes
+
+### 4.6 Halfspace Intersection Volumes
+#### 4.6.1 Kay–Kajiya Slab-based Volumes
+#### 4.6.2 Discrete-orientation Polytopes (k-DOPs)
