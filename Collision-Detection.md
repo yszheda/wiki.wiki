@@ -115,3 +115,14 @@ Welzl’s algorithm
 ### 4.6 Halfspace Intersection Volumes
 #### 4.6.1 Kay–Kajiya Slab-based Volumes
 #### 4.6.2 Discrete-orientation Polytopes (k-DOPs)
+discrete-orientation polytopes (k-DOPs) or fixed-direction hulls (FDHs)
+
+> The largest drawback to k-DOPs is that even if the volumes are rarely colliding the k-DOPs must still be updated, or “tumbled.”
+
+> In general, k-DOPs perform best when there are few dynamic objects being tested against many static objects (few k-DOPs have to update) or when the same object is involved in several tests (the cost of updating the k-DOP is amortized over the tests).
+
+#### 4.6.3 k-DOP–k-DOP Overlap Test
+#### 4.6.4 Computing and Realigning k-DOPs
+
+method of alternating projection (MAP)
+#### 4.6.5 Approximate Convex Hull Intersection Tests
