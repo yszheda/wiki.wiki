@@ -21,6 +21,14 @@
 * http://stackoverflow.com/questions/11148403/homebrew-macvim-with-python2-7-3-support-not-working/
 * http://bbs.pku.edu.cn/fox/bbs/bbstcon.php?board=Apple&threadid=15511527
 
+# Format json
+* [Format JSON in vim](https://coderwall.com/p/faceag/format-json-in-vim)
+```
+:%!python -m json.tool
+```
+* [How to auto format JSON on save in Vim](https://stackoverflow.com/questions/26214156/how-to-auto-format-json-on-save-in-vim)
+
+
 # HTML
 * http://stackoverflow.com/questions/6264012/vim-delete-html-tag-but-not-content
 * http://superuser.com/questions/182355/how-can-i-select-an-html-tags-content-in-vim
