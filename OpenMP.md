@@ -37,6 +37,29 @@
 * [`#pragma omp cancel`](https://www.ibm.com/support/knowledgecenter/en/SSXVZZ_16.1.0/com.ibm.xlcpp161.lelinux.doc/compiler_ref/prag_omp_cancel.html)
 * [OpenMP: Cancel and cancellation points](http://jakascorner.com/blog/2016/08/omp-cancel.html)
 
+# reduction
+* [openmp parallel for loop with two or more reductions](https://stackoverflow.com/questions/9388167/openmp-parallel-for-loop-with-two-or-more-reductions)
+
+```
+#include <iostream>
+#include <cmath>
+
+int main(){
+    double sum_i = 0, max_i = -1;
+    #pragma omp parallel for reduction(+:sum_i) reduction(max:max_i)
+    for (int i=0; i<5000; i++){
+        sum_i += i;
+        if (i > max_i)
+            max_i = i;
+    }
+    std::cout << "Sum = " << sum_i << std::endl;
+    std::cout << "Max = " << max_i << std::endl;
+    return 0;
+}
+```
+
+* http://pages.tacc.utexas.edu/~eijkhout/pcse/html/omp-reduction.html
+
 # Thread Pool
 * [Performance with thread pooling in OpenMP](https://software.intel.com/en-us/forums/intel-moderncode-for-parallel-architectures/topic/624017)
 * [Advanced OpenMP](https://www.linuxjournal.com/content/advanced-openmp)
