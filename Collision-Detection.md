@@ -58,7 +58,7 @@
 works in both 2D and 3D
 
 ### 3.10 Voronoi Regions
-Given a set S of points in the plane, the Voronoi region of a point P in S is defined as the set of points in the plane closer to (or as close to) P than to any other points in S.
+Given a set _S_ of points in the plane, the Voronoi region of a point _P_ in _S_ is defined as the set of points in the plane closer to (or as close to) _P_ than to any other points in _S_.
 
 ### 3.11 Minkowski Sum and Difference
 * The Minkowski difference is important from a collision detection perspective because two point sets A and B collide (that is, have one or more points in common) if and only if their Minkowski difference C (C = A - B) contains the origin.
@@ -126,3 +126,29 @@ discrete-orientation polytopes (k-DOPs) or fixed-direction hulls (FDHs)
 
 method of alternating projection (MAP)
 #### 4.6.5 Approximate Convex Hull Intersection Tests
+
+## Chapter 5 Basic Primitive Tests
+### 5.1 Closest-point Computations
+#### 5.1.1 Closest Point on Plane to Point
+#### 5.1.2 Closest Point on Line Segment to Point
+##### 5.1.2.1 Distance of Point to Segment
+#### 5.1.3 Closest Point on AABB to Point
+##### 5.1.3.1 Distance of Point to AABB
+#### 5.1.4 Closest Point on OBB to Point
+##### 5.1.4.1 Distance of Point to OBB
+##### 5.1.4.2 Closest Point on 3D Rectangle to Point
+#### 5.1.5 Closest Point on Triangle to Point
+// TODO
+
+### 5.2 Testing Primitives
+#### 5.2.1 Separating-axis Test
+* separating hyperplane theorem: given two convex sets A and B, either the two sets are intersecting or there exists a separating hyperplane P such that A is on one side of P and B is on the other.
+
+For two general polytopes with the same number of faces (F) and edges (E) there are 2F + E^2 potential separating axes.
+* ● Axes parallel to face normals of object A
+* ● Axes parallel to face normals of object B
+* ● Axes parallel to the vectors resulting from the cross products of all edges in A with all edges in B
+##### 5.2.1.1 Robustness of the Separating-axis Test
+
+#### 5.2.2 Testing Sphere Against Plane
+// TODO
