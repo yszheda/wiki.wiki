@@ -1,3 +1,5 @@
+* [芯片中的数学——均衡器EQ和它在高速外部总线中的应用](https://zhuanlan.zhihu.com/p/48343011)
+
 # com
 ## minicom
 * [linux minicom usb串口](http://blog.csdn.net/liang890319/article/details/8258518)
