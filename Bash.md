@@ -134,6 +134,11 @@ http://stackoverflow.com/questions/4509624/how-to-limit-depth-for-recursive-file
 ```
 find . \( -name "*.xyz" -o -name "*.abc" \)
 ```
+## leaf subdirs
+* [List all leaf subdirectories in linux](https://stackoverflow.com/questions/1574403/list-all-leaf-subdirectories-in-linux)
+```
+find . -type d -links 2
+```
 
 
 
