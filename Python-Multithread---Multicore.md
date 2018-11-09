@@ -3,6 +3,15 @@
 * [Learning Python's Multiprocessing Module](http://kmdouglass.github.io/posts/learning-pythons-multiprocessing-module.html)
 * [Multi-Core and Distributed Programming in Python](https://p16.praetorian.com/blog/multi-core-and-distributed-programming-in-python)
 
+* [Simple multithread for loop in Python](https://stackoverflow.com/questions/38856172/simple-multithread-for-loop-in-python)
+* https://pymotw.com/2/multiprocessing/basics.html
+
+* [Parallelising Python with Threading and Multiprocessing](https://www.quantstart.com/articles/Parallelising-Python-with-Threading-and-Multiprocessing)
+
+
+# `multithread`
+* [Python - Multithreaded Programming](https://www.tutorialspoint.com/python/python_multithreading.htm)
+
 # `multiprocessing`
 * https://docs.python.org/dev/library/multiprocessing.html#module-multiprocessing.pool
 * [Multiprocessing in Python – all about pickling](https://laszukdawid.com/2017/12/13/multiprocessing-in-python-all-about-pickling/)
