@@ -1,10 +1,11 @@
 * [Python multicore programming [duplicate]](https://stackoverflow.com/questions/23537037/python-multicore-programming)
 * [Multithreading in Python | Set 1](https://www.geeksforgeeks.org/multithreading-python-set-1/)
-
+* [Learning Python's Multiprocessing Module](http://kmdouglass.github.io/posts/learning-pythons-multiprocessing-module.html)
+* [Multi-Core and Distributed Programming in Python](https://p16.praetorian.com/blog/multi-core-and-distributed-programming-in-python)
 
 # `multiprocessing`
 * https://docs.python.org/dev/library/multiprocessing.html#module-multiprocessing.pool
-
+* [Multiprocessing in Python – all about pickling](https://laszukdawid.com/2017/12/13/multiprocessing-in-python-all-about-pickling/)
 
 ## from queue import Empty, Full ImportError: cannot import name 'Empty'
 * [builtins.ImportError: cannot import name 'Empty'](https://stackoverflow.com/questions/42724878/builtins-importerror-cannot-import-name-empty)
@@ -13,3 +14,10 @@
 ## AttributeError: Can't pickle local object 'Simulator.step.<locals>.agent_work'
 * [Python: AttributeError: Can't pickle local object 'writeBuf.<locals>.write'](https://stackoverflow.com/questions/45673841/python-attributeerror-cant-pickle-local-object-writebuf-locals-write)
 * [Multiprocessing: How to use Pool.map on a function defined in a class?](https://stackoverflow.com/questions/3288595/multiprocessing-how-to-use-pool-map-on-a-function-defined-in-a-class)
+
+* https://groups.google.com/forum/#!topic/comp.lang.python/aYSgQTatPCY
+
+## can't pickle Clock objects
+
+# `multiprocessing.dummy`
+* https://docs.python.org/2.7/library/multiprocessing.html#module-multiprocessing.dummy
