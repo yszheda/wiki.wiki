@@ -19,6 +19,11 @@
 ## `multiprocessing.cpu_count()`
 * [How to utilize all cores with python multiprocessing](https://stackoverflow.com/questions/19086106/how-to-utilize-all-cores-with-python-multiprocessing)
 
+
+## Critical Section
+* [Python Locking Critical Section](https://stackoverflow.com/questions/29798635/python-locking-critical-section)
+
+
 ## from queue import Empty, Full ImportError: cannot import name 'Empty'
 * [builtins.ImportError: cannot import name 'Empty'](https://stackoverflow.com/questions/42724878/builtins-importerror-cannot-import-name-empty)
 * [【已解决】Python运行Queue报错ImportError: cannot import name 'Empty'](https://blog.csdn.net/teavamc/article/details/78190496)
