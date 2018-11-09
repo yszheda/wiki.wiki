@@ -16,6 +16,9 @@
 * https://docs.python.org/dev/library/multiprocessing.html#module-multiprocessing.pool
 * [Multiprocessing in Python – all about pickling](https://laszukdawid.com/2017/12/13/multiprocessing-in-python-all-about-pickling/)
 
+## `multiprocessing.cpu_count()`
+* [How to utilize all cores with python multiprocessing](https://stackoverflow.com/questions/19086106/how-to-utilize-all-cores-with-python-multiprocessing)
+
 ## from queue import Empty, Full ImportError: cannot import name 'Empty'
 * [builtins.ImportError: cannot import name 'Empty'](https://stackoverflow.com/questions/42724878/builtins-importerror-cannot-import-name-empty)
 * [【已解决】Python运行Queue报错ImportError: cannot import name 'Empty'](https://blog.csdn.net/teavamc/article/details/78190496)
