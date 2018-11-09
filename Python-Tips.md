@@ -574,3 +574,7 @@ python -m pdb myscript.py
 * https://docs.python.org/2.0/lib/module-pdb.html
 
 * [How can I get python stack trace information using GDB?](https://askubuntu.com/questions/175412/how-can-i-get-python-stack-trace-information-using-gdb)
+
+
+# Trouble shooting
+## Population must be a sequence or set.
