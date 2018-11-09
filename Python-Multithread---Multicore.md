@@ -12,3 +12,4 @@
 
 ## AttributeError: Can't pickle local object 'Simulator.step.<locals>.agent_work'
 * [Python: AttributeError: Can't pickle local object 'writeBuf.<locals>.write'](https://stackoverflow.com/questions/45673841/python-attributeerror-cant-pickle-local-object-writebuf-locals-write)
+* [Multiprocessing: How to use Pool.map on a function defined in a class?](https://stackoverflow.com/questions/3288595/multiprocessing-how-to-use-pool-map-on-a-function-defined-in-a-class)
