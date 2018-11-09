@@ -8,6 +8,8 @@
 
 * [Parallelising Python with Threading and Multiprocessing](https://www.quantstart.com/articles/Parallelising-Python-with-Threading-and-Multiprocessing)
 
+* [PYTHON THREADS AND THE GLOBAL INTERPRETER LOCK](http://jessenoller.com/2009/02/01/python-threads-and-the-global-interpreter-lock/)
+
 
 # `multithread`
 * [Python - Multithreaded Programming](https://www.tutorialspoint.com/python/python_multithreading.htm)
