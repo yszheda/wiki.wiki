@@ -1,4 +1,15 @@
 # `cuda-memcheck`
+## cannot find mem leaks
+https://docs.nvidia.com/cuda/cuda-memcheck/index.html#leak-checking
+
+> For an accurate leak checking summary to be generated, the application's CUDA context must be destroyed at the end. This can be done explicitly by calling `cuCtxDestroy()` in applications using the CUDA driver API, or by calling `cudaDeviceReset()` in applications programmed against the CUDA run time API.
+>
+> The `--leak-check full` option must be specified to enable leak checking.
+
+* [How to use cuda memcheck](http://jasonjuang.blogspot.com/2014/10/how-to-use-cuda-memcheck.html)
+
+* [What is the role of cudaDeviceReset() in Cuda](https://stackoverflow.com/questions/36012289/what-is-the-role-of-cudadevicereset-in-cuda)
+
 ## nvprof and Nsight Visual Studio Edition are not being run simultaneously
 
 ```
