@@ -576,5 +576,8 @@ python -m pdb myscript.py
 * [How can I get python stack trace information using GDB?](https://askubuntu.com/questions/175412/how-can-i-get-python-stack-trace-information-using-gdb)
 
 
+# CUDA
+* https://numba.pydata.org/numba-doc/dev/cuda-reference/host.html
+
 # Trouble shooting
 ## Population must be a sequence or set.
