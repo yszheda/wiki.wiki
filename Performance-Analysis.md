@@ -1,3 +1,6 @@
+* [Thinking Methodically about Performance](https://queue.acm.org/detail.cfm?id=2413037)
+
+
 * https://danluu.com/perf-tracing/
 
 # Profiling
