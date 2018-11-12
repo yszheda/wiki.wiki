@@ -5,6 +5,9 @@
 * [使用 GNU profiler 来提高代码运行速度](https://www.ibm.com/developerworks/cn/linux/l-gnuprof.html)
 * [gprof Quick-Start Guide](http://web.eecs.umich.edu/~sugih/pointers/gprof_quick.html)
 
+
+* [How exactly does gprof work?](https://stackoverflow.com/questions/4981121/how-exactly-does-gprof-work)
+
 -----
 * [Tutorial: Using GNU Profiling (gprof) with ARM Cortex-M](https://mcuoneclipse.com/2015/08/23/tutorial-using-gnu-profiling-gprof-with-arm-cortex-m/)
 
