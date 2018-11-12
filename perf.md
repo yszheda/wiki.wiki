@@ -48,6 +48,11 @@ sudo sh -c 'echo kernel.perf_event_paranoid=1 > /etc/sysctl.d/local.conf'
 > 6.8. eBPF
 --------------------
 
+## Stack Unwinder
+
+* [What is the overhead of using Intel Last Branch Record?](https://stackoverflow.com/questions/14670586/what-is-the-overhead-of-using-intel-last-branch-record)
+
+
 # ARM
 * [交叉编译 perf for arm](http://freenix.blogcn.com/articles/%E4%BA%A4%E5%8F%89%E7%BC%96%E8%AF%91-perf-for-arm.html)
 
