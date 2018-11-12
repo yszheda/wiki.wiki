@@ -1,6 +1,8 @@
 * https://danluu.com/perf-tracing/
 
 # Profiling
+* https://en.wikipedia.org/wiki/Profiling_(computer_programming)
+
 * [gprof, Valgrind and gperftools - an evaluation of some tools for application level CPU profiling on Linux](http://gernotklingler.com/blog/gprof-valgrind-gperftools-evaluation-tools-application-level-cpu-profiling-linux/)
 * https://github.com/sdasgup3/cpuProfilingDemo
 * https://www.jetbrains.com/help/profiler/Profiling_Guidelines__Choosing_the_Right_Profiling_Mode.html
