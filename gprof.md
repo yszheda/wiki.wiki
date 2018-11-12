@@ -1,4 +1,5 @@
 * https://sourceware.org/binutils/docs/gprof/
+* https://hpc.llnl.gov/software/development-environment-software/gprof
 * https://stackoverflow.com/questions/9608949/gprof-time-spent-in-particular-lines-of-code
 
 * [Linux性能评测工具之一：gprof篇](http://blog.csdn.net/stanjiang2010/article/details/5655143)
