@@ -10,6 +10,9 @@
 * https://github.com/sdasgup3/cpuProfilingDemo
 * https://www.jetbrains.com/help/profiler/Profiling_Guidelines__Choosing_the_Right_Profiling_Mode.html
 
+* [Analyzing and profiling multi-threaded application](https://stackoverflow.com/questions/9501960/analyzing-and-profiling-multi-threaded-application)
+
+* [How can I profile C++ code running on Linux?](https://stackoverflow.com/questions/375913/how-can-i-profile-c-code-running-on-linux/)
 
 # Latency
 * [Everything You Know About Latency Is Wrong](https://dzone.com/articles/everything-you-know-about-latency-is-wrong-brave-n)
