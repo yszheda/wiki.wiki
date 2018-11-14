@@ -25,6 +25,11 @@
 * [Collision Detection Using the Separating Axis Theorem](https://gamedevelopment.tutsplus.com/tutorials/collision-detection-using-the-separating-axis-theorem--gamedev-169)
 
 
+# Expanding Polytope Algorithm (EPA)
+* [EPA (Expanding Polytope Algorithm)](http://www.dyn4j.org/2010/05/epa-expanding-polytope-algorithm/)
+* [I'm implementing the Expanding Polytope Algorithm, and I am unsure how to deduce the contact points from a point on the minkowski difference](https://stackoverflow.com/questions/31764305/im-implementing-the-expanding-polytope-algorithm-and-i-am-unsure-how-to-deduce)
+
+
 # GPU
 * https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch32.html
 * https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch29.html
