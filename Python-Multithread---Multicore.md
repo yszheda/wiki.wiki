@@ -21,6 +21,21 @@
 ## `multiprocessing.cpu_count()`
 * [How to utilize all cores with python multiprocessing](https://stackoverflow.com/questions/19086106/how-to-utilize-all-cores-with-python-multiprocessing)
 
+## shared memory
+* [Shared memory in multiprocessing](https://stackoverflow.com/questions/14124588/shared-memory-in-multiprocessing)
+* [Fastest way to share numpy arrays between processes?](https://www.reddit.com/r/learnpython/comments/4u0xh8/fastest_way_to_share_numpy_arrays_between/)
+
+
+## `multiprocessing.Manager`
+* https://docs.python.org/3/library/multiprocessing.html#proxy-objects
+* [Communication Between Processes](https://pymotw.com/2/multiprocessing/communication.html)
+* [How do I convert a multiprocessor.manager.list to a pure python list](https://stackoverflow.com/questions/20664695/how-do-i-convert-a-multiprocessor-manager-list-to-a-pure-python-list)
+* [Can I create a shared multiarray or lists of lists object in python for multiprocessing?](https://stackoverflow.com/questions/9754034/can-i-create-a-shared-multiarray-or-lists-of-lists-object-in-python-for-multipro)
+* [Is shared readonly data copied to different processes for multiprocessing?](https://stackoverflow.com/questions/5549190/is-shared-readonly-data-copied-to-different-processes-for-multiprocessing/5550156#5550156)
+* [Sharing object (class instance) in python using Managers](https://stackoverflow.com/questions/11951750/sharing-object-class-instance-in-python-using-managers)
+* [Multiprocessing managers and custom classes](https://www.reddit.com/r/learnpython/comments/76u4r6/multiprocessing_managers_and_custom_classes/)
+
+
 
 ## Critical Section
 * [Python Locking Critical Section](https://stackoverflow.com/questions/29798635/python-locking-critical-section)
