@@ -1,3 +1,5 @@
+* https://wiki.python.org/moin/ParallelProcessing
+
 * [Python multicore programming [duplicate]](https://stackoverflow.com/questions/23537037/python-multicore-programming)
 * [Multithreading in Python | Set 1](https://www.geeksforgeeks.org/multithreading-python-set-1/)
 * [Learning Python's Multiprocessing Module](http://kmdouglass.github.io/posts/learning-pythons-multiprocessing-module.html)
@@ -17,6 +19,9 @@
 # `multiprocessing`
 * https://docs.python.org/dev/library/multiprocessing.html#module-multiprocessing.pool
 * [Multiprocessing in Python – all about pickling](https://laszukdawid.com/2017/12/13/multiprocessing-in-python-all-about-pickling/)
+
+* [Python class inheriting multiprocessing, trouble with accessing class members](https://stackoverflow.com/questions/7545385/python-class-inheriting-multiprocessing-trouble-with-accessing-class-members)
+
 
 ## `multiprocessing.cpu_count()`
 * [How to utilize all cores with python multiprocessing](https://stackoverflow.com/questions/19086106/how-to-utilize-all-cores-with-python-multiprocessing)
