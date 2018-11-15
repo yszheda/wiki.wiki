@@ -1,7 +1,7 @@
 
 # BVH
 * https://en.wikipedia.org/wiki/Bounding_volume_hierarchy
-
+* [Collision Detection (Advanced Methods in Computer Graphics) Part 5](http://what-when-how.com/advanced-methods-in-computer-graphics/collision-detection-advanced-methods-in-computer-graphics-part-5/)
 
 
 # AABB
