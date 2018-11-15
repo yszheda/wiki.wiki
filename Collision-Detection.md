@@ -160,3 +160,6 @@ For two general polytopes with the same number of faces (F) and edges (E) there 
 
 
 ## Chapter 6 Bounding Volume Hierarchies
+### 6.1 Hierarchy Design Issues
+
+### 6.2 Building Strategies for Hierarchy Construction
