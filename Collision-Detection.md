@@ -178,3 +178,13 @@ For two general polytopes with the same number of faces (F) and edges (E) there 
 ### 6.5 Merging Bounding Volumes
 
 ### 6.6 Efficient Tree Representation and Traversal
+
+### 6.7 Improved Queries Through Caching
+* positive (meaning it helps in more quickly detecting that the two objects are colliding)
+* negative (meaning it aids in determining the separation of the two objects)
+* witnesses: Specific pieces of information that can help quickly answer decision problems
+#### 6.7.1 Surface Caching: Caching Intersecting Primitives
+* shared cache: a global cache that contains any number of pair entries
+* distributed cache: a local cache wherein the primitives are stored within the objects themselves
+#### 6.7.2 Front Tracking
+// TODO
