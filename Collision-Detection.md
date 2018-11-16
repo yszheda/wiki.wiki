@@ -163,3 +163,18 @@ For two general polytopes with the same number of faces (F) and edges (E) there 
 ### 6.1 Hierarchy Design Issues
 
 ### 6.2 Building Strategies for Hierarchy Construction
+
+### 6.3 Hierarchy Traversal
+#### 6.3.1 Descent Rules
+#### 6.3.2 Generic Informed Depth-first Traversal
+#### 6.3.3 Simultaneous Depth-first Traversal
+#### 6.3.4 Optimized Leaf-direct Depth-first Traversal
+
+### 6.4 Sample Bounding Volume Hierarchies
+#### 6.4.1 OBB Trees
+> It can also be shown that hierarchies of OBBs converge quadratically to match the bounded geometry, whereas AABBs and spheres converge only linearly.
+#### 6.4.2 AABB Trees and BoxTrees
+
+### 6.5 Merging Bounding Volumes
+
+### 6.6 Efficient Tree Representation and Traversal
