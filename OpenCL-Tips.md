@@ -10,6 +10,11 @@
 * [OpenCL library no provided](https://github.com/arrayfire/androidcl/issues/1)
 * [OpenCL on arm linux](http://krblogs.com/post/64565799647/opencl-on-arm-linux)
 
+
+# Device
+* [How to determine AMD OpenCl CPU Device and GPU Devices are running parallel?](https://stackoverflow.com/questions/24861540/how-to-determine-amd-opencl-cpu-device-and-gpu-devices-are-running-parallel)
+
+
 # Support
 * [Embedded OpenCL Hardware](http://www.soa-world.de/echelon/2014/10/embedded-opencl-hardware.html)
 * https://www.khronos.org/conformance/adopters/conformant-products#opencl
