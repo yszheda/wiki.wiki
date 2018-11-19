@@ -187,4 +187,4 @@ For two general polytopes with the same number of faces (F) and edges (E) there 
 * shared cache: a global cache that contains any number of pair entries
 * distributed cache: a local cache wherein the primitives are stored within the objects themselves
 #### 6.7.2 Front Tracking
-// TODO
+front of the tree serves as witness to the disjointedness of the two objects
