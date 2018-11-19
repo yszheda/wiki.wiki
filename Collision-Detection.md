@@ -1,3 +1,6 @@
+# References
+* [jbruce's thesis: Real-Time Robot Motion Planning in Dynamic Environments](http://www.cs.cmu.edu/~jbruce/thesis/)
+
 
 # BVH
 * https://en.wikipedia.org/wiki/Bounding_volume_hierarchy
@@ -36,6 +39,15 @@
 * https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch33.html
 
 * https://devblogs.nvidia.com/thinking-parallel-part-ii-tree-traversal-gpu/
+
+
+# Libraries
+## Bullet3
+* [Bullet’s Collision Algorithm](https://andysomogyi.github.io/mechanica/bullet.html)
+
+
+-----
+
 
 # Real-Time Collision Detection
 ## Chapter 3 A Math and Geometry Primer
