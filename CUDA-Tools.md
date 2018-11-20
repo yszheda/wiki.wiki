@@ -113,6 +113,8 @@ sudo fuser -v /dev/nvidia*
 * [Reset driver without rebooting on linux](https://devtalk.nvidia.com/default/topic/902781/reset-driver-without-rebooting-on-linux/?offset=1)
 * [11 GB of GPU RAM used, and no process listed by nvidia-smi](https://devtalk.nvidia.com/default/topic/958159/11-gb-of-gpu-ram-used-and-no-process-listed-by-nvidia-smi/)
 
+* [nvidia-smi "Type" field meaning](https://devtalk.nvidia.com/default/topic/897562/linux/nvidia-smi-quot-type-quot-field-meaning/)
+
 # NVML
 * [Increase Performance with GPU Boost and K80 Autoboost](https://devblogs.nvidia.com/increase-performance-gpu-boost-k80-autoboost/)
 * [CUDA Pro Tip: Increase Application Performance with NVIDIA GPU Boost](https://devblogs.nvidia.com/cuda-pro-tip-increase-application-performance-nvidia-gpu-boost/)
