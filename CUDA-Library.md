@@ -4,6 +4,10 @@
 * [Is it possible to use thrust::device_vector and thrust::fill for 2D arrays using thrust library in CUDA](https://stackoverflow.com/questions/15682254/is-it-possible-to-use-thrustdevice-vector-and-thrustfill-for-2d-arrays-using)
 * [how to cast a 2-dimensional thrust::device_vector<thrust::device_vector<int>> to raw pointer](https://stackoverflow.com/questions/38056472/how-to-cast-a-2-dimensional-thrustdevice-vectorthrustdevice-vectorint-to)
 
+### `host_vector`
+* [difference between thrust::host_vector and std::vector?](https://groups.google.com/forum/#!topic/thrust-users/siFgi6m2o24)
+
+
 ## `thrust::max_element` crash
 * [Cuda Thrust min_element crashes](https://stackoverflow.com/questions/36608199/cuda-thrust-min-element-crashes)
 * https://github.com/thrust/thrust/issues/776
