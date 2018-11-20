@@ -1,3 +1,7 @@
+# Build
+## CUDA
+* http://pointclouds.org/documentation/tutorials/gpu_install.php
+* https://github.com/PointCloudLibrary/pcl/wiki/FAQ_devel#building-pcl-with-cuda-gcc--44
 * http://www.pointclouds.org/blog/gsoc/ioan/pcl_cuda.php
 
 # RANSAC
