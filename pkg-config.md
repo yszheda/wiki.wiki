@@ -1,0 +1,1 @@
+* [Guide to pkg-config](https://people.freedesktop.org/~dbn/pkg-config-guide.html)
