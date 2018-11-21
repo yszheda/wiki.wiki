@@ -204,3 +204,44 @@ For two general polytopes with the same number of faces (F) and edges (E) there 
 * distributed cache: a local cache wherein the primitives are stored within the objects themselves
 #### 6.7.2 Front Tracking
 front of the tree serves as witness to the disjointedness of the two objects
+
+## Chapter 9 Convexity-based Methods
+
+Convex objects have certain
+properties that make them highly suitable for use in collision detection tests. One
+important property is the existence of a separating plane for nonintersecting convex
+objects (see Section 3.8). Another property of convex objects is that the distance
+between two points — one from each object — is at a local minimum. The distance is
+also a global minimum (Figure 9.1a).
+
+### 9.1 Boundary-based Collision Detection
+
+### 9.2 Closest-features Algorithms
+
+#### 9.2.1 The V-Clip Algorithm
+
+### 9.3 Hierarchical Polyhedron Representations
+#### 9.3.1 The Dobkin–Kirkpatrick Hierarchy
+
+
+
+
+### 9.4 Linear and Quadratic Programming
+
+> Given two convex polyhedra, A and B, each expressed as the intersection of halfspaces, the convex polyhedron C that is their intersection volume is described (perhaps redundantly) by the intersection of all halfspaces from both A and B. A and B are therefore in collision if and only if there is a solution to the LP problem with the defining halfspaces of A and B as the linear constraints. Because any point common to both polyhedra will serve as a witness to their collision, the objective function can be chosen arbitrarily
+
+> Alternatively, the intersection problem can be expressed as an LP problem in the following way. Let the two polyhedra be given in terms of their vertices. Now a linear programming problem can be set up to determine whether there exist coefficients for a plane such that it forms a separating plane for the two polyhedra.
+
+#### 9.4.1.1 Fourier–Motzkin Elimination
+
+> Although Fourier–Motzkin elimination is both conceptually simple and straightforward to implement, a major drawback is the rapid increase of inequalities as variables are eliminated. Worst case, the number of inequalities is squared in each iteration, giving an exponential complexity.
+> Despite the worst-case exponential complexity, Fourier–Motzkin elimination is still interesting (for small
+problems) in that the method is amenable to parallelization. Fourier–Motzkin elimination is closely related to a method for enumerating the vertices of a polyhedron, known as the double description method.
+
+#### 9.4.1.2 Seidel’s Algorithm
+
+> A simple method for solving linear programming problems in `d` variables and `m` inequality constraints is Seidel’s algorithm. Seidel’s algorithm has an expected running time of `O(d!m)`.
+
+### 9.4.2 Quadratic Programming
+
+## 9.5 The Gilbert–Johnson–Keerthi Algorithm
