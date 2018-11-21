@@ -180,3 +180,6 @@ echo 0 | sudo tee /proc/sys/kernel/yama/ptrace_scope
 ## Missing separate debuginfos
 * [GDB在调试程序时候提示Missing separate debuginfos, use: debuginfo-install glibc…](http://blog.ifeeline.com/1079.html)
 * [gdb调试时的问题Missing separate debuginfos, use: debuginfo-install glibc-XXX](http://blog.csdn.net/testcs_dn/article/details/19565411)
+
+## Dwarf Error: wrong version in compilation unit header (is 0, should be 2, 3, or 4)
+* [Dwarf Error: wrong version in compilation unit header (is 4, should be 2)](https://stackoverflow.com/questions/11671009/dwarf-error-wrong-version-in-compilation-unit-header-is-4-should-be-2)
