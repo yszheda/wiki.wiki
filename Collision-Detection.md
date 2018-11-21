@@ -38,9 +38,9 @@
 
 
 # GPU
-* https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch32.html
-* https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch29.html
-* https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch33.html
+* [GPU Gems 3: Chapter 32. Broad-Phase Collision Detection with CUDA](https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch32.html)
+* [GPU Gems 3: Chapter 29. Real-Time Rigid Body Simulation on GPUs](https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch29.html)
+* [GPU Gems 3: Chapter 33. LCP Algorithms for Collision Detection Using CUDA](https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch33.html)
 
 * https://devblogs.nvidia.com/thinking-parallel-part-ii-tree-traversal-gpu/
 
