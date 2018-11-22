@@ -1,5 +1,16 @@
 # Thrust
 * [Part B - CUDA Programming Model: Thrust](https://scs.senecac.on.ca/~gpu610/pages/content/cudat.html)
+
+## CUDA stream
+```
+thrust::cuda::par.on(stream)
+```
+* [Getting CUDA Thrust to use a CUDA stream of your choice](https://stackoverflow.com/questions/24368197/getting-cuda-thrust-to-use-a-cuda-stream-of-your-choice)
+* [Thrust and streams](https://devtalk.nvidia.com/default/topic/1023642/thrust-and-streams/)
+* https://thrust.github.io/doc/group__execution__policies.html
+* https://github.com/thrust/thrust/blob/master/examples/cuda/simple_cuda_streams.cu
+
+
 ## vector
 * [Array of vectors using Thrust](https://stackoverflow.com/questions/12406948/array-of-vectors-using-thrust)
 * [Is it possible to use thrust::device_vector and thrust::fill for 2D arrays using thrust library in CUDA](https://stackoverflow.com/questions/15682254/is-it-possible-to-use-thrustdevice-vector-and-thrustfill-for-2d-arrays-using)
