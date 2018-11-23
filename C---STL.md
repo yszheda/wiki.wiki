@@ -121,6 +121,11 @@ m.str(std::string());
 * [Splitting an STL vector](https://stackoverflow.com/questions/675811/splitting-an-stl-vector)
 
 ## `std::map`
+### merge
+* [Merge two STL maps](https://stackoverflow.com/questions/3639741/merge-two-stl-maps)
+```
+targetMap.insert(sourceMap.begin(), sourceMap.end());
+```
 ### contains key
 * [How to check if std::map contains a key without doing insert?](https://stackoverflow.com/questions/3886593/how-to-check-if-stdmap-contains-a-key-without-doing-insert)
 * [Check if key exists in std::map](http://www.cplusplus.com/forum/beginner/27085/)
