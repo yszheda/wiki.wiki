@@ -8,3 +8,7 @@
 
 # signals2
 * https://www.boost.org/doc/libs/1_61_0/doc/html/signals2/tutorial.html
+
+# thread pool
+* [How to create a thread pool using boost in C++?](https://stackoverflow.com/questions/19500404/how-to-create-a-thread-pool-using-boost-in-c)
+* https://www.boost.org/doc/libs/1_66_0/doc/html/boost_asio/reference/thread_pool.html
