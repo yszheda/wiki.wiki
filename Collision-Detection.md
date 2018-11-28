@@ -39,6 +39,10 @@
 # Broad Phase
 * [Let's talk about broad phase](http://podgorskiy.com/spblog/40/lets-talk-about-broad-phase)
 
+## Dynamic AABB Tree
+* [AABB Trees for Collision Detection](https://goharsha.com/blog/aabb-trees-for-collision-detection/)
+* [Game Physics: Broadphase – Dynamic AABB Tree](http://allenchou.net/2014/02/game-physics-broadphase-dynamic-aabb-tree/)
+
 
 # GPU
 * [GPU Gems 3: Chapter 32. Broad-Phase Collision Detection with CUDA](https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch32.html)
