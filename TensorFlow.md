@@ -7,3 +7,6 @@
 # Quantize
 * [TensorFlow 1.0.0rc1上玩量化神经网络 ——转自 慢慢学TensorFlow 微信公众号](http://blog.csdn.net/dxmkkk/article/details/54911011)
 * [How to Quantize Neural Networks with TensorFlow](https://petewarden.com/2016/05/03/how-to-quantize-neural-networks-with-tensorflow/)
+
+# Anaconda
+* [Install TensorFlow with GPU Support the Easy Way on Ubuntu 18.04 (without installing CUDA)](https://www.pugetsystems.com/labs/hpc/Install-TensorFlow-with-GPU-Support-the-Easy-Way-on-Ubuntu-18-04-without-installing-CUDA-1170/)
