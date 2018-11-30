@@ -1,3 +1,5 @@
+* [Are collision detection always O(n^2)?](https://gamedev.stackexchange.com/questions/57470/are-collision-detection-always-on2)
+
 # References
 * [jbruce's thesis: Real-Time Robot Motion Planning in Dynamic Environments](http://www.cs.cmu.edu/~jbruce/thesis/)
 
