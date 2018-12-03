@@ -219,7 +219,16 @@ For two general polytopes with the same number of faces (F) and edges (E) there 
 #### 6.7.2 Front Tracking
 front of the tree serves as witness to the disjointedness of the two objects
 
-## Chapter 9 Convexity-based Methods
+## Chapter 7. Spatial Partitioning
+### 7.1 Uniform Grids
+#### 7.1.1 Cell Size Issues
+#### 7.1.2 Grids as Arrays of Linked Lists
+#### 7.1.3 Hashed Storage and Infinite Grids
+
+
+
+
+## Chapter 9. Convexity-based Methods
 
 Convex objects have certain
 properties that make them highly suitable for use in collision detection tests. One
