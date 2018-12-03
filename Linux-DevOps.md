@@ -162,6 +162,8 @@ $ iconv -f old_encoding -t new_encoding filename
 
 
 # `sysctl`
+* [Setting persistent tuning parameters](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_MRG/1.3/html/Realtime_Tuning_Guide/sect-Realtime_Tuning_Guide-General_System_Tuning-Setting_persistent_tuning_parameters.html)
+## mqueue
 * [POSIX queues and msg_max](https://stackoverflow.com/questions/10558721/posix-queues-and-msg-max)
 * http://man7.org/linux/man-pages/man7/mq_overview.7.html
 
