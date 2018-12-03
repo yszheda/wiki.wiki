@@ -1,5 +1,19 @@
 # Hardware
 * [Linux 查看系统硬件信息(实例详解)](http://www.cnblogs.com/ggjucheng/archive/2013/01/14/2859613.html)
+
+```
+$ lscpu
+
+# Hardware
+$ lsblk --nodeps -o name,model
+
+# Memory
+$ sudo dmidecode -t memory | grep 'Size\|Speed\|Part Number'
+
+# Motherboard
+$ sudo dmidecode -t System Information | grep 'Manufacturer\|Product Name'
+```
+
 ## CPU Core Number
 ```
 lscpu | egrep '^Thread|^Core|^Socket|^CPU\('
