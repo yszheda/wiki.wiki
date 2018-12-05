@@ -60,9 +60,11 @@
 # Libraries
 * http://gamma.cs.unc.edu/research/collision/packages.html
 * http://octomap.github.io/
+
 ## Bullet3
 * [Bullet’s Collision Algorithm](https://andysomogyi.github.io/mechanica/bullet.html)
 
+## PhysX
+* [Best Practices Guide](https://docs.nvidia.com/gameworks/content/gameworkslibrary/physx/guide/Manual/BestPractices.html)
 
------
 
