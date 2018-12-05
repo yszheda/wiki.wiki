@@ -136,6 +136,10 @@
 * ***[[Image Processing]]***
 * * ***[[OpenCV]]***
 
+* ***[[Manipulation]]***
+* * ***[[Collision Detection]]***
+* * * ***[[Real Time Collision Detection Notes]]***
+
 * ***[[DL]]***
 * * ***[[Caffe]]***
 * * ***[[TensorFlow]]***
