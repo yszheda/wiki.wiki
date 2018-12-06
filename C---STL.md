@@ -152,6 +152,10 @@ enum class MyEnum {};
 
 std::unordered_map<MyEnum, int, EnumClassHash> myMap;
 ```
+### pointer as key
+* [Pointers as keys in map C++ STL](https://stackoverflow.com/questions/25122932/pointers-as-keys-in-map-c-stl)
+* [How can I create my own comparator for a map?](https://stackoverflow.com/questions/5733254/how-can-i-create-my-own-comparator-for-a-map)
+* [std::maps with user-defined types as key](https://stackoverflow.com/questions/1102392/stdmaps-with-user-defined-types-as-key)
 
 ### reference
 * [Using std::reference_wrapper as the key in a std::map](https://stackoverflow.com/questions/9139748/using-stdreference-wrapper-as-the-key-in-a-stdmap)
