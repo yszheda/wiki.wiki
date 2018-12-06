@@ -154,6 +154,8 @@ front of the tree serves as witness to the disjointedness of the two objects
 #### 7.1.1 Cell Size Issues
 #### 7.1.2 Grids as Arrays of Linked Lists
 #### 7.1.3 Hashed Storage and Infinite Grids
+#### 7.1.4 Storing Static Data
+#### 7.1.5 Implicit Grids
 
 
 
