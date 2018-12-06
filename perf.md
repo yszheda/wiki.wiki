@@ -13,6 +13,45 @@ sudo sh -c 'echo 1 >/proc/sys/kernel/perf_event_paranoid'
 sudo sh -c 'echo kernel.perf_event_paranoid=1 > /etc/sysctl.d/local.conf'
 ```
 
+# Tutorial
+* https://perf.wiki.kernel.org/index.php/Tutorial
+
+## Sampling with `perf record`
+## Sample analysis with `perf report`
+
+```
+perf report --sort=dso
+
+# Events: 1K cycles
+#
+# Overhead                   Shared Object
+# ........  ..............................
+#
+    38.08%  [kernel.kallsyms]
+    28.23%  libxul.so
+     3.97%  libglib-2.0.so.0.2800.6
+     3.72%  libc-2.13.so
+     3.46%  libpthread-2.13.so
+     2.13%  firefox-bin
+     1.51%  libdrm_intel.so.1.0.0
+     1.38%  dbus-daemon
+     1.36%  [drm]
+     [...]
+```
+
+```
+perf record -a sleep 5
+perf report --sort=cpu
+
+# Events: 354  cycles
+#
+# Overhead  CPU
+# ........  ...
+#
+   65.85%  1
+   34.15%  0
+```
+
 # Documents
 * http://www.brendangregg.com/perf.html
 
