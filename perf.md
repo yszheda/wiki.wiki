@@ -52,6 +52,38 @@ perf report --sort=cpu
    34.15%  0
 ```
 
+## Live analysis with `perf top`
+
+```
+perf top
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+  PerfTop:     260 irqs/sec  kernel:61.5%  exact:  0.0% [1000Hz
+cycles],  (all, 2 CPUs)
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+            samples  pcnt function                       DSO
+            _______ _____ ______________________________ ___________________________________________________________
+
+              80.00 23.7% read_hpet                      [kernel.kallsyms]
+              14.00  4.2% system_call                    [kernel.kallsyms]
+              14.00  4.2% __ticket_spin_lock             [kernel.kallsyms]
+              14.00  4.2% __ticket_spin_unlock           [kernel.kallsyms]
+               8.00  2.4% hpet_legacy_next_event         [kernel.kallsyms]
+               7.00  2.1% i8042_interrupt                [kernel.kallsyms]
+               7.00  2.1% strcmp                         [kernel.kallsyms]
+               6.00  1.8% _raw_spin_unlock_irqrestore    [kernel.kallsyms]
+               6.00  1.8% pthread_mutex_lock             /lib/i386-linux-gnu/libpthread-2.13.so
+               6.00  1.8% fget_light                     [kernel.kallsyms]
+               6.00  1.8% __pthread_mutex_unlock_usercnt /lib/i386-linux-gnu/libpthread-2.13.so
+               5.00  1.5% native_sched_clock             [kernel.kallsyms]
+               5.00  1.5% drm_addbufs_sg                 /lib/modules/2.6.38-8-generic/kernel/drivers/gpu/drm/drm.ko
+```
+
+## Benchmarking with `perf bench`
+
+
+
+
 # Documents
 * http://www.brendangregg.com/perf.html
 
