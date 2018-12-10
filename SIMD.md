@@ -53,6 +53,9 @@ inline bool isAllZeros(__m128i xmm) {
 
 * [Testing equality between two __m128i variables](https://stackoverflow.com/questions/26880863/testing-equality-between-two-m128i-variables)
 
+* [Most efficient way to check if all __m128i components are 0 [using SSE intrinsics]](https://stackoverflow.com/questions/27905677/most-efficient-way-to-check-if-all-m128i-components-are-0-using-sse-intrinsic)
+
+
 ## Shuffle
 * [_mm_shuffle](https://software.intel.com/en-us/forums/intel-c-compiler/topic/309988)
 * [SSE Shuffle](http://www.tommesani.com/index.php/component/content/article/2-simd/62-sse-shuffle.html)
@@ -174,6 +177,16 @@ $ gcc -mavx2 -dM -E - < /dev/null | egrep "SSE|AVX" | sort
 #define __SSE_MATH__ 1
 #define __SSSE3__ 1
 ```
+
+# AVX
+## set
+* [Fastest way to set __m256 value to all ONE bits](https://stackoverflow.com/questions/37469930/fastest-way-to-set-m256-value-to-all-one-bits)
+
+## test
+* [Checking If A Vector Contains Any Element Greater Than Zero](https://stackoverflow.com/questions/26474385/checking-if-a-vector-contains-any-element-greater-than-zero)
+* [Could I compare to zero register in avx correctly?](https://stackoverflow.com/questions/32072169/could-i-compare-to-zero-register-in-avx-correctly)
+
+-----
 
 
 # 《Intel® 64 and IA-32 Architectures Optimization Reference Manual》
