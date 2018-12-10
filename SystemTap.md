@@ -6,7 +6,10 @@
 * http://dtrace.org/blogs/brendan/2011/10/15/using-systemtap/
 * [SystemTap Beginners Guide](https://sourceware.org/systemtap/SystemTap_Beginners_Guide/)
 
+# CPP
+
 * [Systemtap simple userspace example (function tracing, Ubuntu)?](https://stackoverflow.com/questions/46783960/systemtap-simple-userspace-example-function-tracing-ubuntu)
+* [Overloaded c++ methods profiling using SystemTap](https://stackoverflow.com/questions/7836343/overloaded-c-methods-profiling-using-systemtap)
 
 # Installation
 ## Ubuntu
