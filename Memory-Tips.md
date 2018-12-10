@@ -58,3 +58,6 @@
 # Page
 
 * [What are memory mapped page and anonymous page?](https://stackoverflow.com/questions/13024087/what-are-memory-mapped-page-and-anonymous-page)
+
+# Working Set
+* [Working Set Size Estimation](http://www.brendangregg.com/wss.html)
