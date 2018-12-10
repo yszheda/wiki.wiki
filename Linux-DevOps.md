@@ -70,6 +70,14 @@ echo username:new_password | chpasswd
 * https://www.cyberciti.biz/faq/how-to-use-chmod-and-chown-command/
 * https://wiki.archlinux.org/index.php/Users_and_groups
 
+## `usermod`
+* [usermod -a -G group user not work [duplicate]](https://unix.stackexchange.com/questions/277240/usermod-a-g-group-user-not-work)
+
+```
+$ su terdon -   ## start a new login shell
+```
+
+
 # `pkexec`
 * [Linux命令-2：强大的pkexec](http://www.itwendao.com/article/detail/15955.html)
 * [How do I run GUI applications as root by using pkexec?](https://unix.stackexchange.com/questions/203136/how-do-i-run-gui-applications-as-root-by-using-pkexec/203149)
