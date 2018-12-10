@@ -157,6 +157,14 @@ front of the tree serves as witness to the disjointedness of the two objects
 #### 7.1.4 Storing Static Data
 #### 7.1.5 Implicit Grids
 
+### 7.2 Hierarchical Grids
+#### 7.2.1 Basic Hgrid Implementation
+#### 7.2.2 Alternative Hierarchical Grid Representations
+hierarchical spatial hash table
+#### 7.2.3 Other Hierarchical Grids
+
+### 7.3 Trees
+#### 7.3.1 Octrees (and Quadtrees)
 
 
 
