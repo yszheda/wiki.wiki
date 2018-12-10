@@ -8,6 +8,8 @@
 * http://dtrace.org/blogs/brendan/2011/10/15/using-systemtap/
 * [SystemTap Beginners Guide](https://sourceware.org/systemtap/SystemTap_Beginners_Guide/)
 
+* [Adding User Space Probing to an Application (heapsort example)](https://sourceware.org/systemtap/wiki/AddingUserSpaceProbingToApps)
+
 # CPP
 
 * [Systemtap simple userspace example (function tracing, Ubuntu)?](https://stackoverflow.com/questions/46783960/systemtap-simple-userspace-example-function-tracing-ubuntu)
