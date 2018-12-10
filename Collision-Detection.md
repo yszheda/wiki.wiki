@@ -3,6 +3,8 @@
 # References
 * [jbruce's thesis: Real-Time Robot Motion Planning in Dynamic Environments](http://www.cs.cmu.edu/~jbruce/thesis/)
 
+* [Recent Advances in Real-Time Collision and Proximity Computations for Games and Simulations](https://sglab.kaist.ac.kr/~sungeui/collision_tutorial/)
+
 
 # BVH
 * https://en.wikipedia.org/wiki/Bounding_volume_hierarchy
