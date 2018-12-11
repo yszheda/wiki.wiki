@@ -36,6 +36,26 @@ inline float get_fourth(const __m128 vec){return _mm_cvtss_f32(_mm_shuffle_ps(ve
 * https://stackoverflow.com/questions/14367553/sse-convert-m128-to-float
 * [Correct way of storing __m128 in an array/vector, to iterate without having to load/store from/to scalar float](https://stackoverflow.com/questions/39909446/correct-way-of-storing-m128-in-an-array-vector-to-iterate-without-having-to-l)
 
+* [Is it possible to cast floats directly to __m128 if they are 16 byte aligned?](https://stackoverflow.com/questions/11759791/is-it-possible-to-cast-floats-directly-to-m128-if-they-are-16-byte-aligned)
+
+```
+__m128 sseval;
+float a, b, c, d;
+
+sseval = _mm_set_ps(a, b, c, d);  // make vector from [ a, b, c, d ]
+sseval = _mm_setr_ps(a, b, c, d); // make vector from [ d, c, b, a ]
+sseval = _mm_load_ps(&a);         // ill-specified here - "a" not float[] ...
+                                  // same as _mm_set_ps(a[0], a[1], a[2], a[3])
+                                  // if you have an actual array
+
+sseval = _mm_set1_ps(a);          // make vector from [ a, a, a, a ]
+sseval = _mm_load1_ps(&a);        // load from &a, replicate - same as previous
+
+sseval = _mm_set_ss(a);           // make vector from [ a, 0, 0, 0 ]
+sseval = _mm_load_ss(&a);         // load from &a, zero others - same as prev
+```
+
+
 ### Check zero
 * [Check whether __m128i is zero?](https://stackoverflow.com/questions/30696708/check-whether-m128i-is-zero)
 
