@@ -206,6 +206,21 @@ $ gcc -mavx2 -dM -E - < /dev/null | egrep "SSE|AVX" | sort
 * [Checking If A Vector Contains Any Element Greater Than Zero](https://stackoverflow.com/questions/26474385/checking-if-a-vector-contains-any-element-greater-than-zero)
 * [Could I compare to zero register in avx correctly?](https://stackoverflow.com/questions/32072169/could-i-compare-to-zero-register-in-avx-correctly)
 
+## comparision
+* [Comparing 2 vectors in AVX/AVX2 (c)](https://stackoverflow.com/questions/47243456/comparing-2-vectors-in-avx-avx2-c)
+```
+#include <immintrin.h>
+#include <stdbool.h>
+
+bool vec_equal(__m256i a, __m256i b) {
+    __m256i pcmp = _mm256_cmpeq_epi32(a, b);  // epi8 is fine too
+    unsigned bitmask = _mm256_movemask_epi8(pcmp);
+    return (bitmask == 0xffffffffU);
+}
+```
+* [How to choose AVX compare predicate variants](https://stackoverflow.com/questions/16988199/how-to-choose-avx-compare-predicate-variants)
+
+
 -----
 
 
