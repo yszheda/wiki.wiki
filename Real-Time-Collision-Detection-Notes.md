@@ -165,6 +165,17 @@ hierarchical spatial hash table
 
 ### 7.3 Trees
 #### 7.3.1 Octrees (and Quadtrees)
+#### 7.3.2 Octree Object Assignment
+#### 7.3.3 Locational Codes and Finding the Octant for a Point
+locational code: Morton order
+
+```
+childKey = (parentKey << 3) + childIndex
+```
+
+#### 7.3.4 Linear Octrees (Hash-based)
+#### 7.3.5 Computing the Morton Key
+#### 7.3.6 Loose Octrees
 
 
 
