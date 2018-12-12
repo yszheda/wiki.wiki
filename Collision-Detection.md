@@ -68,6 +68,7 @@
 
 ## PhysX
 * [Best Practices Guide](https://docs.nvidia.com/gameworks/content/gameworkslibrary/physx/guide/Manual/BestPractices.html)
+* [FAQ: PhysX Tips and Tricks](https://www.nvidia.com/object/physx_tips.html)
 
 ## HPCCD
 https://sglab.kaist.ac.kr/HPCCD/
