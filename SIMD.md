@@ -227,6 +227,57 @@ bool vec_equal(__m256i a, __m256i b) {
 
 -----
 
+# Snippets
+## Filtering Data
+```
+int FilterFloats_Reference(const float input[], float output[], int count, float limit)
+{
+  float *outputp = output;
+  for (int i = 0; i < count; ++i) {
+    if (input[i] >= limit)
+      *outputp++ = input[i];
+  }
+  return (int) (outputp - output);
+}
+```
+
+```
+for (int i = 0; i < count; i += 4) {
+  __m128 val = _mm_load_ps(input + i);
+  __m128 mask = _mm_cmpge_ps(val, _mm_set1_ps(limit));
+  __m128 result = LeftPack(mask, val);
+  _mm_storeu_ps(output, result);
+
+  output += _popcnt(_mm_movemask_ps(mask));
+}
+
+__m128i LeftPack_SSSE3(__m128 mask, __m128 val)
+{
+  // Move 4 sign bits of mask to 4-bit integer value.
+  int mask = _mm_movemask_ps(mask);
+  // Select shuffle control data
+  __m128i shuf_ctrl = _mm_load_si128(&shufmasks[mask]);
+  // Permute to move valid values to front of SIMD register
+  __m128i packed = _mm_shuffle_epi8(_mm_castps_si128(val), shuf_ctrl);
+  return packed;
+}
+
+__m128 PackLeft_SSE2(__m128 mask, __m128 val)
+{
+  int valid = _mm_movemask_ps(mask);
+  __m128 mask0 = _mm_load_ps((float *)(&g_Masks[valid][0]));
+  __m128 mask1 = _mm_load_ps((float *)(&g_Masks[valid][4]));
+  __m128 s0 = _mm_shuffle_ps(val, val, _MM_SHUFFLE(0, 3, 2, 1));
+  __m128 r0 = _mm_or_ps(_mm_and_ps(mask0, s0), _mm_andnot_ps(mask0, val));
+  __m128 s1 = _mm_shuffle_ps(r0, r0, _MM_SHUFFLE(1, 0, 3, 2));
+  __m128 r1 = _mm_or_ps(_mm_and_ps(mask1, s1), _mm_andnot_ps(mask1, r0));
+  return r1;
+}
+```
+
+
+-----
+
 
 # 《Intel® 64 and IA-32 Architectures Optimization Reference Manual》
 ## Chap.4
