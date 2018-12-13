@@ -137,6 +137,9 @@ static const char *_cudaGetErrorEnum(cufftResult error)
 * https://stackoverflow.com/questions/16267149/cufft-error-handling
 * [CUFFT error handling](https://devtalk.nvidia.com/default/topic/542160/cufft-error-handling/)
 
+# `cuDPP`
+* http://cudpp.github.io/
+
 # `CuDNN`
 * https://docs.nvidia.com/deeplearning/sdk/cudnn-developer-guide/index.html
 
