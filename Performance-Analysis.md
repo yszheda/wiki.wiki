@@ -19,3 +19,7 @@
 * [Why Averages Suck and Percentiles are Great](https://www.dynatrace.com/news/blog/why-averages-suck-and-percentiles-are-great/)
 * [Who moved my 99th percentile latency?](https://engineering.linkedin.com/performance/who-moved-my-99th-percentile-latency)
 * https://stackoverflow.com/questions/12808934/what-is-p99-latency
+
+# Clock Cycle
+* [How to count clock cycles with RDTSC in GCC x86? [duplicate]](https://stackoverflow.com/questions/9887839/how-to-count-clock-cycles-with-rdtsc-in-gcc-x86)
+* [Get CPU cycle count?](https://stackoverflow.com/questions/13772567/get-cpu-cycle-count)
