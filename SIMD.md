@@ -25,6 +25,9 @@
 * [SSE SSE2 and SSE3 for GNU C++](https://stackoverflow.com/questions/661338/sse-sse2-and-sse3-for-gnu-c)
 * [Software optimization resources](https://www.agner.org/optimize/)
 
+## Memory access
+* [Memory access using _m128i address](https://stackoverflow.com/questions/31638756/memory-access-using-m128i-address)
+
 ## `__m128`
 * https://gist.github.com/martin-steinegger/6601809
 ```
@@ -220,6 +223,7 @@ bool vec_equal(__m256i a, __m256i b) {
 ```
 * [How to choose AVX compare predicate variants](https://stackoverflow.com/questions/16988199/how-to-choose-avx-compare-predicate-variants)
 
+* [SIMD (AVX) compare](https://stackoverflow.com/questions/9334503/simd-avx-compare)
 
 -----
 
