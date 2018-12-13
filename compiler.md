@@ -1,4 +1,12 @@
 # Optimization
+
+## (N)RVO
+* [Move or Named Return Value Optimization (NRVO)?](https://stackoverflow.com/questions/6233879/move-or-named-return-value-optimization-nrvo)
+* https://en.cppreference.com/w/cpp/language/copy_elision
+* [Return value optimizations](https://www.fluentcpp.com/2016/11/28/return-value-optimizations/)
+* https://docs.microsoft.com/en-us/cpp/build/reference/o1-o2-minimize-size-maximize-speed?view=vs-2017
+
+
 ## LTCG (Link-time Code Generation)
 
 ---
