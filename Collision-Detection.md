@@ -58,6 +58,8 @@
 
 * https://devblogs.nvidia.com/thinking-parallel-part-ii-tree-traversal-gpu/
 
+* [GJK on GPU or any other good algorithms?](https://pybullet.org/Bullet/phpBB3/viewtopic.php?t=5951)
+
 
 # Libraries
 * http://gamma.cs.unc.edu/research/collision/packages.html
