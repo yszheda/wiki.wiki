@@ -177,6 +177,10 @@ childKey = (parentKey << 3) + childIndex
 #### 7.3.5 Computing the Morton Key
 #### 7.3.6 Loose Octrees
 
+### 7.5 Sort and Sweep Methods
+#### 7.5.1 Sorted Linked-list Implementation
+
+
 
 
 ## Chapter 9. Convexity-based Methods
