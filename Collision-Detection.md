@@ -72,5 +72,7 @@
 * [Best Practices Guide](https://docs.nvidia.com/gameworks/content/gameworkslibrary/physx/guide/Manual/BestPractices.html)
 * [FAQ: PhysX Tips and Tricks](https://www.nvidia.com/object/physx_tips.html)
 
+* [Dissociation between collision detection and the phiscs solver #8](https://github.com/NVIDIAGameWorks/PhysX-3.4/issues/8)
+
 ## HPCCD
 https://sglab.kaist.ac.kr/HPCCD/
