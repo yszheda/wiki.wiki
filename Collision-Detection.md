@@ -61,6 +61,7 @@
 
 * [GJK on GPU or any other good algorithms?](https://pybullet.org/Bullet/phpBB3/viewtopic.php?t=5951)
 
+* [Tips for writing 3D Collision detection with opengl](https://gamedev.stackexchange.com/questions/13736/tips-for-writing-3d-collision-detection-with-opengl)
 
 # Libraries
 * http://gamma.cs.unc.edu/research/collision/packages.html
