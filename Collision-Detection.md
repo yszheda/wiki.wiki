@@ -1,4 +1,5 @@
 * [Are collision detection always O(n^2)?](https://gamedev.stackexchange.com/questions/57470/are-collision-detection-always-on2)
+* [Best way to detect 3D collisions?](https://www.reddit.com/r/opengl/comments/12ndhg/best_way_to_detect_3d_collisions/)
 
 # References
 * [jbruce's thesis: Real-Time Robot Motion Planning in Dynamic Environments](http://www.cs.cmu.edu/~jbruce/thesis/)
