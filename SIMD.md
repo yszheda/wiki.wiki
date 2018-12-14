@@ -206,6 +206,16 @@ $ gcc -mavx2 -dM -E - < /dev/null | egrep "SSE|AVX" | sort
 # AVX
 * [Crunching Numbers with AVX and AVX2](https://www.codeproject.com/Articles/874396/Crunching-Numbers-with-AVX-and-AVX)
 
+## load
+* [Load constant floats into SSE registers](https://stackoverflow.com/questions/5007885/load-constant-floats-into-sse-registers)
+```
+__attribute__((aligned(16))) float vec[4] = { 1.0f, 1.1f, 1.2f, 1.3f };
+__m128 v = _mm_load_ps(vec); // edit by sor: removed the "&" cause its already an address
+```
+
+* [Is it possible to cast floats directly to __m128 if they are 16 byte aligned?](https://stackoverflow.com/questions/11759791/is-it-possible-to-cast-floats-directly-to-m128-if-they-are-16-byte-aligned)
+
+
 ## combine
 * [How to combine two __m128 values to __m256?](https://stackoverflow.com/questions/11116769/how-to-combine-two-m128-values-to-m256)
 ```
@@ -249,6 +259,10 @@ bool vec_equal(__m256i a, __m256i b) {
 * [How do the shuffle/permute intrinsics work for 256 bit pd?](https://stackoverflow.com/questions/51746720/how-do-the-shuffle-permute-intrinsics-work-for-256-bit-pd)
 * [How can I exchange the low 128 bits and high 128 bits in a 256 bit AVX (YMM) register](https://stackoverflow.com/questions/7210034/how-can-i-exchange-the-low-128-bits-and-high-128-bits-in-a-256-bit-avx-ymm-reg)
 * [What's the difference between vextracti128 and vextractf128?](https://stackoverflow.com/questions/18996827/whats-the-difference-between-vextracti128-and-vextractf128)
+
+* [Shuffling by mask with Intel AVX](https://stackoverflow.com/questions/50098902/shuffling-by-mask-with-intel-avx)
+
+* [How to rotate an SSE/AVX vector](https://stackoverflow.com/questions/11906814/how-to-rotate-an-sse-avx-vector)
 
 -----
 
