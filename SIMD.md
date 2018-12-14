@@ -1,5 +1,7 @@
 * [Are different mmx, sse and avx versions complementary or supersets of each other?](https://stackoverflow.com/questions/31490853/are-different-mmx-sse-and-avx-versions-complementary-or-supersets-of-each-other)
 
+* https://github.com/WebAssembly/simd/issues/8
+
 # Tutorials
 
 * [How to Write Fast Numerical Code 263-2300 (ETH, CS)](https://www.inf.ethz.ch/personal/markusp/teaching/263-2300-ETH-spring11/course.html)
@@ -202,6 +204,8 @@ $ gcc -mavx2 -dM -E - < /dev/null | egrep "SSE|AVX" | sort
 ```
 
 # AVX
+* [Crunching Numbers with AVX and AVX2](https://www.codeproject.com/Articles/874396/Crunching-Numbers-with-AVX-and-AVX)
+
 ## set
 * [Fastest way to set __m256 value to all ONE bits](https://stackoverflow.com/questions/37469930/fastest-way-to-set-m256-value-to-all-one-bits)
 
@@ -224,6 +228,14 @@ bool vec_equal(__m256i a, __m256i b) {
 * [How to choose AVX compare predicate variants](https://stackoverflow.com/questions/16988199/how-to-choose-avx-compare-predicate-variants)
 
 * [SIMD (AVX) compare](https://stackoverflow.com/questions/9334503/simd-avx-compare)
+
+## shuffle / permute
+* [Shuffle AVX 256 Vector elements by 1 position left/right - C intrinsics](https://stackoverflow.com/questions/40805099/shuffle-avx-256-vector-elements-by-1-position-left-right-c-intrinsics)
+* [Shuffle elements in AVX register](https://stackoverflow.com/questions/42608196/shuffle-elements-in-avx-register)
+* [How can I exchange the low 128 bits and high 128 bits in a 256 bit AVX (YMM) register](https://stackoverflow.com/questions/7210034/how-can-i-exchange-the-low-128-bits-and-high-128-bits-in-a-256-bit-avx-ymm-reg)
+* [How do the shuffle/permute intrinsics work for 256 bit pd?](https://stackoverflow.com/questions/51746720/how-do-the-shuffle-permute-intrinsics-work-for-256-bit-pd)
+* [How can I exchange the low 128 bits and high 128 bits in a 256 bit AVX (YMM) register](https://stackoverflow.com/questions/7210034/how-can-i-exchange-the-low-128-bits-and-high-128-bits-in-a-256-bit-avx-ymm-reg)
+* [What's the difference between vextracti128 and vextractf128?](https://stackoverflow.com/questions/18996827/whats-the-difference-between-vextracti128-and-vextractf128)
 
 -----
 
