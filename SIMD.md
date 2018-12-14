@@ -206,6 +206,19 @@ $ gcc -mavx2 -dM -E - < /dev/null | egrep "SSE|AVX" | sort
 # AVX
 * [Crunching Numbers with AVX and AVX2](https://www.codeproject.com/Articles/874396/Crunching-Numbers-with-AVX-and-AVX)
 
+## combine
+* [How to combine two __m128 values to __m256?](https://stackoverflow.com/questions/11116769/how-to-combine-two-m128-values-to-m256)
+```
+__m128 a = _mm_set_ps(1,2,3,4);
+__m128 b = _mm_set_ps(5,6,7,8);
+
+__m256 c = _mm256_castps128_ps256(a);
+c = _mm256_insertf128_ps(c,b,1);
+```
+
+* [Packing and de-interleaving two __m256 registers](https://stackoverflow.com/questions/42497985/packing-and-de-interleaving-two-m256-registers)
+* [AVX2, How to Efficiently Load Four Integers to Even Indices of a 256 Bit Register and Copy to Odd Indices?](https://stackoverflow.com/questions/38208501/avx2-how-to-efficiently-load-four-integers-to-even-indices-of-a-256-bit-registe/38215324)
+
 ## set
 * [Fastest way to set __m256 value to all ONE bits](https://stackoverflow.com/questions/37469930/fastest-way-to-set-m256-value-to-all-one-bits)
 
