@@ -71,6 +71,7 @@
 ## PhysX
 * [Best Practices Guide](https://docs.nvidia.com/gameworks/content/gameworkslibrary/physx/guide/Manual/BestPractices.html)
 * [FAQ: PhysX Tips and Tricks](https://www.nvidia.com/object/physx_tips.html)
+* http://physxinfo.com/wiki/PhysX_SDK_3.x
 
 * [Dissociation between collision detection and the phiscs solver #8](https://github.com/NVIDIAGameWorks/PhysX-3.4/issues/8)
 
