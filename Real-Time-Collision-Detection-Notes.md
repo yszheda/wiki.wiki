@@ -223,3 +223,12 @@ problems) in that the method is amenable to parallelization. Fourier–Motzkin e
 ### 9.4.2 Quadratic Programming
 
 ## 9.5 The Gilbert–Johnson–Keerthi Algorithm
+
+
+# Chapter 10 GPU-assisted Collision Detection
+## 10.1 Interfacing with the GPU
+### 10.1.1 Buffer Readbacks
+### 10.1.2 Occlusion Queries
+## 10.2 Testing Convex Objects
+> The basic idea behind
+these methods is to consider each render buffer pixel as a ray, perpendicular to the viewplane, cast toward the objects. When the ray intersects an object, the intersection can be described as an interval of first and last intersection with the ray. 
