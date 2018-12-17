@@ -43,6 +43,7 @@
 
 # Broad Phase
 * [Let's talk about broad phase](http://podgorskiy.com/spblog/40/lets-talk-about-broad-phase)
+* [In 2D, how do I efficiently find the nearest object to a point?](https://gamedev.stackexchange.com/questions/14373/in-2d-how-do-i-efficiently-find-the-nearest-object-to-a-point)
 
 ## Dynamic AABB Tree
 * [AABB Trees for Collision Detection](https://goharsha.com/blog/aabb-trees-for-collision-detection/)
@@ -50,7 +51,7 @@
 
 ## Sweep and Prune
 * https://github.com/mattleibow/jitterphysics/wiki/Sweep-and-Prune
-
+* https://github.com/podgorskiy/BroadPhase/tree/Optimized
 
 # GPU
 * [GPU Gems 3: Chapter 32. Broad-Phase Collision Detection with CUDA](https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch32.html)
