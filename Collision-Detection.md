@@ -71,6 +71,11 @@
 
 * [Tips for writing 3D Collision detection with opengl](https://gamedev.stackexchange.com/questions/13736/tips-for-writing-3d-collision-detection-with-opengl)
 
+## occlusion query
+* [GPU Gems 2: Chapter 29. Efficient Occlusion Culling](https://developer.nvidia.com/gpugems/GPUGems/gpugems_ch29.html)
+* [GPU Gems 2: Chapter 6. Hardware Occlusion Queries Made Useful](https://developer.nvidia.com/gpugems/GPUGems2/gpugems2_chapter06.html)
+
+
 # Libraries
 * http://gamma.cs.unc.edu/research/collision/packages.html
 * http://octomap.github.io/
