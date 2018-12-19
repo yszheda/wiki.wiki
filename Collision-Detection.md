@@ -85,5 +85,11 @@
 
 * [Dissociation between collision detection and the phiscs solver #8](https://github.com/NVIDIAGameWorks/PhysX-3.4/issues/8)
 
+## Flex
+* [【深入浅出 Nvidia FleX】(1) Position Based Dynamics](https://zhuanlan.zhihu.com/p/48737753)
+
+
 ## HPCCD
 https://sglab.kaist.ac.kr/HPCCD/
+
+
