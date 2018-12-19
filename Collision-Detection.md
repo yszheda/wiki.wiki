@@ -81,6 +81,8 @@
 * [Pixel perfect collision detection using GPU occlusion queries](https://blogs.msdn.microsoft.com/shawnhar/2008/12/31/pixel-perfect-collision-detection-using-gpu-occlusion-queries/)
 * https://www.khronos.org/opengl/wiki/Query_Object
 
+* https://github.com/nvpro-samples/gl_occlusion_culling
+
 # Libraries
 * http://gamma.cs.unc.edu/research/collision/packages.html
 * http://octomap.github.io/
