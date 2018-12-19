@@ -2,6 +2,7 @@
 * [Best way to detect 3D collisions?](https://www.reddit.com/r/opengl/comments/12ndhg/best_way_to_detect_3d_collisions/)
 
 # References
+* https://github.com/jslee02/awesome-collision-detection
 * [jbruce's thesis: Real-Time Robot Motion Planning in Dynamic Environments](http://www.cs.cmu.edu/~jbruce/thesis/)
 
 * [Recent Advances in Real-Time Collision and Proximity Computations for Games and Simulations](https://sglab.kaist.ac.kr/~sungeui/collision_tutorial/)
@@ -75,6 +76,10 @@
 * [GPU Gems 2: Chapter 29. Efficient Occlusion Culling](https://developer.nvidia.com/gpugems/GPUGems/gpugems_ch29.html)
 * [GPU Gems 2: Chapter 6. Hardware Occlusion Queries Made Useful](https://developer.nvidia.com/gpugems/GPUGems2/gpugems2_chapter06.html)
 
+
+* [Collision Detection with Occlusion Queries Redux](http://kometbomb.net/2008/07/23/collision-detection-with-occlusion-queries-redux/)
+* [Pixel perfect collision detection using GPU occlusion queries](https://blogs.msdn.microsoft.com/shawnhar/2008/12/31/pixel-perfect-collision-detection-using-gpu-occlusion-queries/)
+* https://www.khronos.org/opengl/wiki/Query_Object
 
 # Libraries
 * http://gamma.cs.unc.edu/research/collision/packages.html
