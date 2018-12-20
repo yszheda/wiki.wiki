@@ -230,5 +230,7 @@ problems) in that the method is amenable to parallelization. Fourier–Motzkin e
 ### 10.1.1 Buffer Readbacks
 ### 10.1.2 Occlusion Queries
 ## 10.2 Testing Convex Objects
-> The basic idea behind
-these methods is to consider each render buffer pixel as a ray, perpendicular to the viewplane, cast toward the objects. When the ray intersects an object, the intersection can be described as an interval of first and last intersection with the ray. 
+> The basic idea behind these methods is to consider each render buffer pixel as a ray, perpendicular to the viewplane, cast toward the objects. When the ray intersects an object, the intersection can be described as an interval of first and last intersection with the ray. 
+
+
+> It is worth noting that the presented test also serves as a conservativetest for concave objects A and B. If the test reports A and B as not intersecting, they are indeed not intersecting (within the accuracy of the rasterized approximation). However, if the test reports the concave objects as intersecting, they may or may not actually be intersecting in reality.
