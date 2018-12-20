@@ -18,6 +18,10 @@
 * [What is AABB - Collision detection?](https://stackoverflow.com/questions/22512319/what-is-aabb-collision-detection)
 * [AABB Collision Detection Tutorial](https://tutorialedge.net/gamedev/aabb-collision-detection-tutorial/)
 
+# AABB and ray
+* [most efficient AABB vs Ray collision algorithms](https://gamedev.stackexchange.com/questions/18436/most-efficient-aabb-vs-ray-collision-algorithms)
+
+
 
 # OBB
 * [OBB vs OBB Collision Detection](https://gamedev.stackexchange.com/questions/25397/obb-vs-obb-collision-detection)
@@ -96,6 +100,7 @@
 * http://physxinfo.com/wiki/PhysX_SDK_3.x
 
 * [Dissociation between collision detection and the phiscs solver #8](https://github.com/NVIDIAGameWorks/PhysX-3.4/issues/8)
+* http://www.codercorner.com/blog/
 
 ## Flex
 * [【深入浅出 Nvidia FleX】(1) Position Based Dynamics](https://zhuanlan.zhihu.com/p/48737753)
