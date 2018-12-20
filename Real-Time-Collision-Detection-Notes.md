@@ -234,3 +234,5 @@ problems) in that the method is amenable to parallelization. Fourier–Motzkin e
 
 
 > It is worth noting that the presented test also serves as a conservativetest for concave objects A and B. If the test reports A and B as not intersecting, they are indeed not intersecting (within the accuracy of the rasterized approximation). However, if the test reports the concave objects as intersecting, they may or may not actually be intersecting in reality.
+
+## 10.4 GPU-based Collision Filtering
