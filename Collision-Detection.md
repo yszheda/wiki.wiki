@@ -87,6 +87,8 @@
 
 * https://github.com/nvpro-samples/gl_occlusion_culling
 
+* https://www.khronos.org/registry/OpenGL/extensions/ARB/ARB_occlusion_query.txt
+
 # Libraries
 * http://gamma.cs.unc.edu/research/collision/packages.html
 * http://octomap.github.io/
