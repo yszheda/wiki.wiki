@@ -14,3 +14,7 @@ awk '{ sum += $2; n++; } END { if (n > 0) print sum / n }'
 
 # cut column
 * [Using awk to print all columns from the nth to the last](https://stackoverflow.com/questions/2961635/using-awk-to-print-all-columns-from-the-nth-to-the-last)
+
+```
+awk '{$1=$2=""; print $0}' somefile
+```
