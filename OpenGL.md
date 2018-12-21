@@ -23,6 +23,10 @@ glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
 
 * [Overlap and Depth Buffering](https://paroj.github.io/gltut/Positioning/Tut05%20Overlap%20and%20Depth%20Buffering.html)
 
+# Face Culling
+* https://learnopengl.com/Advanced-OpenGL/Face-culling
+
+
 # Trouble-shooting
 ## glGenBuffers segfault
 * https://www.opengl.org/discussion_boards/showthread.php/170104-glGenBuffers-segfault
