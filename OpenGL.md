@@ -20,3 +20,12 @@ glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
 > The default clear value for the depth is 1.0f, which is equal to the depth of your far clipping plane and thus the furthest depth that can be represented. All fragments will be closer than that, so they will no longer be discarded.
 
 * [Overlap and Depth Buffering](https://paroj.github.io/gltut/Positioning/Tut05%20Overlap%20and%20Depth%20Buffering.html)
+
+# Trouble-shooting
+## glGenBuffers segfault
+* https://www.opengl.org/discussion_boards/showthread.php/170104-glGenBuffers-segfault
+
+## without opening window
+* [using opengl without creating window](https://www.opengl.org/discussion_boards/showthread.php/175033-using-opengl-without-creating-window)
+* https://www.khronos.org/opengl/wiki/FAQ#What_is_an_OpenGL_context.3F
+* [How to check OpenGL and GLSL Version without creating a window?](https://stackoverflow.com/questions/46322280/how-to-check-opengl-and-glsl-version-without-creating-a-window)
