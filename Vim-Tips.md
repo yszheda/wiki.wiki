@@ -10,6 +10,7 @@
 
 # Reload
 * https://superuser.com/questions/286985/reload-vimrc-in-vim-without-restart
+* [Vim macro very slow](https://stackoverflow.com/questions/8380749/vim-macro-very-slow)
 
 # cursor
 * http://stackoverflow.com/questions/5052079/move-cursor-to-its-last-position
