@@ -38,10 +38,6 @@
 * [Collision Detection Using the Separating Axis Theorem](https://gamedevelopment.tutsplus.com/tutorials/collision-detection-using-the-separating-axis-theorem--gamedev-169)
 
 
-# Expanding Polytope Algorithm (EPA)
-* [EPA (Expanding Polytope Algorithm)](http://www.dyn4j.org/2010/05/epa-expanding-polytope-algorithm/)
-* [I'm implementing the Expanding Polytope Algorithm, and I am unsure how to deduce the contact points from a point on the minkowski difference](https://stackoverflow.com/questions/31764305/im-implementing-the-expanding-polytope-algorithm-and-i-am-unsure-how-to-deduce)
-
 # Morton code
 * https://en.wikipedia.org/wiki/Z-order_curve
 
@@ -61,6 +57,14 @@
 * https://github.com/mattleibow/jitterphysics/wiki/Sweep-and-Prune
 * https://github.com/podgorskiy/BroadPhase/tree/Optimized
 * [Sweep and Prune optimizations for colliding classes?](https://pybullet.org/Bullet/phpBB3/viewtopic.php?t=328)
+
+# Narrow Phase
+* [Help with choosing narrowphase CD algorithm](https://pybullet.org/Bullet/phpBB3/viewtopic.php?t=4715)
+## Expanding Polytope Algorithm (EPA)
+* [EPA (Expanding Polytope Algorithm)](http://www.dyn4j.org/2010/05/epa-expanding-polytope-algorithm/)
+* [I'm implementing the Expanding Polytope Algorithm, and I am unsure how to deduce the contact points from a point on the minkowski difference](https://stackoverflow.com/questions/31764305/im-implementing-the-expanding-polytope-algorithm-and-i-am-unsure-how-to-deduce)
+
+
 
 # multi-thread
 * https://pybullet.org/Bullet/phpBB3/viewtopic.php?f=9&t=10232
