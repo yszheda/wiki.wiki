@@ -584,6 +584,11 @@ python -m pdb myscript.py
 
 * [How can I get python stack trace information using GDB?](https://askubuntu.com/questions/175412/how-can-i-get-python-stack-trace-information-using-gdb)
 
+# Web
+## download file
+* [How can i download all types of file in python with request library](https://stackoverflow.com/questions/16368466/how-can-i-download-all-types-of-file-in-python-with-request-library)
+* [Python download all files from internet address?](https://stackoverflow.com/questions/7618993/python-download-all-files-from-internet-address?lq=1)
+* [Download all the files in the website](https://stackoverflow.com/questions/45540860/download-all-the-files-in-the-website)
 
 # CUDA
 * https://numba.pydata.org/numba-doc/dev/cuda-reference/host.html
