@@ -309,6 +309,15 @@ inspect.getmembers(object[, predicate])
 * http://stackoverflow.com/questions/2860153/how-do-i-get-the-parent-directory-in-python
 * http://stackoverflow.com/questions/273192/how-to-check-if-a-directory-exists-and-create-it-if-necessary
 
+## mkdir
+* https://stackoverflow.com/questions/273192/how-can-i-safely-create-a-nested-directory-in-python
+```
+import os
+if not os.path.exists(directory):
+    os.makedirs(directory)
+```
+
+
 ## os.walk ##
 * http://stackoverflow.com/questions/1724693/find-a-file-in-python
 * http://stackoverflow.com/questions/3964681/find-all-files-in-directory-with-extension-txt-in-python
