@@ -50,6 +50,9 @@ error: use of ‘get_factorial’ before deduction of ‘auto’
 
 # smart ptr
 * [GotW #91 Solution: Smart Pointer Parameters](https://herbsutter.com/2013/06/05/gotw-91-solution-smart-pointer-parameters/)
+
+* [Top 10 dumb mistakes to avoid with C++ 11 smart pointers](https://www.acodersjourney.com/top-10-dumb-mistakes-avoid-c-11-smart-pointers/)
+
 * https://stackoverflow.com/questions/11277249/how-to-pass-stdunique-ptr-around
 * https://stackoverflow.com/questions/9699333/passing-unique-ptr-to-functions
 * https://stackoverflow.com/questions/31135178/c-array-of-char-using-unique-ptr
