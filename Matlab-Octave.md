@@ -100,6 +100,9 @@ hold on
 ### annotations
 * [15.2.3 Plot Annotations](https://www.gnu.org/software/octave/doc/interpreter/Plot-Annotations.html)
 
+## histogram
+* [Octave: Creating Two Histograms with Color Blending](https://stackoverflow.com/questions/14530944/octave-creating-two-histograms-with-color-blending)
+
 ## boxplot
 * [[!] Statistics with Matlab](http://www.agnld.uni-potsdam.de/~marwan/matlab-tutorials/html/statistics.html)
 * https://cn.mathworks.com/help/stats/boxplot.html
