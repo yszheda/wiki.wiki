@@ -7,6 +7,8 @@
 
 * [Recent Advances in Real-Time Collision and Proximity Computations for Games and Simulations](https://sglab.kaist.ac.kr/~sungeui/collision_tutorial/)
 
+* http://graphics.stanford.edu/~jgao/collision-detection.html
+
 
 # BVH
 * https://en.wikipedia.org/wiki/Bounding_volume_hierarchy
