@@ -416,6 +416,9 @@ git branch --contains <commit>
 git reflog show --all | grep <commit>
 ```
 
+== commit message convention ==
+* https://gist.github.com/abravalheri/34aeb7b18d61392251a2
+* https://github.com/kazupon/git-commit-message-convention
 
 == Trouble Shooting ==
 === git error: RPC failed; curl 56 GnuTLS ===
