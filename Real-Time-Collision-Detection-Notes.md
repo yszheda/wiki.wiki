@@ -120,6 +120,8 @@ For two general polytopes with the same number of faces (F) and edges (E) there 
 
 
 ## Chapter 6 Bounding Volume Hierarchies
+> Comparing bounding volume hierarchies with spatial partitioning schemes, the main differences are that two or more volumes in a BVH can cover the same space and objects are generally only inserted in a single volume. In contrast, in a spatial partitioning scheme the partitions are disjoint and objects contained in the spatial partitioning are typically allowed to be represented in two or more partitions.
+
 ### 6.1 Hierarchy Design Issues
 
 ### 6.2 Building Strategies for Hierarchy Construction
