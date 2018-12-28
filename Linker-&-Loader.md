@@ -20,9 +20,13 @@
 * [Version numbers in shared object files](https://stackoverflow.com/questions/5760111/version-numbers-in-shared-object-files)
 * [7.2 Libtool’s versioning system](https://www.gnu.org/software/libtool/manual/html_node/Libtool-versioning.html)
 
-# Position Independent Code
+# Position Independent Code (`PIC`)
 * [Position Independent Code and x86-64 libraries](https://www.technovelty.org/c/position-independent-code-and-x86-64-libraries.html)
 
+# Address space layout randomization (ASLR) / Position-independent executable (`PIE`)
+* https://en.wikipedia.org/wiki/Address_space_layout_randomization
+* [What is the -fPIE option for position-independent executables in gcc and ld?
+](https://stackoverflow.com/questions/2463150/what-is-the-fpie-option-for-position-independent-executables-in-gcc-and-ld)
 
 # Loader
 * [Understanding ld-linux.so.2](https://www.cs.virginia.edu/~dww4s/articles/ld_linux.html)
