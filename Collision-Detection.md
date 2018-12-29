@@ -117,4 +117,6 @@
 ## HPCCD
 https://sglab.kaist.ac.kr/HPCCD/
 
-
+## octomap
+* [SLAM拾萃(1)：octomap](http://www.cnblogs.com/gaoxiang12/p/5041142.html)
+* [使用 MoveIt进行运动规划](http://blog.exbot.net/archives/2908)
