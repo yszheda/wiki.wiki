@@ -91,6 +91,9 @@
 * [Pixel perfect collision detection using GPU occlusion queries](https://blogs.msdn.microsoft.com/shawnhar/2008/12/31/pixel-perfect-collision-detection-using-gpu-occlusion-queries/)
 * https://www.khronos.org/opengl/wiki/Query_Object
 
+* [The insanity that is OpenGL Occlusion Queries](https://vertostudio.com/gamedev/?p=177)
+* [How do Occlusion Queries work?](https://www.reddit.com/r/opengl/comments/1pv8qe/how_do_occlusion_queries_work/)
+
 * https://github.com/nvpro-samples/gl_occlusion_culling
 
 * https://www.khronos.org/registry/OpenGL/extensions/ARB/ARB_occlusion_query.txt
