@@ -416,9 +416,12 @@ git branch --contains <commit>
 git reflog show --all | grep <commit>
 ```
 
-== commit message convention ==
+== Convention / Style ==
+* https://github.com/agis/git-style-guide
+* https://www.kernel.org/doc/html/latest/process/submitting-patches.html
 * https://gist.github.com/abravalheri/34aeb7b18d61392251a2
 * https://github.com/kazupon/git-commit-message-convention
+
 
 == hook ==
 * [利用 git hook 在 git commit 之前用 cpplint 自动检查代码](https://blog.brickgao.com/2016/10/11/ccplint-git-hook/)
