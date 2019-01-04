@@ -1,11 +1,14 @@
-# Books
+# Books / Courses
 * http://planning.cs.uiuc.edu/
 * [Planning Algorithms](http://planning.cs.uiuc.edu/node1.html)
 
 * https://www.cs.cmu.edu/~motionplanning/lecture/lecture.html
 * [Motion Planning Puzzles (aka benchmarks)](https://parasol.tamu.edu/groups/amatogroup/benchmarks/mp/)
-* [Rapidly-exploring Random Trees (RRTs)](http://msl.cs.uiuc.edu/rrt/)
 
+* https://people.eecs.berkeley.edu/~pabbeel/cs287-fa11/
+
+# RRT
+* [Rapidly-exploring Random Trees (RRTs)](http://msl.cs.uiuc.edu/rrt/)
 
 # Kinematics
 * [Kinematics: Why Robots Move Like They Do](https://blog.robotiq.com/kinematics-why-robots-move-like-they-do)
