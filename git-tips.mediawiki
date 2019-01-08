@@ -405,6 +405,19 @@ git checkout --orphan <branchname>
 git rm --cached -r .
 ```
 
+== verbose debug info ==
+* [Really verbose way to test Git connection over SSH?](https://askubuntu.com/questions/336907/really-verbose-way-to-test-git-connection-over-ssh)
+```
+GIT_SSH_COMMAND="ssh -vvv" git clone example
+git -c core.sshCommand="ssh -vvv" pull
+GIT_TRACE_PACKET=true git clone ssh://[...]
+```
+
+* [How do I make Git give more verbose output?](https://projects.cs.uaf.edu/redmine/projects/public/wiki/How_do_I_make_Git_give_more_verbose_output)
+
+```
+GIT_CURL_VERBOSE=1
+```
 
 == fsck ==
 * [https://zhuanlan.zhihu.com/p/28948567 如何恢复丢弃的 git stash 数据]
@@ -425,6 +438,7 @@ git reflog show --all | grep <commit>
 
 == hook ==
 * [利用 git hook 在 git commit 之前用 cpplint 自动检查代码](https://blog.brickgao.com/2016/10/11/ccplint-git-hook/)
+
 
 == Trouble Shooting ==
 === git error: RPC failed; curl 56 GnuTLS ===
