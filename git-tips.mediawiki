@@ -406,14 +406,14 @@ git rm --cached -r .
 ```
 
 == verbose debug info ==
-* [Really verbose way to test Git connection over SSH?](https://askubuntu.com/questions/336907/really-verbose-way-to-test-git-connection-over-ssh)
+* [https://askubuntu.com/questions/336907/really-verbose-way-to-test-git-connection-over-ssh Really verbose way to test Git connection over SSH?]
 ```
 GIT_SSH_COMMAND="ssh -vvv" git clone example
 git -c core.sshCommand="ssh -vvv" pull
 GIT_TRACE_PACKET=true git clone ssh://[...]
 ```
 
-* [How do I make Git give more verbose output?](https://projects.cs.uaf.edu/redmine/projects/public/wiki/How_do_I_make_Git_give_more_verbose_output)
+* [https://projects.cs.uaf.edu/redmine/projects/public/wiki/How_do_I_make_Git_give_more_verbose_output How do I make Git give more verbose output?]
 
 ```
 GIT_CURL_VERBOSE=1
