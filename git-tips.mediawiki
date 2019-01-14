@@ -405,6 +405,13 @@ git checkout --orphan <branchname>
 git rm --cached -r .
 ```
 
+* Stop tracking remote branches without deleting them
+* * [https://stackoverflow.com/questions/3046436/how-do-you-stop-tracking-a-remote-branch-in-git How do you stop tracking a remote branch in Git?]
+```
+git branch -rd $(git branch -a | grep '{pattern}' | cut -d'/' -f2-10 | xargs)
+```
+* * [http://www.fizerkhan.com/blog/posts/Clean-up-your-local-branches-after-merge-and-delete-in-GitHub.html Clean up your local branches after merge and delete in GitHub]
+
 == verbose debug info ==
 * [https://askubuntu.com/questions/336907/really-verbose-way-to-test-git-connection-over-ssh Really verbose way to test Git connection over SSH?]
 ```
