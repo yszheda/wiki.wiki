@@ -111,6 +111,8 @@ m.str(std::string());
 * [[lmi] Horrible std::regex performance](https://lists.gnu.org/archive/html/lmi/2016-07/msg00010.html)
 
 * [Compiletime build up of std::regex](https://stackoverflow.com/questions/40427152/compiletime-build-up-of-stdregex)
+* [Regular Expression Matching Can Be Simple And Fast](https://swtch.com/~rsc/regexp/regexp1.html)
+
 
 -----
 
