@@ -101,8 +101,13 @@ m.str(std::string());
 * [std::string to char*](https://stackoverflow.com/questions/7352099/stdstring-to-char)
 
 # `std::regex`
+* https://en.cppreference.com/w/cpp/regex/syntax_option_type
+## Performance
 * [Big Performance Improvement for std.regex](https://dlang.org/blog/2016/11/07/big-performance-improvement-for-std-regex/)
 * [c++11 regex slower than python](https://stackoverflow.com/questions/14205096/c11-regex-slower-than-python)
+* [Optimization techniques used by std::regex_constants::optimize](https://stackoverflow.com/questions/11592665/optimization-techniques-used-by-stdregex-constantsoptimize)
+* [Does the 'o' modifier for Perl regular expressions still provide any benefit?](https://stackoverflow.com/questions/550258/does-the-o-modifier-for-perl-regular-expressions-still-provide-any-benefit)
+* [[lmi] Horrible std::regex performance](https://lists.gnu.org/archive/html/lmi/2016-07/msg00010.html)
 
 -----
 
