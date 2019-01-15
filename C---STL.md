@@ -100,6 +100,10 @@ m.str(std::string());
 # `std::string`
 * [std::string to char*](https://stackoverflow.com/questions/7352099/stdstring-to-char)
 
+# `std::regex`
+* [Big Performance Improvement for std.regex](https://dlang.org/blog/2016/11/07/big-performance-improvement-for-std-regex/)
+* [c++11 regex slower than python](https://stackoverflow.com/questions/14205096/c11-regex-slower-than-python)
+
 -----
 
 # Container
