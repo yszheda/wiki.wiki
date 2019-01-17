@@ -126,6 +126,11 @@ m.str(std::string());
 * [Initializer-list for initializing 2D std::array member](https://stackoverflow.com/questions/19756652/initializer-list-for-initializing-2d-stdarray-member)
 * [Initializer list on two dimensional std::array](https://stackoverflow.com/questions/21944003/initializer-list-on-two-dimensional-stdarray)
 
+## `std::list`
+### `splice`
+* https://en.cppreference.com/w/cpp/container/list/splice
+* [how to append a list<T> object to another](https://stackoverflow.com/questions/1449703/how-to-append-a-listt-object-to-another)
+
 ## `std::vector`
 ### release
 * http://en.cppreference.com/w/cpp/container/vector/shrink_to_fit
