@@ -69,3 +69,6 @@ gcc -march=native -Q --help=target | grep march
 
 # `__cpuinit`
 * [significance of __cpuinit and modpost warnings related to it](https://stackoverflow.com/questions/19655538/significance-of-cpuinit-and-modpost-warnings-related-to-it)
+
+# `__PRETTY_FUNCTION__`
+* [What's the difference between __PRETTY_FUNCTION__, __FUNCTION__, __func__?](https://stackoverflow.com/questions/4384765/whats-the-difference-between-pretty-function-function-func)
