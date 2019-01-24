@@ -9,6 +9,8 @@
 
 * http://graphics.stanford.edu/~jgao/collision-detection.html
 
+* [Physically Based Rendering:From Theory To Implementation](http://www.pbr-book.org)
+
 
 # BVH
 * https://en.wikipedia.org/wiki/Bounding_volume_hierarchy
