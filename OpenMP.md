@@ -78,3 +78,8 @@ int main(){
 # Environment Variables
 * [Environment variables for OpenMP](https://www.ibm.com/support/knowledgecenter/SSLTBW_2.2.0/com.ibm.zos.v2r2.cbcux01/ruomprun.htm)
 * [2.25. OpenMP Environment Variables](http://docs.cray.com/books/S-2179-52/html-S-2179-52/z1050587246oswald.html)
+
+# Trouble-shooting
+## `-lgomp`
+* https://grasswiki.osgeo.org/wiki/OpenMP
+* [Difference between linking OpenMP with -fopenmp and -lgompg-0](https://stackoverflow.com/questions/22938238/difference-between-linking-openmp-with-fopenmp-and-lgomp)
