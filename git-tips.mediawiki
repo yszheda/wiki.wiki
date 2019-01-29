@@ -445,6 +445,9 @@ git branch --contains <commit>
 git reflog show --all | grep <commit>
 ```
 
+== alias ==
+* [https://stackoverflow.com/questions/7534184/git-alias-multiple-commands-and-parameters Git Alias - Multiple Commands and Parameters]
+
 == Convention / Style ==
 * https://github.com/agis/git-style-guide
 * https://www.kernel.org/doc/html/latest/process/submitting-patches.html
