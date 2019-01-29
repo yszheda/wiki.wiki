@@ -240,11 +240,13 @@ $ git stash branch <branch-name>
 
 == Clean ==
 
-* http://stackoverflow.com/questions/61212/how-to-remove-local-untracked-files-from-the-current-git-working-tree
+* [http://stackoverflow.com/questions/61212/how-to-remove-local-untracked-files-from-the-current-git-working-tree How to remove local (untracked) files from the current Git working tree?]
 
 ```
 # clean untracked files and directories
 $ git clean -fd
+# If untracked directory is a git repository of its own (e.g. submodule), you need to use -f twice:
+$ git clean -ffd
 ```
 
 == Reflog ==
