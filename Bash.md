@@ -332,3 +332,7 @@ diff -rq dir1 dir2
 * [Linux / UNIX: List Open Files for Process](https://www.cyberciti.biz/faq/howto-linux-get-list-of-open-files/)
 ## `fuser`
 * [How can I determine what process has a file open in Linux?](https://superuser.com/questions/97844/how-can-i-determine-what-process-has-a-file-open-in-linux)
+
+# `xargs`
+## `--no-run-if-empty` / `-r`
+* [How to ignore xargs commands if stdin input is empty?](https://stackoverflow.com/questions/8296710/how-to-ignore-xargs-commands-if-stdin-input-is-empty)
