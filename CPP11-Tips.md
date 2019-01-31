@@ -110,3 +110,8 @@ constexpr auto constString = "constString";
 // C++17
 constexpr std::string_view sv = "hello, world";
 ```
+
+# attribute specifier sequence
+* https://en.cppreference.com/w/cpp/language/attributes
+* https://en.cppreference.com/w/cpp/language/attributes/deprecated
+* [C++ mark as deprecated](https://stackoverflow.com/questions/295120/c-mark-as-deprecated)
