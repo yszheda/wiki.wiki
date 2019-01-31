@@ -115,3 +115,4 @@ constexpr std::string_view sv = "hello, world";
 * https://en.cppreference.com/w/cpp/language/attributes
 * https://en.cppreference.com/w/cpp/language/attributes/deprecated
 * [C++ mark as deprecated](https://stackoverflow.com/questions/295120/c-mark-as-deprecated)
+* [Marking as deprecated in C++14](https://josephmansfield.uk/articles/marking-deprecated-c++14.html)
