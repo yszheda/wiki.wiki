@@ -8,8 +8,9 @@
 
 # Dockerfile
 ## tips
-* https://nathanleclaire.com/blog/2014/07/12/10-docker-tips-and-tricks-that-will-make-you-sing-a-whale-song-of-joy/
-* https://medium.com/@rlbaker/deploying-python-with-docker-15a472cf12a5#.fmgboro95
+* [10 Docker Tips and Tricks That Will Make You Sing A Whale Song of Joy](https://nathanleclaire.com/blog/2014/07/12/10-docker-tips-and-tricks-that-will-make-you-sing-a-whale-song-of-joy/)
+* [Deploying Python with Docker](https://medium.com/@rlbaker/deploying-python-with-docker-15a472cf12a5#.fmgboro95)
+* https://github.com/hadolint/hadolint
 
 ## DEBIAN_FRONTEND
 * https://github.com/docker/docker/issues/4032
