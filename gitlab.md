@@ -1,3 +1,6 @@
+# gitlab ci
+* https://docs.gitlab.com/11.6/ce/ci/yaml/README.html#extends
+
 # gitlab pages
 * [Host static website with GitLab pages](https://stackoverflow.com/questions/45051087/host-static-website-with-gitlab-pages)
 * https://docs.gitlab.com/ee/user/project/pages/getting_started_part_one.html#practical-examples
