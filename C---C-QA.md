@@ -445,3 +445,7 @@ sprintf(aval,"%d",ival);
 ## ‘std::stringstream’ has no member named ‘swap’
 * [Move or swap a stringstream](https://stackoverflow.com/questions/27152263/move-or-swap-a-stringstream)
 * [C++ compiler does not recognize std::stringstream::swap](https://stackoverflow.com/questions/24429441/c-compiler-does-not-recognize-stdstringstreamswap)
+
+## Explicit specialization in non-namespace scope
+* [Explicit specialization in non-namespace scope [duplicate]](https://stackoverflow.com/questions/3052579/explicit-specialization-in-non-namespace-scope)
+* [Explicit template specialization cannot have a storage class - member method specialization](https://stackoverflow.com/questions/29041775/explicit-template-specialization-cannot-have-a-storage-class-member-method-spe)
