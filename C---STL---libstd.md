@@ -382,3 +382,17 @@ all_items.erase(
 * [Filter out elements from std::vector](https://codereview.stackexchange.com/questions/175713/filter-out-elements-from-stdvector)
 * [Filter std::vector of std::string's](https://stackoverflow.com/questions/13492025/filter-stdvector-of-stdstrings)
 * [C++ remove_if on a vector of objects](https://stackoverflow.com/questions/7958216/c-remove-if-on-a-vector-of-objects)
+
+# type traits
+* https://en.cppreference.com/w/cpp/header/type_traits
+## `std::is_pointer`
+* [std::is_pointer check with universal references](https://stackoverflow.com/questions/46850769/stdis-pointer-check-with-universal-references)
+## `std::is_same`
+* https://en.cppreference.com/w/cpp/types/is_same
+* https://stackoverflow.com/questions/874298/c-templates-that-accept-only-certain-types
+## namespace
+* [Check if a type is from a particular namespace](https://stackoverflow.com/questions/34974844/check-if-a-type-is-from-a-particular-namespace)
+
+# `std::conditional`
+* https://en.cppreference.com/w/cpp/types/conditional
+* [How std::conditional works](https://stackoverflow.com/questions/44550976/how-stdconditional-works)
