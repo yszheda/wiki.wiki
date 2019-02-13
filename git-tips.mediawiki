@@ -415,12 +415,20 @@ git branch -rd $(git branch -a | grep '{pattern}' | cut -d'/' -f2-10 | xargs)
 * * [http://www.fizerkhan.com/blog/posts/Clean-up-your-local-branches-after-merge-and-delete-in-GitHub.html Clean up your local branches after merge and delete in GitHub]
 
 * Delete merged branch
-* * [https://stevenharman.net/git-clean-delete-already-merged-branches Git Clean: Delete Already-Merged Branches]
-* * [https://ben.lobaugh.net/blog/201616/cleanup-and-remove-all-merged-local-and-remote-git-branches Cleanup and remove all merged local and remote git branches]
-* * [https://stackoverflow.com/questions/6127328/how-can-i-delete-all-git-branches-which-have-been-merged How can I delete all Git branches which have been merged?]
+* - [https://stevenharman.net/git-clean-delete-already-merged-branches Git Clean: Delete Already-Merged Branches]
+* - [https://ben.lobaugh.net/blog/201616/cleanup-and-remove-all-merged-local-and-remote-git-branches Cleanup and remove all merged local and remote git branches]
+* - [https://stackoverflow.com/questions/6127328/how-can-i-delete-all-git-branches-which-have-been-merged How can I delete all Git branches which have been merged?]
 
 ```
 git branch --merged | egrep -v "(^\*|master|dev)" | xargs git branch -d
+```
+
+* Generate and apply patches
+* - [https://stackoverflow.com/questions/6658313/generate-a-git-patch-for-a-specific-commit Generate a git patch for a specific commit]
+
+```
+git format-patch -1 <sha>
+git am < file.patch
 ```
 
 == verbose debug info ==
