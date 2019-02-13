@@ -178,3 +178,11 @@
 * [linux docker 安装 unable to prepare context: unable to evaluate symlinks in Docker](http://chuichuige.iteye.com/blog/2407284)
 ## Permission denied mounting host directory
 * host path每一级目录需要x权限
+
+## `source`
+* [How to .bashrc for root in Docker](https://stackoverflow.com/questions/37284667/how-to-bashrc-for-root-in-docker/37286648)
+* https://github.com/docker/for-linux/issues/395
+* [Difference between environment in Dockerfile RUN and interactive shell on a running container?](https://stackoverflow.com/questions/29021704/difference-between-environment-in-dockerfile-run-and-interactive-shell-on-a-runn)
+* [$BASH_ENV does not seem to be sourced](https://github.com/circleci/circleci-docs/issues/1650)
+* [Sourcing $BASH_ENV in an Alpine docker image](https://discuss.circleci.com/t/sourcing-bash-env-in-an-alpine-docker-image/20084)
+* [Why are environment variables different with `bash -c`](https://serverfault.com/questions/816709/why-are-environment-variables-different-with-bash-c)
