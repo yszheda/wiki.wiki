@@ -464,6 +464,11 @@ git reflog show --all | grep <commit>
 * https://gist.github.com/abravalheri/34aeb7b18d61392251a2
 * https://github.com/kazupon/git-commit-message-convention
 
+== Signing ==
+* https://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work
+* [https://riseup.net/en/security/message-security/openpgp/gpg-keys Managing OpenPGP Keys]
+* [https://www.void.gr/kargig/blog/2013/12/02/creating-a-new-gpg-key-with-subkeys/ Creating a new GPG key with subkeys]
+* [https://riseup.net/en/security/message-security/openpgp/best-practices OpenPGP Best Practices]
 
 == hook ==
 * [利用 git hook 在 git commit 之前用 cpplint 自动检查代码](https://blog.brickgao.com/2016/10/11/ccplint-git-hook/)
