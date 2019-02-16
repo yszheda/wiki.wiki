@@ -119,12 +119,21 @@ m.str(std::string());
 # Container
 
 ## `std::array`
+* [Why isn't std::array::size static?](https://stackoverflow.com/questions/21936507/why-isnt-stdarraysize-static)
+* [creating an std::array with size calculated during run time](https://stackoverflow.com/questions/26535139/creating-an-stdarray-with-size-calculated-during-run-time)
 ### Pass reference to `std::array`
 * https://stackoverflow.com/questions/17156282/passing-a-stdarray-of-unknown-size-to-a-function
 ## initialize
 * [Why can't simple initialize (with braces) 2D std::array? [duplicate]](https://stackoverflow.com/questions/12844475/why-cant-simple-initialize-with-braces-2d-stdarray)
 * [Initializer-list for initializing 2D std::array member](https://stackoverflow.com/questions/19756652/initializer-list-for-initializing-2d-stdarray-member)
 * [Initializer list on two dimensional std::array](https://stackoverflow.com/questions/21944003/initializer-list-on-two-dimensional-stdarray)
+
+## `std::dynarray` `valarray`
+* [std::dynarray vs std::vector](https://stackoverflow.com/questions/19111028/stddynarray-vs-stdvector)
+* [Any alternative to std::dynarray presently available?](https://stackoverflow.com/questions/17303902/any-alternative-to-stddynarray-presently-available)
+* https://en.cppreference.com/w/cpp/numeric/valarray
+* http://www.cplusplus.com/reference/valarray/valarray/
+* [Runtime-sized arrays with automatic storage duration (revision 4)](http://open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3497.html)
 
 ## `std::list`
 ### `splice`
@@ -392,6 +401,9 @@ all_items.erase(
 * https://stackoverflow.com/questions/874298/c-templates-that-accept-only-certain-types
 ## namespace
 * [Check if a type is from a particular namespace](https://stackoverflow.com/questions/34974844/check-if-a-type-is-from-a-particular-namespace)
+
+## `is_trivial`
+* https://en.cppreference.com/w/cpp/types/is_trivial
 
 # `std::conditional`
 * https://en.cppreference.com/w/cpp/types/conditional
