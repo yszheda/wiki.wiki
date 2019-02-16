@@ -2,6 +2,8 @@
 
 * https://github.com/WebAssembly/simd/issues/8
 
+# Check binary
+
 * [How to check if a binary requires SSE4 or AVX on Linux](https://superuser.com/questions/726395/how-to-check-if-a-binary-requires-sse4-or-avx-on-linux)
 * [How to check if compiled code uses sse and avx instructions?](https://stackoverflow.com/questions/47878352/how-to-check-if-compiled-code-uses-sse-and-avx-instructions)
 * [How to remove “noise” from GCC/clang assembly output?](https://stackoverflow.com/questions/38552116/how-to-remove-noise-from-gcc-clang-assembly-output)
