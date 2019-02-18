@@ -47,3 +47,6 @@ Should not install nvidia driver inside the Docker image.
 * https://github.com/NVIDIA/nvidia-container-runtime/issues/44
 * https://github.com/NVIDIA/nvidia-docker/issues/825
 * https://github.com/NVIDIA/nvidia-docker/issues/588
+
+## No CUDA inside container
+`-e NVIDIA_DRIVER_CAPABILITIES=compute,utility`
