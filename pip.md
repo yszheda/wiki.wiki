@@ -27,3 +27,7 @@ pip list | awk '{print $1}' | xargs pip uninstall -y
 
 # Cache
 * [Removing pip's cache?](https://stackoverflow.com/questions/9510474/removing-pips-cache)
+
+# Trouble-shooting
+## ImportError: cannot import name main
+* [ImportError: cannot import name main when running pip --version command in windows7 32 bit](https://stackoverflow.com/questions/28210269/importerror-cannot-import-name-main-when-running-pip-version-command-in-windo)
