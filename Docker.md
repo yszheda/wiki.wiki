@@ -59,6 +59,10 @@
 * [What is the difference between save and export in Docker?](https://stackoverflow.com/questions/22655867/what-is-the-difference-between-save-and-export-in-docker)
 * [Docker image vs container](https://stackoverflow.com/questions/23735149/docker-image-vs-container)
 
+```
+docker commit <container-id> <image-name>
+```
+
 # Commit
 * https://docs.docker.com/engine/reference/commandline/commit/
 
