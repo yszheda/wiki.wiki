@@ -34,3 +34,14 @@ $ docker inspect -f '{{index .Config.Labels "com.nvidia.cuda.version"}}' nvidia/
 ## nvcc not found
 Use **devel** version
 * [cuda 8.0 in docker: nvcc not found](https://devtalk.nvidia.com/default/topic/1016258/cuda-8-0-in-docker-nvcc-not-found/?offset=1)
+
+## Failed to initialize NVML: Unknown Error
+* https://github.com/NVIDIA/nvidia-docker/issues/786
+
+## mount error: file creation failed: /var/lib/docker/overlay2/xxx/merged/usr/bin/nvidia-smi: file exists
+Should not install nvidia driver inside the Docker image.
+
+* https://github.com/NVIDIA/nvidia-docker/issues/748
+* https://github.com/NVIDIA/nvidia-container-runtime/issues/44
+* https://github.com/NVIDIA/nvidia-docker/issues/825
+* https://github.com/NVIDIA/nvidia-docker/issues/588
