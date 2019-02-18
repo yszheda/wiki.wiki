@@ -67,6 +67,10 @@ docker commit <container-id> <image-name>
 * https://docs.docker.com/engine/reference/commandline/commit/
 
 
+# Change `/var/lib/docker` folder
+* [How to move docker's default /var/lib/docker to another directory on Ubuntu/Debian Linux](https://linuxconfig.org/how-to-move-docker-s-default-var-lib-docker-to-another-directory-on-ubuntu-debian-linux)
+* [How To Change Docker Data Folder Configuration](https://medium.com/@ibrahimgunduz34/how-to-change-docker-data-folder-configuration-33d372669056)
+
 
 # chown #
 * http://chenxiaoyu.org/2014/12/26/docker-volume-chown.html
