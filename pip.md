@@ -28,6 +28,11 @@ pip list | awk '{print $1}' | xargs pip uninstall -y
 # Cache
 * [Removing pip's cache?](https://stackoverflow.com/questions/9510474/removing-pips-cache)
 
+# Dependencies
+* [Identifying the dependency relationship for python packages installed with pip](https://stackoverflow.com/questions/9232568/identifying-the-dependency-relationship-for-python-packages-installed-with-pip)
+* [How to find a Python package's dependencies](https://stackoverflow.com/questions/29751572/how-to-find-a-python-packages-dependencies)
+* [Listing the dependencies of a package using pip [duplicate]](https://stackoverflow.com/questions/11460681/listing-the-dependencies-of-a-package-using-pip)
+
 # Trouble-shooting
 ## ImportError: cannot import name main
 * [ImportError: cannot import name main when running pip --version command in windows7 32 bit](https://stackoverflow.com/questions/28210269/importerror-cannot-import-name-main-when-running-pip-version-command-in-windo)
