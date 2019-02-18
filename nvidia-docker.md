@@ -12,7 +12,7 @@ $ docker inspect -f '{{index .Config.Labels "com.nvidia.cuda.version"}}' nvidia/
 ```
 
 # GPU
-* https://stackoverflow.com/questions/25185405/using-gpu-from-a-docker-container
+* [Using GPU from a docker container?](https://stackoverflow.com/questions/25185405/using-gpu-from-a-docker-container)
 
 
 # Trouble-shooting
