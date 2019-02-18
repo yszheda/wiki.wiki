@@ -36,6 +36,8 @@ Use **devel** version
 * [cuda 8.0 in docker: nvcc not found](https://devtalk.nvidia.com/default/topic/1016258/cuda-8-0-in-docker-nvcc-not-found/?offset=1)
 
 ## Failed to initialize NVML: Unknown Error
+Set `NVIDIA_VISIBLE_DEVICES`
+
 * https://github.com/NVIDIA/nvidia-docker/issues/786
 
 ## mount error: file creation failed: /var/lib/docker/overlay2/xxx/merged/usr/bin/nvidia-smi: file exists
