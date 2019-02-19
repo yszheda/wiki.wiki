@@ -6,6 +6,9 @@
 * https://joshhu.gitbooks.io/dockercommands/content/
 * http://yuedu.baidu.com/ebook/d817967416fc700abb68fca1
 
+* [WHAT IS CONTAINERD ?](https://blog.docker.com/2017/08/what-is-containerd-runtime/)
+* [Docker、Containerd、RunC...：你应该知道的所有](https://www.infoq.cn/article/2017%2F02%2FDocker-Containerd-RunC)
+
 # Dockerfile
 ## tips
 * https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
