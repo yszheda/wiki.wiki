@@ -1,5 +1,7 @@
 * https://github.com/NVIDIA/nvidia-docker
 
+# References
+
 * [Enabling GPUs in the Container Runtime Ecosystem](https://devblogs.nvidia.com/gpu-containers-runtime/)
 
 * [NVIDIA Docker: GPU Server Application Deployment Made Easy](https://devblogs.nvidia.com/parallelforall/nvidia-docker-gpu-server-application-deployment-made-easy/)
@@ -11,10 +13,17 @@ $ docker inspect -f '{{index .Config.Labels "com.nvidia.cuda.version"}}' nvidia/
 7.5
 ```
 
+* [nvidia-docker vs nvidia-container-runtime #815](https://github.com/NVIDIA/nvidia-docker/issues/815)
+* https://developer.nvidia.com/nvidia-container-runtime
+* [深入理解 nvidia-docker2.0](https://www.opsdev.cn/post/nvidia-container-runtime.html)
+* [nvidia-docker2在kubernetes上实践](https://www.opsdev.cn/post/nvidia-docker2.html)
+
+
 # Install
 * [Using GPU from a docker container?](https://stackoverflow.com/questions/25185405/using-gpu-from-a-docker-container)
 * [Brainiarc7/nvidia-docker2-deploy-ubuntu-16.04LTS.md](https://gist.github.com/Brainiarc7/a8ab5f89494d053003454efc3be2d2ef)
 * https://github.com/gw0/docker-debian-cuda/
+* [使用nvidia-docker2](https://zhuanlan.zhihu.com/p/37519492)
 
 # Trouble-shooting
 ## dial unix /var/lib/nvidia-docker/nvidia-docker.sock: connect: no such file or directory
