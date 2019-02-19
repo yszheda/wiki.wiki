@@ -11,9 +11,10 @@ $ docker inspect -f '{{index .Config.Labels "com.nvidia.cuda.version"}}' nvidia/
 7.5
 ```
 
-# GPU
+# Install
 * [Using GPU from a docker container?](https://stackoverflow.com/questions/25185405/using-gpu-from-a-docker-container)
-
+* [Brainiarc7/nvidia-docker2-deploy-ubuntu-16.04LTS.md](https://gist.github.com/Brainiarc7/a8ab5f89494d053003454efc3be2d2ef)
+* https://github.com/gw0/docker-debian-cuda/
 
 # Trouble-shooting
 ## dial unix /var/lib/nvidia-docker/nvidia-docker.sock: connect: no such file or directory
