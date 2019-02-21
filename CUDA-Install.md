@@ -41,6 +41,7 @@ session optional pam_keyinit.so force revoke
 * [PAM authentication failed, cannot start X server](https://listman.redhat.com/archives/pam-list/2001-December/msg00069.html)
 
 ## kernel: NVRM: API mismatch
+* [解决Driver/library version mismatch](https://comzyh.com/blog/archives/967/)
 ### CentOS
 
 ```
