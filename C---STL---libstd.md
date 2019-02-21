@@ -408,3 +408,7 @@ all_items.erase(
 # `std::conditional`
 * https://en.cppreference.com/w/cpp/types/conditional
 * [How std::conditional works](https://stackoverflow.com/questions/44550976/how-stdconditional-works)
+
+# `std::variant` (c++17)
+* [Modern C++ Features – std::variant and std::visit](https://arne-mertz.de/2018/05/modern-c-features-stdvariant-and-stdvisit/)
+* https://en.cppreference.com/w/cpp/utility/variant
