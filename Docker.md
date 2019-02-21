@@ -6,28 +6,17 @@
 * https://joshhu.gitbooks.io/dockercommands/content/
 * http://yuedu.baidu.com/ebook/d817967416fc700abb68fca1
 
+# Internal
+* https://www.opencontainers.org/
+
+* [dockerd vs docker-containerd vs docker-runc vs docker-containerd-ctr vs docker-containerd-shim](https://stackoverflow.com/questions/46649592/dockerd-vs-docker-containerd-vs-docker-runc-vs-docker-containerd-ctr-vs-docker-c)
+
+* [Docker, Containerd & Standalone Runtimes — Here’s What You Should Know](https://hackernoon.com/docker-containerd-standalone-runtimes-heres-what-you-should-know-b834ef155426)
+
 * [WHAT IS CONTAINERD ?](https://blog.docker.com/2017/08/what-is-containerd-runtime/)
 * [Docker、Containerd、RunC...：你应该知道的所有](https://www.infoq.cn/article/2017%2F02%2FDocker-Containerd-RunC)
 
-# Dockerfile
-## tips
-* https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
-* https://docs.docker.com/engine/reference/builder/#shell-form-entrypoint-example
-* [10 Docker Tips and Tricks That Will Make You Sing A Whale Song of Joy](https://nathanleclaire.com/blog/2014/07/12/10-docker-tips-and-tricks-that-will-make-you-sing-a-whale-song-of-joy/)
-* [Deploying Python with Docker](https://medium.com/@rlbaker/deploying-python-with-docker-15a472cf12a5#.fmgboro95)
-* https://github.com/hadolint/hadolint
 
-## DEBIAN_FRONTEND
-* https://github.com/docker/docker/issues/4032
-* [When building from Dockerfile, Debian/Ubuntu package install debconf Noninteractive install not allowed](https://serverfault.com/questions/618994/when-building-from-dockerfile-debian-ubuntu-package-install-debconf-noninteract)
-
-## Ruby
-* https://coderwall.com/p/tgprsw/dockerfile-for-rvm
-### Don't run Bundler as root.
-* https://github.com/docker-library/rails/issues/10
-
-## `ENTRYPOINT`
-* [How to use an entrypoint script to initialize container data at runtime](https://success.docker.com/article/use-a-script-to-initialize-stateful-container-data)
 
 
 
