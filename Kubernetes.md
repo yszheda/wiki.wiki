@@ -3,6 +3,10 @@
 # GPU
 * https://kubernetes.io/docs/tasks/manage-gpus/scheduling-gpus/
 * https://github.com/k8sp/k8s-tensorflow
+
+* [[NVIDIA] GPU Sharing in Kubernetes](https://docs.google.com/document/d/1ZgKH_K4SEfdiE_OfxQ836s4yQWxZfSjS288Tq9YIWCA/edit#)
+
+
 * [才云新晋大神分享｜GPU 在 Docker/K8S/TensorFlow 的应用以及实操经验](http://dockone.io/article/1959)
 * [tensorflow与kubernetes/docker结合使用实践](https://xuxinkun.github.io/2016/10/08/tensorflow-kubernetes/)
 * [Kubernetes GPU使用指南](https://zhuanlan.zhihu.com/p/27376696)
