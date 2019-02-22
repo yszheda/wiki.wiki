@@ -186,3 +186,8 @@ docker commit <container-id> <image-name>
 * [$BASH_ENV does not seem to be sourced](https://github.com/circleci/circleci-docs/issues/1650)
 * [Sourcing $BASH_ENV in an Alpine docker image](https://discuss.circleci.com/t/sourcing-bash-env-in-an-alpine-docker-image/20084)
 * [Why are environment variables different with `bash -c`](https://serverfault.com/questions/816709/why-are-environment-variables-different-with-bash-c)
+
+## ptrace Operation not permitted docker
+`--cap-add=SYS_PTRACE`
+
+* [gdb in docker container returns “ptrace: Operation not permitted.”](https://stackoverflow.com/questions/42029834/gdb-in-docker-container-returns-ptrace-operation-not-permitted)
