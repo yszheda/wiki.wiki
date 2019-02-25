@@ -147,6 +147,7 @@ template<typename R>
 * [Multithreading, when to yield versus sleep](https://stackoverflow.com/questions/2668546/multithreading-when-to-yield-versus-sleep)
 * [C++11 Thread waiting behaviour: std::this_thread::yield() vs. std::this_thread::sleep_for( std::chrono::milliseconds(1) )](https://stackoverflow.com/questions/17325888/c11-thread-waiting-behaviour-stdthis-threadyield-vs-stdthis-thread)
 * [std::this_thread::yield() vs std::this_thread::sleep_for()?](https://stackoverflow.com/questions/11048946/stdthis-threadyield-vs-stdthis-threadsleep-for)
+* [Giving up the time slice for current thread in C++ [duplicate]](https://stackoverflow.com/questions/11048657/giving-up-the-time-slice-for-current-thread-in-c)
 
 # `wait_for`
 * http://en.cppreference.com/w/cpp/thread/condition_variable/wait_until
