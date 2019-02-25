@@ -126,6 +126,8 @@ template<typename R>
   { return f.wait_for(std::chrono::seconds(0)) == std::future_status::ready; }
 ```
 
+* [Timer utilizing std::future](https://codereview.stackexchange.com/questions/46807/timer-utilizing-stdfuture)
+* [Follow-up: Timer utilizing std::future](https://codereview.stackexchange.com/questions/47347/follow-up-timer-utilizing-stdfuture)
 
 # `thread_local`
 * [How to allocate thread local storage?](https://stackoverflow.com/questions/6021273/how-to-allocate-thread-local-storage)
