@@ -141,8 +141,11 @@ template<typename R>
 
 # `this_thread`
 * http://en.cppreference.com/w/cpp/thread/sleep_for
+
+## yield vs. sleep
 * http://en.cppreference.com/w/cpp/thread/yield
 * [Multithreading, when to yield versus sleep](https://stackoverflow.com/questions/2668546/multithreading-when-to-yield-versus-sleep)
+* [C++11 Thread waiting behaviour: std::this_thread::yield() vs. std::this_thread::sleep_for( std::chrono::milliseconds(1) )](https://stackoverflow.com/questions/17325888/c11-thread-waiting-behaviour-stdthis-threadyield-vs-stdthis-thread)
 
 # `wait_for`
 * http://en.cppreference.com/w/cpp/thread/condition_variable/wait_until
