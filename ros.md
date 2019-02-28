@@ -5,3 +5,4 @@
 ## RT library not found
 * [What for catkin needs to link to librt (realtime extension)?](https://answers.ros.org/question/66978/what-for-catkin-needs-to-link-to-librt-realtime-extension/)
 * https://github.com/ros/catkin/issues/647
+* [(RT_LIBRARY-NOTFOUND) unset. Message: RT Library](https://answers.ros.org/question/297453/rt_library-notfound-unset-message-rt-library/)
