@@ -197,6 +197,16 @@ static void transpose_4x4_ver1(__m128 & v0, __m128 & v1, __m128 v2, __m128 v3)
 ## abs
 * [How to absolute 2 double or 4 floats using SSE instruction set? (Up to SSE4)](https://stackoverflow.com/questions/5508628/how-to-absolute-2-double-or-4-floats-using-sse-instruction-set-up-to-sse4)
 
+## change sign
+* [Flipping sign on packed SSE floats](https://stackoverflow.com/questions/3361132/flipping-sign-on-packed-sse-floats)
+* [How to negate (change sign) of the floating point elements in a __m128 type variable?](https://stackoverflow.com/questions/20083997/how-to-negate-change-sign-of-the-floating-point-elements-in-a-m128-type-vari)
+
+```
+_mm_xor_ps(vec, _mm_set1_ps(-0.f))
+```
+
+* [Bitwise NOT/complement in AVX2 [duplicate]](https://stackoverflow.com/questions/46272313/bitwise-not-complement-in-avx2)
+
 
 ## Macro in C / C++
 * [How to detect SSE/SSE2/AVX/AVX2/AVX-512/AVX-128-FMA/KCVI availability at compile-time?](https://stackoverflow.com/questions/28939652/how-to-detect-sse-sse2-avx-avx2-avx-512-avx-128-fma-kcvi-availability-at-compile)
