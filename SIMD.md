@@ -96,6 +96,8 @@ inline bool isAllZeros(__m128i xmm) {
 * [_mm_shuffle](https://software.intel.com/en-us/forums/intel-c-compiler/topic/309988)
 * [SSE Shuffle](http://www.tommesani.com/index.php/component/content/article/2-simd/62-sse-shuffle.html)
 
+* [sse/avx equivalent for neon vuzp](https://stackoverflow.com/questions/45376193/sse-avx-equivalent-for-neon-vuzp)
+
 ## Matrix Multiplication
 * [Efficient 4x4 matrix vector multiplication with SSE: horizontal add and dot product - what's the point?](https://stackoverflow.com/questions/14967969/efficient-4x4-matrix-vector-multiplication-with-sse-horizontal-add-and-dot-prod)
 ```
@@ -206,6 +208,9 @@ _mm_xor_ps(vec, _mm_set1_ps(-0.f))
 ```
 
 * [Bitwise NOT/complement in AVX2 [duplicate]](https://stackoverflow.com/questions/46272313/bitwise-not-complement-in-avx2)
+
+## extract
+* [Intel SSE: Why does `_mm_extract_ps` return `int` instead of `float`?](https://stackoverflow.com/questions/5526658/intel-sse-why-does-mm-extract-ps-return-int-instead-of-float/17258448)
 
 
 ## Macro in C / C++
