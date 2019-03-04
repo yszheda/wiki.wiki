@@ -38,6 +38,15 @@
 * [SSE SSE2 and SSE3 for GNU C++](https://stackoverflow.com/questions/661338/sse-sse2-and-sse3-for-gnu-c)
 * [Software optimization resources](https://www.agner.org/optimize/)
 
+## compiler options
+* [Will enabling -msse, -msse2 and -mfpmath=sse always make my program run faster?](https://stackoverflow.com/questions/6286194/will-enabling-msse-msse2-and-mfpmath-sse-always-make-my-program-run-faster)
+* https://carlh.net/plugins/denormals.php
+* http://www.ladon.iqfr.csic.es/intel/doc/main_for/mergedProjects/copts_for/common_options/option_ftz.htm
+* http://www.ladon.iqfr.csic.es/intel/doc/main_for/mergedProjects/bldaps_for/using_the_floating_point_exception_handling_(-fpe)_option.htm
+* [x87 and SSE Floating Point Assists in IA-32: Flush-To-Zero (FTZ) and Denormals-Are-Zero (DAZ)](https://software.intel.com/en-us/articles/x87-and-sse-floating-point-assists-in-ia-32-flush-to-zero-ftz-and-denormals-are-zero-daz)
+* [How to avoid denormalized numbers?](https://dsp.stackexchange.com/questions/125/how-to-avoid-denormalized-numbers)
+
+
 ## Memory access
 * [Memory access using _m128i address](https://stackoverflow.com/questions/31638756/memory-access-using-m128i-address)
 
