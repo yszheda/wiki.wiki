@@ -69,6 +69,9 @@
 * [I'm implementing the Expanding Polytope Algorithm, and I am unsure how to deduce the contact points from a point on the minkowski difference](https://stackoverflow.com/questions/31764305/im-implementing-the-expanding-polytope-algorithm-and-i-am-unsure-how-to-deduce)
 
 
+# Continuous Collision Detection
+* [Continuous Physics Engine's Collision Detection Techniques](https://stackoverflow.com/questions/8281964/continuous-physics-engines-collision-detection-techniques)
+
 
 # multi-thread
 * https://pybullet.org/Bullet/phpBB3/viewtopic.php?f=9&t=10232
