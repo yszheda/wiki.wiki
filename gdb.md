@@ -158,6 +158,15 @@ Copying output to gdb.txt
 Done logging to gdb.txt
 ```
 
+* [How to dump the entire GDB session to a file, including commands I type and their output?](https://stackoverflow.com/questions/1707167/how-to-dump-the-entire-gdb-session-to-a-file-including-commands-i-type-and-thei)
+
+* [How to include GDB commands in logging file?](https://stackoverflow.com/questions/37530271/how-to-include-gdb-commands-in-logging-file)
+
+```
+# Record command
+(gdb) set trace-commands on
+```
+
 # print
 * [Print multiple variables with one command in GDB](https://stackoverflow.com/questions/1882857/print-multiple-variables-with-one-command-in-gdb)
 
