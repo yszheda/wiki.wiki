@@ -221,6 +221,10 @@ _mm_xor_ps(vec, _mm_set1_ps(-0.f))
 ## extract
 * [Intel SSE: Why does `_mm_extract_ps` return `int` instead of `float`?](https://stackoverflow.com/questions/5526658/intel-sse-why-does-mm-extract-ps-return-int-instead-of-float/17258448)
 
+## rsqrt
+* [Fast vectorized rsqrt and reciprocal with SSE/AVX depending on precision](https://stackoverflow.com/questions/31555260/fast-vectorized-rsqrt-and-reciprocal-with-sse-avx-depending-on-precision)
+
+
 
 ## Macro in C / C++
 * [How to detect SSE/SSE2/AVX/AVX2/AVX-512/AVX-128-FMA/KCVI availability at compile-time?](https://stackoverflow.com/questions/28939652/how-to-detect-sse-sse2-avx-avx2-avx-512-avx-128-fma-kcvi-availability-at-compile)
