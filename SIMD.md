@@ -153,7 +153,7 @@ __m128 m4x4v_rowSSE4(const __m128 rows[4], const __m128 v) {
 
 * https://gist.github.com/rygorous/4172889
 
-## transpose
+## matrix transpose
 * [How to transpose a 16×16 byte matrix using SSE](http://pzemtsov.github.io/2014/10/01/how-to-transpose-a-16x16-matrix.html)
 * [A better 8x8 bytes matrix transpose with SSE?](https://stackoverflow.com/questions/42162270/a-better-8x8-bytes-matrix-transpose-with-sse)
 
@@ -203,6 +203,11 @@ static void transpose_4x4_ver1(__m128 & v0, __m128 & v1, __m128 v2, __m128 v3)
 * [Faster Dot Product, Kill, Kill!](http://ok-cleek.com/blogs/?p=20540)
 
 * [Intel AVX: 256-bits version of dot product for double precision floating point variables](https://stackoverflow.com/questions/10454150/intel-avx-256-bits-version-of-dot-product-for-double-precision-floating-point-v)
+
+## matrix inverse
+* [Fast 4x4 Matrix Inverse with SSE SIMD, Explained](https://lxjk.github.io/2017/09/03/Fast-4x4-Matrix-Inverse-with-SSE-SIMD-Explained.html)
+* https://github.com/niswegmann/small-matrix-inverse
+* [- SSE - Matrix inverse with cramer 4x4, How do extends NxN?](https://stackoverflow.com/questions/24281408/sse-matrix-inverse-with-cramer-4x4-how-do-extends-nxn)
 
 
 ## abs
