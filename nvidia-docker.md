@@ -264,6 +264,10 @@ I0222 04:19:31.090407 6804 driver.c:233] driver service terminated successfully
 ```
 
 
+# docker build
+* [Request for nvidia-docker support in docker build or "stub" driver symbol libraries in devel images](https://gitlab.com/nvidia/cuda/issues/15)
+* [building images with nvidia-docker #595](https://github.com/NVIDIA/nvidia-docker/issues/595)
+
 
 # Trouble-shooting
 ## dial unix /var/lib/nvidia-docker/nvidia-docker.sock: connect: no such file or directory
