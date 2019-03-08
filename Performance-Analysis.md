@@ -14,7 +14,11 @@
 
 * [How can I profile C++ code running on Linux?](https://stackoverflow.com/questions/375913/how-can-i-profile-c-code-running-on-linux/)
 
+
+## Profilers
+
 * https://github.com/andikleen/pmu-tools
+* [SSE loop to walk likely primes](https://codereview.stackexchange.com/questions/169819/sse-loop-to-walk-likely-primes)
 
 # Latency
 * [Everything You Know About Latency Is Wrong](https://dzone.com/articles/everything-you-know-about-latency-is-wrong-brave-n)
