@@ -412,3 +412,10 @@ all_items.erase(
 # `std::variant` (c++17)
 * [Modern C++ Features – std::variant and std::visit](https://arne-mertz.de/2018/05/modern-c-features-stdvariant-and-stdvisit/)
 * https://en.cppreference.com/w/cpp/utility/variant
+
+
+
+# TR
+## `expected`
+* https://github.com/TartanLlama/expected
+* [Status of std::expected proposal?](https://www.reddit.com/r/cpp/comments/5oe74y/status_of_stdexpected_proposal/)
