@@ -14,6 +14,13 @@
 * [How do I set a conditional breakpoint in gdb, when char* x points to a string whose value equals “hello”?](https://stackoverflow.com/questions/4183871/how-do-i-set-a-conditional-breakpoint-in-gdb-when-char-x-points-to-a-string-wh)
 * [GDB: break if variable equal value](https://stackoverflow.com/questions/14390256/gdb-break-if-variable-equal-value)
 
+# type cast
+* [Why gdb casting is not working?](https://stackoverflow.com/questions/4594395/why-gdb-casting-is-not-working)
+
+```
+(gdb) p ('MyScope::MyClass'*) ptr;
+```
+
 # catch exception
 
 * https://sourceware.org/gdb/onlinedocs/gdb/Set-Catchpoints.html
