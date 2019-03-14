@@ -225,6 +225,19 @@ problems) in that the method is amenable to parallelization. Fourier–Motzkin e
 ### 9.4.2 Quadratic Programming
 
 ## 9.5 The Gilbert–Johnson–Keerthi Algorithm
+### 9.5.4 Hill Climbing for Extreme Vertices
+
+### 9.5.5 Exploiting Coherence by Vertex Caching
+
+> Because objects tend not to move much from frame to frame relative one another, a good choice for the initial point P would be the closest point to the other object as found on the previous frame.
+
+> When there is little frame-to-frame coherency, a better option might be to obtain the vector between the object centroids, compute supporting vertices on both objects with respect to the vector, and use these vertices as the starting points. This method can also be useful as a first-time initialization.
+
+### 9.5.6 Rotated Objects Optimization
+
+### 9.5.7 GJK for Moving Objects
+
+
 
 
 # Chapter 10 GPU-assisted Collision Detection
