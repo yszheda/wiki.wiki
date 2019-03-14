@@ -10,6 +10,12 @@
 * [OpenCL library no provided](https://github.com/arrayfire/androidcl/issues/1)
 * [OpenCL on arm linux](http://krblogs.com/post/64565799647/opencl-on-arm-linux)
 
+# command queue
+* [OpenCL Events and Command Queues](https://stackoverflow.com/questions/3551457/opencl-events-and-command-queues)
+* [How does the opencl command queue work, and what can I ask of it](https://stackoverflow.com/questions/7027142/how-does-the-opencl-command-queue-work-and-what-can-i-ask-of-it)
+* http://www.cmsoft.com.br/opencl-tutorial/command-queues/
+* [What does clEnqueueWriteBuffer really do?](https://stackoverflow.com/questions/12678066/what-does-clenqueuewritebuffer-really-do)
+* https://www.researchgate.net/post/Streaming_with_OpenCL
 
 # Device
 * [How to determine AMD OpenCl CPU Device and GPU Devices are running parallel?](https://stackoverflow.com/questions/24861540/how-to-determine-amd-opencl-cpu-device-and-gpu-devices-are-running-parallel)
