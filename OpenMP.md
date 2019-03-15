@@ -64,6 +64,8 @@ int main(){
 * [Openmp and reduction on std::vector?](https://stackoverflow.com/questions/43168661/openmp-and-reduction-on-stdvector)
 * [OpenMP for loop with std::vector and scalar variable with reduction](https://stackoverflow.com/questions/38422224/openmp-for-loop-with-stdvector-and-scalar-variable-with-reduction/38457159)
 * [private variables vs reduction in OMP](https://stackoverflow.com/questions/49278188/private-variables-vs-reduction-in-omp)
+* [Iterate over unordered_map in parallel for, without auxiliary container for keys [duplicate]](https://stackoverflow.com/questions/49806358/iterate-over-unordered-map-in-parallel-for-without-auxiliary-container-for-keys?noredirect=1&lq=1)
+* [OpenMP/__gnu_parallel for an unordered_map](https://stackoverflow.com/questions/26034642/openmp-gnu-parallel-for-an-unordered-map)
 
 
 # Thread Pool
