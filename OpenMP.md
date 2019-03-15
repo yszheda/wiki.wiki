@@ -58,7 +58,13 @@ int main(){
 }
 ```
 
-* http://pages.tacc.utexas.edu/~eijkhout/pcse/html/omp-reduction.html
+* [OpenMP topic: Reductions](http://pages.tacc.utexas.edu/~eijkhout/pcse/html/omp-reduction.html)
+
+## custom reduction
+* [Openmp and reduction on std::vector?](https://stackoverflow.com/questions/43168661/openmp-and-reduction-on-stdvector)
+* [OpenMP for loop with std::vector and scalar variable with reduction](https://stackoverflow.com/questions/38422224/openmp-for-loop-with-stdvector-and-scalar-variable-with-reduction/38457159)
+* [private variables vs reduction in OMP](https://stackoverflow.com/questions/49278188/private-variables-vs-reduction-in-omp)
+
 
 # Thread Pool
 * [Performance with thread pooling in OpenMP](https://software.intel.com/en-us/forums/intel-moderncode-for-parallel-architectures/topic/624017)
