@@ -543,3 +543,12 @@ source /usr/share/bash-completion/completions/git
 === HTTP Basic: Access denied ===
 * https://gitlab.com/gitlab-com/support-forum/issues/3508
 * https://gitlab.com/gitlab-org/gitlab-ce/issues/21246
+
+=== \ No newline at end of file ===
+* [https://stackoverflow.com/questions/72271/no-newline-at-end-of-file-compiler-warning “No newline at end of file” compiler warning]
+* [https://thoughtbot.com/blog/no-newline-at-end-of-file No Newline at End of File]
+* [https://stackoverflow.com/questions/5813311/no-newline-at-end-of-file/5813343 No newline at end of file]
+* [https://stackoverflow.com/questions/3261925/how-to-fix-no-newline-at-end-of-file-warning-for-lots-of-files How to fix “No newline at end of file” warning for lots of files?]
+* [https://stackoverflow.com/questions/14171254/why-would-vim-add-a-new-line-at-the-end-of-a-file Why would Vim add a new line at the end of a file?]
+* [https://stackoverflow.com/questions/8172246/what-is-the-meaning-of-warning-no-new-line-at-end-of-file?lq=1 what is the meaning of “warning : No new line at end of file”? [duplicate]]
+* [https://stackoverflow.com/questions/729692/why-should-text-files-end-with-a-newline Why should text files end with a newline?]
