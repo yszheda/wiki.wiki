@@ -336,3 +336,14 @@ diff -rq dir1 dir2
 # `xargs`
 ## `--no-run-if-empty` / `-r`
 * [How to ignore xargs commands if stdin input is empty?](https://stackoverflow.com/questions/8296710/how-to-ignore-xargs-commands-if-stdin-input-is-empty)
+
+# `sudo`
+* [“ sudo: source: command not found”](https://unix.stackexchange.com/questions/202332/sudo-source-command-not-found)
+* [sudo: source: command not found](https://askubuntu.com/questions/20953/sudo-source-command-not-found/20955)
+* [How to keep environment variables when using sudo](https://stackoverflow.com/questions/8633461/how-to-keep-environment-variables-when-using-sudo)
+```
+sudo env PATH=$PATH 
+```
+* [Get environment variable of other user [closed]](https://unix.stackexchange.com/questions/78061/get-environment-variable-of-other-user)
+* [How to get another user’s PATH in Bash on Linux?](https://www.systutorials.com/241602/how-to-get-another-users-path-in-bash-on-linux/)
+* [Environment variables when run with 'sudo'](https://askubuntu.com/questions/57915/environment-variables-when-run-with-sudo)
