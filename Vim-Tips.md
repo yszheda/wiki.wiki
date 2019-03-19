@@ -72,6 +72,16 @@ endfunction
 * [Search for visually selected text](http://vim.wikia.com/wiki/Search_for_visually_selected_text)
 * [Search from Visual Select in VIM?](https://stackoverflow.com/questions/16783017/search-from-visual-select-in-vim)
 
+# newline eof
+* [Why is Vim adding a newline? Is this a convention?](https://superuser.com/questions/745111/why-is-vim-adding-a-newline-is-this-a-convention)
+* [VIM Disable Automatic Newline At End Of File](https://stackoverflow.com/questions/1050640/vim-disable-automatic-newline-at-end-of-file)
+```
+:set binary
+:set noeof
+```
+* [Vim show newline at the end of file](https://stackoverflow.com/questions/15639511/vim-show-newline-at-the-end-of-file)
+
+
 # Trouble shooting
 ## not highlight in visual mode (tmux)
 `~/.tmux.conf`:
