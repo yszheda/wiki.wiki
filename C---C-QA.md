@@ -358,6 +358,11 @@ assert(("A must be equal to B", a == b));
 * https://stackoverflow.com/questions/18210270/what-is-the-difference-between-assert-and-static-assert
 * [Assert and Constexpr in C++11](http://ericniebler.com/2014/09/27/assert-and-constexpr-in-cxx11/)
 
+### `NDEBUG`
+* [_DEBUG vs NDEBUG](https://stackoverflow.com/questions/2290509/debug-vs-ndebug)
+* [Where does the -DNDEBUG normally come from?](https://stackoverflow.com/questions/1878645/where-does-the-dndebug-normally-come-from)
+* [When does GCC define NDEBUG? [duplicate]](https://stackoverflow.com/questions/3167161/when-does-gcc-define-ndebug)
+
 ## pass 1D array as parameter
 ```cpp
 template<size_t n> double f(double (&c)[n]);
