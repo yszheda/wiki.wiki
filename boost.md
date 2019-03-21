@@ -5,6 +5,10 @@
 # signals2
 * https://www.boost.org/doc/libs/1_61_0/doc/html/signals2/tutorial.html
 
+# `boost::bind`
+* [Difference between C++11 std::bind and boost::bind](https://stackoverflow.com/questions/10555566/difference-between-c11-stdbind-and-boostbind)
+* [Difference between boost::thread and std::thread](https://stackoverflow.com/questions/13476201/difference-between-boostthread-and-stdthread)
+
 # `boost::thread`
 * [Choosing the right threading framework](https://software.intel.com/en-us/articles/choosing-the-right-threading-framework)
 * [Should I prefer std::thread or Boost threads?](https://stackoverflow.com/questions/12365196/should-i-prefer-stdthread-or-boost-threads)
