@@ -6,6 +6,7 @@
 * https://www.boost.org/doc/libs/1_61_0/doc/html/signals2/tutorial.html
 
 # `boost::thread`
+* [Choosing the right threading framework](https://software.intel.com/en-us/articles/choosing-the-right-threading-framework)
 * [Should I prefer std::thread or Boost threads?](https://stackoverflow.com/questions/12365196/should-i-prefer-stdthread-or-boost-threads)
 * [C++ 11 Thread vs Boost Thread is there any difference? [duplicate]](https://stackoverflow.com/questions/16773749/c-11-thread-vs-boost-thread-is-there-any-difference)
 * [why C++0x standard committee rejected boost::shared_mutex?](https://stackoverflow.com/questions/4659295/why-c0x-standard-committee-rejected-boostshared-mutex)
