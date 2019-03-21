@@ -9,6 +9,13 @@
 # signals2
 * https://www.boost.org/doc/libs/1_61_0/doc/html/signals2/tutorial.html
 
-# thread pool
+# `boost::thread`
+* [Should I prefer std::thread or Boost threads?](https://stackoverflow.com/questions/12365196/should-i-prefer-stdthread-or-boost-threads)
+* [C++ 11 Thread vs Boost Thread is there any difference? [duplicate]](https://stackoverflow.com/questions/16773749/c-11-thread-vs-boost-thread-is-there-any-difference)
+* [why C++0x standard committee rejected boost::shared_mutex?](https://stackoverflow.com/questions/4659295/why-c0x-standard-committee-rejected-boostshared-mutex)
+* [C++ std::atomic vs. Boost atomic](https://stackoverflow.com/questions/9551750/c-stdatomic-vs-boost-atomic)
+* [Is it okay to create a boost thread from within a pthread? In general is it okay to mix threading libraries?](https://www.quora.com/Is-it-okay-to-create-a-boost-thread-from-within-a-pthread-In-general-is-it-okay-to-mix-threading-libraries)
+
+## thread pool
 * [How to create a thread pool using boost in C++?](https://stackoverflow.com/questions/19500404/how-to-create-a-thread-pool-using-boost-in-c)
 * https://www.boost.org/doc/libs/1_66_0/doc/html/boost_asio/reference/thread_pool.html
