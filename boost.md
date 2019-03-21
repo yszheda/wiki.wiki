@@ -1,7 +1,3 @@
-# `thread_specific_ptr`
-* https://www.boost.org/doc/libs/1_35_0/doc/html/thread/thread_local_storage.html
-* [使用线程局部存储实现多线程下的日志系统](https://www.ibm.com/developerworks/cn/linux/1310_qianbh_threadlog/)
-* [[msdn] Thread Local Storage](https://msdn.microsoft.com/zh-cn/library/windows/desktop/ms686749(v=vs.85).aspx)
 
 # `boost::any`
 * [boost::any 用法](http://www.cnblogs.com/youxin/p/4451950.html)
@@ -15,6 +11,15 @@
 * [why C++0x standard committee rejected boost::shared_mutex?](https://stackoverflow.com/questions/4659295/why-c0x-standard-committee-rejected-boostshared-mutex)
 * [C++ std::atomic vs. Boost atomic](https://stackoverflow.com/questions/9551750/c-stdatomic-vs-boost-atomic)
 * [Is it okay to create a boost thread from within a pthread? In general is it okay to mix threading libraries?](https://www.quora.com/Is-it-okay-to-create-a-boost-thread-from-within-a-pthread-In-general-is-it-okay-to-mix-threading-libraries)
+* [mix usage of boost.thread and pthread?](http://boost.2283326.n4.nabble.com/mix-usage-of-boost-thread-and-pthread-td2599425.html)
+* [boost::thread and std::thread compatibility issues?
+Ask Question](https://stackoverflow.com/questions/24070400/boostthread-and-stdthread-compatibility-issues)
+
+## `thread_specific_ptr`
+* https://www.boost.org/doc/libs/1_35_0/doc/html/thread/thread_local_storage.html
+* [使用线程局部存储实现多线程下的日志系统](https://www.ibm.com/developerworks/cn/linux/1310_qianbh_threadlog/)
+* [[msdn] Thread Local Storage](https://msdn.microsoft.com/zh-cn/library/windows/desktop/ms686749(v=vs.85).aspx)
+
 
 ## thread pool
 * [How to create a thread pool using boost in C++?](https://stackoverflow.com/questions/19500404/how-to-create-a-thread-pool-using-boost-in-c)
