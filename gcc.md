@@ -25,6 +25,12 @@
 * [What does gcc's ffast-math actually do?](https://stackoverflow.com/questions/7420665/what-does-gccs-ffast-math-actually-do?rq=1)
 * [gcc, simd intrinsics and fast-math concepts](https://stackoverflow.com/questions/4966489/gcc-simd-intrinsics-and-fast-math-concepts?rq=1)
 
+# `-ffp-contract`
+* https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html
+* [Is floating point expression contraction allowed in C++?](https://stackoverflow.com/questions/49278125/is-floating-point-expression-contraction-allowed-in-c?noredirect=1&lq=1)
+* [Difference in gcc -ffp-contract options](https://stackoverflow.com/questions/43352510/difference-in-gcc-ffp-contract-options)
+
+
 # `-fPIC`
 * [Compilation fails with “relocation R_X86_64_32 against `.rodata.str1.8' can not be used when making a shared object”](https://stackoverflow.com/questions/19364969/compilation-fails-with-relocation-r-x86-64-32-against-rodata-str1-8-can-not)
 * [getting error “recompile with -fPIC”](https://superuser.com/questions/557884/getting-error-recompile-with-fpic)
