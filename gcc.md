@@ -29,7 +29,7 @@
 * https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html
 * [Is floating point expression contraction allowed in C++?](https://stackoverflow.com/questions/49278125/is-floating-point-expression-contraction-allowed-in-c?noredirect=1&lq=1)
 * [Difference in gcc -ffp-contract options](https://stackoverflow.com/questions/43352510/difference-in-gcc-ffp-contract-options)
-
+* https://github.com/facebook/hhvm/issues/7594
 
 # `-fPIC`
 * [Compilation fails with “relocation R_X86_64_32 against `.rodata.str1.8' can not be used when making a shared object”](https://stackoverflow.com/questions/19364969/compilation-fails-with-relocation-r-x86-64-32-against-rodata-str1-8-can-not)
