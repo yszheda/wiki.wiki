@@ -47,6 +47,12 @@ b 'std::bad_alloc::bad_alloc()'
 (gdb) b __assert_fail@plt
 ```
 
+# break at exit
+* [C++ Program quits unexpectedly, how do I debug this with gdb?](https://stackoverflow.com/questions/3830853/c-program-quits-unexpectedly-how-do-i-debug-this-with-gdb)
+```
+(gdb) break exit
+```
+* [setting a gdb exit breakpoint not working?](https://stackoverflow.com/questions/1780765/setting-a-gdb-exit-breakpoint-not-working)
 
 # syscall
 ```
