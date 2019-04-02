@@ -46,6 +46,8 @@
 * [x87 and SSE Floating Point Assists in IA-32: Flush-To-Zero (FTZ) and Denormals-Are-Zero (DAZ)](https://software.intel.com/en-us/articles/x87-and-sse-floating-point-assists-in-ia-32-flush-to-zero-ftz-and-denormals-are-zero-daz)
 * [How to avoid denormalized numbers?](https://dsp.stackexchange.com/questions/125/how-to-avoid-denormalized-numbers)
 
+* [Semantics of Floating Point Math in GCC](https://gcc.gnu.org/wiki/FloatingPointMath)
+* https://carlh.net/plugins/denormals.php
 
 ## Memory access
 * [Memory access using _m128i address](https://stackoverflow.com/questions/31638756/memory-access-using-m128i-address)
