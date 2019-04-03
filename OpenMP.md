@@ -67,6 +67,16 @@ int main(){
 * [Iterate over unordered_map in parallel for, without auxiliary container for keys [duplicate]](https://stackoverflow.com/questions/49806358/iterate-over-unordered-map-in-parallel-for-without-auxiliary-container-for-keys?noredirect=1&lq=1)
 * [OpenMP/__gnu_parallel for an unordered_map](https://stackoverflow.com/questions/26034642/openmp-gnu-parallel-for-an-unordered-map)
 
+# `_OPENMP`
+* [Ignore OpenMP on machine that does not have it](https://stackoverflow.com/questions/1300180/ignore-openmp-on-machine-that-does-not-have-it)
+* [What preprocessor define does -fopenmp provide?](https://stackoverflow.com/questions/30803126/what-preprocessor-define-does-fopenmp-provide)
+
+```
+diff <(cpp -dM -fopenmp </dev/null) <(cpp -dM </dev/null)
+```
+
+* [How to tell if OpenMP is working?](https://stackoverflow.com/questions/10481623/how-to-tell-if-openmp-is-working)
+
 
 # Thread Pool
 * [Performance with thread pooling in OpenMP](https://software.intel.com/en-us/forums/intel-moderncode-for-parallel-architectures/topic/624017)
