@@ -6,3 +6,5 @@
 ### 3.1 Homogeneous representation
 
 ### 3.3 Screws: a geometric description of twists
+
+## 4 Velocity of a Rigid Body
