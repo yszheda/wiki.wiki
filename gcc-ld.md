@@ -71,6 +71,13 @@ gcc -march=native -Q --help=target | grep march
 * [How does linker find shared library without SONAME](https://stackoverflow.com/questions/4071962/how-does-linker-find-shared-library-without-soname)
 
 
+# `--as-needed`
+* [Weak-linking vs “--as-needed”](https://stackoverflow.com/questions/44967115/weak-linking-vs-as-needed)
+* [Project:Quality Assurance/As-needed](https://wiki.gentoo.org/wiki/Project:Quality_Assurance/As-needed)
+* [Why ––as–needed doesn’t work as expected for your libraries on your autotools project](https://sigquit.wordpress.com/2011/02/16/why-asneeded-doesnt-work-as-expected-for-your-libraries-on-your-autotools-project/)
+* https://www.wireshark.org/lists/wireshark-dev/201601/msg00122.html
+* https://stackoverflow.com/questions/11055569/linking-with-dynamic-library-with-dependencies
+
 -------
 
 # `__cpuinit`
