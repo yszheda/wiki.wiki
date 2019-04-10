@@ -107,7 +107,7 @@
 
 # Libraries
 * http://gamma.cs.unc.edu/research/collision/packages.html
-* http://octomap.github.io/
+
 
 ## Bullet3
 * [Bullet’s Collision Algorithm](https://andysomogyi.github.io/mechanica/bullet.html)
@@ -128,5 +128,18 @@
 https://sglab.kaist.ac.kr/HPCCD/
 
 ## octomap
+
+* http://octomap.github.io/
+
 * [SLAM拾萃(1)：octomap](http://www.cnblogs.com/gaoxiang12/p/5041142.html)
 * [使用 MoveIt进行运动规划](http://blog.exbot.net/archives/2908)
+
+### visualization
+* https://github.com/OctoMap/octomap_msgs
+* https://github.com/OctoMap/octomap_msgs/issues/4
+* https://github.com/OctoMap/octomap_rviz_plugins/issues/10
+
+* [how to create octomap_masgs for octomap_rviz_plugins](https://answers.ros.org/question/203240/how-to-create-octomap_masgs-for-octomap_rviz_plugins/)
+* [how to visualize 3d Map in RViz using Octomap ?](https://answers.ros.org/question/271044/how-to-visualize-3d-map-in-rviz-using-octomap/)
+
+* http://wiki.ros.org/octomap_server
