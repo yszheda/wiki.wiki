@@ -143,3 +143,4 @@ https://sglab.kaist.ac.kr/HPCCD/
 * [how to visualize 3d Map in RViz using Octomap ?](https://answers.ros.org/question/271044/how-to-visualize-3d-map-in-rviz-using-octomap/)
 
 * http://wiki.ros.org/octomap_server
+* https://github.com/OctoMap/octomap_mapping/blob/kinetic-devel/octomap_server/src/OctomapServer.cpp
