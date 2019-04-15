@@ -12,6 +12,9 @@
 * [5 simple ways to troubleshoot using Strace](http://hokstad.com/5-simple-ways-to-troubleshoot-using-strace)
 * [如何使用strace+pstack利器分析程序性能](http://www.cnblogs.com/bangerlee/archive/2012/04/30/2476190.html)
 
+* [Using strace and lsof to debug blocked processes](https://gist.github.com/tonyc/1384523)
+* [Debugging utilities for Linux process hang issues?](https://stackoverflow.com/questions/3035134/debugging-utilities-for-linux-process-hang-issues)
+
 # multi-thread
 * [Strace Multithreaded Program](https://stackoverflow.com/questions/10655868/strace-multithreaded-program)
 * [Stracing to attach to a multi-threaded process](https://stackoverflow.com/questions/14694582/stracing-to-attach-to-a-multi-threaded-process)
