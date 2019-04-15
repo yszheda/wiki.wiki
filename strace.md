@@ -15,6 +15,11 @@
 * [Using strace and lsof to debug blocked processes](https://gist.github.com/tonyc/1384523)
 * [Debugging utilities for Linux process hang issues?](https://stackoverflow.com/questions/3035134/debugging-utilities-for-linux-process-hang-issues)
 
+* [How to know where a program is stuck in linux?](https://unix.stackexchange.com/questions/166541/how-to-know-where-a-program-is-stuck-in-linux)
+```
+strace -s 99 -ffp 12345
+```
+
 # multi-thread
 * [Strace Multithreaded Program](https://stackoverflow.com/questions/10655868/strace-multithreaded-program)
 * [Stracing to attach to a multi-threaded process](https://stackoverflow.com/questions/14694582/stracing-to-attach-to-a-multi-threaded-process)
