@@ -63,6 +63,12 @@ docker commit <container-id> <image-name>
 * [How to move docker's default /var/lib/docker to another directory on Ubuntu/Debian Linux](https://linuxconfig.org/how-to-move-docker-s-default-var-lib-docker-to-another-directory-on-ubuntu-debian-linux)
 * [How To Change Docker Data Folder Configuration](https://medium.com/@ibrahimgunduz34/how-to-change-docker-data-folder-configuration-33d372669056)
 
+# log
+* [Where is the Docker daemon log?](https://stackoverflow.com/questions/30969435/where-is-the-docker-daemon-log)
+
+```
+sudo journalctl -fu docker.service
+```
 
 # chown #
 * http://chenxiaoyu.org/2014/12/26/docker-volume-chown.html
