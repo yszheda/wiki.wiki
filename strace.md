@@ -20,6 +20,8 @@
 strace -s 99 -ffp 12345
 ```
 
+* [Describing `strace` command output](https://serverfault.com/questions/611841/describing-strace-command-output)
+
 # multi-thread
 * [Strace Multithreaded Program](https://stackoverflow.com/questions/10655868/strace-multithreaded-program)
 * [Stracing to attach to a multi-threaded process](https://stackoverflow.com/questions/14694582/stracing-to-attach-to-a-multi-threaded-process)
