@@ -191,3 +191,7 @@ docker commit <container-id> <image-name>
 `--cap-add=SYS_PTRACE`
 
 * [gdb in docker container returns “ptrace: Operation not permitted.”](https://stackoverflow.com/questions/42029834/gdb-in-docker-container-returns-ptrace-operation-not-permitted)
+
+```
+docker run --cap-add=SYS_PTRACE --security-opt seccomp=unconfined
+```
