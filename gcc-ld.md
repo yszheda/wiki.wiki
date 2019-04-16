@@ -85,6 +85,17 @@ gcc -march=native -Q --help=target | grep march
 * [Relationship between –as-needed and –no-undefined – Part 1: what do they do?](https://flameeyes.blog/2008/11/19/relationship-between-as-needed-and-no-undefined-part-1-what-do-they-do/)
 * [A softer –as-needed](https://flameeyes.blog/2009/02/07/a-softer-as-needed/)
 
+IMPORTANT!
+* [Wiki » Overlinking issues in packaging](https://wiki.mageia.org/en/Overlinking_issues_in_packaging)
+* [Wiki » Underlinking issues in packaging](https://wiki.mageia.org/en/Underlinking_issues_in_packaging)
+
+## Trouble-shooting: undefined reference
+* https://bugs.gentoo.org/234710
+* https://github.com/dealii/dealii/issues/1889
+* https://github.com/awslabs/pidgin-chime/issues/23
+* [UNDEFINED REFERENCE TO “FUNCTION NAME”](https://blog.cryptomilk.org/2009/08/24/undefined-reference-to-function/)
+* https://sft.its.cern.ch/jira/browse/ROOT-3934
+
 -------
 
 # `__cpuinit`
