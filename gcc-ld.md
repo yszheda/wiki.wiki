@@ -78,6 +78,13 @@ gcc -march=native -Q --help=target | grep march
 * https://www.wireshark.org/lists/wireshark-dev/201601/msg00122.html
 * https://stackoverflow.com/questions/11055569/linking-with-dynamic-library-with-dependencies
 
+* `--allow-shlib-undefined`: [linker --as-needed flag not pruning libraries](https://stackoverflow.com/questions/23550638/linker-as-needed-flag-not-pruning-libraries)
+* [Why am I getting a gcc “undefined reference” error trying to create shared objects?](https://stackoverflow.com/questions/8140494/why-am-i-getting-a-gcc-undefined-reference-error-trying-to-create-shared-objec)
+
+
+* [Relationship between –as-needed and –no-undefined – Part 1: what do they do?](https://flameeyes.blog/2008/11/19/relationship-between-as-needed-and-no-undefined-part-1-what-do-they-do/)
+* [A softer –as-needed](https://flameeyes.blog/2009/02/07/a-softer-as-needed/)
+
 -------
 
 # `__cpuinit`
