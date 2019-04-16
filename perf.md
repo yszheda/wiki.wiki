@@ -13,6 +13,10 @@ sudo sh -c 'echo 1 >/proc/sys/kernel/perf_event_paranoid'
 sudo sh -c 'echo kernel.perf_event_paranoid=1 > /etc/sysctl.d/local.conf'
 ```
 
+# `--per-thread`
+* [perf stat: Introduce --per-thread option](https://lwn.net/Articles/649001/)
+
+
 # Tutorial
 * https://perf.wiki.kernel.org/index.php/Tutorial
 
