@@ -72,6 +72,8 @@ gcc -march=native -Q --help=target | grep march
 
 
 # `--as-needed`
+* https://people.debian.org/~vorlon/dependency-hell/
+
 * [Weak-linking vs “--as-needed”](https://stackoverflow.com/questions/44967115/weak-linking-vs-as-needed)
 * [Project:Quality Assurance/As-needed](https://wiki.gentoo.org/wiki/Project:Quality_Assurance/As-needed)
 
