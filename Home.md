@@ -13,7 +13,7 @@ Hope some tips can also be useful for you. XD
 * * ***[[Bash]]***
 * * ***[[awk tips]]***
 * * ***[[strace]]***
-* * ***[[gcc]]***
+* * ***[[gcc ld]]***
 * * ***[[gdb]]***
 * * ***[[ssh]]***
 * * ***[[git tips]]***
