@@ -98,6 +98,14 @@ IMPORTANT!
 * [Wiki » Overlinking issues in packaging](https://wiki.mageia.org/en/Overlinking_issues_in_packaging)
 * [Wiki » Underlinking issues in packaging](https://wiki.mageia.org/en/Underlinking_issues_in_packaging)
 
+* [openmandriva wiki: Underlinking](https://wiki.openmandriva.org/en/Underlinking)
+* [openmandriva wiki: Underlinking issues in packaging](https://wiki.openmandriva.org/en/Underlinking_issues_in_packaging)
+* [Overlinking issues in packaging](https://wiki.openmandriva.org/en/Overlinking_issues_in_packaging)
+
+
+* [possible freetype transition; improved library handling needed for all C/C++ packages](https://lists.debian.org/debian-devel-announce/2005/11/msg00016.html)
+
+
 # `-Wl,--no-undefined` / `-Wl,-z,defs`
 * [Recommended compiler and linker flags for GCC](https://developers.redhat.com/blog/2018/03/21/compiler-and-linker-flags-gcc/)
 
