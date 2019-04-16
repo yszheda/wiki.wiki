@@ -74,6 +74,15 @@ gcc -march=native -Q --help=target | grep march
 # `--as-needed`
 * [Weak-linking vs “--as-needed”](https://stackoverflow.com/questions/44967115/weak-linking-vs-as-needed)
 * [Project:Quality Assurance/As-needed](https://wiki.gentoo.org/wiki/Project:Quality_Assurance/As-needed)
+
+```
+(in this case libm is considered before the object files and discarded independently from the content of the two.)
+$ gcc -Wl,--as-needed -lm someunit1.o someunit2.o -o program
+
+(this is the correct linking order to get libm linked only if needed.)
+$ gcc -Wl,--as-needed someunit1.o someunit2.o -lm -o program
+```
+
 * [Why ––as–needed doesn’t work as expected for your libraries on your autotools project](https://sigquit.wordpress.com/2011/02/16/why-asneeded-doesnt-work-as-expected-for-your-libraries-on-your-autotools-project/)
 * https://www.wireshark.org/lists/wireshark-dev/201601/msg00122.html
 * https://stackoverflow.com/questions/11055569/linking-with-dynamic-library-with-dependencies
@@ -88,6 +97,10 @@ gcc -march=native -Q --help=target | grep march
 IMPORTANT!
 * [Wiki » Overlinking issues in packaging](https://wiki.mageia.org/en/Overlinking_issues_in_packaging)
 * [Wiki » Underlinking issues in packaging](https://wiki.mageia.org/en/Underlinking_issues_in_packaging)
+
+# `-Wl,--no-undefined` / `-Wl,-z,defs`
+* [Recommended compiler and linker flags for GCC](https://developers.redhat.com/blog/2018/03/21/compiler-and-linker-flags-gcc/)
+
 
 ## Trouble-shooting: undefined reference
 * https://bugs.gentoo.org/234710
