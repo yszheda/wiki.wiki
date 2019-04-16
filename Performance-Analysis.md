@@ -13,7 +13,9 @@
 * [Analyzing and profiling multi-threaded application](https://stackoverflow.com/questions/9501960/analyzing-and-profiling-multi-threaded-application)
 
 * [How can I profile C++ code running on Linux?](https://stackoverflow.com/questions/375913/how-can-i-profile-c-code-running-on-linux/)
+* [How I profile multithreading problems?](https://stackoverflow.com/questions/35106824/how-i-profile-multithreading-problems)
 
+* [How to profile OpenMP bottlenecks](https://stackoverflow.com/questions/7181078/how-to-profile-openmp-bottlenecks)
 
 ## Profilers
 
