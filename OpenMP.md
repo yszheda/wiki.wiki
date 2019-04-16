@@ -90,6 +90,7 @@ diff <(cpp -dM -fopenmp </dev/null) <(cpp -dM </dev/null)
 * [Advanced OpenMP](https://www.linuxjournal.com/content/advanced-openmp)
 
 # Profile
+
 * [How to profile OpenMP bottlenecks](https://stackoverflow.com/questions/7181078/how-to-profile-openmp-bottlenecks)
 * [How can I profile C++ code running in Linux?](https://stackoverflow.com/questions/375913/how-can-i-profile-c-code-running-in-linux/378024#378024)
 
