@@ -69,6 +69,13 @@ int main(){
 
 # `_OPENMP`
 * [Ignore OpenMP on machine that does not have it](https://stackoverflow.com/questions/1300180/ignore-openmp-on-machine-that-does-not-have-it)
+
+```
+#if defined(_OPENMP)
+   #pragma omp ...
+#endif
+```
+
 * [What preprocessor define does -fopenmp provide?](https://stackoverflow.com/questions/30803126/what-preprocessor-define-does-fopenmp-provide)
 
 ```
