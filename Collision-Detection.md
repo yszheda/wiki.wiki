@@ -144,3 +144,8 @@ https://sglab.kaist.ac.kr/HPCCD/
 
 * http://wiki.ros.org/octomap_server
 * https://github.com/OctoMap/octomap_mapping/blob/kinetic-devel/octomap_server/src/OctomapServer.cpp
+
+#### Trouble-shooting
+```
+PluginlibFactory: The plugin for class 'octomap_rviz_plugin/OccupancyGrid' failed to load.  Error: According to the loaded plugin descriptions the class octomap_rviz_plugin/OccupancyGrid with base class type rviz::Display does not exist.
+```
