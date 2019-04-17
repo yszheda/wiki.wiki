@@ -10,6 +10,16 @@
 * https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_MRG/1.3/html/Realtime_Reference_Guide/sect-Realtime_Reference_Guide-System_calls-Virtual_dynamic_shared_object.html
 * http://www.linuxjournal.com/content/creating-vdso-colonels-other-chicken
 
+# Address Space Layout Randomisation (ASLR)
+* https://en.wikipedia.org/wiki/Address_space_layout_randomization
+* [How do ASLR and DEP work?](https://security.stackexchange.com/questions/18556/how-do-aslr-and-dep-work)
+* [How ASLR protects Linux systems from buffer overflow attacks](https://www.networkworld.com/article/3331199/what-does-aslr-do-for-linux.html)
+
+## Related issues
+* https://github.com/presidento/syslog-ng/commit/f7d378830433387a5346c8abe4fbdcd71cbd1304
+
+
+
 # System call
 ## `exec`
 * [Please explain exec() function and its family](https://stackoverflow.com/questions/4204915/please-explain-exec-function-and-its-family)
