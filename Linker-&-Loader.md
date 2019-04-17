@@ -14,6 +14,8 @@
 
 * [Where do executables look for shared objects at runtime?](https://unix.stackexchange.com/questions/22926/where-do-executables-look-for-shared-objects-at-runtime)
 
+* [Better understanding Linux secondary dependencies solving with examples](http://www.kaizou.org/2015/01/linux-libraries/)
+
 # version
 
 * [Linking with multiple versions of a library](https://stackoverflow.com/questions/3232822/linking-with-multiple-versions-of-a-library)
