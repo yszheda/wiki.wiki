@@ -73,3 +73,9 @@
 # stdfilt
 * https://ww2.mathworks.cn/help/images/ref/stdfilt.html
 * https://github.com/sai19/Matlab2Opencv/blob/master/stdfilt.cpp
+
+# IoU
+* [Area of rectangle-rectangle intersection](https://stackoverflow.com/questions/8011267/area-of-rectangle-rectangle-intersection)
+* [How do I combine complex polygons?](https://stackoverflow.com/questions/2667748/how-do-i-combine-complex-polygons)
+* [Area of Intersection of Two Rotated Rectangles](https://stackoverflow.com/questions/11670028/area-of-intersection-of-two-rotated-rectangles)
+* [Calculate the area of intersection of two rotated rectangles in python](https://stackoverflow.com/questions/44797713/calculate-the-area-of-intersection-of-two-rotated-rectangles-in-python/45268241)
