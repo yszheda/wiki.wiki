@@ -79,3 +79,7 @@
 * [How do I combine complex polygons?](https://stackoverflow.com/questions/2667748/how-do-i-combine-complex-polygons)
 * [Area of Intersection of Two Rotated Rectangles](https://stackoverflow.com/questions/11670028/area-of-intersection-of-two-rotated-rectangles)
 * [Calculate the area of intersection of two rotated rectangles in python](https://stackoverflow.com/questions/44797713/calculate-the-area-of-intersection-of-two-rotated-rectangles-in-python/45268241)
+
+## line clipping
+* https://en.wikipedia.org/wiki/Line_clipping
+* https://en.wikipedia.org/wiki/Cohen%E2%80%93Sutherland_algorithm
