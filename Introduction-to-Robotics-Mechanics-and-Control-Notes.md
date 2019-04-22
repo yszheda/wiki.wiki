@@ -1,4 +1,4 @@
-# Chap.3
+# Chap.3 Manipulator kinematics
 ## 3.2 Link Description
 * link length
 * link twist
@@ -17,3 +17,9 @@ Cartesian space / task-oriented space / operational space
   * always specified with respect to the wrist frame
 * The goal frame {G}
   * always specified with respect to the station frame
+
+# Chap.4 Inverse manipulator kinematics
+## 4.2 Solvabilty
+* dextrous workspace
+* reachable workspace
+
