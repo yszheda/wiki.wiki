@@ -41,3 +41,9 @@
 * [谷歌大脑科学家亲解 LSTM：一个关于“遗忘”与“记忆”的故事](https://www.leiphone.com/news/201701/UIlrDBnwiqoQUbqB.html)
 * [LSTM模型与前向反向传播算法](http://www.cnblogs.com/pinard/p/6519110.html)
 * https://developer.nvidia.com/discover/lstm
+
+# Faster RCNN
+* [一文读懂Faster RCNN](https://zhuanlan.zhihu.com/p/31426458)
+* [令人拍案称奇的Mask RCNN](https://zhuanlan.zhihu.com/p/37998710)
+
+* [ROI-pooling and ROI-align](https://medium.com/@steve101777/roi-pooling-and-roi-align-dd13bfece1df)
