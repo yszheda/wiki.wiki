@@ -48,3 +48,6 @@
 
 * [ROI-pooling and ROI-align](https://medium.com/@steve101777/roi-pooling-and-roi-align-dd13bfece1df)
 * [Region of interest pooling explained	](https://deepsense.ai/region-of-interest-pooling-explained/)
+* [How does ROTAlign work in Mask-RCNN?](https://www.quora.com/How-does-ROTAlign-work-in-Mask-RCNN)
+* [How to calculate feature map after applying ROI Align, as explained in Mask RCNN Paper?](https://stackoverflow.com/questions/49827532/how-to-calculate-feature-map-after-applying-roi-align-as-explained-in-mask-rcnn)
+* https://github.com/matterport/Mask_RCNN/issues/128
