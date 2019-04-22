@@ -1,2 +1,19 @@
 # Chap.3
-
+## 3.2 Link Description
+* link length
+* link twist
+## 3.3 Link-Connection Description
+### Link parameters
+## 3.5 Manipulator Kinematics
+## 3.6 Actuator Space, Joint Space, and Cartesian Space
+Cartesian space / task-oriented space / operational space
+## 3.8 Frames with Standard Names
+* The base frame {B}
+* The station frame {S}: task frame / world frame / universe frame
+* The wrist frame {W}
+  * origin: wrist of the manipulator
+  * defined related to the base frame
+* The tool frame {T}
+  * always specified with respect to the wrist frame
+* The goal frame {G}
+  * always specified with respect to the station frame
