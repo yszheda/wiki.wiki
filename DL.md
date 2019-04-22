@@ -47,3 +47,4 @@
 * [令人拍案称奇的Mask RCNN](https://zhuanlan.zhihu.com/p/37998710)
 
 * [ROI-pooling and ROI-align](https://medium.com/@steve101777/roi-pooling-and-roi-align-dd13bfece1df)
+* [Region of interest pooling explained	](https://deepsense.ai/region-of-interest-pooling-explained/)
