@@ -23,3 +23,7 @@ Cartesian space / task-oriented space / operational space
 * dextrous workspace
 * reachable workspace
 
+Method of solution
+* closed-form solutions
+* numerical solutions
+
