@@ -4,6 +4,7 @@
 * link twist
 ## 3.3 Link-Connection Description
 ### Link parameters
+Denavit–Hartenberg notation
 ## 3.5 Manipulator Kinematics
 ## 3.6 Actuator Space, Joint Space, and Cartesian Space
 Cartesian space / task-oriented space / operational space
@@ -26,4 +27,7 @@ Cartesian space / task-oriented space / operational space
 Method of solution
 * closed-form solutions
 * numerical solutions
+
+## 4.8 The Standard Frames
+
 
