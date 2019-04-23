@@ -29,5 +29,9 @@ Method of solution
 * numerical solutions
 
 ## 4.8 The Standard Frames
+## 4.10 Repeatability and Accuracy
+* taught point
+* computed point
 
+## 4.11 Computational Considerations
 
