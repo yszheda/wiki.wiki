@@ -20,3 +20,7 @@
 * http://docs.ros.org/kinetic/api/moveit_tutorials/html/doc/ompl_interface/ompl_interface_tutorial.html
 * [Path and motion planning](http://www.coppeliarobotics.com/helpFiles/en/pathAndMotionPlanningModules.htm)
 * http://ompl.kavrakilab.org/planners.html
+
+# zero moment point
+* https://en.wikipedia.org/wiki/Zero_moment_point
+* https://www.quora.com/What-is-the-zero-moment-point
