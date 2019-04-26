@@ -110,6 +110,15 @@ constexpr auto constString = "constString";
 // C++17
 constexpr std::string_view sv = "hello, world";
 ```
+## ODR
+* [Undefined reference error for static constexpr member](https://stackoverflow.com/questions/40690260/undefined-reference-error-for-static-constexpr-member)
+* [use of constexpr in header file](https://stackoverflow.com/questions/50488831/use-of-constexpr-in-header-file)
+* https://isocpp.org/blog/2018/05/quick-q-use-of-constexpr-in-header-file
+* [C++ Linker Error With Class static constexpr](https://stackoverflow.com/questions/8452952/c-linker-error-with-class-static-constexpr/8452990)
+* [static constexpr class members are required to have a definition #788](https://github.com/fmtlib/fmt/issues/788)
+* [constexpr and ODR](https://stackoverflow.com/questions/17139005/constexpr-and-odr)
+* [Linker error for constexpr static member variable in gcc and clang](https://stackoverflow.com/questions/43193749/linker-error-for-constexpr-static-member-variable-in-gcc-and-clang)
+* [Undefined reference error for static constexpr member](https://stackoverflow.com/questions/40690260/undefined-reference-error-for-static-constexpr-member?noredirect=1&lq=1)
 
 # attribute specifier sequence
 * https://en.cppreference.com/w/cpp/language/attributes
