@@ -35,3 +35,15 @@ Method of solution
 
 ## 4.11 Computational Considerations
 
+# Chap.5 Jacobians: velocities and static forces
+## 5.2 Notion for time-varying position and orientation
+* angular velocity vector
+## 5.3 Linear and rotation velocity of rigid bodies
+## 5.4 More on angular velocity
+* angular-velocity matrix (skew-symmetric)
+* angular-velocity vector
+## 5.6 Velocity "propagation" from link to link
+## 5.7 Jacobians
+## 5.8 Singularities
+
+
