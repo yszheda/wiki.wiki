@@ -69,6 +69,12 @@ nvprof --events all --metrics all <your application>
 ## relocation R_X86_64_32 against `.bss' can not be used when making a shared object; recompile with -fPIC
 * https://github.com/nrc-cnrc/EGSnrc/issues/129
 
+* https://github.com/colmap/colmap/issues/186
+```
+# In CMakeLists.txt:
+list(APPEND CUDA_NVCC_FLAGS "--compiler-options -fPIC")
+```
+
 
 
 # `cuobjdump` `nvdisasm` `nvprune`
