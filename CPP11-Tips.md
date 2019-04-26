@@ -111,6 +111,8 @@ constexpr auto constString = "constString";
 constexpr std::string_view sv = "hello, world";
 ```
 ## ODR
+* [The One Definition Rule in C++11 and C++14: Constant Expressions and Inline Functions](https://www.codeproject.com/Articles/762413/The-One-Definition-Rule-in-Cplusplus-and-Cplusplus)
+
 * [Undefined reference error for static constexpr member](https://stackoverflow.com/questions/40690260/undefined-reference-error-for-static-constexpr-member)
 * [use of constexpr in header file](https://stackoverflow.com/questions/50488831/use-of-constexpr-in-header-file)
 * https://isocpp.org/blog/2018/05/quick-q-use-of-constexpr-in-header-file
@@ -119,6 +121,7 @@ constexpr std::string_view sv = "hello, world";
 * [constexpr and ODR](https://stackoverflow.com/questions/17139005/constexpr-and-odr)
 * [Linker error for constexpr static member variable in gcc and clang](https://stackoverflow.com/questions/43193749/linker-error-for-constexpr-static-member-variable-in-gcc-and-clang)
 * [Undefined reference error for static constexpr member](https://stackoverflow.com/questions/40690260/undefined-reference-error-for-static-constexpr-member?noredirect=1&lq=1)
+* [C++ - Breaking The Rules With Inline Variables and Functions](https://pabloariasal.github.io/2019/02/28/cpp-inlining/)
 
 # attribute specifier sequence
 * https://en.cppreference.com/w/cpp/language/attributes
