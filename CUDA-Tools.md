@@ -66,6 +66,9 @@ nvprof --events all --metrics all <your application>
 * [3. Stream synchronization behavior](http://docs.nvidia.com/cuda/cuda-driver-api/stream-sync-behavior.html)
 * [CUDA per-thread and cudnn behaviour](https://devtalk.nvidia.com/default/topic/1023965/cuda-per-thread-and-cudnn-behaviour/)
 
+## relocation R_X86_64_32 against `.bss' can not be used when making a shared object; recompile with -fPIC
+* https://github.com/nrc-cnrc/EGSnrc/issues/129
+
 
 
 # `cuobjdump` `nvdisasm` `nvprune`
