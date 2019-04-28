@@ -108,6 +108,13 @@ make
 * [Debug vs Release in CMAKE](https://stackoverflow.com/questions/7724569/debug-vs-release-in-cmake)
 * [Optimize in CMake by default](https://stackoverflow.com/questions/41361631/optimize-in-cmake-by-default)
 
+* https://devtalk.nvidia.com/default/topic/970117/how-to-using-cmake/
+```
+LIST(APPEND CUDA_NVCC_FLAGS_RELEASE -DNDEBUG )
+LIST(APPEND CUDA_NVCC_FLAGS_RELEASE -O3 )
+LIST(APPEND CUDA_NVCC_FLAGS_RELEASE --use_fast_math )
+```
+* [Building CUDA object files using cmake](https://stackoverflow.com/questions/13073717/building-cuda-object-files-using-cmake)
 
 
 # `LIBRARY_OUTPUT_NAME`
