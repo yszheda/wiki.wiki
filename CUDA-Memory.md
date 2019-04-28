@@ -341,3 +341,8 @@ float data = shared[BaseIndex + s * tid];
 # `cudaMemset`
 * [Is cudaMemset actually "asynchronous"?](https://devtalk.nvidia.com/default/topic/908431/cuda-programming-and-performance/is-cudamemset-actually-quot-asynchronous-quot-/)
 * ["unspecified launch failure" but "No CUDA-MEMCHECK"](https://devtalk.nvidia.com/default/topic/908210/?comment=4772387)
+
+# Memory fence
+* https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#memory-fence-functions
+* [CUDA __threadfence()](https://stackoverflow.com/questions/5232689/cuda-threadfence/5233737#5233737)
+* [cuda threadfence](https://stackoverflow.com/questions/11570789/cuda-threadfence)
