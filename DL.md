@@ -42,7 +42,7 @@
 * [LSTM模型与前向反向传播算法](http://www.cnblogs.com/pinard/p/6519110.html)
 * https://developer.nvidia.com/discover/lstm
 
-# Faster RCNN
+# Object Detection
 * [一文读懂Faster RCNN](https://zhuanlan.zhihu.com/p/31426458)
 * [令人拍案称奇的Mask RCNN](https://zhuanlan.zhihu.com/p/37998710)
 
@@ -56,3 +56,6 @@
 * https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_align_layer.cu
 
 * [Image segmentation with Mask R-CNN](https://medium.com/@jonathan_hui/image-segmentation-with-mask-r-cnn-ebe6d793272)
+
+* https://github.com/facebookresearch/Detectron
+* https://github.com/ShaoqingRen/faster_rcnn
