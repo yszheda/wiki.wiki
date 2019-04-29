@@ -75,6 +75,7 @@ nvprof --events all --metrics all <your application>
 list(APPEND CUDA_NVCC_FLAGS "--compiler-options -fPIC")
 ```
 
+* [“relocation R_X86_64_32S against ” linking Error](https://stackoverflow.com/questions/19768267/relocation-r-x86-64-32s-against-linking-error)
 
 
 # `cuobjdump` `nvdisasm` `nvprune`
