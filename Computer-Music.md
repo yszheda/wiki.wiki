@@ -1,3 +1,5 @@
+* https://magenta.tensorflow.org/performance-rnn
+
 # Wavenet
 * https://deepmind.com/blog/wavenet-generative-model-raw-audio/
 * [WaveNet: Google Assistant’s Voice Synthesizer.](https://towardsdatascience.com/wavenet-google-assistants-voice-synthesizer-a168e9af13b1)
