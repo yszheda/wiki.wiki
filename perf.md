@@ -13,6 +13,8 @@ sudo sh -c 'echo 1 >/proc/sys/kernel/perf_event_paranoid'
 sudo sh -c 'echo kernel.perf_event_paranoid=1 > /etc/sysctl.d/local.conf'
 ```
 
+* [What restriction is perf_event_paranoid == 1 actually putting on x86 perf?](https://stackoverflow.com/questions/51911368/what-restriction-is-perf-event-paranoid-1-actually-putting-on-x86-perf)
+
 # `--per-thread`
 * [perf stat: Introduce --per-thread option](https://lwn.net/Articles/649001/)
 
