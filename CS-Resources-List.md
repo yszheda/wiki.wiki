@@ -11,3 +11,5 @@
 
 * [Taiwan Linux Kernel Hackers](https://www.youtube.com/channel/UCzv1VG_o1MoQCA1G0uixMaA)
 * https://groups.google.com/forum/#!forum/tw-linux-kernel-hacker
+
+* http://home.elka.pw.edu.pl/~ptrojane/books/
