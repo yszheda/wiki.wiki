@@ -59,3 +59,9 @@
 
 * https://github.com/facebookresearch/Detectron
 * https://github.com/ShaoqingRen/faster_rcnn
+
+## RROI
+* [Intersection between a side of rotated rectangle and axis](https://math.stackexchange.com/questions/1449352/intersection-between-a-side-of-rotated-rectangle-and-axis?newreg=2175039a2c024566b068864fd6a25415)
+* [Approximate area of overlap of two rotated rectangles](https://math.stackexchange.com/questions/1793138/approximate-area-of-overlap-of-two-rotated-rectangles/2367594)
+* [Detect if point is within rotated rectangles bounds](https://math.stackexchange.com/questions/1805724/detect-if-point-is-within-rotated-rectangles-bounds)
+* [How do I efficiently check if a point is inside a rotated rectangle?](https://gamedev.stackexchange.com/questions/110229/how-do-i-efficiently-check-if-a-point-is-inside-a-rotated-rectangle)
