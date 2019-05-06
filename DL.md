@@ -60,5 +60,6 @@
 * https://github.com/facebookresearch/Detectron
 * https://github.com/ShaoqingRen/faster_rcnn
 
-
-
+## smooth L1 loss
+* [损失函数：L1 loss, L2 loss, smooth L1 loss](https://zhuanlan.zhihu.com/p/48426076)
+* [请问faster rcnn和ssd 中为什么用smooth l1 loss，和l2有什么区别？](https://www.zhihu.com/question/58200555)
