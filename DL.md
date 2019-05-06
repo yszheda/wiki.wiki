@@ -65,3 +65,6 @@
 * [Approximate area of overlap of two rotated rectangles](https://math.stackexchange.com/questions/1793138/approximate-area-of-overlap-of-two-rotated-rectangles/2367594)
 * [Detect if point is within rotated rectangles bounds](https://math.stackexchange.com/questions/1805724/detect-if-point-is-within-rotated-rectangles-bounds)
 * [How do I efficiently check if a point is inside a rotated rectangle?](https://gamedev.stackexchange.com/questions/110229/how-do-i-efficiently-check-if-a-point-is-inside-a-rotated-rectangle)
+
+* https://www.hackerearth.com/zh/practice/math/geometry/line-sweep-technique/tutorial/
+* https://www.hackerearth.com/zh/practice/notes/computational-geometry-i-1/
