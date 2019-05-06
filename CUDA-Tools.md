@@ -77,6 +77,10 @@ list(APPEND CUDA_NVCC_FLAGS "--compiler-options -fPIC")
 
 * [“relocation R_X86_64_32S against ” linking Error](https://stackoverflow.com/questions/19768267/relocation-r-x86-64-32s-against-linking-error)
 
+## maxrregcount
+* [慎用 maxrregcount](https://www.cnblogs.com/xingzifei/p/7482454.html)
+* [Limiting register usage in CUDA: __launch_bounds__ vs maxrregcount](https://stackoverflow.com/questions/44704506/limiting-register-usage-in-cuda-launch-bounds-vs-maxrregcount)
+
 
 # `cuobjdump` `nvdisasm` `nvprune`
 * https://docs.nvidia.com/cuda/cuda-binary-utilities/index.html
