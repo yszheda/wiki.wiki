@@ -13,6 +13,9 @@
 
 ### 3.3 Screws: a geometric description of twists
 
+* pitch of the screw: the ratio of translation to rotation
+
+
 ## 4 Velocity of a Rigid Body
 
 # Chapter 3. Manipulator Kinematics
