@@ -1,4 +1,10 @@
 # Chapter 2. Rigid Body Motion
+
+* _screw motion_: a rigid body can be moved from any one position to any other by a movement consisting of rotation about a straight line followed by translation parallel to that line.
+* _twist_
+* _wrench_: Poinsot is credited with the discovery that any system of forces acting on a rigid body can be replaced by a single force applied along a line, combined with a torque about that same line.
+
+
 ## 2 Rotational Motion in R^3
 
 * [Rodrigues' formula](https://en.wikipedia.org/wiki/Rodrigues%27_formula)
