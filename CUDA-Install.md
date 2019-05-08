@@ -137,3 +137,6 @@ sudo update-alternatives --config gcc
 
 ### gentoo
 * [Real Time preemption patched kernel and NVIDIA drivers](https://forums.gentoo.org/viewtopic-t-814331-start-0.html)
+
+### apollo
+* https://github.com/ApolloAuto/apollo-kernel
