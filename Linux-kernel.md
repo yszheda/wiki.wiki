@@ -86,6 +86,12 @@
 * [Linux graphic subsystem(2)_DRI介绍](http://www.wowotech.net/linux_kenrel/dri_overview.html)
 
 
+# PREEMPT_RT
+* [[!] A realtime preemption overview](https://lwn.net/Articles/146861/)
+* https://rt.wiki.kernel.org/index.php/Frequently_Asked_Questions
+
+
+
 # clean linux kernel
 ## Ubuntu
 * [ubuntu清除多余内核](http://www.cnblogs.com/xiangzi888/archive/2012/03/18/2404926.html)
