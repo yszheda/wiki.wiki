@@ -116,12 +116,18 @@ sudo update-alternatives --config gcc
 
 * https://devtalk.nvidia.com/default/topic/1045608/jetson-agx-xavier/xavier-preempt-rt-patch/
 * https://devtalk.nvidia.com/default/topic/777636/simply-impossible-to-use-an-nvidia-card-on-a-real-time-kernel-no-musician-can-use-nvidia-/
+* https://devtalk.nvidia.com/default/topic/1042378/jetson-agx-xavier/preempt-rt-patch-on-jetson-kernel/
 
 * [HOWTO setup Linux with PREEMPT_RT properly](https://wiki.linuxfoundation.org/realtime/documentation/howto/applications/preemptrt_setup)
 * [HOWTO build a simple RT application](https://wiki.linuxfoundation.org/realtime/documentation/howto/applications/application_base)
 * [Scheduling - Policy and Priority](https://wiki.linuxfoundation.org/realtime/documentation/technical_basics/sched_policy_prio/start)
 * [Memory for Real-time Applications](https://wiki.linuxfoundation.org/realtime/documentation/howto/applications/memory#memory_locking)
 
+* https://github.com/manjaro/packages-community/issues/367
+
 ### archlinux
 * https://aur.archlinux.org/packages/linux-rt/
 * https://aur.archlinux.org/packages/nvidia-rt/
+* [[RESOLVED] linux-rt > linux-rt-lts > nvidia-rt > nvidia-rt-lts](https://bbs.archlinux.org/viewtopic.php?id=226516)
+* [nvidia-dkms not working along with linux-rt](https://bbs.archlinux.org/viewtopic.php?id=222958)
+* [linux-rt and NVIDIA](https://bbs.archlinux.org/viewtopic.php?id=135164)
