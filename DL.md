@@ -52,7 +52,10 @@
 * [How to calculate feature map after applying ROI Align, as explained in Mask RCNN Paper?](https://stackoverflow.com/questions/49827532/how-to-calculate-feature-map-after-applying-roi-align-as-explained-in-mask-rcnn)
 * https://github.com/matterport/Mask_RCNN/issues/128
 
+## RROI Pooling
 * https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_pooling_layer.cpp
+* https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_pooling_layer.cu
+## RROI Align
 * https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_align_layer.cu
 
 * [Image segmentation with Mask R-CNN](https://medium.com/@jonathan_hui/image-segmentation-with-mask-r-cnn-ebe6d793272)
