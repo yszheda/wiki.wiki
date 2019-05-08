@@ -83,10 +83,12 @@ Quick Quiz 7.18: Does it ever make sense to have an exclusive lock acquisition i
 
 
 
+
 # Chapter 8. Data Ownership
 
 
-
+# Chapter 9. Deferred Processing
+## 9.2 Reference Counting
 
 
 
