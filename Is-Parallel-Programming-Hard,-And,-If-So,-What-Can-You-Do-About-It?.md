@@ -1,3 +1,7 @@
+# Chapter 4. Tools of the Trade
+
+
+
 # Chapter 7. Locking
 
 ## 7.1 Staying Alive
