@@ -89,7 +89,7 @@
 # PREEMPT_RT
 * [[!] A realtime preemption overview](https://lwn.net/Articles/146861/)
 * https://rt.wiki.kernel.org/index.php/Frequently_Asked_Questions
-
+* https://rt.wiki.kernel.org/index.php/Publications
 
 
 # clean linux kernel
