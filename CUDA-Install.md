@@ -100,17 +100,22 @@ sudo update-alternatives --config gcc
 
 * [[!] Real Time Kernel On Nvidia Jetson TX2](http://www.numerickly.com/2018/12/30/real-time-kernel-on-nvidia-jetson-tx2/)
 * [[!] Building a real-time kernel for the Nvidia Jetson TK1](https://www.jann.cc/2015/05/18/peempt_rt_for_the_nvidia_jetson_tk1.html)
+* [Realtime Preemption](https://elinux.org/Realtime_Preemption)
+* [Real-time GPU computing with RT PREEMPT](https://elinux.org/Real-time_GPU_computing_with_RT_PREEMPT)
 
 * https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=883793
 
 * https://www.concurrent-rt.com/products/gpu-workbench/
 * https://rt.wiki.kernel.org/index.php/RT_NvidiaGraphicsDriver
+* https://www.cs.unc.edu/~anderson/projects/rtgpu.html
+
 * https://github.com/ApolloAuto/apollo/issues/1872
 * [ubuntu14.04下安装apollo-kernel和N卡驱动.md](https://note.youdao.com/ynoteshare1/index.html?id=f1f44a10594d9134281b917e3923a3e4&type=note#/)
 * [Nvidia 340.107 and real-time kernel](https://www.linuxquestions.org/questions/slackware-14/nvidia-340-107-and-real-time-kernel-4175645485/)
 * [the better distro kernel](https://liquorix.net/)
 * [Linux realtime kernel + NVIDIA drivers](https://forum.level1techs.com/t/linux-realtime-kernel-nvidia-drivers/137427)
 * [Problem installing Nvidia driver on a real time kernel](https://forum.linuxcnc.org/38-general-linuxcnc-questions/36176-problem-installing-nvidia-driver-on-a-real-time-kernel)
+* https://www.quora.com/Is-anyone-using-GPUs-for-real-time-computer-vision-or-image-processing
 
 * [NVidia Driver 295.20 and the RT-Preempt Patch](http://www.clemensrabe.com/linux/nvidia-driver-295-20-and-the-rt-preempt-patch)
 
