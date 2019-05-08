@@ -145,3 +145,6 @@ sudo update-alternatives --config gcc
 
 ### apollo
 * https://github.com/ApolloAuto/apollo-kernel
+
+* https://github.com/torvalds/linux/blob/master/kernel/sched/sched.h
+* https://github.com/torvalds/linux/blob/master/kernel/sched/completion.c
