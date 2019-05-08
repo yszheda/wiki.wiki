@@ -101,6 +101,7 @@ sudo update-alternatives --config gcc
 * [[!] Real Time Kernel On Nvidia Jetson TX2](http://www.numerickly.com/2018/12/30/real-time-kernel-on-nvidia-jetson-tx2/)
 * [[!] Building a real-time kernel for the Nvidia Jetson TK1](https://www.jann.cc/2015/05/18/peempt_rt_for_the_nvidia_jetson_tk1.html)
 
+* https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=883793
 
 * https://www.concurrent-rt.com/products/gpu-workbench/
 * https://rt.wiki.kernel.org/index.php/RT_NvidiaGraphicsDriver
@@ -111,5 +112,16 @@ sudo update-alternatives --config gcc
 * [Linux realtime kernel + NVIDIA drivers](https://forum.level1techs.com/t/linux-realtime-kernel-nvidia-drivers/137427)
 * [Problem installing Nvidia driver on a real time kernel](https://forum.linuxcnc.org/38-general-linuxcnc-questions/36176-problem-installing-nvidia-driver-on-a-real-time-kernel)
 
+* [NVidia Driver 295.20 and the RT-Preempt Patch](http://www.clemensrabe.com/linux/nvidia-driver-295-20-and-the-rt-preempt-patch)
 
+* https://devtalk.nvidia.com/default/topic/1045608/jetson-agx-xavier/xavier-preempt-rt-patch/
+* https://devtalk.nvidia.com/default/topic/777636/simply-impossible-to-use-an-nvidia-card-on-a-real-time-kernel-no-musician-can-use-nvidia-/
 
+* [HOWTO setup Linux with PREEMPT_RT properly](https://wiki.linuxfoundation.org/realtime/documentation/howto/applications/preemptrt_setup)
+* [HOWTO build a simple RT application](https://wiki.linuxfoundation.org/realtime/documentation/howto/applications/application_base)
+* [Scheduling - Policy and Priority](https://wiki.linuxfoundation.org/realtime/documentation/technical_basics/sched_policy_prio/start)
+* [Memory for Real-time Applications](https://wiki.linuxfoundation.org/realtime/documentation/howto/applications/memory#memory_locking)
+
+### archlinux
+* https://aur.archlinux.org/packages/linux-rt/
+* https://aur.archlinux.org/packages/nvidia-rt/
