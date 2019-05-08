@@ -1,4 +1,7 @@
 ## Chapter 3 A Math and Geometry Primer
+### 3.4 Barycentric Coordinates
+* barycentric coordinates are also called areal coordinates
+
 ### 3.8 Polyhedra
 * **simplex**
 * * A d-simplex is the convex hull of d+1 affinely independent points in d-dimensional space.
