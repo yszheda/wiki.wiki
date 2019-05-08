@@ -124,16 +124,16 @@ sudo update-alternatives --config gcc
 * [Scheduling - Policy and Priority](https://wiki.linuxfoundation.org/realtime/documentation/technical_basics/sched_policy_prio/start)
 * [Memory for Real-time Applications](https://wiki.linuxfoundation.org/realtime/documentation/howto/applications/memory#memory_locking)
 
-### manjaro
-
-* https://github.com/manjaro/packages-community/issues/367
-
 ### archlinux
 * https://aur.archlinux.org/packages/linux-rt/
 * https://aur.archlinux.org/packages/nvidia-rt/
 * [[RESOLVED] linux-rt > linux-rt-lts > nvidia-rt > nvidia-rt-lts](https://bbs.archlinux.org/viewtopic.php?id=226516)
 * [nvidia-dkms not working along with linux-rt](https://bbs.archlinux.org/viewtopic.php?id=222958)
 * [linux-rt and NVIDIA](https://bbs.archlinux.org/viewtopic.php?id=135164)
+
+### manjaro
+* https://github.com/manjaro/packages-community/issues/367
+* https://github.com/manjaro/packages-community/issues/195
 
 ### gentoo
 * [Real Time preemption patched kernel and NVIDIA drivers](https://forums.gentoo.org/viewtopic-t-814331-start-0.html)
