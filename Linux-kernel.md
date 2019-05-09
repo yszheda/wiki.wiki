@@ -92,8 +92,9 @@
 * [Linux graphic subsytem(1)_概述](http://www.wowotech.net/graphic_subsystem/graphic_subsystem_overview.html)
 * [Linux graphic subsystem(2)_DRI介绍](http://www.wowotech.net/linux_kenrel/dri_overview.html)
 
-
-# PREEMPT_RT
+# realtime
+* https://www.litmus-rt.org/
+## PREEMPT_RT
 * [[!] A realtime preemption overview](https://lwn.net/Articles/146861/)
 * https://rt.wiki.kernel.org/index.php/Frequently_Asked_Questions
 * https://rt.wiki.kernel.org/index.php/Publications
