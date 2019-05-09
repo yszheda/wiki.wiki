@@ -1,5 +1,25 @@
 # Chapter 4. Tools of the Trade
 
+# Chapter 6. Partitioning and Synchronization Design
+
+## 6.2 Design Criteria
+* Speedup
+* Contention
+* Work-to-Synchronization Ratio
+* Read-to-Write Ratio
+* Complexity
+
+1. The less time a program spends in critical sections, the greater the potential speedup.
+
+2. Contention effects will consume the excess CPU and/or wallclock time should the actual speedup be less than the number of available CPUs.
+
+3. If the available synchronization primitives have high overhead compared to the critical sections that they guard, the best way to improve speedup is to reduce the number of times that the primitives are invoked (perhaps by batching critical sections, using data ownership, using asymmetric primitives, or by moving toward a more coarse-grained design such as code locking).
+
+4. If the critical sections have high overhead compared to the primitives guarding them, the best way to improve speedup is to increase parallelism by moving to reader/writer locking, data locking, asymmetric, or data ownership.
+
+5. If the critical sections have high overhead compared to the primitives guarding them and the data structure being guarded is read much more often than modified, the best way to increase parallelism is to move to reader/writer locking or asymmetric primitives.
+
+6. Many changes that improve SMP performance, for example, reducing lock contention, also improve real-time latencies
 
 
 # Chapter 7. Locking
