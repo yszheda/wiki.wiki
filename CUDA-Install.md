@@ -124,6 +124,11 @@ sudo update-alternatives --config gcc
 * https://devtalk.nvidia.com/default/topic/1042378/jetson-agx-xavier/preempt-rt-patch-on-jetson-kernel/
 * https://devtalk.nvidia.com/default/topic/1030560/jetson-tx2/how-can-i-take-a-preempt_rt-patch-to-kernel-on-tx2-/
 
+
+* https://github.com/christianjann/L4T_PREEMPT_RT
+* https://github.com/kozyilmaz/nvidia-jetson-rt
+
+
 * [HOWTO setup Linux with PREEMPT_RT properly](https://wiki.linuxfoundation.org/realtime/documentation/howto/applications/preemptrt_setup)
 * [HOWTO build a simple RT application](https://wiki.linuxfoundation.org/realtime/documentation/howto/applications/application_base)
 * [Scheduling - Policy and Priority](https://wiki.linuxfoundation.org/realtime/documentation/technical_basics/sched_policy_prio/start)
