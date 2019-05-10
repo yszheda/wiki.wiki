@@ -31,3 +31,6 @@
 ### 2.2 The product of exponentials formula
 * reference configuration
 
+### 2.3 Parameterization of manipulators via twists
+
+Relationship with Denavit-Hartenberg parameters
