@@ -34,3 +34,10 @@
 ### 2.3 Parameterization of manipulators via twists
 
 Relationship with Denavit-Hartenberg parameters
+
+### 2.4 Manipulator workspace
+The workspace of a manipulator is defined as the set of all end-effector configurations which can be reached by some choice of joint angles.
+
+* _complete workspace_
+* _reachable workspace_ (the set of positions (in R^3) which can be reached by some choice of joint angles.)
+* _dextrous workspace_
