@@ -1,3 +1,37 @@
+# Chap. 5 Memory
+
+### 5.2.11 Atomic Operations
+
+```
+class cudaSpinlock {
+  public:
+    cudaSpinlock(int *p);
+    void acquire();
+    void release();
+  private:
+    int *m_p;
+};
+
+inline __device__
+cudaSpinlock::cudaSpinlock(int *p)
+{
+  m_p = p;
+}
+
+inline __device__ void
+cudaSpinlock::acquire()
+{
+  while (atomicCAS(m_p, 0, 1));
+}
+
+inline __device__ void
+cudaSpinlock::release()
+{
+  atomicExch(m_p, 0);
+}
+```
+
+
 # Chap. 8 Streaming Multiprocessors
 ## 8.1 Memory
 ### 8.1.3 Global Memory
