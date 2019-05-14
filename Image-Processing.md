@@ -63,6 +63,7 @@
 * https://github.com/jeetkanjani7/Parallel_NMS/blob/master/GPU/nms.cu
 * https://github.com/rbgirshick/py-faster-rcnn/blob/master/lib/nms/nms_kernel.cu
 * https://github.com/dssa56/projects/tree/master/nms
+* https://github.com/gdlg/pytorch_nms/blob/master/nms_kernel.cu
 
 * https://github.com/tensorflow/tensorflow/issues/7511
 * [NVIDIA CUDA, GPU Computing, and Parallelized Computer Vision Algorithms](https://blog.kevinlin.info/nvidia-cuda-gpu-computing-and-computer-vision/)
@@ -71,6 +72,8 @@
 * https://github.com/pytorch/vision/issues/392
 * https://github.com/pytorch/vision/pull/826
 * https://github.com/pytorch/pytorch/pull/5404
+
+* [Non-maximal suppression, global vs shared memory](https://devtalk.nvidia.com/default/topic/400272/non-maximal-suppression-global-vs-shared-memory/)
 
 # opencv resize
 * https://en.wikipedia.org/wiki/Bilinear_interpolation
