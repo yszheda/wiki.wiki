@@ -6,6 +6,16 @@
 # Environment Setup
 * [GPU深度学习环境搭建之软件篇](https://zhuanlan.zhihu.com/p/26393710)
 
+# 算力 FLOPS
+* [FLOPS与GOPS：各平台及神经网络算力算量调研](https://www.twblogs.net/a/5c2e0023bd9eee35b21c47aa/zh-cn)
+* [玩转 FLOPS – ARM 如何测量 GPU 计算性能](https://community.arm.com/cn/b/blog/posts/flops-arm-gpu)
+* [how to calculate a net's FLOPs in CNN](https://stackoverflow.com/questions/43490555/how-to-calculate-a-nets-flops-in-cnn)
+* https://github.com/Lyken17/pytorch-OpCounter
+* https://github.com/1adrianb/pytorch-estimate-flops
+* [How to understand / calculate FLOPs of the neural network model?](https://stats.stackexchange.com/questions/291843/how-to-understand-calculate-flops-of-the-neural-network-model)
+
+
+
 # Mobile
 * [F-CNN：用FPGA框架训练卷积神经网络](http://www.ssdfans.com/?p=6171)
 
