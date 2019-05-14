@@ -1,3 +1,15 @@
+# Chap. 8 Streaming Multiprocessors
+## 8.1 Memory
+### 8.1.3 Global Memory
+
+> Because atomic operations are implemented using hardware in the GPU’s integrated memory controller, they do not work across the PCI Express bus and thus do not work correctly on device memory pointers that correspond to host memory or peer memory.
+
+### 8.1.5 Shared Memory
+#### Atomics in Shared Memory
+LDSLK (load shared with lock) instruction
+
+
+
 # Chap. 12 Reduction
 ## Overview
 ## Two-Pass Reduction
