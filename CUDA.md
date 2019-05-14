@@ -120,6 +120,12 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 
 * [How to use atomicCAS for multiple variables with conditionals in CUDA](https://stackoverflow.com/questions/19363066/how-to-use-atomiccas-for-multiple-variables-with-conditionals-in-cuda)
 
+
+
+* [CUDA atomic operation performance in different scenarios](https://stackoverflow.com/questions/22367238/cuda-atomic-operation-performance-in-different-scenarios)
+* [Worse atomic performance in shared than global memory](https://devtalk.nvidia.com/default/topic/1020637/worse-atomic-performance-in-shared-than-global-memory/)
+* [How much faster are atomicAdd() operations to __shared__ on SM >= 5X?](https://devtalk.nvidia.com/default/topic/1025528/how-much-faster-are-atomicadd-operations-to-__shared__-on-sm-gt-5x-/)
+
 # Mutex / Lock
 * [Cuda atomics change flag](https://stackoverflow.com/questions/18963293/cuda-atomics-change-flag/)
 * [Try to use lock and unlock in CUDA](https://devtalk.nvidia.com/default/topic/1014009/cuda-programming-and-performance/try-to-use-lock-and-unlock-in-cuda/)
