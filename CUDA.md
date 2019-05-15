@@ -197,6 +197,11 @@ block size超过限制大小
 
 ## misaligned address
 * https://stackoverflow.com/questions/37323053/misaligned-address-in-cuda
+* https://stackoverflow.com/questions/12778949/cuda-memory-alignment
+* https://en.cppreference.com/w/cpp/language/alignas
+* [CUDA Runtime API error 74: misaligned address](https://devtalk.nvidia.com/default/topic/975906/cuda-runtime-api-error-74-misaligned-address/)
+
+
 
 ## error : argument of type "cudaStream_t" is incompatible with parameter of type "size_t"
 ```
