@@ -191,6 +191,15 @@ void __syncwarp(unsigned mask=0xffffffff);
 
 > The `__syncwarp()` primitive causes the executing thread to wait until all threads specified in mask have executed a `__syncwarp()` (with the same mask) before resuming execution. It also provides a memory fence to allow threads to communicate via memory before and after calling the primitive.
 
+> Make sure that `__syncwarp()` separates shared memory reads and writes to avoid race conditions. 
+
+## Opportunistic Warp-level Programming
+
+## Implicit Warp-Synchronous Programming is Unsafe
+
+## Update Legacy Warp-Level Programming
+
+
 
 
 -----
