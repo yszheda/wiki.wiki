@@ -46,3 +46,8 @@
 
 ## udev
 * [Allow non-root user to read/write /dev files](https://unix.stackexchange.com/questions/111593/allow-non-root-user-to-read-write-dev-files)
+
+
+# NVMe
+* https://en.wikipedia.org/wiki/NVM_Express
+* [NVMe (non-volatile memory express)](https://searchstorage.techtarget.com/definition/NVMe-non-volatile-memory-express)
