@@ -158,6 +158,105 @@ for (int i = 0; i < 4; ++i) u.a[i] = ...;
 * [Worse atomic performance in shared than global memory](https://devtalk.nvidia.com/default/topic/1020637/worse-atomic-performance-in-shared-than-global-memory/)
 * [How much faster are atomicAdd() operations to __shared__ on SM >= 5X?](https://devtalk.nvidia.com/default/topic/1025528/how-much-faster-are-atomicadd-operations-to-__shared__-on-sm-gt-5x-/)
 
+# Warp-level Primitives
+* https://docs.nvidia.com/cuda/cuda-c-programming-guide/#warp-vote-functions
+* https://docs.nvidia.com/cuda/cuda-c-programming-guide/#warp-shuffle-functions
+
+-----
+
+* [Using CUDA Warp-Level Primitives](https://devblogs.nvidia.com/using-cuda-warp-level-primitives/)
+
+* In a SIMD architecture, each instruction applies the same operation in parallel across many data elements. SIMD is typically implemented using processors with vector registers and execution units; a scalar thread issues vector instructions that execute in SIMD fashion.
+* In a SIMT architecture, rather than a single thread issuing vector instructions applied to data vectors, multiple threads issue common instructions to arbitrary data.
+
+```
+#define FULL_MASK 0xffffffff
+for (int offset = 16; offset > 0; offset /= 2)
+    val += __shfl_down_sync(FULL_MASK, val, offset);
+```
+
+> For a thread at lane **X** in the warp, `__shfl_down_sync(FULL_MASK, val, offset)` gets the value of the `val` variable from the thread at lane **X+offset** of the same warp.
+
+## Synchronized Data Exchange
+
+## Active Mask Query
+
+`__activemask()`
+
+## Warp Synchronization
+
+```
+void __syncwarp(unsigned mask=0xffffffff);
+```
+
+> The `__syncwarp()` primitive causes the executing thread to wait until all threads specified in mask have executed a `__syncwarp()` (with the same mask) before resuming execution. It also provides a memory fence to allow threads to communicate via memory before and after calling the primitive.
+
+
+
+-----
+
+# Cooperative Groups
+
+-----
+
+* https://docs.nvidia.com/cuda/cuda-c-programming-guide/#cooperative-groups
+
+C.2.4. Coalesced Groups
+
+> In CUDA’s SIMT architecture, at the hardware level the multiprocessor executes threads in groups of 32 called warps. If there exists a data-dependent conditional branch in the application code such that threads within a warp diverge, then the warp serially executes each branch disabling threads not on that path. The threads that remain active on the path are referred to as coalesced.
+
+C.2.5.1. Discovery Pattern
+
+```
+{
+    unsigned int writemask = __activemask();
+    unsigned int total = __popc(writemask);
+    unsigned int prefix = __popc(writemask & __lanemask_lt());
+    // Find the lowest-numbered active lane
+    int elected_lane = __ffs(writemask) - 1;
+    int base_offset = 0;
+    if (prefix == 0) {
+        base_offset = atomicAdd(p, total);
+    }
+    base_offset = __shfl_sync(writemask, base_offset, elected_lane);
+    int thread_offset = prefix + base_offset;
+    return thread_offset;
+}
+```
+
+```
+{
+    cg::coalesced_group g = cg::coalesced_threads();
+    int prev;
+    if (g.thread_rank() == 0) {
+        prev = atomicAdd(p, g.size());
+    }
+    prev = g.thread_rank() + g.shfl(prev, 0);
+    return prev;
+}
+```
+
+
+-----
+
+* [CUDA 9 Features Revealed: Volta, Cooperative Groups and More](https://devblogs.nvidia.com/cuda-9-features-revealed/)
+
+-----
+
+* [Cooperative Groups: Flexible CUDA Thread Programming](https://devblogs.nvidia.com/cooperative-groups/)
+
+## Discovering Thread Concurrency
+
+```
+coalesced_group active = coalesced_threads();
+```
+
+> Keep in mind that since threads from different warps are never coalesced, the largest group that `coalesced_threads()` can return is a full warp.
+
+
+-----
+
+
 # Mutex / Lock
 * [Cuda atomics change flag](https://stackoverflow.com/questions/18963293/cuda-atomics-change-flag/)
 * [Try to use lock and unlock in CUDA](https://devtalk.nvidia.com/default/topic/1014009/cuda-programming-and-performance/try-to-use-lock-and-unlock-in-cuda/)
