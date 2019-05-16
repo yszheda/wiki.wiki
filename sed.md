@@ -12,3 +12,6 @@ sed 's/[^"]*"\([^"]*\).*/\1/'
 # remove std::cout log
 find -type f -exec sed -i '/cout/d' {} \;
 ```
+
+# delimiter `#`
+* [Vim tip: Stop escaping slashes](https://monoinfinito.wordpress.com/2015/05/07/vim-tip-stop-escaping-slashes/)
