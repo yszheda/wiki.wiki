@@ -111,6 +111,9 @@ IMPORTANT!
 # `-Wl,--no-undefined` / `-Wl,-z,defs`
 * [Recommended compiler and linker flags for GCC](https://developers.redhat.com/blog/2018/03/21/compiler-and-linker-flags-gcc/)
 
+# `-Wpedantic`
+* https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html
+
 
 ## Trouble-shooting: undefined reference
 * https://bugs.gentoo.org/234710
