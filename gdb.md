@@ -205,3 +205,10 @@ echo 0 | sudo tee /proc/sys/kernel/yama/ptrace_scope
 
 ## Dwarf Error: wrong version in compilation unit header (is 0, should be 2, 3, or 4)
 * [Dwarf Error: wrong version in compilation unit header (is 4, should be 2)](https://stackoverflow.com/questions/11671009/dwarf-error-wrong-version-in-compilation-unit-header-is-4-should-be-2)
+
+## This package should not be accessible on Python 3
+* ["https://stackoverflow.com/questions/42214414/this-package-should-not-be-accessible-on-python-3-when-running-python3](https://stackoverflow.com/questions/42214414/this-package-should-not-be-accessible-on-python-3-when-running-python3)
+
+```
+unset PYTHONPATH
+```
