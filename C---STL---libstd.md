@@ -190,6 +190,11 @@ std::unordered_map<MyEnum, int, EnumClassHash> myMap;
 * [Using an object reference as a key in std::unordered_map](https://stackoverflow.com/questions/10703852/using-an-object-reference-as-a-key-in-stdunordered-map)
 * [unordered_map with reference as value](https://stackoverflow.com/questions/24719044/unordered-map-with-reference-as-value)
 
+## `std::multimap`
+* https://en.cppreference.com/w/cpp/container/multimap
+* https://en.cppreference.com/w/cpp/container/multimap/equal_range
+* [Which One Is Better: Map of Vectors, or Multimap?](https://www.fluentcpp.com/2018/04/10/maps-vectors-multimap/)
+
 
 ## `std::queue`
 * [is std::queue thread safe with producer and multiple consumers](https://stackoverflow.com/questions/21302142/is-stdqueue-thread-safe-with-producer-and-multiple-consumers)
