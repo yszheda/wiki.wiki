@@ -194,7 +194,8 @@ std::unordered_map<MyEnum, int, EnumClassHash> myMap;
 * https://en.cppreference.com/w/cpp/container/multimap
 * https://en.cppreference.com/w/cpp/container/multimap/equal_range
 * [Which One Is Better: Map of Vectors, or Multimap?](https://www.fluentcpp.com/2018/04/10/maps-vectors-multimap/)
-
+* [Finding all values for a key in multimap using equals_range – Example](https://thispointer.com/finding-all-values-for-a-key-in-multimap-using-equals_range-example/)
+* [which element will be returned from std::multimap::find?](https://stackoverflow.com/questions/21111951/which-element-will-be-returned-from-stdmultimapfind)
 
 ## `std::queue`
 * [is std::queue thread safe with producer and multiple consumers](https://stackoverflow.com/questions/21302142/is-stdqueue-thread-safe-with-producer-and-multiple-consumers)
