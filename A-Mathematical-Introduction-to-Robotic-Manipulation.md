@@ -5,7 +5,7 @@
 * _wrench_: Poinsot is credited with the discovery that any system of forces acting on a rigid body can be replaced by a single force applied along a line, combined with a torque about that same line.
 
 
-## 2 Rotational Motion in R^3
+## 2 Rotational Motion in R<sup>3<\sup>
 
 * [Rodrigues' formula](https://en.wikipedia.org/wiki/Rodrigues%27_formula)
 
@@ -39,5 +39,5 @@ Relationship with Denavit-Hartenberg parameters
 The workspace of a manipulator is defined as the set of all end-effector configurations which can be reached by some choice of joint angles.
 
 * _complete workspace_
-* _reachable workspace_ (the set of positions (in R^3) which can be reached by some choice of joint angles.)
+* _reachable workspace_ (the set of positions (in R<sup>3</sup>) which can be reached by some choice of joint angles.)
 * _dextrous workspace_
