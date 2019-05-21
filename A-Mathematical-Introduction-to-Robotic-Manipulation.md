@@ -5,7 +5,7 @@
 * _wrench_: Poinsot is credited with the discovery that any system of forces acting on a rigid body can be replaced by a single force applied along a line, combined with a torque about that same line.
 
 
-## 2 Rotational Motion in R<sup>3<\sup>
+## 2 Rotational Motion in R<sup>3</sup>
 
 * [Rodrigues' formula](https://en.wikipedia.org/wiki/Rodrigues%27_formula)
 
@@ -23,7 +23,7 @@
 ### 2.1 Problem statement
 
 * joint space Q
-  * The joint space of a manipulator with `p` revolute joints and `r` prismatic joints is `Q = T^p × R^r` and has `p + r` degrees of freedom.
+  * The joint space of a manipulator with `p` revolute joints and `r` prismatic joints is  Q = T<suo>p</sup> × R<sup>r</sup> and has `p + r` degrees of freedom.
 
 * base frame
 * tool frame
