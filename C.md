@@ -18,3 +18,5 @@
 # Exception
 * [C++ exception handling internals](https://monoinfinito.wordpress.com/series/exception-handling-in-c/)
 * https://github.com/nicolasbrailo/cpp_exception_handling_abi
+
+* [CFI support for GNU assembler (GAS)](http://www.logix.cz/michal/devel/gas-cfi/)
