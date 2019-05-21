@@ -40,7 +40,6 @@
 >  * Unwind will iterate the stack again, calling the personality function with the action _UA_CLEANUP_PHASE.
 >  * The personality function will check if it can handle the current exception again:
 >  * If this frame can’t handle the exception it will then run a cleanup function described by the LSDA and tell Unwind to continue with the next frame (this is actually a very important step: the cleanup function will run the destructor of all the objects allocated in this stack frame!)
-
 >  * If this frame can handle the exception, don’t run any cleanup code: tell Unwind we want to resume execution on this landing pad.
 
 
