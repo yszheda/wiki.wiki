@@ -23,7 +23,7 @@
 ### 2.1 Problem statement
 
 * joint space Q
-  * The joint space of a manipulator with `p` revolute joints and `r` prismatic joints is  Q = T<suo>p</sup> × R<sup>r</sup> and has `p + r` degrees of freedom.
+  * The joint space of a manipulator with `p` revolute joints and `r` prismatic joints is  Q = T<sup>p</sup> × R<sup>r</sup> and has `p + r` degrees of freedom.
 
 * base frame
 * tool frame
