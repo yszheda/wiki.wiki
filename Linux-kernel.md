@@ -100,11 +100,17 @@
 * https://rt.wiki.kernel.org/index.php/Publications
 
 
+# multi-cores
+* [Can we run the linux kernel on specific cores in a Multi-core CPU?](https://stackoverflow.com/questions/50313703/can-we-run-the-linux-kernel-on-specific-cores-in-a-multi-core-cpu)
+
+
+
 # clean linux kernel
 ## Ubuntu
 * [ubuntu清除多余内核](http://www.cnblogs.com/xiangzi888/archive/2012/03/18/2404926.html)
 * [清理Ubuntu系统的缓存、垃圾、多余内核](http://tieba.baidu.com/p/2581554643?traceid=)
 * [清理ubuntu多余的内核](http://blackboy51.blog.163.com/blog/static/511359122010923883738/)
+
 
 
 # Trouble shooting
