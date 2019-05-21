@@ -29,3 +29,9 @@ Ask Question](https://stackoverflow.com/questions/24070400/boostthread-and-stdth
 ## thread pool
 * [How to create a thread pool using boost in C++?](https://stackoverflow.com/questions/19500404/how-to-create-a-thread-pool-using-boost-in-c)
 * https://www.boost.org/doc/libs/1_66_0/doc/html/boost_asio/reference/thread_pool.html
+
+
+# `concept_check`
+* https://www.boost.org/doc/libs/1_60_0/libs/concept_check/concept_check.htm
+* https://github.com/boostorg/concept_check
+* [Boost Concepts](https://kukuruku.co/post/boost-concepts/)
