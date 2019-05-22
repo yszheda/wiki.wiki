@@ -47,6 +47,10 @@ nvprof --events all --metrics all <your application>
 
 * https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html
 
+
+![cuda-compilation-from-cu-to-executable](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/graphics/cuda-compilation-from-cu-to-executable.png)
+
+
 > `--default-stream {legacy|null|per-thread} (-default-stream)`
 
 ## 4.2.7. Options for Steering GPU Code Generation
@@ -110,7 +114,7 @@ nvprof --events all --metrics all <your application>
 
 ### Virtual Architecture Feature List
 
-<table>
+<table cellpadding="4" cellspacing="0" summary="" class="table" frame="border" border="1" rules="all">
 <tbody class="tbody">
 <tr class="row">
 <td class="entry" valign="top" width="25%" rowspan="1" colspan="1"><samp class="ph codeph">compute_30</samp> and <samp class="ph codeph">compute_32</samp></td>
@@ -159,8 +163,6 @@ nvprof --events all --metrics all <your application>
 
 
 -----
-
-![cuda-compilation-from-cu-to-executable](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/graphics/cuda-compilation-from-cu-to-executable.png)
 
 
 * [NVCC compilation options for generating the best code (using JIT)](https://stackoverflow.com/questions/23949928/nvcc-compilation-options-for-generating-the-best-code-using-jit)
