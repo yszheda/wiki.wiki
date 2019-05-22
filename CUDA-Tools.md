@@ -42,6 +42,105 @@ nvprof --events all --metrics all <your application>
 * [CUDA Pro Tip: nvprof is Your Handy Universal GPU Profiler](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-nvprof-your-handy-universal-gpu-profiler/)
 
 # `nvcc`
+
+-----
+
+* https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html
+
+> `--default-stream {legacy|null|per-thread} (-default-stream)`
+
+## 4.2.7. Options for Steering GPU Code Generation
+
+> `--gpu-architecture arch (-arch)`
+> Specify the name of the class of NVIDIA virtual GPU architecture for which the CUDA input files must be compiled.
+
+> `--gpu-code code,... (-code)`
+> Specify the name of the NVIDIA GPU to assemble and optimize PTX for.
+> During runtime, such embedded PTX code is dynamically compiled by the CUDA runtime system if no binary load image is found for the current GPU.
+
+## GPU Feature List
+
+<table cellpadding="4" cellspacing="0" summary="" class="table" frame="border" border="1" rules="all">
+<tbody class="tbody">
+<tr class="row">
+<td class="entry" valign="top" width="25%" rowspan="1" colspan="1"><samp class="ph codeph">sm_30</samp> and <samp class="ph codeph">sm_32</samp></td>
+<td class="entry" valign="top" width="75%" rowspan="1" colspan="1">
+<p class="p">Basic features</p>
+<p class="p">+ Kepler support</p>
+<p class="p">+ Unified memory programming</p>
+</td>
+</tr>
+<tr class="row">
+<td class="entry" valign="top" width="25%" rowspan="1" colspan="1"><samp class="ph codeph">sm_35</samp></td>
+<td class="entry" valign="top" width="75%" rowspan="1" colspan="1">+ Dynamic parallelism support</td>
+</tr>
+<tr class="row">
+<td class="entry" valign="top" width="25%" rowspan="1" colspan="1"><samp class="ph codeph">sm_50</samp>, <samp class="ph codeph">sm_52</samp>, and
+<samp class="ph codeph">sm_53</samp></td>
+<td class="entry" valign="top" width="75%" rowspan="1" colspan="1">+ Maxwell support</td>
+</tr>
+<tr class="row">
+<td class="entry" valign="top" width="25%" rowspan="1" colspan="1"><samp class="ph codeph">sm_60</samp>, <samp class="ph codeph">sm_61</samp>, and
+<samp class="ph codeph">sm_62</samp></td>
+<td class="entry" valign="top" width="75%" rowspan="1" colspan="1">+ Pascal support</td>
+</tr>
+<tr class="row">
+<td class="entry" valign="top" width="25%" rowspan="1" colspan="1"><samp class="ph codeph">sm_70</samp> and <samp class="ph codeph">sm_72</samp></td>
+<td class="entry" valign="top" width="75%" rowspan="1" colspan="1">+ Volta support</td>
+</tr>
+<tr class="row">
+<td class="entry" valign="top" width="25%" rowspan="1" colspan="1"><samp class="ph codeph">sm_75</samp></td>
+<td class="entry" valign="top" width="75%" rowspan="1" colspan="1">+ Turing support</td>
+</tr>
+</tbody>
+</table>
+
+## Virtual Architecture Feature List
+
+<table>
+<tbody class="tbody">
+<tr class="row">
+<td class="entry" valign="top" width="25%" rowspan="1" colspan="1"><samp class="ph codeph">compute_30</samp> and <samp class="ph codeph">compute_32</samp></td>
+<td class="entry" valign="top" width="75%" rowspan="1" colspan="1">
+<p class="p">Basic features</p>
+<p class="p">+ Kepler support</p>
+<p class="p">+ Unified memory programming</p>
+</td>
+</tr>
+<tr class="row">
+<td class="entry" valign="top" width="25%" rowspan="1" colspan="1"><samp class="ph codeph">compute_35</samp></td>
+<td class="entry" valign="top" width="75%" rowspan="1" colspan="1">+ Dynamic parallelism support</td>
+</tr>
+<tr class="row">
+<td class="entry" valign="top" width="25%" rowspan="1" colspan="1"><samp class="ph codeph">compute_50</samp>,
+  <samp class="ph codeph">compute_52</samp>, and
+  <samp class="ph codeph">compute_53</samp></td>
+  <td class="entry" valign="top" width="75%" rowspan="1" colspan="1">+ Maxwell support</td>
+  </tr>
+  <tr class="row">
+  <td class="entry" valign="top" width="25%" rowspan="1" colspan="1"><samp class="ph codeph">compute_60</samp>,
+  <samp class="ph codeph">compute_61</samp>, and
+  <samp class="ph codeph">compute_62</samp></td>
+  <td class="entry" valign="top" width="75%" rowspan="1" colspan="1">+ Pascal support</td>
+  </tr>
+  <tr class="row">
+  <td class="entry" valign="top" width="25%" rowspan="1" colspan="1"><samp class="ph codeph">compute_70</samp> and <samp class="ph codeph">compute_72</samp></td>
+  <td class="entry" valign="top" width="75%" rowspan="1" colspan="1">+ Volta support</td>
+  </tr>
+  <tr class="row">
+  <td class="entry" valign="top" width="25%" rowspan="1" colspan="1"><samp class="ph codeph">compute_75</samp></td>
+  <td class="entry" valign="top" width="75%" rowspan="1" colspan="1">+ Turing support</td>
+  </tr>
+ </tbody>
+</table>
+
+
+
+-----
+
+![cuda-compilation-from-cu-to-executable](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/graphics/cuda-compilation-from-cu-to-executable.png)
+
+
 * [NVCC compilation options for generating the best code (using JIT)](https://stackoverflow.com/questions/23949928/nvcc-compilation-options-for-generating-the-best-code-using-jit)
 
 ## Compute Capacibility
