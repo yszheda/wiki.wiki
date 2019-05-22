@@ -46,4 +46,13 @@ Method of solution
 ## 5.7 Jacobians
 ## 5.8 Singularities
 
+# Chap.7 Trajectory Generation
+## 7.2 General considerations in path description and generation
+* via points
+* path points = initial point + via points + final point
+* motion smooth
+## 7.3 Joint-space schemes
+### Cubic polynomials
+### Linear function with parabolic blends
+
 
