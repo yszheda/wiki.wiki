@@ -105,6 +105,9 @@ _To avoid race conditions, memory which can be read by the child should not be w
 
 # sgemm ##
 * [[!] NervanaSystems wiki](https://github.com/NervanaSystems/maxas/wiki/SGEMM)
+* https://github.com/xldrx/maxas.wiki.fixed/blob/master/SGEMM.md
+
+
 * [GPU编程之进击的优化系列二--GPU矩阵乘法优化技术](https://yq.aliyun.com/articles/512495?spm=a2c4e.11153959.0.0.6f526086Bo5BLr)
 
 
