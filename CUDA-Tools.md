@@ -58,7 +58,20 @@ nvprof --events all --metrics all <your application>
 > Specify the name of the NVIDIA GPU to assemble and optimize PTX for.
 > During runtime, such embedded PTX code is dynamically compiled by the CUDA runtime system if no binary load image is found for the current GPU.
 
-## GPU Feature List
+## 5. GPU Compilation
+
+> The virtual architecture should always be chosen as low as possible, thereby maximizing the actual GPUs to run on. The real architecture should be chosen as high as possible (assuming that this always generates better code), but this is only possible with knowledge of the actual GPUs on which the application is expected to run. 
+
+![](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/graphics/virtual-architectures.png)
+
+### 5.6.1. Just-in-Time Compilation
+
+![](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/graphics/just-in-time-compilation.png)
+
+> The disadvantage of just in time compilation is increased application startup delay, but this can be alleviated by letting the CUDA driver use a compilation cache which is persistent over multiple runs of the applications.
+
+
+### GPU Feature List
 
 <table cellpadding="4" cellspacing="0" summary="" class="table" frame="border" border="1" rules="all">
 <tbody class="tbody">
@@ -95,7 +108,7 @@ nvprof --events all --metrics all <your application>
 </tbody>
 </table>
 
-## Virtual Architecture Feature List
+### Virtual Architecture Feature List
 
 <table>
 <tbody class="tbody">
@@ -134,6 +147,15 @@ nvprof --events all --metrics all <your application>
  </tbody>
 </table>
 
+## 6. Using Separate Compilation in CUDA
+
+![](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/graphics/nvcc-options-for-separate-compilation.png)
+
+> Note that only static libraries are supported by the device linker.
+
+## Printing Code Generation Statistics
+
+`--resource-usage`
 
 
 -----
