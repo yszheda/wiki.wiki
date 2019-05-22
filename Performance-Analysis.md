@@ -22,6 +22,11 @@
 * https://github.com/andikleen/pmu-tools
 * [SSE loop to walk likely primes](https://codereview.stackexchange.com/questions/169819/sse-loop-to-walk-likely-primes)
 
+* https://www.vi-hps.org/projects/score-p/
+* http://www.cs.uoregon.edu/research/tau/home.php
+* https://vampir.eu/
+
+
 # Latency
 * [Everything You Know About Latency Is Wrong](https://dzone.com/articles/everything-you-know-about-latency-is-wrong-brave-n)
 * [Why Averages Suck and Percentiles are Great](https://www.dynatrace.com/news/blog/why-averages-suck-and-percentiles-are-great/)
