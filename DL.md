@@ -55,6 +55,7 @@
 # Object Detection
 * [一文读懂Faster RCNN](https://zhuanlan.zhihu.com/p/31426458)
 * [令人拍案称奇的Mask RCNN](https://zhuanlan.zhihu.com/p/37998710)
+* [A Brief History of CNNs in Image Segmentation: From R-CNN to Mask R-CNN](https://blog.athelas.com/a-brief-history-of-cnns-in-image-segmentation-from-r-cnn-to-mask-r-cnn-34ea83205de4)
 
 * [ROI-pooling and ROI-align](https://medium.com/@steve101777/roi-pooling-and-roi-align-dd13bfece1df)
 * [Region of interest pooling explained	](https://deepsense.ai/region-of-interest-pooling-explained/)
