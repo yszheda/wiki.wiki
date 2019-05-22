@@ -7,6 +7,9 @@
 
 * https://devblogs.nvidia.com/tag/cudacasts/
 
+* https://github.com/bryancatanzaro/trove
+
+
 # nvidia devblogs reading list
 * https://devblogs.nvidia.com/parallelforall/tag/linear-algebra/
 * https://devblogs.nvidia.com/parallelforall/tag/parallel-programming/
