@@ -65,6 +65,8 @@
 
 * https://github.com/yangxue0827/R-DFPN_FPN_Tensorflow/blob/master/libs/rotation/rbbox_overlaps_kernel.cu
 
+* [Position Detection and Direction Prediction for Arbitrary-Oriented Ships via Multitask Rotation Region Convolutional Neural Network](https://arxiv.org/abs/1806.04828)
+
 ## RROI Pooling
 * https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_pooling_layer.cpp
 * https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_pooling_layer.cu
