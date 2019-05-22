@@ -56,4 +56,8 @@ Method of solution
 ### Linear function with parabolic blends
 * through point: a path point through which we force the manipulator to pass exactly
 ## 7.4 Cartesian-space schemes
+## 7.5 Geometric problems with Cartesian paths
+1. intermediate points unreachable
+2. high joint rates near singularity
+3. start and goal reachable in different solutions
 
