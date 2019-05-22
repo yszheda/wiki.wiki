@@ -54,5 +54,6 @@ Method of solution
 ## 7.3 Joint-space schemes
 ### Cubic polynomials
 ### Linear function with parabolic blends
-
+* through point: a path point through which we force the manipulator to pass exactly
+## 7.4 Cartesian-space schemes
 
