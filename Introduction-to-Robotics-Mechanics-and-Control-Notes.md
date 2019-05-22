@@ -60,4 +60,5 @@ Method of solution
 1. intermediate points unreachable
 2. high joint rates near singularity
 3. start and goal reachable in different solutions
+## 7.6 Path generation at run time
 
