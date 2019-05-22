@@ -182,6 +182,14 @@ static const char *_cudaGetErrorEnum(cufftResult error)
 
 
 
+# NVTX
+* [CUDA Pro Tip: Generate Custom Application Profile Timelines with NVTX](https://devblogs.nvidia.com/cuda-pro-tip-generate-custom-application-profile-timelines-nvtx/)
+* [CUDA Pro Tip: Profiling MPI Applications](https://devblogs.nvidia.com/cuda-pro-tip-profiling-mpi-applications/)
+
+# NVML
+* [Increase Performance with GPU Boost and K80 Autoboost](https://devblogs.nvidia.com/increase-performance-gpu-boost-k80-autoboost/)
+
+
 # TensorRT
 * [TensorRT简介](https://blog.csdn.net/fengbingchun/article/details/78469551?locationNum=6&fps=1)
 * https://developer.nvidia.com/tensorrt
