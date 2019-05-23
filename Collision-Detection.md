@@ -153,9 +153,22 @@ sufficient, but not a necessary condition
 #### Trajectory parameterization
 
 ### 3.2 Strategies for space and time bounding
+#### Distance computation for collision time bounding
+* spherical cones
+* spherical planes
+##### The geometric approach
 
+* incremental distance algorithm
 
+##### The optimization approach
 
+##### Orientation-based pruning
+##### Prioritizing collision pairs
+
+## 4 Collision detection in motion planning
+### 4.1 Global planners
+### 4.2 Incremental planners
+### 4.3 Local planners
 
 -----
 
