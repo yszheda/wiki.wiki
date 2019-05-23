@@ -129,6 +129,30 @@
 * Convex polyhedra
 * One convex and one one non-convex
 * Non-convex polyhedra: Decomposition into convex parts
+* Non-convex polyhedra: Direct approach
+
+> First, check if the edge endpoints are on opposite sides of the face plane. If so, check if the intersection point between the edge and the face plane is located inside the face by simply casting a ray from this point and determining how many times the ray intersects the polygon. Then, if this number is odd, the intersection does exists (odd-parity rule).
+
+## 3 Collision detection
+### 3.1 Four main approaches
+#### Multiple interference detection
+The simplest way to tackle collision detection consists in sampling the trajectories followed by the objects and repeatedly applying a static interference test.
+
+* adaptive sampling
+
+Since the closest points between two objects lie always in their boundaries, it is usual practice to resort to boundary representations (B-rep) when following a multiple interference detection approach.
+
+#### Swept volume interference
+sufficient, but not a necessary condition
+
+#### Extrusion in 4D space
+* extruded volume
+
+> The intersection of two extruded volumes is a necessary and sufficient condition for the occurrence of a collision between the corresponding objects as they move along their respective trajectories.
+
+#### Trajectory parameterization
+
+### 3.2 Strategies for space and time bounding
 
 
 
