@@ -16,6 +16,9 @@
 * https://en.wikipedia.org/wiki/Bounding_volume_hierarchy
 * [Collision Detection (Advanced Methods in Computer Graphics) Part 5](http://what-when-how.com/advanced-methods-in-computer-graphics/collision-detection-advanced-methods-in-computer-graphics-part-5/)
 
+## split
+* [How to create awesome accelerators: The Surface Area Heuristic](https://medium.com/@bromanz/how-to-create-awesome-accelerators-the-surface-area-heuristic-e14b5dec6160)
+
 
 # AABB
 * https://en.wikipedia.org/wiki/Minimum_bounding_box#Axis-aligned_minimum_bounding_box
