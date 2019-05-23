@@ -105,6 +105,36 @@
 
 * https://www.khronos.org/registry/OpenGL/extensions/ARB/ARB_occlusion_query.txt
 
+-----
+
+# Collision Detection Algorithms for Motion Planning
+
+## 1 Introduction
+* 1) to find a lower time bound for the first collision
+* 2) to reduce the pairs of primitives within objects susceptible of interfering
+* 3) to cut down the number of object pairs to be considered for interference.
+
+## 2 Interference detection
+
+* Constructive Solid Geometry (CSG)
+
+* Hierarchical volume representations
+ * Object partition hierarchies: “S-bounds”
+ * Space partition hierarchies
+   * octree
+   * binary space partition tree
+
+### 2.2 Basic interference tests
+
+* Convex polyhedra
+* One convex and one one non-convex
+* Non-convex polyhedra: Decomposition into convex parts
+
+
+
+
+-----
+
 # Libraries
 * http://gamma.cs.unc.edu/research/collision/packages.html
 
