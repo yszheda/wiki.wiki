@@ -34,6 +34,17 @@ find_program(CMAKE_AR NAMES ${GNU_MACHINE}-ar)
 * [disable -Werror ini configure file](https://stackoverflow.com/questions/8132594/disable-werror-ini-configure-file)
 * [Quick way to override -Werror flag?](https://stackoverflow.com/questions/11750988/quick-way-to-override-werror-flag)
 
+# Check CPU feature flags
+* [How to detect sse availability in CMake](https://stackoverflow.com/questions/6901369/how-to-detect-sse-availability-in-cmake)
+* https://gitorious.org/vc/vc/blobs/master/cmake/FindSSE.cmake
+* https://gitorious.org/vc/vc/blobs/master/cmake/OptimizeForArchitecture.cmake
+* https://android.googlesource.com/platform/external/eigen/+/master/CMakeLists.txt
+* https://chromium.googlesource.com/external/github.com/google/crc32c/+/1.0.5/CMakeLists.txt
+* [What do the flags in /proc/cpuinfo mean?](https://unix.stackexchange.com/questions/43539/what-do-the-flags-in-proc-cpuinfo-mean/43540#43540)
+* https://cmake.org/cmake/help/v3.0/command/target_compile_definitions.html
+* https://git.networks.imdea.org/nicola_bui/imdeaowl/blob/c1e3a9624be5b74c837a32876b65078482ee3450/cmake/modules/FindSSE.cmake
+
+
 # include_directories
 * https://stackoverflow.com/questions/19981534/cmake-include-directories
 * https://stackoverflow.com/questions/6921695/how-can-i-build-a-c-project-with-multiple-interdependent-subdirectories
