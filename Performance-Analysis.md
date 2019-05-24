@@ -5,7 +5,7 @@
 # Roofline Performance Model
 * https://en.wikipedia.org/wiki/Roofline_model
 * [Roofline Performance Model](https://crd.lbl.gov/departments/computer-science/PAR/research/roofline)
-
+* https://github.com/GeorgOfenbeck/perfplot
 
 # Profiling
 * https://en.wikipedia.org/wiki/Profiling_(computer_programming)
