@@ -3,6 +3,7 @@
 * https://danluu.com/perf-tracing/
 
 # Roofline Performance Model
+* https://en.wikipedia.org/wiki/Roofline_model
 * [Roofline Performance Model](https://crd.lbl.gov/departments/computer-science/PAR/research/roofline)
 
 
