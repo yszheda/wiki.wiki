@@ -1,5 +1,6 @@
 * [Thinking Methodically about Performance](https://queue.acm.org/detail.cfm?id=2413037)
 
+* [Roofline Performance Model](https://crd.lbl.gov/departments/computer-science/PAR/research/roofline)
 
 * https://danluu.com/perf-tracing/
 
