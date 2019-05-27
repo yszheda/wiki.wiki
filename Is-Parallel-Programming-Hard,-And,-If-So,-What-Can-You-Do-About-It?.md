@@ -39,6 +39,10 @@ The main complication arises when dequeuing from an empty queue, in which case i
 
 6. Many changes that improve SMP performance, for example, reducing lock contention, also improve real-time latencies
 
+## 6.3 Synchronization Granularity
+
+
+
 
 # Chapter 7. Locking
 
