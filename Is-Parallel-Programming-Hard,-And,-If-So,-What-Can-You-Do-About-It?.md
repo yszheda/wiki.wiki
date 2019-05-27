@@ -1,6 +1,24 @@
 # Chapter 4. Tools of the Trade
 
 # Chapter 6. Partitioning and Synchronization Design
+## 6.1 Partitioning Exercises
+### 6.1.1 Dining Philosophers Problem
+> * This is an example of “horizontal parallelism” or “data parallelism”, so named because there is no dependency among the pairs of philosophers. In a horizontally parallel data-processing system, a given item of data would be processed by only one of a replicated set of software components.
+> * “Horizontal parallelism” processes packets from different network connections in parallel, while “vertical parallelism” handles different protocol-processing steps for a given packet in parallel. “Vertical parallelism” is also called “pipelining”.
+
+### 6.1.2 Double-Ended Queue
+#### 6.1.2.1 Left- and Right-Hand Locks
+#### 6.1.2.2 Compound Double-Ended Queue
+The main complication arises when dequeuing from an empty queue, in which case it is necessary to:
+1. If holding the right-hand lock, release it and acquire the left-hand lock.
+2. Acquire the right-hand lock.
+3. Rebalance the elements across the two queues.
+4. Remove the required element if there is one.
+5. Release both locks.
+
+#### 6.1.2.3 Hashed Double-Ended Queue
+#### 6.1.2.4 Compound Double-Ended Queue Revisited
+
 
 ## 6.2 Design Criteria
 * Speedup
