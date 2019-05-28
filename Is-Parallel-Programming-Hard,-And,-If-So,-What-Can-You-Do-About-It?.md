@@ -43,7 +43,29 @@ The main complication arises when dequeuing from an empty queue, in which case i
 ### 6.3.1 Sequential Program
 ### 6.3.2 Code Locking
 > code locking is particularly prone to “lock contention”, where multiple CPUs need to acquire the lock concurrently.
+
 ### 6.3.3 Data Locking
+
+> What are some ways of preventing a structure from being freed while its lock is being acquired?
+>
+> 1. Provide a statically allocated lock that is held while the per-structure lock is being acquired, which is an example of hierarchical locking.
+> 2. Provide an array of statically allocated locks, hashing the structure’s address to select the lock to be
+acquired. Given a hash function of sufficiently high quality, this avoids the scalability limitations of the single global lock, but in read-mostly situations, the lock-acquisition overhead can result in unacceptably degraded performance.
+> 3. Use a garbage collector, in software environments providing them, so that a structure cannot be deallocated while being referenced.
+> 4. As a special case of a garbage collector, use a global reference counter, or a global array of reference counters.
+> 5. Use hazard pointers, which can be thought of as an inside-out reference count.
+> 6. Use transactional memory (TM), so that each reference and modification to the data structure in question is performed atomically.
+> 7. Use RCU, which can be thought of as an extremely lightweight approximation to a garbage collector. Updaters are not permitted to free RCU-protected data structures that RCU readers might still be referencing.
+
+### 6.3.4 Data Ownership
+Data ownership partitions a given data structure over the threads or CPUs, so that each thread/CPU accesses its subset of the data structure without any synchronization overhead whatsoever.
+
+“embarrassingly parallel”
+
+Another important instance of data ownership occurs when the data is read-only, in which case, all threads can  “own” it via replication.
+
+### 6.3.5 Locking Granularity and Performance
+
 
 
 
