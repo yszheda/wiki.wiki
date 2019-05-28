@@ -40,7 +40,10 @@ The main complication arises when dequeuing from an empty queue, in which case i
 6. Many changes that improve SMP performance, for example, reducing lock contention, also improve real-time latencies
 
 ## 6.3 Synchronization Granularity
-
+### 6.3.1 Sequential Program
+### 6.3.2 Code Locking
+> code locking is particularly prone to “lock contention”, where multiple CPUs need to acquire the lock concurrently.
+### 6.3.3 Data Locking
 
 
 
