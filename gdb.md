@@ -212,3 +212,6 @@ echo 0 | sudo tee /proc/sys/kernel/yama/ptrace_scope
 ```
 unset PYTHONPATH
 ```
+
+## reload warning: Source file is more recent than executable.
+* [How to 'reload' source files in GDB](https://stackoverflow.com/questions/4118207/how-to-reload-source-files-in-gdb/6044513)
