@@ -309,6 +309,12 @@ export LC_ALL=C
 diff -rq dir1 dir2
 ```
 
+* [How do I diff the output of two commands?](https://askubuntu.com/questions/229447/how-do-i-diff-the-output-of-two-commands/229450)
+```
+diff <(ls old) <(ls new)
+```
+
+
 # `$IFS`
 * [BASH Shell: For Loop File Names With Spaces](https://www.cyberciti.biz/tips/handling-filenames-with-spaces-in-bash.html)
 
