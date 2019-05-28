@@ -66,6 +66,18 @@ Another important instance of data ownership occurs when the data is read-only, 
 
 ### 6.3.5 Locking Granularity and Performance
 
+## 6.4 Parallel Fastpath
+### 6.4.1 Reader/Writer Locking
+Reader/writer locking is a simple instance of asymmetric locking.
+
+### 6.4.2 Hierarchical Locking
+### 6.4.3 Resource Allocator Caches
+#### 6.4.3.1 Parallel Resource Allocation Problem
+#### 6.4.3.2 Parallel Fastpath for Resource Allocation
+
+
+
+
 
 
 
