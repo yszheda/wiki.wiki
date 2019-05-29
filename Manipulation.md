@@ -24,3 +24,8 @@
 # zero moment point
 * https://en.wikipedia.org/wiki/Zero_moment_point
 * https://www.quora.com/What-is-the-zero-moment-point
+
+# Parameterization
+* https://github.com/quangounet/TOPP
+* https://hungpham2511.github.io/toppra/
+* http://docs.ros.org/kinetic/api/moveit_tutorials/html/doc/time_parameterization/time_parameterization_tutorial.html
