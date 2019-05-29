@@ -45,6 +45,36 @@
 
 * https://en.wikipedia.org/wiki/LEB128
 
+## C++ exceptions under the hood: a summary and some final thoughts
+
+> 1. The C++ compiler actually does rather little to handle an exception, most of the magic actually happens in libstdc++.
+> 2. There are a few things the compiler does, though. Namely:
+>   * It creates the CFI information to unwind the stack.
+>   * It creates something called .gcc_except_table with information about landing pads (try/catch blocks). Kind of like reflexion info.
+>   * When we write a throw statement, the compiler will translate it into a pair of calls into libstdc++ functions that allocate the exception and then start the stack unwinding process by calling libstdc.
+> 3. When an exception is thrown at runtime __cxa_throw will be called, which will delegate the stack unwinding to libstdc.
+> 4. As the unwinder goes through the stack it will call a special function provided by libstdc++ (called personality routine) that checks for each function in the stack which exceptions can be caught.
+> 5. If no matching catch is found for the exception, std::terminate is called.
+> 6. If a matching catch is found, the unwinder now starts again on the top of the stack.
+> 7. As the unwinder goes through the stack a second time it will ask the personality routine to perform a cleanup for this method.
+> 8. The personality routine will check the .gcc_except_table for the current method. If there are any cleanup actions to be run, it will “jump” into the current stack frame and run the cleanup code. This will run the destructor for each object allocated at the current scope.
+> 9. Once the unwinder reaches the frame in the stack that can handle the exception it will jump into the proper catch statement.
+> 10. Upon finishing the execution of the catch statement, a cleanup function will be called to release the memory held for the exception.
+
+## C++ exceptions under the hood appendix: the true cost of an exception
+
+two major ways of exception handling
+* With a lookup table and some metadata, like the Itanium ABI specifies.
+* Sj/Lj (ARM): Registering exception handling information upon entering or exiting a method.
+
+* Zero-cost exception handling
+
+> When using the `noexcept` specification while declaring a method (or an empty throw specifier, pre C++11) in the setup used for these articles the compiler would omit the creation of the `.gcc_except_table`. This will make the code more compact and it will improve the cache usage, but it’s very unlikely that will have a noticeable impact on the performance of the application.
+
+* [Exception Handling in LLVM](http://llvm.org/docs/ExceptionHandling.html)
+
+* ["libc++abi" C++ Standard Library Support](http://libcxxabi.llvm.org/)
+
 -----
 
 * https://github.com/nicolasbrailo/cpp_exception_handling_abi
