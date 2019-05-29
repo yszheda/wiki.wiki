@@ -28,4 +28,5 @@
 # Parameterization
 * https://github.com/quangounet/TOPP
 * https://hungpham2511.github.io/toppra/
+* https://github.com/hungpham2511/toppra
 * http://docs.ros.org/kinetic/api/moveit_tutorials/html/doc/time_parameterization/time_parameterization_tutorial.html
