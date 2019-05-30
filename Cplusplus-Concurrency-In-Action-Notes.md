@@ -60,6 +60,10 @@ class spinlock_mutex
 
 ## 5.3 Synchronizing operations and enforcing ordering
 ### 5.3.1 The synchronizes-with relationship
-
+### 5.3.2 The happens-before relationship
+### 5.3.3 Memory ordering for atomic operations
+* _sequentially consistent_ ordering ( `memory_order_seq_cst` )
+* _acquire-release_ ordering ( `memory_order_consume` , `memory_order_acquire` , `memory_order_release` , and `memory_order_acq_rel` )
+* _relaxed_ ordering ( `memory_order_relaxed` )
 
 
