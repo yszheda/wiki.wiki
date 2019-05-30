@@ -47,6 +47,7 @@
 
 # Morton code
 * https://en.wikipedia.org/wiki/Z-order_curve
+* [Morton encoding/decoding through bit interleaving: Implementations](https://www.forceflow.be/2013/10/07/morton-encodingdecoding-through-bit-interleaving-implementations/)
 
 
 # Broad Phase
