@@ -1,3 +1,65 @@
 # CHAPTER 5 The C++ memory model and operations on atomic types
 ### 5.1.3 Modification orders
+
+https://en.cppreference.com/w/cpp/atomic/memory_order
+
 ## 5.2 Atomic operations and types in C++
+### 5.2.1 The standard atomic types
+> In actual fact, the standard atomic types themselves might use such emulation: they (almost) all have an `is_lock_free()` member function, which allows the user to determine whether operations on a given type are done directly with atomic instructions ( `x.is_lock_free()` returns true ) or done by using a lock internal to the
+compiler and library ( `x.is_lock_free()` returns false ).
+
+> The only type that doesn’t provide an `is_lock_free()` member function is `std::atomic_flag` . This type is a really simple Boolean flag, and operations on this type are required to be lock-free
+
+### 5.2.2 Operations on `std::atomic_flag`
+Objects of type `std::atomic_flag` must be initialized with `ATOMIC_FLAG_INIT` .
+
+```cpp
+class spinlock_mutex
+{
+  std::atomic_flag flag;
+
+  public:
+  spinlock_mutex(): flag(ATOMIC_FLAG_INIT) {}
+
+  void lock()
+  {
+    while(flag.test_and_set(std::memory_order_acquire));
+  }
+
+  void unlock()
+  {
+    flag.clear(std::memory_order_release);
+  }
+};
+```
+
+### 5.2.3 Operations on `std::atomic<bool>`
+
+> common pattern with the atomic types: the assignment operators they support return values (of the corresponding nonatomic type) rather than references.
+
+* `compare_exchange_weak()`: spurious failure
+* `compare_exchange_strong()` is guaranteed to return false only if the actual value wasn’t equal to the expected value.
+
+### 5.2.4 Operations on `std::atomic<T*>`: pointer arithmetic
+* `fetch_add()`
+* `fetch_sub()`
+
+### 5.2.5 Operations on standard atomic integral types
+* `load()` , `store()` , `exchange()` , `compare_exchange_weak()` , and `compare_exchange_strong()`
+* `fetch_add()` , `fetch_sub()` , `fetch_and()` , `fetch_or()` , `fetch_xor()` , compound-assignment forms of these operations ( += , -= , &= , |= , and ^= ), and pre- and post-increment and decrement ( ++x , x++ , -- x , and x-- )
+
+### 5.2.6 The `std::atomic<>` primary class template
+
+> In order to use `std::atomic<UDT>` for some user-defined type `UDT` , this type must have a **trivial copy-assignment operator**. This means that the type must not have any virtual functions or virtual base classes and must use the compiler-generated copy-assignment operator. Not only that, but every base class and non-static data member of a user-defined type must also have a trivial copy-assignment operator. This essentially permits the compiler to use `memcpy()` or an equivalent operation for assignment operations, because there’s no user-written code to run.
+
+> Finally, the type must be **bitwise equality comparable**. This goes alongside the assignment requirements; not only must you be able to copy an object of type `UDT` using `memcpy()` , but you must be able to compare instances for equality using `memcmp()` . This guarantee is required in order for compare/exchange operations to work.
+
+* double-word-compare-and-swap ( DWCAS )
+
+### 5.2.7 Free functions for atomic operations
+
+## 5.3 Synchronizing operations and enforcing ordering
+### 5.3.1 The synchronizes-with relationship
+
+
+
