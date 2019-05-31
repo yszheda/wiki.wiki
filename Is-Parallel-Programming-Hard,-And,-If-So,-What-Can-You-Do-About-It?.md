@@ -1,4 +1,20 @@
 # Chapter 4. Tools of the Trade
+### 4.2.5 Atomic Operations (gcc Classic)
+* compare-and-swap operation: `__sync_bool_compare_and_swap()` `__sync_val_compare_and_swap()`
+* The `__sync_synchronize()` primitive issues a “memory barrier”
+
+```cpp
+#define ACCESS_ONCE(x) (*(volatile typeof(x) *)&(x))
+#define READ_ONCE(x) ACCESS_ONCE(x)
+#define WRITE_ONCE(x, val) ({ ACCESS_ONCE(x) = (val); })
+#define barrier() __asm__ __volatile__("": : :"memory")
+```
+
+### 4.2.6 Atomic Operations (C11)
+
+
+
+
 
 # Chapter 6. Partitioning and Synchronization Design
 ## 6.1 Partitioning Exercises
