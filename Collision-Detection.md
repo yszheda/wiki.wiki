@@ -182,6 +182,9 @@ sufficient, but not a necessary condition
 * http://gamma.cs.unc.edu/research/collision/packages.html
 * https://github.com/jslee02/awesome-collision-detection
 
+## fcl
+* https://github.com/humanoid-path-planner/hpp-fcl
+
 
 ## Bullet3
 * [Bullet’s Collision Algorithm](https://andysomogyi.github.io/mechanica/bullet.html)
