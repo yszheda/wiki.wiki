@@ -2,7 +2,7 @@
 * [Best way to detect 3D collisions?](https://www.reddit.com/r/opengl/comments/12ndhg/best_way_to_detect_3d_collisions/)
 
 # References
-* https://github.com/jslee02/awesome-collision-detection
+
 * [jbruce's thesis: Real-Time Robot Motion Planning in Dynamic Environments](http://www.cs.cmu.edu/~jbruce/thesis/)
 
 * [Recent Advances in Real-Time Collision and Proximity Computations for Games and Simulations](https://sglab.kaist.ac.kr/~sungeui/collision_tutorial/)
@@ -86,6 +86,8 @@
 * [GPU Gems 3: Chapter 32. Broad-Phase Collision Detection with CUDA](https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch32.html)
 * [GPU Gems 3: Chapter 29. Real-Time Rigid Body Simulation on GPUs](https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch29.html)
 * [GPU Gems 3: Chapter 33. LCP Algorithms for Collision Detection Using CUDA](https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch33.html)
+
+* http://gamma.cs.unc.edu/gplanner/
 
 * https://devblogs.nvidia.com/thinking-parallel-part-ii-tree-traversal-gpu/
 
@@ -178,6 +180,7 @@ sufficient, but not a necessary condition
 
 # Libraries
 * http://gamma.cs.unc.edu/research/collision/packages.html
+* https://github.com/jslee02/awesome-collision-detection
 
 
 ## Bullet3
