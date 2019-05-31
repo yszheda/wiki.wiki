@@ -187,6 +187,11 @@ Quick Quiz 7.18: Does it ever make sense to have an exclusive lock acquisition i
 
 
 
+# Chapter 14. Advanced Synchronization
+## 14.1 Avoiding Locks
+## 14.2 Memory Barriers
+
+
 
 # Appendix B. Why Memory Barriers?
 ## B.1 Cache Structure
