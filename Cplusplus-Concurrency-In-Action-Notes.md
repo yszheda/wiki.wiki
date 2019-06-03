@@ -72,8 +72,13 @@ threads in the system using sequentially consistent atomic operations.
 
 > Sequential consistency is the most straightforward and intuitive ordering, but it’s also the most expensive memory ordering because it requires global synchronization between all threads. On a multiprocessor system this may require quite extensive and time-consuming communication between processors.
 
+#### NON-SEQUENTIALLY CONSISTENT MEMORY ORDERINGS
+
 #### RELAXED ORDERING
 
+#### ACQUIRE-RELEASE ORDERING
 
+> Under this ordering model, atomic loads are acquire operations ( `memory_order_acquire` ), atomic stores
+are release operations ( `memory_order_release` ), and atomic read-modify-write operations (such as `fetch_add()` or `exchange()` ) are either acquire, release, or both ( `memory_order_acq_rel` ).
 
-
+Synchronization is pairwise, between the thread that does the release and the thread that does the acquire. A release operation synchronizes-with an acquire operation that reads the value written.
