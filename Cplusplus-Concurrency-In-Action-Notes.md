@@ -100,4 +100,10 @@ Synchronization is pairwise, between the thread that does the release and the th
 
 ### 5.3.6 Ordering nonatomic operations with atomics
 
-
+# CHAPTER 6 Designing lock-based concurrent data structures
+## 6.1 What does it mean to design for concurrency?
+* thread-safe
+### 6.1.1 Guidelines for designing data structures for concurrency
+## 6.2 Lock-based concurrent data structures
+### 6.2.1 A thread-safe stack using locks
+### 6.2.2 A thread-safe queue using locks and condition variables
