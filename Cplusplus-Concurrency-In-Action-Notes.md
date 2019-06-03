@@ -82,3 +82,5 @@ threads in the system using sequentially consistent atomic operations.
 are release operations ( `memory_order_release` ), and atomic read-modify-write operations (such as `fetch_add()` or `exchange()` ) are either acquire, release, or both ( `memory_order_acq_rel` ).
 
 Synchronization is pairwise, between the thread that does the release and the thread that does the acquire. A release operation synchronizes-with an acquire operation that reads the value written.
+
+#### DATA DEPENDENCY WITH ACQUIRE-RELEASE ORDERING AND MEMORY_ORDER_CONSUME
