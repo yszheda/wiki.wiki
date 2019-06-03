@@ -67,3 +67,13 @@ class spinlock_mutex
 * _relaxed_ ordering ( `memory_order_relaxed` )
 
 
+> Any sequentially consistent atomic operations done after that load must also appear after the store to other
+threads in the system using sequentially consistent atomic operations.
+
+> Sequential consistency is the most straightforward and intuitive ordering, but it’s also the most expensive memory ordering because it requires global synchronization between all threads. On a multiprocessor system this may require quite extensive and time-consuming communication between processors.
+
+#### RELAXED ORDERING
+
+
+
+
