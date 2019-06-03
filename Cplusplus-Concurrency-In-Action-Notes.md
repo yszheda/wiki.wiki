@@ -84,3 +84,20 @@ are release operations ( `memory_order_release` ), and atomic read-modify-write 
 Synchronization is pairwise, between the thread that does the release and the thread that does the acquire. A release operation synchronizes-with an acquire operation that reads the value written.
 
 #### DATA DEPENDENCY WITH ACQUIRE-RELEASE ORDERING AND MEMORY_ORDER_CONSUME
+
+> There are two new relations that deal with data dependencies: _dependency-ordered-before_ and _carries-a-dependency-to_.
+
+> One important use for this kind of memory ordering is where the atomic operation loads a pointer to some data. By using `memory_order_consume` on the load and `memory_order_release` on the prior store, you ensure that the pointed-to data is correctly synchronized, without imposing any synchronization requirements on any other nondependent data.
+
+* `std::kill_dependency`: https://en.cppreference.com/w/cpp/atomic/kill_dependency
+
+### 5.3.4 Release sequences and synchronizes-with
+
+### 5.3.5 Fences / memory barriers
+* `std::atomic_thread_fence`: https://en.cppreference.com/w/cpp/atomic/atomic_thread_fence
+
+> general idea with fences: if an acquire operation sees the result of a store that takes place after a release fence, the fence synchronizes-with that acquire operation; and if a load that takes place before an acquire fence sees the result of a release operation, the release operation synchronizes-with the acquire fence.
+
+### 5.3.6 Ordering nonatomic operations with atomics
+
+
