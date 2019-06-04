@@ -107,3 +107,4 @@ Synchronization is pairwise, between the thread that does the release and the th
 ## 6.2 Lock-based concurrent data structures
 ### 6.2.1 A thread-safe stack using locks
 ### 6.2.2 A thread-safe queue using locks and condition variables
+### 6.2.3 A thread-safe queue using fine-grained locks and condition variables
