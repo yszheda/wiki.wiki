@@ -13,3 +13,5 @@
 * https://groups.google.com/forum/#!forum/tw-linux-kernel-hacker
 
 * http://home.elka.pw.edu.pl/~ptrojane/books/
+
+* https://github.com/huyubing/books-pdf
