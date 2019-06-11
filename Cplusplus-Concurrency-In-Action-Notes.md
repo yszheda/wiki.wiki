@@ -111,3 +111,20 @@ Synchronization is pairwise, between the thread that does the release and the th
 
 # CHAPTER 7 Designing lock-free concurrent data structures
 ## 7.1 Definitions and consequences
+### 7.1.1 Types of nonblocking data structures
+spin lock is nonblocking but not lock-free.
+### 7.1.2 Lock-free data structures
+> For a data structure to qualify as lock-free, more than one thread must be able to access the data structure concurrently.
+> if one of the threads accessing the data structure is suspended by the scheduler midway through its operation, the other threads must still be able to complete their operations without waiting for the suspended thread.
+### 7.1.3 Wait-free data structures
+> A wait-free data structure is a lock-free data structure with the additional property that every thread accessing the data structure can complete its operation within a bounded number of steps, regardless of the behavior of other threads. Algorithms that can involve an unbounded number of retries because of clashes with other threads are thus not wait-free.
+### 7.1.4 The pros and cons of lock-free data structures
+* the primary reason for using lock-free data structures is to enable maximum concurrency.
+* A second reason to use lock-free data structures is robustness. If a thread dies while holding a lock, that data structure is broken forever. But if a thread dies partway through an operation on a lock-free data structure, nothing is lost except that thread’s data; other threads can proceed normally.
+* The flip side here is that if you can’t exclude threads from accessing the data structure, then you must be careful to ensure that the invariants are upheld or choose alternative invariants that can be upheld. Also, you must pay attention to the ordering constraints you impose on the operations.
+* deadlocks are impossible with lock-free data structures, although there is the possibility of live locks instead.
+  * A live lock occurs when two threads each try to change the data structure, but for each thread the changes made by the other require the operation to be restarted, so both threads loop and try again.
+
+* although it can increase the potential for concurrency of operations on a data structure and reduce the time an individual thread spends waiting, it may well decrease overall performance.
+  * First, the atomic operations used for lock-free code can be much slower than nonatomic operations, and there’ll likely be more of them in a lock-free data structure than in the mutex locking code for a lock-based data structure.
+  * The hardware must synchronize data between threads that access the same atomic variables.
