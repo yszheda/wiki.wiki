@@ -153,3 +153,6 @@ perf report -T --tid=$TID
 # Tools
 * https://github.com/KDAB/hotspot
 * https://github.com/jrfonseca/gprof2dot
+
+* https://github.com/jlfwong/speedscope
+* [speedscope - Interactive Flamegraph Explorer](http://jamie-wong.com/post/speedscope/)
