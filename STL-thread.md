@@ -187,6 +187,13 @@ private:
 * [C++11 : How to Stop or Terminate a Thread](http://thispointer.com/c11-how-to-stop-or-terminate-a-thread/)
 * [What is a valid way to stop a std::thread by an external signal?](https://stackoverflow.com/questions/34665619/what-is-a-valid-way-to-stop-a-stdthread-by-an-external-signal)
 
+# `std::shared_mutex`
+* https://en.cppreference.com/w/cpp/thread/shared_timed_mutex
+* https://en.cppreference.com/w/cpp/thread/shared_mutex
+* [How would you implement your own reader/writer lock in C++11?](https://stackoverflow.com/questions/12033188/how-would-you-implement-your-own-reader-writer-lock-in-c11)
+* [C++11 multiple read and one write thread mutex [duplicate]](https://stackoverflow.com/questions/19915152/c11-multiple-read-and-one-write-thread-mutex)
+
+
 # Trouble shooting
 ## terminate called without an active exception Program received signal SIGABRT, Aborted.
 * [thread terminate called without an active exception](https://stackoverflow.com/questions/6257370/thread-terminate-called-without-an-active-exception)
