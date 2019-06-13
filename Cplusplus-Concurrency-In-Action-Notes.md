@@ -128,3 +128,6 @@ spin lock is nonblocking but not lock-free.
 * although it can increase the potential for concurrency of operations on a data structure and reduce the time an individual thread spends waiting, it may well decrease overall performance.
   * First, the atomic operations used for lock-free code can be much slower than nonatomic operations, and there’ll likely be more of them in a lock-free data structure than in the mutex locking code for a lock-based data structure.
   * The hardware must synchronize data between threads that access the same atomic variables.
+
+## 7.2 Examples of lock-free data structures
+### 7.2.1 Writing a thread-safe stack without locks
