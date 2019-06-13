@@ -7,3 +7,5 @@
 * [Is it possible to implement lock free map in C++](https://stackoverflow.com/questions/14338732/is-it-possible-to-implement-lock-free-map-in-c)
 
 * [The World's Simplest Lock-Free Hash Table](https://preshing.com/20130605/the-worlds-simplest-lock-free-hash-table/)
+
+* https://github.com/facebook/folly
