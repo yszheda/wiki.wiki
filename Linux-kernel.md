@@ -50,6 +50,10 @@
 
 ## `futex`
 * http://man7.org/linux/man-pages/man2/futex.2.html
+* [A futex overview and update](https://lwn.net/Articles/360699/)
+
+* [Basics of Futexes](https://eli.thegreenplace.net/2018/basics-of-futexes/)
+
 * [Why is a pthread mutex considered “slower” than a futex?](https://stackoverflow.com/questions/6364314/why-is-a-pthread-mutex-considered-slower-than-a-futex)
 * [sem_wait not unblocking with EINTR](https://stackoverflow.com/questions/33853901/sem-wait-not-unblocking-with-eintr)
 * [High system CPU usage when contending futex](https://stackoverflow.com/questions/13293452/high-system-cpu-usage-when-contending-futex)
