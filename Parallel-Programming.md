@@ -458,3 +458,6 @@ Termination at time t, must satisfy:
 
 # Transactional memory
 * https://en.wikipedia.org/wiki/Transactional_memory
+
+# Atomics
+* https://channel9.msdn.com/Shows/Going+Deep/Cpp-and-Beyond-2012-Herb-Sutter-atomic-Weapons-1-of-2
