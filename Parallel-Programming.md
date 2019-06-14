@@ -452,3 +452,9 @@ Termination at time t, must satisfy:
 * http://linux.die.net/man/2/semop
 
 * [关于在 Linux 下多个不相干的进程互斥访问同一片共享内存的问题](https://www.cnblogs.com/my_life/articles/4538299.html)
+
+# Optimistic concurrency control (OCC)
+* https://en.wikipedia.org/wiki/Optimistic_concurrency_control
+
+# Transactional memory
+* https://en.wikipedia.org/wiki/Transactional_memory
