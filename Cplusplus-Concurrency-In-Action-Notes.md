@@ -368,6 +368,19 @@ class lock_free_stack
     }
 };
 ```
+### 7.2.6 Writing a thread-safe queue without locks
+// TODO
+
+## 7.3 Guidelines for writing lock-free data structures
+### 7.3.1 Guideline: use `std::memory_order_seq_cst` for prototyping
+### 7.3.2 Guideline: use a lock-free memory reclamation scheme
+* Waiting until no threads are accessing the data structure and deleting all objects that are pending deletion
+* Using hazard pointers to identify that a thread is accessing a particular object
+* Reference counting the objects so that they aren’t deleted until there are no outstanding references
+### 7.3.3 Guideline: watch out for the ABA problem
+### 7.3.4 Guideline: identify busy-wait loops and help the other thread
+
+
 
 
 
