@@ -21,6 +21,8 @@
 
 * [How to profile OpenMP bottlenecks](https://stackoverflow.com/questions/7181078/how-to-profile-openmp-bottlenecks)
 
+* https://github.com/Erdk/introtoprofiling
+
 ## Profilers
 
 * https://github.com/andikleen/pmu-tools
