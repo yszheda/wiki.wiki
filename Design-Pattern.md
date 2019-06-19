@@ -45,3 +45,7 @@
 * [c++11如何实现单例模式？](https://www.zhihu.com/question/50533404)
 * [C++中多线程与Singleton的那些事儿](http://www.cnblogs.com/liyuan989/p/4264889.html)
 * [C++函数内的静态变量初始化以及线程安全问题？](https://www.zhihu.com/question/267013757)
+
+# Template
+* https://en.wikipedia.org/wiki/Template_method_pattern
+* https://www.tutorialspoint.com/design_pattern/template_pattern.htm
