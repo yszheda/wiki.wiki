@@ -12,6 +12,11 @@
 * [修饰模式](https://zh.wikipedia.org/wiki/%E4%BF%AE%E9%A5%B0%E6%A8%A1%E5%BC%8F)
 -----
 
+# Strategy
+* https://en.wikipedia.org/wiki/Strategy_pattern
+* [Strategy Design Pattern](https://sourcemaking.com/design_patterns/strategy)
+
+
 # Reactor / Proactor
 * https://en.wikipedia.org/wiki/Reactor_pattern
 * https://en.wikipedia.org/wiki/Proactor_pattern
