@@ -380,7 +380,10 @@ class lock_free_stack
 ### 7.3.3 Guideline: watch out for the ABA problem
 ### 7.3.4 Guideline: identify busy-wait loops and help the other thread
 
-
-
-
-
+# CHAPTER 8 Designing concurrent code
+## 8.1 Techniques for dividing work between threads
+### 8.1.1 Dividing data between threads before processing begins
+### 8.1.2 Dividing data recursively
+### 8.1.3 Dividing work by task type
+#### DIVIDING WORK BY TASK TYPE TO SEPARATE CONCERNS
+#### DIVIDING A SEQUENCE OF TASKS BETWEEN THREADS
