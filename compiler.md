@@ -6,6 +6,7 @@
 * [Return value optimizations](https://www.fluentcpp.com/2016/11/28/return-value-optimizations/)
 * https://docs.microsoft.com/en-us/cpp/build/reference/o1-o2-minimize-size-maximize-speed?view=vs-2017
 
+* [Understanding when not to std::move in C++](https://developers.redhat.com/blog/2019/04/12/understanding-when-not-to-stdmove-in-c/)
 
 ## LTCG (Link-time Code Generation)
 
