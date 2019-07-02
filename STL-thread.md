@@ -212,3 +212,8 @@ private:
 * https://github.com/ARM-software/ComputeLibrary/issues/12
 * https://gcc.gnu.org/bugzilla/show_bug.cgi?id=62100
 * https://gcc.gnu.org/ml/gcc-help/2010-05/msg00029.html
+
+# `std::execution`
+* https://en.cppreference.com/w/cpp/algorithm/execution_policy_tag
+* [Difference between execution policies and when to use them](https://stackoverflow.com/questions/39954678/difference-between-execution-policies-and-when-to-use-them)
+* [What's the point of std::execution::par_unseq? [duplicate]](https://stackoverflow.com/questions/43488032/whats-the-point-of-stdexecutionpar-unseq)
