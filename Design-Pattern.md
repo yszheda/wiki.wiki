@@ -51,6 +51,9 @@
 * [C++中多线程与Singleton的那些事儿](http://www.cnblogs.com/liyuan989/p/4264889.html)
 * [C++函数内的静态变量初始化以及线程安全问题？](https://www.zhihu.com/question/267013757)
 
+# double-checked locking pattern (DCLP)
+* [Double-Checked Locking is Fixed In C++11](https://preshing.com/20130930/double-checked-locking-is-fixed-in-cpp11/)
+
 # Template
 * https://en.wikipedia.org/wiki/Template_method_pattern
 * https://www.tutorialspoint.com/design_pattern/template_pattern.htm
