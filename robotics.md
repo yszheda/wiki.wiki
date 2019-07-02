@@ -9,3 +9,8 @@
 
 * https://cs.stanford.edu/groups/manips/teaching/cs223a/
 * http://khatib.stanford.edu/teaching/cs327a/index.html
+
+# Terms
+* https://en.wikipedia.org/wiki/Holonomic_constraints
+* https://en.wikipedia.org/wiki/Holonomic_(robotics)
+* https://en.wikipedia.org/wiki/Nonholonomic_system
