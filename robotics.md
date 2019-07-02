@@ -11,6 +11,8 @@
 * http://khatib.stanford.edu/teaching/cs327a/index.html
 
 # Terms
+## (non)holonomic
 * https://en.wikipedia.org/wiki/Holonomic_constraints
 * https://en.wikipedia.org/wiki/Holonomic_(robotics)
 * https://en.wikipedia.org/wiki/Nonholonomic_system
+* [What's the difference between a holonomic and a nonholonomic system?](https://robotics.stackexchange.com/questions/9642/whats-the-difference-between-a-holonomic-and-a-nonholonomic-system)
