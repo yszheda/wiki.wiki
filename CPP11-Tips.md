@@ -34,6 +34,7 @@
 * [What's the right way to specialize a template when using “extern template”?](https://stackoverflow.com/questions/5356269/whats-the-right-way-to-specialize-a-template-when-using-extern-template)
 * [A quick intro to extern templates](http://blog.bitwigglers.org/extern-templates/)
 * [Reduce Compilation Times With extern template](https://arne-mertz.de/2019/02/extern-template-reduce-compile-times/)
+* [Explicit template instantiation: reusability and modularity](https://daniele77.github.io/general/2019/05/03/explicit-instantiation-reusability-modularity.html)
 
 
 # Copy elision
