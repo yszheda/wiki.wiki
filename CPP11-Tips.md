@@ -29,6 +29,12 @@
 * [Leading typename, “dot template,” and why they are necessary.](https://makecleanandmake.com/2015/07/20/leading-typename-dot-template-and-why-they-are-necessary/)
 * [When do we need a .template construct](https://stackoverflow.com/questions/3499101/when-do-we-need-a-template-construct)
 
+# extern template
+* https://isocpp.org/wiki/faq/cpp11-language-templates
+* [What's the right way to specialize a template when using “extern template”?](https://stackoverflow.com/questions/5356269/whats-the-right-way-to-specialize-a-template-when-using-extern-template)
+* [A quick intro to extern templates](http://blog.bitwigglers.org/extern-templates/)
+* [Reduce Compilation Times With extern template](https://arne-mertz.de/2019/02/extern-template-reduce-compile-times/)
+
 
 # Copy elision
 * https://en.cppreference.com/w/cpp/language/copy_elision
