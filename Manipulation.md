@@ -7,6 +7,12 @@
 
 * https://people.eecs.berkeley.edu/~pabbeel/cs287-fa11/
 
+# Research Resources
+* http://gamma.cs.unc.edu/research/robotics/
+* http://mae2.eng.uci.edu/~bobrow/papers.htm
+* http://msl.cs.uiuc.edu/~lavalle/rrtpubs.html
+* http://gamma.cs.unc.edu/PDG/
+
 # RRT
 * [Rapidly-exploring Random Trees (RRTs)](http://msl.cs.uiuc.edu/rrt/)
 
