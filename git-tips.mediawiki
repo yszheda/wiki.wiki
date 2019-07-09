@@ -431,6 +431,14 @@ git format-patch -1 <sha>
 git am < file.patch
 ```
 
+* backup untracked files
+* [https://stackoverflow.com/questions/5205305/how-to-make-quick-backup-of-untracked-files-which-i-want-to-delete-by-git-clean How to make quick backup of untracked files which I want to delete by git clean?]
+
+```
+git ls-files --others --exclude-standard -z | xargs -0 tar rvf ~/backup-untracked.tar
+```
+
+
 == verbose debug info ==
 * [https://askubuntu.com/questions/336907/really-verbose-way-to-test-git-connection-over-ssh Really verbose way to test Git connection over SSH?]
 ```
