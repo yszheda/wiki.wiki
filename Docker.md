@@ -92,6 +92,16 @@ sudo journalctl -fu docker.service
 * https://hub.docker.com/r/pocesar/docker-git-deploy/~/dockerfile/
 * [Dockerize an SSH service](https://docs.docker.com/engine/examples/running_ssh_service/)
 
+# Clean containers / images
+* [How to remove old Docker containers](https://stackoverflow.com/questions/17236796/how-to-remove-old-docker-containers)
+
+```
+docker container prune
+```
+
+```
+docker system prune
+```
 
 
 # inspect #
