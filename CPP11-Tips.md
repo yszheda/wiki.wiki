@@ -77,6 +77,11 @@ td::shared_ptr<int> sp( new int[10], std::default_delete<int[]>() );
 * [std::make_unique causes big slowdown?](https://stackoverflow.com/questions/49818536/stdmake-unique-causes-big-slowdown)
 * [Does C++11 unique_ptr and shared_ptr able to convert to each other's type?](https://stackoverflow.com/questions/37884728/does-c11-unique-ptr-and-shared-ptr-able-to-convert-to-each-others-type)
 
+## `shared_ptr` alias ctor
+* [What is shared_ptr's aliasing constructor for?](https://stackoverflow.com/questions/27109379/what-is-shared-ptrs-aliasing-constructor-for)
+* http://www.cplusplus.com/reference/memory/shared_ptr/shared_ptr/
+* https://www.codesynthesis.com/~boris/blog/2012/04/25/shared-ptr-aliasing-constructor/
+
 ## custom deleter
 
 * [How do I use a custom deleter with a std::unique_ptr member?](https://stackoverflow.com/questions/19053351/how-do-i-use-a-custom-deleter-with-a-stdunique-ptr-member)
