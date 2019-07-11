@@ -36,6 +36,8 @@
 * [Reduce Compilation Times With extern template](https://arne-mertz.de/2019/02/extern-template-reduce-compile-times/)
 * [Explicit template instantiation: reusability and modularity](https://daniele77.github.io/general/2019/05/03/explicit-instantiation-reusability-modularity.html)
 
+* https://github.com/flexible-collision-library/fcl/pull/165
+* [C++ *-inl.h files](https://drake.mit.edu/cxx_inl.html)
 
 # Copy elision
 * https://en.cppreference.com/w/cpp/language/copy_elision
