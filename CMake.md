@@ -127,6 +127,12 @@ LIST(APPEND CUDA_NVCC_FLAGS_RELEASE --use_fast_math )
 ```
 * [Building CUDA object files using cmake](https://stackoverflow.com/questions/13073717/building-cuda-object-files-using-cmake)
 
+# `add_definitions`
+* https://cmake.org/cmake/help/v3.0/command/add_definitions.html
+# `add_compile_options`
+* https://cmake.org/cmake/help/v3.12/command/add_compile_options.html
+* [Difference between add_compile_options and SET(CMAKE_CXX_FLAGS…)](https://stackoverflow.com/questions/39501481/difference-between-add-compile-options-and-setcmake-cxx-flags)
+
 
 # `LIBRARY_OUTPUT_NAME`
 * https://cmake.org/cmake/help/v3.0/prop_tgt/LIBRARY_OUTPUT_NAME.html
