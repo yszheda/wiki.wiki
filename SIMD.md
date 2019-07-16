@@ -112,6 +112,11 @@ inline bool isAllZeros(__m128i xmm) {
 
 * [Most efficient way to check if all __m128i components are 0 [using SSE intrinsics]](https://stackoverflow.com/questions/27905677/most-efficient-way-to-check-if-all-m128i-components-are-0-using-sse-intrinsic)
 
+* [Could I compare to zero register in avx correctly?](https://stackoverflow.com/questions/32072169/could-i-compare-to-zero-register-in-avx-correctly)
+
+```
+res = _mm256_testz_si256(_mm256_castpd_si256(a), _mm256_castpd_si256(a));
+```
 
 ## Shuffle
 * [_mm_shuffle](https://software.intel.com/en-us/forums/intel-c-compiler/topic/309988)
