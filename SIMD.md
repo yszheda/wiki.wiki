@@ -216,6 +216,29 @@ static void transpose_4x4_ver1(__m128 & v0, __m128 & v1, __m128 v2, __m128 v3)
 
 * [Intel AVX: 256-bits version of dot product for double precision floating point variables](https://stackoverflow.com/questions/10454150/intel-avx-256-bits-version-of-dot-product-for-double-precision-floating-point-v)
 
+```
+// 4 dot products at one time.
+__m256d xy0 = _mm256_mul_pd( x[0], y[0] );
+__m256d xy1 = _mm256_mul_pd( x[1], y[1] );
+__m256d xy2 = _mm256_mul_pd( x[2], y[2] );
+__m256d xy3 = _mm256_mul_pd( x[3], y[3] );
+
+// low to high: xy00+xy01 xy10+xy11 xy02+xy03 xy12+xy13
+__m256d temp01 = _mm256_hadd_pd( xy0, xy1 );   
+
+// low to high: xy20+xy21 xy30+xy31 xy22+xy23 xy32+xy33
+__m256d temp23 = _mm256_hadd_pd( xy2, xy3 );
+
+// low to high: xy02+xy03 xy12+xy13 xy20+xy21 xy30+xy31
+__m256d swapped = _mm256_permute2f128_pd( temp01, temp23, 0x21 );
+
+// low to high: xy00+xy01 xy10+xy11 xy22+xy23 xy32+xy33
+__m256d blended = _mm256_blend_pd(temp01, temp23, 0b1100);
+
+__m256d dotproduct = _mm256_add_pd( swapped, blended );
+```
+
+
 ## matrix inverse
 * [Fast 4x4 Matrix Inverse with SSE SIMD, Explained](https://lxjk.github.io/2017/09/03/Fast-4x4-Matrix-Inverse-with-SSE-SIMD-Explained.html)
 * https://github.com/niswegmann/small-matrix-inverse
@@ -224,6 +247,19 @@ static void transpose_4x4_ver1(__m128 & v0, __m128 & v1, __m128 v2, __m128 v3)
 
 ## abs
 * [How to absolute 2 double or 4 floats using SSE instruction set? (Up to SSE4)](https://stackoverflow.com/questions/5508628/how-to-absolute-2-double-or-4-floats-using-sse-instruction-set-up-to-sse4)
+
+```
+inline __m128 abs_ps(__m128 x) {
+    static const __m128 sign_mask = _mm_set1_ps(-0.f); // -0.f = 1 << 31
+    return _mm_andnot_ps(sign_mask, x);
+}
+
+inline __m128d abs_pd(__m128d x) {
+    static const __m128d sign_mask = _mm_set1_pd(-0.); // -0. = 1 << 63
+    return _mm_andnot_pd(sign_mask, x); // !sign_mask & x
+}
+```
+
 
 ## change sign
 * [Flipping sign on packed SSE floats](https://stackoverflow.com/questions/3361132/flipping-sign-on-packed-sse-floats)
@@ -307,6 +343,44 @@ bool vec_equal(__m256i a, __m256i b) {
 * [How to choose AVX compare predicate variants](https://stackoverflow.com/questions/16988199/how-to-choose-avx-compare-predicate-variants)
 
 * [SIMD (AVX) compare](https://stackoverflow.com/questions/9334503/simd-avx-compare)
+
+* [How to choose AVX compare predicate variants](https://stackoverflow.com/questions/16988199/how-to-choose-avx-compare-predicate-variants)
+
+```
+/* Compare */
+#define _CMP_EQ_OQ    0x00 /* Equal (ordered, non-signaling)  */
+#define _CMP_LT_OS    0x01 /* Less-than (ordered, signaling)  */
+#define _CMP_LE_OS    0x02 /* Less-than-or-equal (ordered, signaling)  */
+#define _CMP_UNORD_Q  0x03 /* Unordered (non-signaling)  */
+#define _CMP_NEQ_UQ   0x04 /* Not-equal (unordered, non-signaling)  */
+#define _CMP_NLT_US   0x05 /* Not-less-than (unordered, signaling)  */
+#define _CMP_NLE_US   0x06 /* Not-less-than-or-equal (unordered, signaling)  */
+#define _CMP_ORD_Q    0x07 /* Ordered (nonsignaling)   */
+#define _CMP_EQ_UQ    0x08 /* Equal (unordered, non-signaling)  */
+#define _CMP_NGE_US   0x09 /* Not-greater-than-or-equal (unord, signaling)  */
+#define _CMP_NGT_US   0x0a /* Not-greater-than (unordered, signaling)  */
+#define _CMP_FALSE_OQ 0x0b /* False (ordered, non-signaling)  */
+#define _CMP_NEQ_OQ   0x0c /* Not-equal (ordered, non-signaling)  */
+#define _CMP_GE_OS    0x0d /* Greater-than-or-equal (ordered, signaling)  */
+#define _CMP_GT_OS    0x0e /* Greater-than (ordered, signaling)  */
+#define _CMP_TRUE_UQ  0x0f /* True (unordered, non-signaling)  */
+#define _CMP_EQ_OS    0x10 /* Equal (ordered, signaling)  */
+#define _CMP_LT_OQ    0x11 /* Less-than (ordered, non-signaling)  */
+#define _CMP_LE_OQ    0x12 /* Less-than-or-equal (ordered, non-signaling)  */
+#define _CMP_UNORD_S  0x13 /* Unordered (signaling)  */
+#define _CMP_NEQ_US   0x14 /* Not-equal (unordered, signaling)  */
+#define _CMP_NLT_UQ   0x15 /* Not-less-than (unordered, non-signaling)  */
+#define _CMP_NLE_UQ   0x16 /* Not-less-than-or-equal (unord, non-signaling)  */
+#define _CMP_ORD_S    0x17 /* Ordered (signaling)  */
+#define _CMP_EQ_US    0x18 /* Equal (unordered, signaling)  */
+#define _CMP_NGE_UQ   0x19 /* Not-greater-than-or-equal (unord, non-sign)  */
+#define _CMP_NGT_UQ   0x1a /* Not-greater-than (unordered, non-signaling)  */
+#define _CMP_FALSE_OS 0x1b /* False (ordered, signaling)  */
+#define _CMP_NEQ_OS   0x1c /* Not-equal (ordered, signaling)  */
+#define _CMP_GE_OQ    0x1d /* Greater-than-or-equal (ordered, non-signaling)  */
+#define _CMP_GT_OQ    0x1e /* Greater-than (ordered, non-signaling)  */
+#define _CMP_TRUE_US  0x1f /* True (unordered, signaling)  */
+```
 
 ## shuffle / permute
 * [Shuffle AVX 256 Vector elements by 1 position left/right - C intrinsics](https://stackoverflow.com/questions/40805099/shuffle-avx-256-vector-elements-by-1-position-left-right-c-intrinsics)
