@@ -118,6 +118,21 @@ inline bool isAllZeros(__m128i xmm) {
 res = _mm256_testz_si256(_mm256_castpd_si256(a), _mm256_castpd_si256(a));
 ```
 
+* [Fastest way to test if any element in __m256 is non zero [duplicate]](https://stackoverflow.com/questions/47027175/fastest-way-to-test-if-any-element-in-m256-is-non-zero)
+* [Intel SIMD - How can I check if an __m256* contains any non-zero values](https://stackoverflow.com/questions/28923766/intel-simd-how-can-i-check-if-an-m256-contains-any-non-zero-values)
+
+```
+__m256 vcmp = _mm256_cmp_ps(*pSrc1, _mm256_set1_ps(0.0f), _CMP_EQ_OQ);
+int mask = _mm256_movemask_ps(vcmp);
+bool any_nz = mask != 0xff;
+```
+
+* [Most efficient way to check if all __m128i components are 0 [using <= SSE4.1 intrinsics]](https://stackoverflow.com/questions/27905677/most-efficient-way-to-check-if-all-m128i-components-are-0-using-sse4-1-int)
+* [Check XMM register for all zeroes](https://stackoverflow.com/questions/10175711/check-xmm-register-for-all-zeroes)
+* [Could I compare to zero register in avx correctly?](https://stackoverflow.com/questions/32072169/could-i-compare-to-zero-register-in-avx-correctly)
+
+* [Faster way to test if xmm/ymm register is zero?](https://stackoverflow.com/questions/42317528/faster-way-to-test-if-xmm-ymm-register-is-zero)
+
 ## Shuffle
 * [_mm_shuffle](https://software.intel.com/en-us/forums/intel-c-compiler/topic/309988)
 * [SSE Shuffle](http://www.tommesani.com/index.php/component/content/article/2-simd/62-sse-shuffle.html)
