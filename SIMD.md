@@ -387,6 +387,9 @@ bool vec_equal(__m256i a, __m256i b) {
 #define _CMP_TRUE_US  0x1f /* True (unordered, signaling)  */
 ```
 
+* [What does ordered / unordered comparison mean?](https://stackoverflow.com/questions/8627331/what-does-ordered-unordered-comparison-mean)
+
+
 ## shuffle / permute
 * [Shuffle AVX 256 Vector elements by 1 position left/right - C intrinsics](https://stackoverflow.com/questions/40805099/shuffle-avx-256-vector-elements-by-1-position-left-right-c-intrinsics)
 * [Shuffle elements in AVX register](https://stackoverflow.com/questions/42608196/shuffle-elements-in-avx-register)
