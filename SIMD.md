@@ -280,6 +280,24 @@ inline __m128d abs_pd(__m128d x) {
 }
 ```
 
+* [How do I perform absolute value on double using intrinsics? [duplicate]](https://stackoverflow.com/questions/25590602/how-do-i-perform-absolute-value-on-double-using-intrinsics)
+
+```c
+inline __m128 abs_ps(const __m128& x)
+{
+  static const __m128 sign_mask = _mm_set1_ps(-0.f); // -0.f = 1 << 31
+  return _mm_andnot_ps(sign_mask, x);
+}
+#if defined (__AVX__)
+inline __m256d abs_pd(const __m256d& x)
+{
+  static const __m256d sign_mask = _mm256_castsi256_pd(_mm256_set1_epi64x(0x7FFFFFFFFFFFFFFF));
+  return _mm256_and_pd(sign_mask, x);
+}
+#endif
+```
+
+* [SSE/AVX: Choose from two __m256 float vectors based on per-element min and max absolute value](https://stackoverflow.com/questions/52415188/sse-avx-choose-from-two-m256-float-vectors-based-on-per-element-min-and-max-a)
 
 ## change sign
 * [Flipping sign on packed SSE floats](https://stackoverflow.com/questions/3361132/flipping-sign-on-packed-sse-floats)
@@ -297,6 +315,8 @@ _mm_xor_ps(vec, _mm_set1_ps(-0.f))
 ## rsqrt
 * [Fast vectorized rsqrt and reciprocal with SSE/AVX depending on precision](https://stackoverflow.com/questions/31555260/fast-vectorized-rsqrt-and-reciprocal-with-sse-avx-depending-on-precision)
 
+## FMA
+* [How to use Fused Multiply-Add (FMA) instructions with SSE/AVX](https://stackoverflow.com/questions/15933100/how-to-use-fused-multiply-add-fma-instructions-with-sse-avx)
 
 
 ## Macro in C / C++
