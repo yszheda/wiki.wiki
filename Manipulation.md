@@ -13,6 +13,9 @@
 * http://msl.cs.uiuc.edu/~lavalle/rrtpubs.html
 * http://gamma.cs.unc.edu/PDG/
 
+# Rigid Body Motion
+* [Understanding terms Twist and Wrench](https://physics.stackexchange.com/questions/298125/understanding-terms-twist-and-wrench?newreg=42b66dc9d5314a39a9b093c81b73cd0c)
+
 # RRT
 * [Rapidly-exploring Random Trees (RRTs)](http://msl.cs.uiuc.edu/rrt/)
 
