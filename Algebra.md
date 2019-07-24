@@ -9,3 +9,7 @@
 * [海森矩阵](https://zh.wikipedia.org/wiki/%E6%B5%B7%E6%A3%AE%E7%9F%A9%E9%98%B5)
 
 * [Linear Algebra: Foundations to Frontiers](http://www.ulaff.net/)
+
+# cross product
+* [Skew symmetric matrix of vector](https://math.stackexchange.com/questions/2248413/skew-symmetric-matrix-of-vector)
+* [What's the opposite of a cross product?](https://math.stackexchange.com/questions/32600/whats-the-opposite-of-a-cross-product)
