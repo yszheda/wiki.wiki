@@ -11,6 +11,7 @@
 
 * [Physically Based Rendering:From Theory To Implementation](http://www.pbr-book.org)
 
+* https://github.com/tianxiao/Recent-Advances-in-Real-Time-Collision-and-Proximity-Computations-for-Games-and-Simulations-
 
 # BVH
 * https://en.wikipedia.org/wiki/Bounding_volume_hierarchy
