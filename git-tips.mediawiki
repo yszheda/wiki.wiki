@@ -456,6 +456,9 @@ git reset --soft HEAD@{1}
 git commit -C HEAD@{1}
 ```
 
+== lfs.concurrenttransfers ==
+* https://github.com/git-lfs/git-lfs/wiki/Tutorial
+
 
 == verbose debug info ==
 * [https://askubuntu.com/questions/336907/really-verbose-way-to-test-git-connection-over-ssh Really verbose way to test Git connection over SSH?]
