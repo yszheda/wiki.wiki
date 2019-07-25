@@ -41,3 +41,24 @@ The workspace of a manipulator is defined as the set of all end-effector configu
 * _complete workspace_
 * _reachable workspace_ (the set of positions (in R<sup>3</sup>) which can be reached by some choice of joint angles.)
 * _dextrous workspace_
+
+
+# Appendix A. Lie Groups and Robot Kinematics
+## 1. Differentiable Manifolds
+### 1.1 Manifolds and maps
+* smooth map
+* diffeomorphism & diffeomorphic
+* manifold of dimension n
+* local coordinate charts
+* smooth atlas & smooth manifold
+### 1.2 Tangent spaces and tangent maps
+* derivation
+* tangent space & tangent vectors
+* tangent map
+* tangent bundle
+### 1.3 Cotangent spaces and cotangent maps
+// TODO
+
+## 2. Lie Groups
+
+### 2.2 The Lie algebra associated with a Lie group
