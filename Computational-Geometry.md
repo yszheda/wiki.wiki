@@ -100,3 +100,7 @@ inline void anti_clockwise_sort(const int num_pts, T* pts)
   }
 }
 ```
+
+# triangle-triangle intersection
+* [Find whether two triangles intersect or not in 3D](https://math.stackexchange.com/questions/58403/find-whether-two-triangles-intersect-or-not-in-3d)
+* [Find whether two triangles intersect or not](https://stackoverflow.com/questions/7113344/find-whether-two-triangles-intersect-or-not)
