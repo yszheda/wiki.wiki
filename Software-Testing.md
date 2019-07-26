@@ -6,6 +6,14 @@
 * https://github.com/google/googletest/blob/master/googletest/docs/AdvancedGuide.md#floating-point-comparison
 * [Error with EXPECT_EQ for sum of double or float](https://stackoverflow.com/questions/15128510/error-with-expect-eq-for-sum-of-double-or-float)
 
+## random
+* [Random data in Unit Tests?](https://stackoverflow.com/questions/32458/random-data-in-unit-tests)
+* https://en.wikipedia.org/wiki/Random_testing
+* http://wiki.c2.com/?UnitTestingRandomness
+
+# fuzz test
+* https://en.wikipedia.org/wiki/Monkey_testing
+* https://en.wikipedia.org/wiki/Fuzzing
 
 # Regression Testing
 * https://en.wikipedia.org/wiki/Regression_testing
