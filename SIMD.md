@@ -28,6 +28,34 @@ awk '/[ \t](vmovapd|vmulpd|vaddpd|vsubpd|vfmadd213pd|vfmadd231pd|vfmadd132pd|vmu
 # intrinsics
 * [SSE intrinsics optimizations in popular compilers](http://www.liranuna.com/sse-intrinsics-optimizations-in-popular-compilers/)
 
+## Headers
+* [Header files for x86 SIMD intrinsics](https://stackoverflow.com/questions/11228855/header-files-for-x86-simd-intrinsics)
+
+```
+<x86intrin.h>
+
+<mmintrin.h>  MMX
+
+<xmmintrin.h> SSE
+
+<emmintrin.h> SSE2
+
+<pmmintrin.h> SSE3
+
+<tmmintrin.h> SSSE3
+
+<smmintrin.h> SSE4.1
+
+<nmmintrin.h> SSE4.2
+
+<ammintrin.h> SSE4A
+
+<wmmintrin.h> AES
+
+<immintrin.h> AVX
+
+<zmmintrin.h> AVX512
+```
 
 # SSE
 ![Converting to Streaming SIMD Extensions Chart](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/comjnl/51/6/10.1093/comjnl/bxm099/2/m_bxm09907.gif?Expires=2147483647&Signature=F-xVqgD5LrzyQPi9uKareje7TuWnLsX3dLCe18YMLT-g4Lsvf8~V6eCxnqvSKITERVKoKNnoAElPMMxEzdT-HQDB-M9TuOP7ot~ESlKE1au3ZXXtVBv6IrNvNMwL7ktoyFF5wOflttpfHiXo-6B46yht8lhLLCm9VSYACRMhpBUFqWjx5mG6WKf7bgS0G8KkTsKEO7FS6L0VubuZu86VT--svgdlXdPNEfKqc6yTsY7QhWPWN9yck6e9NW8jjWCQ3Zd-sC7OKjl3p7vhAKPX0e-LalZPPGsaUIsxRirIccAnHuHHuuGfpzxWN8BmhZ-jK5OGyfaFP6y2jnp-fM38tA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA)
@@ -316,8 +344,10 @@ _mm_xor_ps(vec, _mm_set1_ps(-0.f))
 * [Fast vectorized rsqrt and reciprocal with SSE/AVX depending on precision](https://stackoverflow.com/questions/31555260/fast-vectorized-rsqrt-and-reciprocal-with-sse-avx-depending-on-precision)
 
 ## FMA
+* https://en.wikipedia.org/wiki/FMA_instruction_set
 * [How to use Fused Multiply-Add (FMA) instructions with SSE/AVX](https://stackoverflow.com/questions/15933100/how-to-use-fused-multiply-add-fma-instructions-with-sse-avx)
 
+* [How to use Fused Multiply-Add (FMA) instructions with SSE/AVX](https://stackoverflow.com/questions/15933100/how-to-use-fused-multiply-add-fma-instructions-with-sse-avx)
 
 ## Macro in C / C++
 * [How to detect SSE/SSE2/AVX/AVX2/AVX-512/AVX-128-FMA/KCVI availability at compile-time?](https://stackoverflow.com/questions/28939652/how-to-detect-sse-sse2-avx-avx2-avx-512-avx-128-fma-kcvi-availability-at-compile)
@@ -333,6 +363,14 @@ $ gcc -mavx2 -dM -E - < /dev/null | egrep "SSE|AVX" | sort
 #define __SSE4_2__ 1
 #define __SSE_MATH__ 1
 #define __SSSE3__ 1
+```
+
+* [How do I know if I can compile with FMA instruction sets?](https://stackoverflow.com/questions/16348909/how-do-i-know-if-i-can-compile-with-fma-instruction-sets)
+
+```
+#if !defined(__FMA__) && defined(__AVX2__)
+    #define __FMA__ 1
+#endif
 ```
 
 # AVX
