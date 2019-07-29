@@ -530,6 +530,8 @@ __m128 PackLeft_SSE2(__m128 mask, __m128 val)
 ## _mm_shuffle_ps: __builtin_shufflevector requires a	constant integer
 * http://lists.llvm.org/pipermail/llvm-bugs/2011-April/017680.html
 * https://bugs.llvm.org/show_bug.cgi?id=9665
+* [编译器（gcc）可以保证C++循环吗？](http://cn.voidcc.com/question/p-ycsfxggv-dd.html)
+* https://software.intel.com/en-us/forums/intel-c-compiler/topic/287217
 
 -----
 
