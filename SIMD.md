@@ -526,6 +526,11 @@ __m128 PackLeft_SSE2(__m128 mask, __m128 val)
 ```
 
 
+# Trouble-shooting
+## _mm_shuffle_ps: __builtin_shufflevector requires a	constant integer
+* http://lists.llvm.org/pipermail/llvm-bugs/2011-April/017680.html
+* https://bugs.llvm.org/show_bug.cgi?id=9665
+
 -----
 
 
