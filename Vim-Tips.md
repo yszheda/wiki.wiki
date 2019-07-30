@@ -19,6 +19,13 @@
 # lazyredraw
 * [Improve macro replay speed?](https://vi.stackexchange.com/questions/4300/improve-macro-replay-speed)
 
+# remove tailing blank/empty chars
+* [What's the simplest way to strip trailing whitespace from all lines in a file?](https://vi.stackexchange.com/questions/454/whats-the-simplest-way-to-strip-trailing-whitespace-from-all-lines-in-a-file)
+
+```
+:%s/\s\+$//e
+```
+
 # YouCompleteMe (YCM)
 ## YCM: python crash
 * https://github.com/Homebrew/legacy-homebrew/issues/13654
