@@ -20,3 +20,11 @@
 ## 1.3 WHY SHOULD YOU USE APIs?
 ### 1.3.1 More Robust Code
 // TODO
+
+# Chap.2 Qualities
+## 2.1 MODEL THE PROBLEM DOMAIN
+### 2.1.1 Provide a Good Abstraction
+
+
+
+
