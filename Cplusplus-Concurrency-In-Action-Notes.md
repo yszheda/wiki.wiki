@@ -387,3 +387,27 @@ class lock_free_stack
 ### 8.1.3 Dividing work by task type
 #### DIVIDING WORK BY TASK TYPE TO SEPARATE CONCERNS
 #### DIVIDING A SEQUENCE OF TASKS BETWEEN THREADS
+## 8.2 Factors affecting the performance of concurrent code
+### 8.2.1 How many processors?
+* oversubscription
+* `std::thread::hardware_concurrency()`
+### 8.2.2 Data contention and cache ping-pong
+* high/low contention
+* cache ping-pong
+
+> The effects of contention with mutexes are usually different from the effects of contention with atomic operations for the simple reason that the use of a mutex naturally serializes threads at the operating system level rather than at the processor level. If you have enough threads ready to run, the operating system can schedule another thread to run while one thread is waiting for the mutex, whereas a processor stall prevents any threads from running on that processor. However, it will still impact the performance of those threads that are competing for the mutex; they can only run one at a time, after all.
+
+> Cache ping-pong effects can nullify the benefits of a single-writer, multiple-reader mutex if the workload is unfavorable, because all threads accessing the data (even reader threads) still have to modify the mutex itself. As the number of processors accessing the data goes up, the contention on the mutex itself increases, and the cache line holding the mutex must be transferred between cores, thus potentially increasing the time taken to acquire and release locks to undesirable levels.
+
+### 8.2.3 False sharing
+> Processor caches deal in blocks of memory called cache lines. However, if the data items in a cache line are
+unrelated and need to be accessed by different threads, this can be a major cause of performance problems.
+### 8.2.4 How close is your data?
+> data proximity: if the data accessed by a single thread is spread out in memory, it’s likely that it lies on
+separate cache lines. On the flip side, if the data accessed by a single thread is close together in memory, it’s more likely to lie on the same cache line. Consequently, if data is spread out, more cache lines must be loaded from memory onto the processor cache, which can increase memory access latency and reduce performance compared to data that’s located close together.
+### 8.2.5 Oversubscription and excessive task switching
+
+## 8.3 Designing data structures for multithreaded performance
+* contention, false sharing, and data proximity.
+### 8.3.1 Dividing array elements for complex operations
+### 8.3.2 Data access patterns in other data structures
