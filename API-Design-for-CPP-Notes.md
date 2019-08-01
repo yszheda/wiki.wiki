@@ -24,7 +24,65 @@
 # Chap.2 Qualities
 ## 2.1 MODEL THE PROBLEM DOMAIN
 ### 2.1.1 Provide a Good Abstraction
+### 2.1.2 Model the Key Objects
+## 2.2 HIDE IMPLEMENTATION DETAILS
+### 2.2.1 Physical Hiding: Declaration versus Definition
+> Tip: A declaration introduces the name and type of a symbol to the compiler. A definition provides the full details for that symbol, be it a function body or a region of memory.
+> Tip: Physical hiding means storing internal details in a separate file (.cpp) from the public interface (.h).
+### 2.2.2 Logical Hiding: Encapsulation
+> Tip: Encapsulation is the process of separating the public interface of an API from its underlying implementation.
+> Tip: Logical hiding means using the C ++ language features of protected and private to restrict access to internal details.
+### 2.2.3 Hide Member Variables
+### 2.2.4 Hide Implementation Methods
+> Tip: Never return non-const pointers or references to private data members. This breaks encapsulation.
+> Tip: Prefer declaring private functionality as static functions within the .cpp file rather than exposing them in public headers as private methods. (Using the Pimpl idiom is even better though.)
+### 2.2.5 Hide Implementation Classes
+## 2.3 MINIMALLY COMPLETE
+### 2.3.1 Don’t Overpromise
+> Tip: When in doubt, leave it out! Minimize the number of public classes and functions in your API.
+### 2.3.2 Add Virtual Functions Judiciously
+potential pitfalls:
+* You can implement seemingly innocuous changes to your base classes that have a detrimental
+impact on your clients. “fragile base class problem”
+* Your clients may use your API in ways that you never intended or imagined. This can result in the call graph for your API executing code that you do not control and that may produce unexpected behavior.
+* Clients may extend your API in incorrect or error-prone ways.
+* Overridden functions may break the internal integrity of your class.
 
+**Herb Sutter: Non-Virtual Interface idiom (NVI)**
 
-
-
+> Tip: Avoid declaring functions as overridable (virtual) until you have a valid and compelling need to do so.
+### 2.3.3 Convenience APIs
+> Tip: Add convenience APIs as separate modules or libraries that sit on top of your minimal core API.
+## 2.4 EASY TO USE
+### 2.4.1 Discoverable
+A discoverable API is one where users are able to work out how to use the API on their own, without any accompanying explanation or documentation.
+### 2.4.2 Difficult to Misuse
+> Tip: Prefer enums to booleans to improve code readability.
+> Tip: Avoid functions with multiple parameters of the same type.
+### 2.4.3 Consistent
+> Tip: Use consistent function naming and parameter ordering.
+* static polymorphism
+### 2.4.4 Orthogonal
+> Tip: An orthogonal API means that functions do not have side effects.
+1. Reduce redundancy. Ensure that the same information is not represented in more than one way. There should be a single authoritative source for each piece of knowledge.
+2. Increase independence. Ensure that there is no overlapping of meaning in the concepts that are exposed. Any overlapping concepts should be decomposed into their basal components.
+### 2.4.5 Robust Resource Allocation
+> Tip: Return a dynamically allocated object using a smart pointer if the client is responsible for deallocating it.
+* RAII (Resource Acquisition Is Initialization)
+> Tip: Think of resource allocation and deallocation as object construction and destruction.
+### 2.4.6 Platform Independent
+> Tip: Never put platform-specific `#if` or `#ifdef` statements into your public APIs. It exposes implementation details and makes your API appear different on different platforms.
+## 2.5 LOOSELY COUPLED
+* **Coupling**. A measure of the strength of interconnection between software components, that is, the degree to which each component depends on other components in the system.
+* **Cohesion**. A measure of how coherent or strongly related the various functions of a single software component are.
+> Tip: Good APIs exhibit loose coupling and high cohesion.
+### 2.5.1 Coupling by Name Only
+> Tip: Use a forward declaration for a class unless you actually need to `#include` its full definition.
+### 2.5.2 Reducing Class Coupling
+> Scott Meyers recommends that whenever you have a choice, you should prefer declaring a function as a non-member non-friend function rather than as a member function.
+> Tip: Prefer using non-member non-friend functions instead of member functions to reduce coupling.
+### 2.5.3 Intentional Redundancy
+> Tip: Data redundancy can sometimes be justified to reduce coupling between classes.
+### 2.5.4 Manager Classes
+### 2.5.5 Callbacks, Observers, and Notifications
+## 2.6 STABLE, DOCUMENTED, AND TESTED
