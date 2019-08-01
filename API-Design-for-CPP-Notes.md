@@ -86,3 +86,9 @@ A discoverable API is one where users are able to work out how to use the API on
 ### 2.5.4 Manager Classes
 ### 2.5.5 Callbacks, Observers, and Notifications
 ## 2.6 STABLE, DOCUMENTED, AND TESTED
+
+# Chap. 3 Patterns
+### 3.2.3 Singleton versus Dependency Injection
+Dependency injection is a technique where an object is passed into a class (injected) instead of having the class create and store the object itself.
+### 3.2.4 Singleton versus Monostate
+> Tip: Consider using Monostate instead of Singleton if you don’t need lazy initialization of global data or if you want the singular nature of the class to be transparent.
