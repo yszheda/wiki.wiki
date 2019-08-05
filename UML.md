@@ -1,0 +1,2 @@
+* [Generating UML from C++ code? [closed]](https://stackoverflow.com/questions/405953/generating-uml-from-c-code)
+* [How to draw class diagrams from C++ code [closed]](https://stackoverflow.com/questions/16134320/how-to-draw-class-diagrams-from-c-code)
