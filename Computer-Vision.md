@@ -1,4 +1,5 @@
 # Camera matrix
+* https://en.wikipedia.org/wiki/Pinhole_camera_model
 * https://en.wikipedia.org/wiki/Camera_matrix
 
 # Calibration
