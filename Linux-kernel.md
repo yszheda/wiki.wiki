@@ -98,6 +98,11 @@
 
 # realtime
 * https://www.litmus-rt.org/
+* https://en.wikipedia.org/wiki/Xenomai
+* https://en.wikipedia.org/wiki/RTAI
+
+* [Performance Comparison of VxWorks, Linux, RTAI, and Xenomai](https://sites.google.com/site/nylon7wiki/rtai_study/paper/number1)
+
 ## PREEMPT_RT
 * [[!] A realtime preemption overview](https://lwn.net/Articles/146861/)
 * https://rt.wiki.kernel.org/index.php/Frequently_Asked_Questions
