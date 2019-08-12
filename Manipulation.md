@@ -42,3 +42,5 @@
 
 # Libraries
 * https://github.com/ros-industrial-consortium/tesseract
+* https://github.com/roboticslibrary/rl
+* https://github.com/ros-planning/moveit
