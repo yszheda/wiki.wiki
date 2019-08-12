@@ -41,3 +41,8 @@ Ask Question](https://stackoverflow.com/questions/24070400/boostthread-and-stdth
 * https://think-async.com/Asio/
 * https://theboostcpplibraries.com/boost.asio
 * https://www.boost.org/doc/libs/1_66_0/doc/html/boost_asio/tutorial.html
+
+* [Best documentation for Boost:asio?](https://stackoverflow.com/questions/244453/best-documentation-for-boostasio)
+
+* [using multiple io_service objects](https://stackoverflow.com/questions/15496950/using-multiple-io-service-objects)
+* [Boost Asio, Multiple threads and multiple io_service](https://stackoverflow.com/questions/33529212/boost-asio-multiple-threads-and-multiple-io-service)
