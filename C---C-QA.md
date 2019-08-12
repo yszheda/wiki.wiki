@@ -223,6 +223,25 @@ In `gdb`:
 * https://stackoverflow.com/questions/16989137/how-to-debug-c-runtime-errors
 * [Find Where a C++ Exception is Thrown](http://www.digitalpeer.com/blog/find-where-a-cpp-exception-is-thrown)
 
+# multiple inheritance
+
+---
+
+* https://isocpp.org/wiki/faq/multiple-inheritance
+
+What are some disciplines for using multiple inheritance?
+
+> * M.I. rule of thumb #1: Use inheritance only if doing so will remove `if` / `switch` statements from the caller code.
+>   * inheritance is not for code-reuse.
+>   * the primary purpose for inheritance is dynamic binding, and that is for flexibility.
+>   * Composition is for code reuse, inheritance is for flexibility.
+> * M.I. rule of thumb #2: Try especially hard to use [ABC](https://isocpp.org/wiki/faq/abcs)s when you use MI.
+>   * this rule of thumb tends to push people toward inheritance-for-interface-substitutability, which is always safe, and away from inheritance-just-to-help-me-write-less-code-in-my-derived-class, which is often (not always) unsafe.
+> * M.I. rule of thumb #3: Consider the “bridge” pattern or nested generalization as possible alternatives to multiple inheritance.
+
+
+---
+
 # getopt #
 * [C++ version of the GNU getopt function](http://www.math.utah.edu/docs/info/libg++_39.html)
 * https://stackoverflow.com/questions/4007112/c-and-command-line-options
