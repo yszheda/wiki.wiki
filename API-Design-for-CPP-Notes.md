@@ -92,3 +92,29 @@ A discoverable API is one where users are able to work out how to use the API on
 Dependency injection is a technique where an object is passed into a class (injected) instead of having the class create and store the object itself.
 ### 3.2.4 Singleton versus Monostate
 > Tip: Consider using Monostate instead of Singleton if you don’t need lazy initialization of global data or if you want the singular nature of the class to be transparent.
+
+## 3.4 API WRAPPING PATTERNS
+### 3.4.1 The Proxy Pattern
+* a single class in the proxy API maps to a single class in the original API
+* This pattern is often implemented by making the proxy class store a copy of, or more likely a pointer to, the original class.
+* An alternative solution is to augment this approach by using an abstract interface that is shared by both the proxy and original APIs. This is done to try and better keep the two APIs synchronized, although it requires you to be able to modify the original API.
+
+```cpp
+
+```
+
+
+> Tip: A Proxy provides an interface that forwards function calls to another interface of the same form.
+
+> A Proxy pattern is useful to modify the behavior of the `Original` class while still preserving its interface. This is particularly useful if the `Original` class is in a third-party library and hence not easily modifiable directly.
+1. Implement lazy instantiation of the `Original` object.
+2. Implement access control to the `Original` object.
+3. Support debug or “dry run” modes.
+4. Make the `Original` class be thread safe.
+5. Support resource sharing. **Flyweight pattern**, where multiple objects share the same underlying data to minimize memory footprint.
+  * https://en.wikipedia.org/wiki/Flyweight_pattern
+  * [Flyweight Design Pattern](https://www.geeksforgeeks.org/flyweight-design-pattern/)
+  * [Design Patterns - Flyweight Pattern](https://www.tutorialspoint.com/design_pattern/flyweight_pattern)
+6. Protect against future changes in the `Original` class.
+
+### 3.4.2 The Adapter Pattern
