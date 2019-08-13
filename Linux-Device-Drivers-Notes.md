@@ -21,3 +21,7 @@ capabilities without adding constraints.
 * Network interfaces
 
 # Chapter 2: Building and Running Modules
+
+
+# Chapter 3: Char Drivers
+## Some Important Data Structures
