@@ -118,3 +118,32 @@ Dependency injection is a technique where an object is passed into a class (inje
 6. Protect against future changes in the `Original` class.
 
 ### 3.4.2 The Adapter Pattern
+> Tip: An Adapter translates one interface into a compatible but different interface.
+
+It should be noted that adapters can be implemented using **composition (object adapters)** or **inheritance (class adapters)**. (This could be done using public inheritance if you wanted to also expose the interface of `Rectangle` in your adapter API, although it is more likely that you would use private inheritance so that only your new interface is made `public`.)
+
+1. Enforce consistency across your API.
+2. Wrap a dependent library of your API.
+3. Transform data types.
+4. Expose a different calling convention for your API.
+
+### 3.4.3 The Façade Pattern
+> In effect, it defines a higher-level interface that makes the underlying subsystem easier to use. To use Lakos’ categorization, the Façade pattern is an example of a multicomponent wrapper (Lakos, 1996). Façade is therefore different from Adapter because Façade simplifies a class structure, whereas Adapter maintains the same class structure.
+
+> Tip: A Façade provides a simplified interface to a collection of other classes. In an encapsulating façade, the
+underlying classes are not accessible.
+
+1. Hide legacy code.
+2. Create convenience APIs.
+3. Support reduced- or alternate-functionality APIs.
+
+## 3.5 OBSERVER PATTERN
+> Tip: An Observer lets you decouple components and avoid cyclic dependencies.
+
+### 3.5.1 Model–View–Controller
+1. Segregation of Model and View components makes it possible to implement several user interfaces that reuse the common business logic core.
+2. Duplication of low-level Model code is eliminated across multiple UI implementations.
+3. Decoupling of Model and View code results in an improved ability to write unit tests for the core business logic code.
+4. Modularity of components allows core logic developers and GUI developers to work simultaneously without affecting the other.
+
+> Tip: The MVC architectural pattern promotes the separation of core business logic, or the Model, from the user interface, or View. It also isolates the Controller logic that affects changes in the Model and updates the View.
