@@ -147,3 +147,6 @@ underlying classes are not accessible.
 4. Modularity of components allows core logic developers and GUI developers to work simultaneously without affecting the other.
 
 > Tip: The MVC architectural pattern promotes the separation of core business logic, or the Model, from the user interface, or View. It also isolates the Controller logic that affects changes in the Model and updates the View.
+
+### 3.5.2 Implementing the Observer Pattern
+
