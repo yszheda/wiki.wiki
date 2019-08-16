@@ -163,7 +163,7 @@ underlying classes are not accessible.
 ### 3.5.3 Push versus Pull Observers
 
 
-# C
+# CHAPTER 4 Design
 ## 4.2 GATHERING FUNCTIONAL REQUIREMENTS
 * Business requirements: describe the value of the software in business terms, that is, how it advances the needs of the organization.
 * Functional requirements: describe the behavior of the software, that is, what the software is supposed to accomplish.
