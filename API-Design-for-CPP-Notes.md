@@ -168,3 +168,11 @@ underlying classes are not accessible.
 * Business requirements: describe the value of the software in business terms, that is, how it advances the needs of the organization.
 * Functional requirements: describe the behavior of the software, that is, what the software is supposed to accomplish.
 * Non-functional requirements: describe the quality standards that the software must achieve, that is, how well the software works for users.
+
+### 4.3.4 Requirements and Agile Development
+
+## 4.4 ELEMENTS OF API DESIGN
+
+> Grady Booch suggests that there are two important hierarchical views of any complex system (Booch et al., 2007):
+1. **Object Hierarchy**: Describes how different objects cooperate in the system. This represents a structural grouping based on a “part of” relationship between objects.
+2. **Class Hierarchy**: Describes the common structure and behavior shared between related objects. It deals with the generalization and specialization of object properties. This can be thought of as an “is a” hierarchy between objects.
