@@ -46,4 +46,36 @@ unsigned long count, loff_t *ppos);
 2. when you wake up, you never know how long your process may have been out of the CPU or what may have changed in the mean time. The end result is that you can make no assumptions about the state of the system after you wake up, and you must check to ensure that the condition you were waiting for is, indeed, true.
 3. your process cannot sleep unless it is assured that somebody else, somewhere, will wake it up.
 ### Simple Sleeping
+```
+wait_event(queue, condition)
+wait_event_interruptible(queue, condition)
+wait_event_timeout(queue, condition, timeout)
+wait_event_interruptible_timeout(queue, condition, timeout)
+```
 
+```
+void wake_up(wait_queue_head_t *queue);
+void wake_up_interruptible(wait_queue_head_t *queue);
+```
+
+### Blocking and Nonblocking Operations
+
+> The behavior of `read` and `write` is different if `O_NONBLOCK` is specified. In this case, the calls simply return `-EAGAIN` (“try it again”) if a process calls `read` when no data is available or if it calls `write` when there’s no space in the buffer.
+
+> Sometimes, however, opening the device requires a long initialization, and you may choose to support `O_NONBLOCK` in your open method by returning immediately with `-EAGAIN` if the flag is set, after starting the device initialization process. The driver may also implement a blocking `open` to support access policies in a way similar to file locks.
+
+> Only the `read`, `write`, and `open` file operations are affected by the nonblocking flag.
+
+### Advanced Sleeping
+
+## poll and select
+1. Call `poll_wait` on one or more wait queues that could indicate a change in the `poll` status. If no file descriptors are currently available for I/O, the kernel causes the process to wait on the wait queues for all file descriptors passed to the system call.
+2. Return a bit mask describing the operations (if any) that could be immediately performed without blocking.
+### Interaction with read and write
+
+#### Flushing pending output
+```
+int (*fsync) (struct file *file, struct dentry *dentry, int datasync);
+```
+
+### The Underlying Data Structure
