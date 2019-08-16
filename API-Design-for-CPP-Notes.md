@@ -101,6 +101,7 @@ Dependency injection is a technique where an object is passed into a class (inje
 3. Statically bound creation.
 4. No virtual constructors.
 
+> Tip: Use Factory Methods to provide more powerful class construction semantics and to hide subclass details.
 
 ## 3.4 API WRAPPING PATTERNS
 ### 3.4.1 The Proxy Pattern
@@ -160,3 +161,10 @@ underlying classes are not accessible.
 ### 3.5.2 Implementing the Observer Pattern
 
 ### 3.5.3 Push versus Pull Observers
+
+
+# C
+## 4.2 GATHERING FUNCTIONAL REQUIREMENTS
+* Business requirements: describe the value of the software in business terms, that is, how it advances the needs of the organization.
+* Functional requirements: describe the behavior of the software, that is, what the software is supposed to accomplish.
+* Non-functional requirements: describe the quality standards that the software must achieve, that is, how well the software works for users.
