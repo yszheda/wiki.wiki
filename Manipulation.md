@@ -18,6 +18,8 @@
 
 # RRT
 * [Rapidly-exploring Random Trees (RRTs)](http://msl.cs.uiuc.edu/rrt/)
+## pRRT
+* https://github.com/jeffi/prrts-c
 
 # Kinematics
 * [Kinematics: Why Robots Move Like They Do](https://blog.robotiq.com/kinematics-why-robots-move-like-they-do)
@@ -44,3 +46,4 @@
 * https://github.com/ros-industrial-consortium/tesseract
 * https://github.com/roboticslibrary/rl
 * https://github.com/ros-planning/moveit
+* https://github.com/ros-industrial-consortium/trajopt_ros
