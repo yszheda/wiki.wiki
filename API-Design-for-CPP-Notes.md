@@ -93,6 +93,15 @@ Dependency injection is a technique where an object is passed into a class (inje
 ### 3.2.4 Singleton versus Monostate
 > Tip: Consider using Monostate instead of Singleton if you don’t need lazy initialization of global data or if you want the singular nature of the class to be transparent.
 
+## 3.3 FACTORY METHODS
+
+> Constructors in C ++ have several limitations, such as the following.
+1. No return result.
+2. Constrained naming.
+3. Statically bound creation.
+4. No virtual constructors.
+
+
 ## 3.4 API WRAPPING PATTERNS
 ### 3.4.1 The Proxy Pattern
 * a single class in the proxy API maps to a single class in the original API
@@ -150,3 +159,4 @@ underlying classes are not accessible.
 
 ### 3.5.2 Implementing the Observer Pattern
 
+### 3.5.3 Push versus Pull Observers
