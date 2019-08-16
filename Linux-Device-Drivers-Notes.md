@@ -79,3 +79,24 @@ int (*fsync) (struct file *file, struct dentry *dentry, int datasync);
 ```
 
 ### The Underlying Data Structure
+
+## Asynchronous Notification
+User programs have to execute two steps to enable asynchronous notification from an input file.
+* First, they specify a process as the “owner” of the file. When a process invokes the `F_SETOWN` command using the fcntl system call, the process ID of the owner process is saved in `filp->f_owner` for later use. This step is necessary for the kernel to know just whom to notify.
+* In order to actually enable asynchronous notification, the user programs must set the `FASYNC` flag in the device by means of the `F_SETFL` `fcntl` command.
+
+* After these two calls have been executed, the input file can request delivery of a `SIGIO` signal whenever new data arrives. The signal is sent to the process (or process group, if the value is negative) stored in `filp->f_owner`.
+
+e.g.
+
+```c
+signal(SIGIO, &input_handler); /* dummy sample; sigaction( ) is better */
+fcntl(STDIN_FILENO, F_SETOWN, getpid( ));
+oflags = fcntl(STDIN_FILENO, F_GETFL);
+fcntl(STDIN_FILENO, F_SETFL, oflags | FASYNC);
+```
+
+### The Driver’s Point of View
+1. When `F_SETOWN` is invoked, nothing happens, except that a value is assigned to `filp->f_owner` .
+2. When `F_SETFL` is executed to turn on `FASYNC` , the driver’s `fasync` method is called. This method is called whenever the value of `FASYNC` is changed in `filp->f_flags` to notify the driver of the change, so it can respond properly. The flag is cleared by default when the file is opened.
+3. When data arrives, all the processes registered for asynchronous notification must be sent a `SIGIO` signal.
