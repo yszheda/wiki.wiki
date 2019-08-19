@@ -1,9 +1,11 @@
 * [芯片中的数学——均衡器EQ和它在高速外部总线中的应用](https://zhuanlan.zhihu.com/p/48343011)
 
 # udev
+* https://en.wikipedia.org/wiki/Udev
 * https://wiki.archlinux.org/index.php/Udev
 * https://wiki.debian.org/udev
 * [Tutorial on how to write basic udev rules in Linux](https://linuxconfig.org/tutorial-on-how-to-write-basic-udev-rules-in-linux)
+* [Beginners Guide to Udev in Linux](https://www.thegeekdiary.com/beginners-guide-to-udev-in-linux/)
 
 # com
 ## minicom
