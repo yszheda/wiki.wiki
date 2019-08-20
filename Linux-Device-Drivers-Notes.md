@@ -167,6 +167,8 @@ Seqlocks work in situations where the resource to be protected is small, simple,
 Read-copy-update (RCU) is an advanced mutual exclusion scheme that can yield high performance in the right conditions.
 
 * http://www.rdrop.com/users/paulmck/rclock/intro/rclock_intro.html
+* [Kernel Korner - Using RCU in the Linux 2.5 Kernel](https://www.linuxjournal.com/article/6993)
+* http://www2.rdrop.com/users/paulmck/rclock/
 
 * It is optimized for situations where reads are common and writes are rare. The resources being protected should be accessed via pointers, and all references to those resources must be held only by atomic code. When the data structure needs to be changed, the writing thread makes a copy, changes the copy, then aims the relevant pointer at the new version—thus, the name of the algorithm.
 
