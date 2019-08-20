@@ -36,6 +36,141 @@ ssize_t (*writev) (struct file *filp, const struct iovec *iov,
 unsigned long count, loff_t *ppos);
 ```
 
+# Chapter 5: Concurrency and Race Conditions
+## Concurrency and Its Management
+## Semaphores and Mutexes
+a semaphore is a single integer value combined with a pair of functions that are typically called `P` and `V`. A process wishing to enter a critical section will call P on the relevant semaphore; if the semaphore’s value is greater than zero, that value is decremented by one and the process continues. If, instead, the semaphore’s value is 0 (or less), the process must wait until somebody else releases the semaphore. Unlocking a semaphore is accomplished by calling V; this function increments the value of the semaphore and, if necessary, wakes up processes that are waiting.
+
+### The Linux Semaphore Implementation
+
+the function decrements the value of the semaphore and, perhaps after putting the caller to sleep for a while to wait for the semaphore to become available, grants access to the protected resources.
+
+```
+void down(struct semaphore *sem);
+int down_interruptible(struct semaphore *sem);
+int down_trylock(struct semaphore *sem);
+```
+* Using `down_interruptible` requires some extra care, however, if the operation is interrupted, the function returns a nonzero value, and the caller does not hold the semaphore. Proper use of `down_interruptible` requires always checking the return value and responding accordingly.
+* `down_trylock` never sleeps; if the semaphore is not available at the time of the call, `down_trylock` returns immediately with a nonzero return value.
+
+* Once `up` has been called, the caller no longer holds the semaphore. `void up(struct semaphore *sem);`
+
+### Reader/Writer Semaphores
+`rwsem` (or “reader/writer semaphore”) (<linux/rwsem.h>)
+
+```
+void down_read(struct rw_semaphore *sem);
+int down_read_trylock(struct rw_semaphore *sem);
+void up_read(struct rw_semaphore *sem);
+```
+
+```
+void down_write(struct rw_semaphore *sem);
+int down_write_trylock(struct rw_semaphore *sem);
+void up_write(struct rw_semaphore *sem);
+void downgrade_write(struct rw_semaphore *sem);
+```
+
+An rwsem allows either one writer or an unlimited number of readers to hold the semaphore. Writers get priority; as soon as a writer tries to enter the critical section, no readers will be allowed in until all writers have completed their work. This implementation can lead to reader starvation—where readers are denied access for a long time—if you have a large number of writers contending for the semaphore. For this reason, rwsems are best used when write access is required only rarely, and writer access is held for short periods of time.
+
+## Completions
+Completions are a lightweight mechanism with one task: allowing one thread to tell another that the job is done. (<linux/completion.h>)
+
+```
+DECLARE_COMPLETION(comp);
+ssize_t complete_read (struct file *filp, char __user *buf, size_t count, loff_t
+    *pos)
+{
+  printk(KERN_DEBUG "process %i (%s) going to sleep\n",
+      current->pid, current->comm);
+  wait_for_completion(&comp);
+  printk(KERN_DEBUG "awoken %i (%s)\n", current->pid, current->comm);
+  return 0; /* EOF */
+}
+ssize_t complete_write (struct file *filp, const char __user *buf, size_t count,
+    loff_t *pos)
+{
+  printk(KERN_DEBUG "process %i (%s) awakening the readers...\n",
+      current->pid, current->comm);
+  complete(&comp);
+  return count; /* succeed, to avoid retrial */
+}
+```
+
+A typical use of the completion mechanism is with kernel thread termination at module exit time. In the prototypical case, some of the driver internal workings is performed by a kernel thread in a `while (1)` loop. When the module is ready to be cleaned up, the exit function tells the thread to exit and then waits for completion. To this aim, the kernel includes a specific function to be used by the thread:
+
+```
+void complete_and_exit(struct completion *c, long retval);
+```
+
+## Spinlocks
+* Unlike semaphores, spinlocks may be used in code that cannot sleep, such as interrupt handlers. When properly used, spinlocks offer higher performance than semaphores in general.
+* A spinlock is a mutual exclusion device that can have only two values: “locked” and “unlocked.”
+### Introduction to the Spinlock API
+`<linux/spinlock.h>`
+
+```
+spinlock_t my_lock = SPIN_LOCK_UNLOCKED;
+
+void spin_lock_init(spinlock_t *lock);
+
+void spin_lock(spinlock_t *lock);
+
+void spin_unlock(spinlock_t *lock);
+```
+
+### Spinlocks and Atomic Context
+* the core rule that applies to spinlocks is that any code must, while holding a spinlock, be atomic. It cannot sleep; in fact, it cannot relinquish the processor for any reason except to service interrupts (and sometimes not even then).
+* Any time kernel code holds a spinlock, preemption is disabled on the relevant processor.
+* The last important rule for spinlock usage is that spinlocks must always be held for the minimum time possible.
+
+### The Spinlock Functions
+* `spin_lock_irqsave` disables interrupts (on the local processor only) before taking the spinlock; the previous interrupt state is stored in flags .
+* If you are absolutely sure nothing else might have already disabled interrupts on your processor (or, in other words, you are sure that you should enable interrupts when you release your spinlock), you can use `spin_lock_irq` instead and not have to keep track of the flags.
+* `spin_lock_bh` disables software interrupts before taking the lock, but leaves hardware interrupts enabled.
+
+### Reader/Writer Spinlocks
+
+## Locking Traps
+### Lock Ordering Rules
+* when multiple locks must be acquired, they should always be acquired in the same order.
+* If you must obtain a lock that is local to your code (a device lock, say) along with a lock belonging to a more central part of the kernel, take your lock first. If you have a combination of semaphores and spinlocks, you must, of course, obtain the semaphore(s) first; calling down (which can sleep) while holding a spinlock is a serious error.
+
+### Fine- Versus Coarse-Grained Locking
+
+## Alternatives to Locking
+### Lock-Free Algorithms
+### Atomic Variables
+<asm/atomic.h>
+### Bit Operations
+<asm/bitops.h>
+
+```
+/* try to set lock */
+while (test_and_set_bit(nr, addr) != 0) {
+  wait_for_a_while( );
+}
+/* do your work */
+/* release lock, and check... */
+if (test_and_clear_bit(nr, addr) = = 0) {
+  something_went_wrong( ); /* already released: error */
+}
+```
+### seqlocks
+Seqlocks work in situations where the resource to be protected is small, simple, and frequently accessed, and where write access is rare but must be fast.
+
+<linux/seqlock.h>
+
+### Read-Copy-Update
+<linux/rcupdate.h>
+
+Read-copy-update (RCU) is an advanced mutual exclusion scheme that can yield high performance in the right conditions.
+
+* http://www.rdrop.com/users/paulmck/rclock/intro/rclock_intro.html
+
+* It is optimized for situations where reads are common and writes are rare. The resources being protected should be accessed via pointers, and all references to those resources must be held only by atomic code. When the data structure needs to be changed, the writing thread makes a copy, changes the copy, then aims the relevant pointer at the new version—thus, the name of the algorithm.
+
+
 # Chapter 6: Advanced Char Driver Operations
 ## Blocking I/O
 ### Introduction to Sleeping
@@ -100,3 +235,7 @@ fcntl(STDIN_FILENO, F_SETFL, oflags | FASYNC);
 1. When `F_SETOWN` is invoked, nothing happens, except that a value is assigned to `filp->f_owner` .
 2. When `F_SETFL` is executed to turn on `FASYNC` , the driver’s `fasync` method is called. This method is called whenever the value of `FASYNC` is changed in `filp->f_flags` to notify the driver of the change, so it can respond properly. The flag is cleared by default when the file is opened.
 3. When data arrives, all the processes registered for asynchronous notification must be sent a `SIGIO` signal.
+
+
+## Access Control on a Device File
+// TODO
