@@ -176,3 +176,20 @@ underlying classes are not accessible.
 > Grady Booch suggests that there are two important hierarchical views of any complex system (Booch et al., 2007):
 1. **Object Hierarchy**: Describes how different objects cooperate in the system. This represents a structural grouping based on a “part of” relationship between objects.
 2. **Class Hierarchy**: Describes the common structure and behavior shared between related objects. It deals with the generalization and specialization of object properties. This can be thought of as an “is a” hierarchy between objects.
+
+
+### 4.6.4 Liskov Substitution Principle
+The LSP states that if `S` is a subclass of `T`, then objects of type `T` can be replaced by objects of type `S` without any change in behavior.
+
+> Tip: The LSP states that it should always be possible to substitute a base class for a derived class without any change in behavior.
+
+#### Private Inheritance
+Private inheritance lets you inherit the functionality, but not the public interface, of another class. In essence, all public members of the base class become private members of the derived class.
+#### Composition
+instead of class `S` inheriting from `T`, `S` declares `T` as a private data member (“has-a”) or `S` declares a pointer or reference to `T` as a member variable (“holds-a”).
+> Tip: Prefer composition to inheritance. (Sutter and Alexandrescu, 2004)
+
+### 4.6.5 The Open/Closed Principle
+Bertrand Meyer introduced the Open/Closed Principle (OCP) to state the goal that a class should be open for extension but closed for modification (Meyer, 1997).
+
+The principal idea behind the OCP is that once a class has been completed and released to users, it should only be modified to fix bugs. However, new features or changed functionality should be implemented by creating a new class.
