@@ -193,3 +193,23 @@ instead of class `S` inheriting from `T`, `S` declares `T` as a private data mem
 Bertrand Meyer introduced the Open/Closed Principle (OCP) to state the goal that a class should be open for extension but closed for modification (Meyer, 1997).
 
 The principal idea behind the OCP is that once a class has been completed and released to users, it should only be modified to fix bugs. However, new features or changed functionality should be implemented by creating a new class.
+
+> Tip: Your API should be closed to incompatible changes in its interface, but open to extensibility of its functionality.
+
+### 4.6.6 The Law of Demeter
+The Law of Demeter (LoD), also known as the Principle of Least Knowledge, is a guideline for producing loosely coupled designs.
+
+When applied to object-oriented design, the LoD means that a function can:
+* Call other functions in the same class.
+* Call functions on data members of the same class.
+* Call functions on any parameters that it accepts.
+* Call functions on any local objects that it creates.
+* Call functions on a global object (but you should never have globals).
+
+> Tip: The Law of Demeter (LoD) states that you should only call functions in your own class or on immediately related objects.
+
+### 4.6.7 Class Naming
+
+## 4.7 FUNCTION DESIGN
+
+
