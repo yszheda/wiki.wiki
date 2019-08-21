@@ -211,5 +211,19 @@ When applied to object-oriented design, the LoD means that a function can:
 ### 4.6.7 Class Naming
 
 ## 4.7 FUNCTION DESIGN
+### 4.7.2 Function Naming
+* Functions that answer yes or no queries should use an appropriate prefix to indicate this behavior, such as _Is_, _Are_, or _Has_, and should return a bool result
+* Functions that form natural pairs should use the correct complementary terminology.
+### 4.7.3 Function Parameters
+Named Parameter Idiom (NPI)
+### 4.7.4 Error Handling
+Ken Pugh’s Three Laws of Interfaces (Pugh, 2006):
+1. An interface’s implementation shall do what its methods say it does.
+2. An interface’s implementation shall do no harm.
+3. If an interface’s implementation is unable to perform its responsibilities, it shall notify its caller.
 
+Accordingly, the three main ways of dealing with error conditions in your API are
+1. Returning error codes.
+2. Throwing exceptions.
+3. Aborting the program.
 
