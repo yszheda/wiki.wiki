@@ -310,6 +310,15 @@ $ cpp -dM ./dummy.hxx
 ...
 ```
 
+# binary compatible
+* https://lvc.github.io/abi-compliance-checker/
+
+* [KDE Wiki: Policies/Binary Compatibility Issues With C++](https://community.kde.org/Policies/Binary_Compatibility_Issues_With_C++)
+
+* https://www.reddit.com/r/cpp/comments/90noeh/c_binary_compatible_api_abi/
+* [How does adding a private member variable break C++ ABI compatibility?](https://stackoverflow.com/questions/7699259/how-does-adding-a-private-member-variable-break-c-abi-compatibility)
+* [How to design a C++ API for binary compatible extensibility](https://stackoverflow.com/questions/1774911/how-to-design-a-c-api-for-binary-compatible-extensibility)
+
 
 # Problem-shooting
 
