@@ -122,6 +122,9 @@ typedef struct CVTimer CVTimer;
 * [CAP_PROP_FRAME_WIDTH undeclared in 'How to build applications with OpenCV inside the Microsoft Visual Studio' sample code](https://stackoverflow.com/questions/19278012/cap-prop-frame-width-undeclared-in-how-to-build-applications-with-opencv-inside)
 
 
+# contour
+* [Finding contours in your image](https://docs.opencv.org/2.4/doc/tutorials/imgproc/shapedescriptors/find_contours/find_contours.html)
+* [Contours : Getting Started](https://docs.opencv.org/3.4.0/d4/d73/tutorial_py_contours_begin.html)
 
 # convolution / filter2D
 * [OpenCV - Gaussian Blur](https://www.tutorialspoint.com/opencv/opencv_gaussian_blur.htm)
