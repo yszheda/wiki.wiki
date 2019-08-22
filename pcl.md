@@ -1,6 +1,7 @@
 # Tutorial
 * [Using a matrix to transform a point cloud](http://pointclouds.org/documentation/tutorials/matrix_transform.php)
 
+
 # Build
 ## CUDA
 * http://pointclouds.org/documentation/tutorials/gpu_install.php
@@ -10,3 +11,18 @@
 # RANSAC
 * [How to use Random Sample Consensus model](http://pointclouds.org/documentation/tutorials/random_sample_consensus.php)
 * [PCL入门<八> RANSAC的实现](https://blog.csdn.net/u011021773/article/details/80059826)
+
+* http://docs.pointclouds.org/trunk/classpcl_1_1_s_a_c_segmentation.html
+
+# `flipNormalTowardsViewpoint`
+* http://docs.pointclouds.org/trunk/group__features.html
+
+# `RadiusOutlierRemoval`
+* http://docs.pointclouds.org/trunk/classpcl_1_1_radius_outlier_removal.html
+
+# `RegionGrowing`
+* http://docs.pointclouds.org/trunk/classpcl_1_1_region_growing.html
+
+# `NormalEstimation`
+* http://docs.pointclouds.org/trunk/classpcl_1_1_normal_estimation.html
+* http://docs.pointclouds.org/trunk/classpcl_1_1_normal_estimation_o_m_p.html
