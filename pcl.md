@@ -9,6 +9,7 @@
 * http://www.pointclouds.org/blog/gsoc/ioan/pcl_cuda.php
 
 # RANSAC
+* https://en.wikipedia.org/wiki/Random_sample_consensus
 * [How to use Random Sample Consensus model](http://pointclouds.org/documentation/tutorials/random_sample_consensus.php)
 * [PCL入门<八> RANSAC的实现](https://blog.csdn.net/u011021773/article/details/80059826)
 
@@ -21,6 +22,7 @@
 * http://docs.pointclouds.org/trunk/classpcl_1_1_radius_outlier_removal.html
 
 # `RegionGrowing`
+* https://en.wikipedia.org/wiki/Region_growing
 * http://docs.pointclouds.org/trunk/classpcl_1_1_region_growing.html
 
 # `NormalEstimation`
