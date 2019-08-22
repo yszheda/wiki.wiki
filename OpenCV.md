@@ -126,6 +126,10 @@ typedef struct CVTimer CVTimer;
 * [Finding contours in your image](https://docs.opencv.org/2.4/doc/tutorials/imgproc/shapedescriptors/find_contours/find_contours.html)
 * [Contours : Getting Started](https://docs.opencv.org/3.4.0/d4/d73/tutorial_py_contours_begin.html)
 
+# blob detection
+* [Blob Detection Using OpenCV ( Python, C++ )](https://www.learnopencv.com/blob-detection-using-opencv-python-c/)
+* [cv::SimpleBlobDetector Class Reference](https://docs.opencv.org/3.4/d0/d7a/classcv_1_1SimpleBlobDetector.html#details)
+
 # convolution / filter2D
 * [OpenCV - Gaussian Blur](https://www.tutorialspoint.com/opencv/opencv_gaussian_blur.htm)
 * http://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/filter_2d/filter_2d.html
