@@ -15,3 +15,4 @@
 * http://home.elka.pw.edu.pl/~ptrojane/books/
 
 * https://github.com/huyubing/books-pdf
+* https://github.com/crafts-dev/software-development-ebooks-1
