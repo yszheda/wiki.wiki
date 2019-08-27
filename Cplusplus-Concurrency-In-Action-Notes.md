@@ -1,3 +1,10 @@
+# CHAPTER 4 Synchronizing concurrent operations
+## 4.2 Waiting for one-off events with futures
+### 4.2.1 Returning values from background tasks
+
+
+
+
 # CHAPTER 5 The C++ memory model and operations on atomic types
 ### 5.1.3 Modification orders
 
