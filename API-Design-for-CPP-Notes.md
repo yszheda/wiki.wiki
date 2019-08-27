@@ -227,3 +227,4 @@ Accordingly, the three main ways of dealing with error conditions in your API ar
 2. Throwing exceptions.
 3. Aborting the program.
 
+# CHAPTER 8 Versioning
