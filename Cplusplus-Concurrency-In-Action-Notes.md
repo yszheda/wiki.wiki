@@ -411,3 +411,6 @@ separate cache lines. On the flip side, if the data accessed by a single thread 
 * contention, false sharing, and data proximity.
 ### 8.3.1 Dividing array elements for complex operations
 ### 8.3.2 Data access patterns in other data structures
+
+# CHAPTER 9 Advanced thread management
+## 9.1 Thread pools
