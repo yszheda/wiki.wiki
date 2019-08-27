@@ -228,3 +228,79 @@ Accordingly, the three main ways of dealing with error conditions in your API ar
 3. Aborting the program.
 
 # CHAPTER 8 Versioning
+### 8.1.3 Creating a Version API
+```cpp
+// version.h
+#include <string>
+
+#define API_MAJOR 1
+#define API_MINOR 2
+#define API_PATCH 0
+
+class Version
+{
+  public:
+    static int GetMajor();
+    static int GetMinor();
+    static int GetPatch();
+    static std::string GetVersion();
+    static bool IsAtLeast(int major, int minor, int patch);
+    static bool HasFeature(const std::string &name);
+};
+```
+
+## 8.2 SOFTWARE BRANCHING STRATEGIES
+## 8.3 LIFE CYCLE OF AN API
+## 8.4 LEVELS OF COMPATIBILITY
+### 8.4.1 Backward Compatibility
+1. Functional compatibility
+2. Source compatibility
+3. Binary compatibility
+### 8.4.2 Functional Compatibility
+Functional compatibility is concerned with the run-time behavior of an implementation. An API is functionally compatible if it behaves exactly the same as a previous version of the API.
+
+> Tip: Functional compatibility means that version `N + 1` of your API behaves the same as version `N`.
+
+### 8.4.3 Source Compatibility (API compatibility)
+users can recompile their programs using a newer version of the API without making any change to their code.
+
+> Tip: Source compatibility means that a user who wrote code against version `N` of your API can also compile that code against version `N + 1` without changing their source.
+
+### 8.4.4 Binary Compatibility (ABI compatibility)
+Binary compatibility implies that clients only need to relink their programs with a newer version of a static library or simply drop a new shared library into the install directory of their end-user application.
+
+> Tip: Binary compatibility means that an application written against version `N` of your API can be upgraded to version `N + 1` by simply replacing or relinking against the new dynamic library for your API.
+
+Binary-Incompatible API Changes:
+• Removing a class, method, or function.
+• Adding, removing, or reordering member variables for a class.
+• Adding or removing base classes from a class.
+• Changing the type of any member variable.
+• Changing the signature of an existing method in any way.
+• Adding, removing, or reordering template arguments.
+• Changing a non-inlined method to be inlined.
+• Changing a non-virtual method to be virtual, and vice versa.
+• Changing the order of virtual methods.
+• Adding a virtual method to a class with no existing virtual methods.
+• Adding new virtual methods (some compilers may preserve binary compatibility if you only add new virtual methods after existing ones).
+• Overriding an existing virtual method (this may be possible in some cases, but is best avoided).
+Binary-Compatible API Changes:
+• Adding new classes, non-virtual methods, or free functions.
+• Adding new static variables to a class.
+• Removing private static variables (if they are never referenced from an inline method).
+• Removing non-virtual private methods (if they are never called from an inline method).
+• Changing the implementation of an inline method (however, this requires recompilation to pick up the new implementation).
+• Changing an inline method to be non-inline (however, this requires recompilation if the implementation is also changed).
+• Changing the default arguments of a method (however, this requires recompilation to actually use the new default argument).
+• Adding or removing friend declarations from a class.
+• Adding a new enum to a class.
+• Appending new enumerations to an existing enum.
+• Using unclaimed remaining bits of a bit field.
+
+Tips:
+* Instead of adding parameters to an existing method, you can define a new overloaded version of the method.
+* The pimpl idom can be used to help preserve binary compatibility of your interfaces because it moves all of the implementation details—those elements that are most likely to change in the future—into the `.cpp` file where they do not affect the public `.h` files.
+* Adopting a flat C style API can make it much easier to attain binary compatibility simply because C does not offer you features such as inheritance, optional parameters, overloading, exceptions, and templates.
+* If you do need to make a binary-incompatible change, then you might consider naming the new library differently so that you don’t break existing applications.
+
+### 8.4.5 Forward Compatibility
