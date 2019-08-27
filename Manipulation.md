@@ -47,3 +47,5 @@
 * https://github.com/roboticslibrary/rl
 * https://github.com/ros-planning/moveit
 * https://github.com/ros-industrial-consortium/trajopt_ros
+* https://github.com/ros-planning/moveit_grasps
+* https://github.com/atenpas/gpd2
