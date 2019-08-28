@@ -228,3 +228,16 @@ SET(CUDA_PROPAGATE_HOST_FLAGS OFF)
 
 * https://github.com/ComputationalRadiationPhysics/alpaka/pull/189
 * [nvcc fatal : redefinition of argument 'compiler-bindir'](https://devtalk.nvidia.com/default/topic/1026540/cuda-setup-and-installation/nvcc-fatal-redefinition-of-argument-compiler-bindir-/)
+
+## `-isystem`
+* [-I and -isystem different behaviour when compiling](https://stackoverflow.com/questions/52377652/i-and-isystem-different-behaviour-when-compiling)
+
+```
+set_target_properties(my_target
+    PROPERTIES
+    NO_SYSTEM_FROM_IMPORTED ON
+    )
+```
+
+* https://cmake.org/cmake/help/v3.0/prop_tgt/NO_SYSTEM_FROM_IMPORTED.html
+* [[CMake] Making CMake *not* use -isystem at all](https://cmake.org/pipermail/cmake/2015-December/062166.html)
