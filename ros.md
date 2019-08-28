@@ -1,5 +1,9 @@
 * [ROS-Industrial 之 simple_message 實現分析八](https://www.twblogs.net/a/5b8dd7b22b7177188340fd03)
 
+# visualization
+* http://wiki.ros.org/rqt_plot
+* http://wiki.ros.org/plotjuggler
+
 # Trouble-shooting
 ## `-l:/full/path/to/library.so`
 * https://github.com/ros/catkin/issues/694
