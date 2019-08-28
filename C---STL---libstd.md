@@ -327,6 +327,9 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 
 # (Smart) Pointer
 
+## `std::weak_ptr`
+* [Using weak_ptr to implement the Observer pattern](https://stackoverflow.com/questions/39516416/using-weak-ptr-to-implement-the-observer-pattern)
+
 ## `std::unique_ptr`
 * http://en.cppreference.com/w/cpp/memory/unique_ptr
 * [C++ unique_ptr and map](https://stackoverflow.com/questions/3906295/c-unique-ptr-and-map)
