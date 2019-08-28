@@ -123,6 +123,7 @@ IMPORTANT!
 * [UNDEFINED REFERENCE TO “FUNCTION NAME”](https://blog.cryptomilk.org/2009/08/24/undefined-reference-to-function/)
 * https://sft.its.cern.ch/jira/browse/ROOT-3934
 
+
 -------
 
 # `__cpuinit`
@@ -130,3 +131,12 @@ IMPORTANT!
 
 # `__PRETTY_FUNCTION__`
 * [What's the difference between __PRETTY_FUNCTION__, __FUNCTION__, __func__?](https://stackoverflow.com/questions/4384765/whats-the-difference-between-pretty-function-function-func)
+
+
+# Trouble-shooting
+## cstdlib : fatal error: stdlib.h: No such file or directory
+* [-isystem on a system include directory causes errors](https://stackoverflow.com/questions/37218953/isystem-on-a-system-include-directory-causes-errors)
+
+* https://github.com/machinekit/QtQuickVcp/issues/278
+* https://github.com/OxfordSKA/OSKAR/issues/10
+* [75:15: fatal error: stdlib.h: No such file or directory #include_next <stdlib.h>](https://stackoverflow.com/questions/51350998/7515-fatal-error-stdlib-h-no-such-file-or-directory-include-next-stdlib-h)
