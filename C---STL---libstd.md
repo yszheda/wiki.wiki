@@ -371,6 +371,10 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 
 # Algorithm
 
+## `std::any_of`
+* https://en.cppreference.com/w/cpp/algorithm/all_any_none_of
+* [Search for value in multi map](https://stackoverflow.com/questions/37758235/search-for-value-in-multi-map)
+
 ## `std::partial_sort`
 * http://en.cppreference.com/w/cpp/algorithm/partial_sort
 * [Use std::sort to find top N items in a std::vector](https://stackoverflow.com/questions/4391372/use-stdsort-to-find-top-n-items-in-a-stdvector)
