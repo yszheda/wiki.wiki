@@ -227,6 +227,11 @@ Accordingly, the three main ways of dealing with error conditions in your API ar
 2. Throwing exceptions.
 3. Aborting the program.
 
+
+# CHAPTER 7 Performance
+
+
+
 # CHAPTER 8 Versioning
 ### 8.1.3 Creating a Version API
 ```cpp
@@ -320,4 +325,28 @@ In terms of maintaining binary compatibility, any changes you make to an existin
 ### 8.5.4 Removing Functionality
 
 ## 8.6 API REVIEWS
+
+# CHAPTER 9 Documentation
+### 9.1.2 Documenting the Interface’s Contract
+design by contract / contract programming:
+1. Preconditions: the client is obligated to meet a function’s required preconditions before calling a function. If the preconditions are not met, then the function may not operate correctly.
+2. Postconditions: the function guarantees that certain conditions will be met after it has finished its work. If a postcondition is not met, then the function did not complete its work correctly.
+3. Class invariant: constraints that every instance of the class must satisfy. This defines the state that must hold true for the class to operate according to its design.
+
+> Tip: Contract programming implies documenting the preconditions and postconditions for your functions and the invariants for your classes.
+
+### 9.1.4 What to Document
+> Diomidis Spinellis presents a short list of qualities that all good code documentation should strive for:
+1. Complete
+2. Consistent
+3. Effortlessly accessible
+4. Non-repetitive
+
+## 9.2 TYPES OF DOCUMENTATION
+### 9.2.1 Automated API Documentation
+### 9.2.2 Overview Documentation
+### 9.2.3 Examples and Tutorials
+* Simple and short examples.
+* Working demos.
+
 
