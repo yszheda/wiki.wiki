@@ -1,3 +1,21 @@
+# Flame Graph
+* [Memory Leak (and Growth) Flame Graphs](http://www.brendangregg.com/FlameGraphs/memoryflamegraphs.html)
+## `brk()` syscall
+`brk()` syscall sets the program break point: the end of the heap segment (aka the process data segment). `brk()` isn't called by the application directly, but rather the user-level allocator which provides the `malloc()` / `free()` interface. Such allocators typically don't give memory back the OS, keeping freed memory as a cache for future allocations. And so, `brk()` is typically for growth only (not shrinks).
+
+What brk() tracing can tell us is the code paths that lead to heap expansion. This could be either:
+* A memory growth code path
+* A memory leak code path
+* An innocent application code path, that happened to spill-over the current heap size
+* Asynchronous allocator code path, that grew the application in response to diminishing free space
+
+
+## `mmap()` syscall
+The `mmap()` syscall may be explicitly used by the application for loading data files or creating working segments, especially during initialization and application start. In this context, we're interested in creeping application growth, which may occur via `mmap()` if the allocator uses it instead of `brk()`. glibc does this for larger allocations, which can be returned to the system using `munmap()`.
+
+Unlike `brk()`, `mmap()` calls don't necessarily mean growth, as they may be freed shortly after using `munmap()`. And so tracing `mmap()` may show many new mappings, but most or all of them are neither growth nor leaks. If your system has frequent short-lived processes (eg, doing a software build), the `mmap()`s as part of process initialization can flood the trace.
+
+
 * [What every programmer should know about memory, Part 1](https://lwn.net/Articles/250967/)
 * https://github.com/121786404/C_Memory
 
