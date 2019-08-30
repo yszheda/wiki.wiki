@@ -229,6 +229,70 @@ Accordingly, the three main ways of dealing with error conditions in your API ar
 
 
 # CHAPTER 7 Performance
+> Tip: Don’t warp your API to achieve high performance.
+## 7.1 PASS INPUT ARGUMENTS BY CONST REFERENCE
+## 7.2 MINIMIZE #INCLUDE DEPENDENCIES
+### 7.2.1 Avoid “Winnebago” Headers
+### 7.2.2 Forward Declarations
+A forward declaration can be used when
+1. The size of the class is not required. If you include the class as a member variable or subclass from it, then the compiler will need to know the size of the class.
+2. You do not reference any member methods of the class. Doing so would require knowing the method prototype: its argument and return types.
+3. You do not reference any member variables of the class; but you already know to never make those `public` (or `protected`).
+
+> Tip: As a rule of thumb, you should only need to #include the header file for a class if you use an object of that class as a data member in your own class or if you inherit from that class.
+
+> Tip: Only forward declare symbols from your own API.
+
+> Tip: A header file should #include or forward declare all of its dependencies.
+
+### 7.2.3 Redundant `#include` Guards
+// Deprecated?
+
+> Tip: Consider adding redundant #include guards to your headers to optimize compile time for your clients.
+
+---
+
+* https://gcc.gnu.org/onlinedocs/cppinternals/Guard-Macros.html
+* [Wrapping #includes in #ifndef's - adds any value?](https://stackoverflow.com/questions/1021357/wrapping-includes-in-ifndefs-adds-any-value)
+* [The use of double include guards in C++](https://stackoverflow.com/questions/44629152/the-use-of-double-include-guards-in-c/44629297)
+* https://stackoverflow.com/questions/2233401/are-redundant-include-guards-necessary
+
+---
+
+## 7.3 DECLARING CONSTANTS
+
+> Tip: Declare global scope constants with `extern` or declare constants in classes as `static const`. Then define the value of the constant in the `.cpp` file. This reduces the size of object files for modules that include your headers. Even better, hide these constants behind a function call.
+
+### 7.3.1 The New `constexpr` Keyword
+
+## 7.4 INITIALIZATION LISTS
+## 7.5 MEMORY OPTIMIZATION
+## 7.6 DON’T INLINE UNTIL YOU NEED TO
+implications:
+1. Exposing implementation details.
+2. Code embedded in client applications.
+3. Code bloat.
+4. Debugging complications.
+
+> Tip: Avoid using inlined code in your public headers until you have proven that your code is causing a performance problem and confirmed that inlining will fix that problem.
+
+## 7.7 COPY ON WRITE
+Flyweight design pattern, which describes objects that share as much memory as possible to minimize memory consumption (Gamma et al., 1994).
+
+// TODO
+
+## 7.8 ITERATING OVER ELEMENTS
+### 7.8.2 Random Access
+1. The `[]` operator. This is meant to simulate the array indexing syntax of C/C ++ . Normally this operator is implemented without any bounds checking so that it can be made very efficient.
+2. The `at()` method. This method is required to check if the supplied index is out of range and throw an exception in this case. As a result, this approach can be slower than the `[]` operator.
+
+### 7.8.3 Array References
+> Tip: Adopt an iterator model for traversing simple linear data structures. If you have a linked list or tree data structure, then consider using array references if iteration performance is critical.
+
+## 7.9 PERFORMANCE ANALYSIS
+
+
+
 
 
 
