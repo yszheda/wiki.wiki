@@ -228,6 +228,8 @@ Accordingly, the three main ways of dealing with error conditions in your API ar
 3. Aborting the program.
 
 
+
+
 # CHAPTER 7 Performance
 > Tip: Don’t warp your API to achieve high performance.
 ## 7.1 PASS INPUT ARGUMENTS BY CONST REFERENCE
@@ -279,7 +281,6 @@ implications:
 ## 7.7 COPY ON WRITE
 Flyweight design pattern, which describes objects that share as much memory as possible to minimize memory consumption (Gamma et al., 1994).
 
-// TODO
 
 ## 7.8 ITERATING OVER ELEMENTS
 ### 7.8.2 Random Access
@@ -290,11 +291,6 @@ Flyweight design pattern, which describes objects that share as much memory as p
 > Tip: Adopt an iterator model for traversing simple linear data structures. If you have a linked list or tree data structure, then consider using array references if iteration performance is critical.
 
 ## 7.9 PERFORMANCE ANALYSIS
-
-
-
-
-
 
 # CHAPTER 8 Versioning
 ### 8.1.3 Creating a Version API
