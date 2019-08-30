@@ -281,6 +281,9 @@ implications:
 ## 7.7 COPY ON WRITE
 Flyweight design pattern, which describes objects that share as much memory as possible to minimize memory consumption (Gamma et al., 1994).
 
+* https://www.boost.org/doc/libs/1_58_0/libs/flyweight/doc/tutorial/index.html
+* [Flyweight Pattern in C++](https://stackoverflow.com/questions/20486587/flyweight-pattern-in-c)
+* [Flyweight Design Pattern Explained With Simple Example: Structural Design Pattern Category](http://simpletechtalks.com/flyweight-design-pattern/)
 
 ## 7.8 ITERATING OVER ELEMENTS
 ### 7.8.2 Random Access
