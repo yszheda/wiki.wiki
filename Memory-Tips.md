@@ -20,6 +20,10 @@ Unlike `brk()`, `mmap()` calls don't necessarily mean growth, as they may be fre
 * https://github.com/121786404/C_Memory
 
 
+# Profile
+* [Profiling heap usage](http://goog-perftools.sourceforge.net/doc/heap_profiler.html)
+
+
 # What every programmer should know about memory
 
 #### 3.3.3 Write Behavior
