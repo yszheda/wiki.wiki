@@ -7,6 +7,15 @@
 * [Tutorial on how to write basic udev rules in Linux](https://linuxconfig.org/tutorial-on-how-to-write-basic-udev-rules-in-linux)
 * [Beginners Guide to Udev in Linux](https://www.thegeekdiary.com/beginners-guide-to-udev-in-linux/)
 
+# Serial Programming
+* https://en.wikibooks.org/wiki/Serial_Programming
+* https://en.wikibooks.org/wiki/Serial_Programming/Serial_Linux
+* https://en.wikibooks.org/wiki/Serial_Programming/termios
+
+* https://en.wikibooks.org/wiki/Robotics
+
+* http://man7.org/linux/man-pages/man3/termios.3.html
+
 # com
 ## minicom
 * [linux minicom usb串口](http://blog.csdn.net/liang890319/article/details/8258518)
