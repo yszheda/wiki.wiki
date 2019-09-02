@@ -1,4 +1,10 @@
+# Ros-Industrial
+
 * [ROS-Industrial 之 simple_message 實現分析八](https://www.twblogs.net/a/5b8dd7b22b7177188340fd03)
+
+* [ROS-Industrial 之 simple_message Overview](https://blog.csdn.net/u012424737/article/details/79010555)
+* [ROS-Industrial 之 industrial_robot_client Overview](https://blog.csdn.net/u012424737/article/details/79402359)
+* [ROS探索总结（三十一）——ros_control](http://www.guyuehome.com/890)
 
 # visualization
 * http://wiki.ros.org/rqt_plot
