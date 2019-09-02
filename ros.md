@@ -5,6 +5,9 @@
 
 * [ROS-Industrial 之 simple_message Overview](https://blog.csdn.net/u012424737/article/details/79010555)
 * [ROS-Industrial 之 industrial_robot_client Overview](https://blog.csdn.net/u012424737/article/details/79402359)
+* [ROS-Industrial 之 simple_message 实现分析二](https://blog.csdn.net/u012424737/article/details/79044598)
+* [ROS-Industrial 之 simple_message 实现分析三](https://blog.csdn.net/u012424737/article/details/79066750)
+
 * [ROS探索总结（三十一）——ros_control](http://www.guyuehome.com/890)
 
 # visualization
