@@ -16,3 +16,4 @@
 
 * https://github.com/huyubing/books-pdf
 * https://github.com/crafts-dev/software-development-ebooks-1
+* https://github.com/AlexGalhardo/ICMC-USP
