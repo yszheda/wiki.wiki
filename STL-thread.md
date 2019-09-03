@@ -193,6 +193,19 @@ private:
 * [How would you implement your own reader/writer lock in C++11?](https://stackoverflow.com/questions/12033188/how-would-you-implement-your-own-reader-writer-lock-in-c11)
 * [C++11 multiple read and one write thread mutex [duplicate]](https://stackoverflow.com/questions/19915152/c11-multiple-read-and-one-write-thread-mutex)
 
+# `std::unique_lock`
+
+* http://www.cplusplus.com/reference/mutex/unique_lock/try_lock/
+* [锁类的策略：std :: try_to_lock，std :: adopt_lock，std :: defer_lock](https://riptutorial.com/zh-CN/cplusplus/example/30439/strategies-for-lock-classes--std--try-to-lock--std--adopt-lock--std--defer-lock)
+* [What's the difference between first locking and creating a lock_guard(adopt_lock) and creating a unique_lock(defer_lock) and locking?](https://stackoverflow.com/questions/27089434/whats-the-difference-between-first-locking-and-creating-a-lock-guardadopt-lock)
+* http://www.cplusplus.com/reference/mutex/adopt_lock/
+
+
+# thread id
+* [How to get integer thread id in c++11](https://stackoverflow.com/questions/7432100/how-to-get-integer-thread-id-in-c11)
+* https://en.cppreference.com/w/cpp/thread/get_id
+* https://en.cppreference.com/w/cpp/thread/thread/id/hash
+
 
 # Trouble shooting
 ## terminate called without an active exception Program received signal SIGABRT, Aborted.
