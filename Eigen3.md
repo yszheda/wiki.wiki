@@ -14,6 +14,8 @@
 
 * https://eigen.tuxfamily.org/dox/TopicPreprocessorDirectives.html
 
+* [Eigen::Map'd matrix from raw buffer gives OBJECT_ALLOCATED_ON_STACK_IS_TOO_BIG](https://stackoverflow.com/questions/54738495/eigenmapd-matrix-from-raw-buffer-gives-object-allocated-on-stack-is-too-big/54743133#54743133)
+
 # `EIGEN_GEMM_TO_COEFFBASED_THRESHOLD`
 * [Call Eigen GEMM over externally allocated data](https://stackoverflow.com/questions/51043842/call-eigen-gemm-over-externally-allocated-data)
 * https://eigen.tuxfamily.org/dox-devel/GeneralProduct_8h_source.html
