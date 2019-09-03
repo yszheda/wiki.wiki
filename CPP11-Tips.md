@@ -79,6 +79,17 @@ td::shared_ptr<int> sp( new int[10], std::default_delete<int[]>() );
 * [std::make_unique causes big slowdown?](https://stackoverflow.com/questions/49818536/stdmake-unique-causes-big-slowdown)
 * [Does C++11 unique_ptr and shared_ptr able to convert to each other's type?](https://stackoverflow.com/questions/37884728/does-c11-unique-ptr-and-shared-ptr-able-to-convert-to-each-others-type)
 
+## function parameter
+* [GotW #91 Solution: Smart Pointer Parameters](https://herbsutter.com/2013/06/05/gotw-91-solution-smart-pointer-parameters/)
+* [C++ Core Guidelines: Passing Smart Pointers](https://www.modernescpp.com/index.php/c-core-guidelines-passing-smart-pointer)
+
+* https://channel9.msdn.com/Shows/Going+Deep/C-and-Beyond-2011-Scott-Andrei-and-Herb-Ask-Us-Anything#time=04m34s
+
+* [Passing std::shared_ptr to Constructors](https://stackoverflow.com/questions/12002480/passing-stdshared-ptr-to-constructors/12002668#12002668)
+* [Should we pass a shared_ptr by reference or by value?](https://stackoverflow.com/questions/3310737/should-we-pass-a-shared-ptr-by-reference-or-by-value/8741626)
+* [C++ - passing references to std::shared_ptr or boost::shared_ptr](https://stackoverflow.com/questions/327573/c-passing-references-to-stdshared-ptr-or-boostshared-ptr/8844924#8844924)
+
+
 ## `shared_ptr` alias ctor
 * [What is shared_ptr's aliasing constructor for?](https://stackoverflow.com/questions/27109379/what-is-shared-ptrs-aliasing-constructor-for)
 * http://www.cplusplus.com/reference/memory/shared_ptr/shared_ptr/
