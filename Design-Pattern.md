@@ -58,3 +58,6 @@
 # Template
 * https://en.wikipedia.org/wiki/Template_method_pattern
 * https://www.tutorialspoint.com/design_pattern/template_pattern.htm
+
+# active object
+* https://en.wikipedia.org/wiki/Active_object
