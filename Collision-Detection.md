@@ -45,6 +45,7 @@
 # Separating Axis Theorem (SAT)
 * [Collision Detection Using the Separating Axis Theorem](https://gamedevelopment.tutsplus.com/tutorials/collision-detection-using-the-separating-axis-theorem--gamedev-169)
 
+* http://realtimecollisiondetection.net/files/levine_swept_sat.txt
 
 # Morton code
 * https://en.wikipedia.org/wiki/Z-order_curve
