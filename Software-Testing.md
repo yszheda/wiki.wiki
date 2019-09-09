@@ -21,6 +21,10 @@
 * https://en.wikipedia.org/wiki/Random_testing
 * http://wiki.c2.com/?UnitTestingRandomness
 
+## multi-thread
+* [Testing Multi-Threaded and Asynchronous Code](https://jodah.net/testing-multi-threaded-code)
+
+
 # fuzz test
 * https://en.wikipedia.org/wiki/Monkey_testing
 * https://en.wikipedia.org/wiki/Fuzzing
