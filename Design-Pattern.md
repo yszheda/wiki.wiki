@@ -62,3 +62,7 @@
 # active object
 * https://en.wikipedia.org/wiki/Active_object
 * [用 Active Object Pattern 處理 multithreading](https://medium.com/fcamels-notes/%E7%94%A8-active-object-pattern-%E8%99%95%E7%90%86-multithreading-553b7cd68ebf)
+
+# Idempotence
+* https://en.wikipedia.org/wiki/Idempotence#Computer_science_meaning
+* [Tell, Don’t Ask](https://medium.com/fcamels-notes/tell-dont-ask-b49be94502d8)
