@@ -8,7 +8,12 @@
 * https://github.com/PointCloudLibrary/pcl/wiki/FAQ_devel#building-pcl-with-cuda-gcc--44
 * http://www.pointclouds.org/blog/gsoc/ioan/pcl_cuda.php
 
-# RANSAC
+# segmentation
+* http://www.pointclouds.org/documentation/tutorials/planar_segmentation.php
+* http://www.pointclouds.org/documentation/tutorials/normal_estimation_using_integral_images.php
+* http://www.pointclouds.org/documentation/tutorials/cluster_extraction.php
+
+## RANSAC
 * https://en.wikipedia.org/wiki/Random_sample_consensus
 * [How to use Random Sample Consensus model](http://pointclouds.org/documentation/tutorials/random_sample_consensus.php)
 * [PCL入门<八> RANSAC的实现](https://blog.csdn.net/u011021773/article/details/80059826)
