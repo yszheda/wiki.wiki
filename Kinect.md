@@ -12,3 +12,6 @@
 
 * [Kinect Point Cloud To Color Space Transform](https://stackoverflow.com/questions/41900823/kinect-point-cloud-to-color-space-transform)
 * [How can I convert color stream (1920x1080) into depth stream(512x424) in Kinect V2 using matlab or C#](https://stackoverflow.com/questions/44863359/how-can-i-convert-color-stream-1920x1080-into-depth-stream512x424-in-kinect/44884739#44884739)
+
+# GPU
+* [Kinect 2 libfreenect2 HW acceleration - full performance obtained](https://devtalk.nvidia.com/default/topic/811034/kinect-2-libfreenect2-hw-acceleration-full-performance-obtained/)
