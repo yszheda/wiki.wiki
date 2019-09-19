@@ -1,3 +1,4 @@
+* https://herbsutter.com/gotw/
 
 # GotW #90 Solution: Factories #
 
