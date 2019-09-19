@@ -1,6 +1,8 @@
 # iai_kinect2
 * https://github.com/code-iai/iai_kinect2
 
+* [Understanding of how the Kinect2 measures the depth #271](https://github.com/code-iai/iai_kinect2/issues/271)
+
 # libfreenect2
 * https://github.com/OpenKinect/libfreenect2
 * https://openkinect.github.io/libfreenect2/index.html
