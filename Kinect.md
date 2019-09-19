@@ -1,0 +1,12 @@
+# iai_kinect2
+* https://github.com/code-iai/iai_kinect2
+
+# libfreenect2
+* https://github.com/OpenKinect/libfreenect2
+* https://openkinect.github.io/libfreenect2/index.html
+
+* [Kinect2.0+Libfreenect2+PCL：实时点云显示](https://www.jianshu.com/p/21db37dd186f)
+* [利用libfreenect内置KDE算法在kinect2上生成点云](https://www.jianshu.com/p/f346f1ba3c98)
+
+* [Kinect Point Cloud To Color Space Transform](https://stackoverflow.com/questions/41900823/kinect-point-cloud-to-color-space-transform)
+* [How can I convert color stream (1920x1080) into depth stream(512x424) in Kinect V2 using matlab or C#](https://stackoverflow.com/questions/44863359/how-can-i-convert-color-stream-1920x1080-into-depth-stream512x424-in-kinect/44884739#44884739)
