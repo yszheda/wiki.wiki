@@ -8,6 +8,14 @@
 
 -----
 
+# Standard
+## MISRA
+* https://en.wikipedia.org/wiki/MISRA_C
+* https://www.perforce.com/resources/qac/misra-c-cpp
+
+
+-----
+
 # ABI
 * https://wiki.osdev.org/Calling_Global_Constructors
 * https://gcc.gnu.org/onlinedocs/gccint/Initialization.html
