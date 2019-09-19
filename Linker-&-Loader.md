@@ -30,6 +30,14 @@
 * [What is the -fPIE option for position-independent executables in gcc and ld?
 ](https://stackoverflow.com/questions/2463150/what-is-the-fpie-option-for-position-independent-executables-in-gcc-and-ld)
 
+# linker
+## gold
+* https://en.wikipedia.org/wiki/Gold_(linker)
+* [Replacing ld with gold - any experience?](https://stackoverflow.com/questions/3476093/replacing-ld-with-gold-any-experience)
+
+## lld
+* [Is the lld linker a drop-in replacement for ld and gold?](https://stackoverflow.com/questions/29361801/is-the-lld-linker-a-drop-in-replacement-for-ld-and-gold)
+
 # Loader
 * [Understanding ld-linux.so.2](https://www.cs.virginia.edu/~dww4s/articles/ld_linux.html)
 
