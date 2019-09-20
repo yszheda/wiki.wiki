@@ -1,3 +1,9 @@
+# image_pipeline
+* http://wiki.ros.org/image_pipeline
+* http://wiki.ros.org/image_proc
+* http://wiki.ros.org/depth_image_proc
+
+
 # Ros-Industrial
 * http://wiki.ros.org/industrial_robot_client
 
