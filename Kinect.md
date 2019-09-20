@@ -3,6 +3,10 @@
 
 * [Understanding of how the Kinect2 measures the depth #271](https://github.com/code-iai/iai_kinect2/issues/271)
 
+* https://github.com/code-iai/iai_kinect2/blob/master/kinect2_bridge/src/kinect2_bridge.cpp
+
+* [TK1入门教程软件篇-安装iai_kinect2](https://www.ncnynl.com/archives/201711/2229.html)
+
 # libfreenect2
 * https://github.com/OpenKinect/libfreenect2
 * https://openkinect.github.io/libfreenect2/index.html
@@ -15,3 +19,6 @@
 
 # GPU
 * [Kinect 2 libfreenect2 HW acceleration - full performance obtained](https://devtalk.nvidia.com/default/topic/811034/kinect-2-libfreenect2-hw-acceleration-full-performance-obtained/)
+
+# image recification
+* [Imported Raster is misaligned with Point Cloud data. Bug? #80](https://github.com/cnr-isti-vclab/meshlab/issues/80)
