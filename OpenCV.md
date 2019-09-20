@@ -163,6 +163,13 @@ typedef struct CVTimer CVTimer;
 * http://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/warp_affine/warp_affine.html
 
 
+# Image rectification
+* https://en.wikipedia.org/wiki/Image_rectification
+## `initUndistortRectifyMap`
+* https://docs.opencv.org/2.4/modules/imgproc/doc/geometric_transformations.html#initundistortrectifymap
+## `remap`
+* https://docs.opencv.org/3.4/d1/da0/tutorial_remap.html
+
 
 # XML / YAML
 * [File Input and Output using XML and YAML files](http://docs.opencv.org/2.4/doc/tutorials/core/file_input_output_with_xml_yml/file_input_output_with_xml_yml.html)
