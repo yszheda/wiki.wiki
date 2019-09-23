@@ -16,6 +16,10 @@
 
 * http://man7.org/linux/man-pages/man3/termios.3.html
 
+# PLC
+* https://github.com/kyle-github/libplctag
+
+
 # com
 ## minicom
 * [linux minicom usb串口](http://blog.csdn.net/liang890319/article/details/8258518)
