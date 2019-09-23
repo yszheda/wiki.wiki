@@ -25,3 +25,7 @@
 * [How does depth registration work? What is registered to what? #376](https://github.com/code-iai/iai_kinect2/issues/376)
 
 * [Visual 3D Modeling from Images](https://www.cs.unc.edu/~marc/tutorial/tutorial02.html)
+
+## Courses
+* http://graphics.stanford.edu/courses/cs478/
+* https://courses.cs.washington.edu/courses/cse455/
