@@ -1,8 +1,17 @@
 # CHAPTER 4 Synchronizing concurrent operations
 ## 4.2 Waiting for one-off events with futures
 ### 4.2.1 Returning values from background tasks
+### 4.2.2 Associating a task with a future
+### 4.2.3 Making `(std::)promises`
+### 4.2.4 Saving an exception for the future
 
+if the function call invoked as part of `std::async` throws an exception, that exception is stored in the future in place of a stored value, the future becomes ready, and a call to `get()` rethrows that stored exception.
 
+### 4.2.5 Waiting from multiple threads
+
+## 4.3 Waiting with a time limit
+
+## 4.4 Using synchronization of operations to simplify code
 
 
 # CHAPTER 5 The C++ memory model and operations on atomic types
