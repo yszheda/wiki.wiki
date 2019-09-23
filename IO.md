@@ -17,7 +17,10 @@
 * http://man7.org/linux/man-pages/man3/termios.3.html
 
 # PLC
+* https://en.wikipedia.org/wiki/Programmable_logic_controller
+* [可编程逻辑控制器](https://zh.wikipedia.org/wiki/%E5%8F%AF%E7%BC%96%E7%A8%8B%E9%80%BB%E8%BE%91%E6%8E%A7%E5%88%B6%E5%99%A8)
 * https://github.com/kyle-github/libplctag
+* [What is the difference between a Canbus and a PLC?](https://www.quora.com/What-is-the-difference-between-a-Canbus-and-a-PLC)
 
 
 # com
