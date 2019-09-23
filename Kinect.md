@@ -23,3 +23,5 @@
 # image recification
 * [Imported Raster is misaligned with Point Cloud data. Bug? #80](https://github.com/cnr-isti-vclab/meshlab/issues/80)
 * [How does depth registration work? What is registered to what? #376](https://github.com/code-iai/iai_kinect2/issues/376)
+
+* [Visual 3D Modeling from Images](https://www.cs.unc.edu/~marc/tutorial/tutorial02.html)
