@@ -365,6 +365,13 @@ private:
 
 * https://github.com/qemu/qemu/blob/master/docs/devel/atomics.txt
 
+* [C/C++11 mappings to processors](https://www.cl.cam.ac.uk/~pes20/cpp/cpp0xmappings.html)
+
+* https://github.com/pramalhe/ConcurrencyFreaks
+
+## relaxed memory order
+* [Relaxed Atomics optimizations for the Ticket Lock](http://concurrencyfreaks.blogspot.com/2014/05/relaxed-atomics-optimizations-for.html)
+
 # Trouble shooting
 ## terminate called without an active exception Program received signal SIGABRT, Aborted.
 * [thread terminate called without an active exception](https://stackoverflow.com/questions/6257370/thread-terminate-called-without-an-active-exception)
