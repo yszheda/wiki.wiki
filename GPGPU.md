@@ -6,6 +6,7 @@
 
 # HBM
 * https://en.wikipedia.org/wiki/High_Bandwidth_Memory
+* [GDDR6 vs DDR4 vs HBM2?为什么CPU还不用GDDR？异构内存的未来在哪里？](https://zhuanlan.zhihu.com/p/83935084)
 
 # Drivers
 ## DRM
