@@ -27,6 +27,8 @@
 * ["Not so fast, FFT": Winograd](https://ai.intel.com/winograd/)
 * [Going beyond full utilization: The inside scoop on Nervana's Winograd kernels](https://ai.intel.com/winograd-2/)
 
+* [源于《孙子算经》的Cudnn](https://zhuanlan.zhihu.com/p/82482351)
+
 
 * [黄教主的开源NVDLA，“核”爆还是“核”平？](http://36kr.com/p/5096377.html)
 
