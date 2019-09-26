@@ -6,6 +6,14 @@
 * https://en.wikipedia.org/wiki/Essential_matrix
 * https://en.wikipedia.org/wiki/Distortion_(optics)
 
+# Three camera projections
+* Perspective
+* Weak perspective
+* Orthographic
+
+# Stereo geometry
+* Disparity
+
 # Calibration
 * https://boofcv.org/index.php?title=Tutorial_Camera_Calibration
 * https://github.com/AprilRobotics/apriltag
