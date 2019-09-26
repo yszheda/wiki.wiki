@@ -365,6 +365,7 @@ private:
 
 * https://github.com/qemu/qemu/blob/master/docs/devel/atomics.txt
 
+* [SC-DRF load/store 在各平台的實作](https://medium.com/fcamels-notes/sc-drf-load-store-%E5%9C%A8%E5%90%84%E5%B9%B3%E5%8F%B0%E7%9A%84%E5%AF%A6%E4%BD%9C-a96fe5bce4ba)
 * [C/C++11 mappings to processors](https://www.cl.cam.ac.uk/~pes20/cpp/cpp0xmappings.html)
 
 * https://github.com/pramalhe/ConcurrencyFreaks
