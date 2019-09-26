@@ -361,6 +361,9 @@ private:
 * [Acquire and Release Fences Don't Work the Way You'd Expect](https://preshing.com/20131125/acquire-and-release-fences-dont-work-the-way-youd-expect/)
 * [The Purpose of memory_order_consume in C++11](https://preshing.com/20140709/the-purpose-of-memory_order_consume-in-cpp11/)
 
+* [An implementation of the C11 <stdatomic.h> interface](http://stdatomic.gforge.inria.fr/)
+
+* https://github.com/qemu/qemu/blob/master/docs/devel/atomics.txt
 
 # Trouble shooting
 ## terminate called without an active exception Program received signal SIGABRT, Aborted.
