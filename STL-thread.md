@@ -355,6 +355,13 @@ private:
 * https://en.cppreference.com/w/cpp/thread/thread/id/hash
 
 
+# `std::atomic`
+* [簡介 C++11 atomic 和 memory order](https://medium.com/fcamels-notes/%E7%B0%A1%E4%BB%8B-c-11-memory-model-b3f4ed81fea6)
+* [Acquire and Release Semantics](https://preshing.com/20120913/acquire-and-release-semantics/)
+* [Acquire and Release Fences Don't Work the Way You'd Expect](https://preshing.com/20131125/acquire-and-release-fences-dont-work-the-way-youd-expect/)
+* [The Purpose of memory_order_consume in C++11](https://preshing.com/20140709/the-purpose-of-memory_order_consume-in-cpp11/)
+
+
 # Trouble shooting
 ## terminate called without an active exception Program received signal SIGABRT, Aborted.
 * [thread terminate called without an active exception](https://stackoverflow.com/questions/6257370/thread-terminate-called-without-an-active-exception)
