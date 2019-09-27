@@ -1,0 +1,18 @@
+# RDMA
+* https://en.wikipedia.org/wiki/Remote_direct_memory_access
+
+* [在各互联网公司中，有将 RDMA 技术用于生产环境的实例吗？](https://www.zhihu.com/question/59122163)
+
+# SPDK
+* https://github.com/spdk/spdk
+* https://spdk.io/
+
+* [使用 SPDK 技术优化虚拟机本地存储的 IO 性能](https://zhuanlan.zhihu.com/p/52970477)
+
+# DPDK
+* https://www.dpdk.org/
+
+* [DPDK将来会成为趋势吗？](https://www.zhihu.com/question/46806642/answer/520977117)
+
+# Ceph
+* [Ceph分布式存储高性能设计](https://zhuanlan.zhihu.com/p/54324282)
