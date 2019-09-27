@@ -28,6 +28,8 @@
 * [What is AABB - Collision detection?](https://stackoverflow.com/questions/22512319/what-is-aabb-collision-detection)
 * [AABB Collision Detection Tutorial](https://tutorialedge.net/gamedev/aabb-collision-detection-tutorial/)
 
+* [Math for Game Developers: Dynamic Bounding Volume Hierarchies](https://www.gdcvault.com/play/1026269/Math-for-Game-Developers-Dynamic)
+
 # AABB and ray
 * [most efficient AABB vs Ray collision algorithms](https://gamedev.stackexchange.com/questions/18436/most-efficient-aabb-vs-ray-collision-algorithms)
 
