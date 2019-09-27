@@ -1,6 +1,8 @@
 # RDMA
 * https://en.wikipedia.org/wiki/Remote_direct_memory_access
 
+* [A Tutorial of the RDMA Model](https://www.hpcwire.com/2006/09/15/a_tutorial_of_the_rdma_model-1/)
+
 * [在各互联网公司中，有将 RDMA 技术用于生产环境的实例吗？](https://www.zhihu.com/question/59122163)
 
 # SPDK
