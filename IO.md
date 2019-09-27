@@ -77,3 +77,9 @@
 
 * https://github.com/enfiskutensykkel/ssd-gpu-dma
 * [Nvidia GPUs gain direct access to NVMe storage](https://blocksandfiles.com/2019/08/06/nvidia-gpus-direct-access-to-nvme-storage/)
+
+* [一篇最详尽的NVMe/TCP技术疑问解答](https://zhuanlan.zhihu.com/p/76429420)
+
+# InifiBand
+* [infiniband学习总结](https://www.cnblogs.com/D-Tec/p/3157582.html)
+* [一文掌握InfiniBand技术和架构](https://cloud.tencent.com/developer/news/384580)
