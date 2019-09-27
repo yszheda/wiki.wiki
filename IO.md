@@ -74,3 +74,6 @@
 # NVMe
 * https://en.wikipedia.org/wiki/NVM_Express
 * [NVMe (non-volatile memory express)](https://searchstorage.techtarget.com/definition/NVMe-non-volatile-memory-express)
+
+* https://github.com/enfiskutensykkel/ssd-gpu-dma
+* [Nvidia GPUs gain direct access to NVMe storage](https://blocksandfiles.com/2019/08/06/nvidia-gpus-direct-access-to-nvme-storage/)
