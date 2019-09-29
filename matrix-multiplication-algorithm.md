@@ -7,6 +7,11 @@
 
 * [Eigen](http://eigen.tuxfamily.org/dox/index.html)
 
+
+* [BLAS-level CPU Performance in 100 Lines of C](https://cs.stanford.edu/people/shadjis/blas.html)
+* https://github.com/HazyResearch/blocking-tutorial
+
+
 # BLAS
 * https://stackoverflow.com/questions/1303182/how-does-blas-get-such-extreme-performance
 * https://www.quora.com/What-algorithm-does-BLAS-use-for-matrix-multiplication-Of-all-the-considerations-e-g-cache-popular-instruction-sets-Big-O-etc-which-one-turned-out-to-be-the-primary-bottleneck
