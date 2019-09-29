@@ -462,3 +462,25 @@ Termination at time t, must satisfy:
 # Atomics
 * https://channel9.msdn.com/Shows/Going+Deep/Cpp-and-Beyond-2012-Herb-Sutter-atomic-Weapons-1-of-2
 * [簡介 C++11 atomic 和 memory order](https://medium.com/fcamels-notes/%E7%B0%A1%E4%BB%8B-c-11-memory-model-b3f4ed81fea6)
+
+
+* [Acquire and Release Semantics](https://preshing.com/20120913/acquire-and-release-semantics/)
+
+---
+
+* [Acquire and Release Fences Don't Work the Way You'd Expect](https://preshing.com/20131125/acquire-and-release-fences-dont-work-the-way-youd-expect/)
+
+```cpp
+tmp = new Singuleton;
+// only needs to prevent preceding memory operations from being reordered past itself
+m_instance.store(tmp, std::memory_order_release);
+```
+
+```cpp
+tmp = new Singleton;
+// a release fence must prevent preceding memory operations from being reordered past all subsequent writes.
+std::atomic_thread_fence(std::memory_order_release);
+m_instance.store(tmp, std::memory_order_relaxed);
+```
+
+---
