@@ -334,6 +334,7 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 * [shared pointer 和 weak pointer](https://medium.com/fcamels-notes/shared-pointer-%E5%92%8C-weak-pointer-3dec122f348)
 
 * [About thread-safety of weak_ptr](https://stackoverflow.com/questions/20705304/about-thread-safety-of-weak-ptr/30085310#30085310)
+* [Boost weak_ptr's in a multi-threaded program to implement a resource pool](https://stackoverflow.com/questions/2160334/boost-weak-ptrs-in-a-multi-threaded-program-to-implement-a-resource-pool/2160422#2160422)
 
 ## `std::unique_ptr`
 * http://en.cppreference.com/w/cpp/memory/unique_ptr
