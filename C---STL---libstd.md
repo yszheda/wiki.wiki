@@ -330,6 +330,9 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 ## `std::weak_ptr`
 * [Using weak_ptr to implement the Observer pattern](https://stackoverflow.com/questions/39516416/using-weak-ptr-to-implement-the-observer-pattern)
 
+* [GCC 4.8.4 weak_ptr::lock() 的實作](https://medium.com/fcamels-notes/gcc-4-8-4-weak-ptr-lock-%E7%9A%84%E5%AF%A6%E4%BD%9C-a37fd284dc8)
+* [shared pointer 和 weak pointer](https://medium.com/fcamels-notes/shared-pointer-%E5%92%8C-weak-pointer-3dec122f348)
+
 ## `std::unique_ptr`
 * http://en.cppreference.com/w/cpp/memory/unique_ptr
 * [C++ unique_ptr and map](https://stackoverflow.com/questions/3906295/c-unique-ptr-and-map)
