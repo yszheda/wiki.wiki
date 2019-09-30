@@ -333,6 +333,8 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 * [GCC 4.8.4 weak_ptr::lock() 的實作](https://medium.com/fcamels-notes/gcc-4-8-4-weak-ptr-lock-%E7%9A%84%E5%AF%A6%E4%BD%9C-a37fd284dc8)
 * [shared pointer 和 weak pointer](https://medium.com/fcamels-notes/shared-pointer-%E5%92%8C-weak-pointer-3dec122f348)
 
+* [About thread-safety of weak_ptr](https://stackoverflow.com/questions/20705304/about-thread-safety-of-weak-ptr/30085310#30085310)
+
 ## `std::unique_ptr`
 * http://en.cppreference.com/w/cpp/memory/unique_ptr
 * [C++ unique_ptr and map](https://stackoverflow.com/questions/3906295/c-unique-ptr-and-map)
