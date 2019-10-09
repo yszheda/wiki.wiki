@@ -1,5 +1,7 @@
 * https://herbsutter.com/gotw/
 
+* http://www.gotw.ca/publications/
+
 # GotW #90 Solution: Factories #
 
 https://herbsutter.com/2013/05/30/gotw-90-solution-factories/
