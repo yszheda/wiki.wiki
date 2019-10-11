@@ -8,6 +8,8 @@
 * [TK1入门教程软件篇-安装iai_kinect2](https://www.ncnynl.com/archives/201711/2229.html)
 
 # libfreenect2
+* https://openkinect.org/wiki/Main_Page
+
 * https://github.com/OpenKinect/libfreenect2
 * https://openkinect.github.io/libfreenect2/index.html
 
