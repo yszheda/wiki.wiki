@@ -29,3 +29,8 @@
 ## Courses
 * http://graphics.stanford.edu/courses/cs478/
 * https://courses.cs.washington.edu/courses/cse455/
+
+# Trouble-shooting
+## exposure
+* [Set Exposure of Kinect 2 Color Camera](https://social.msdn.microsoft.com/Forums/en-US/bc9e345b-6ba9-4094-a2ab-9efd118a71ab/set-exposure-of-kinect-2-color-camera?forum=kinectv2sdk)
+* https://github.com/OpenKinect/libfreenect2/issues/1031
