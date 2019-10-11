@@ -38,3 +38,4 @@
 * [How do i turn off Kinect RGB auto exposure](https://forum.openframeworks.cc/t/how-do-i-turn-off-kinect-rgb-auto-exposure/20047)
 * https://github.com/OpenKinect/libfreenect/pull/332
 * https://github.com/OpenKinect/libfreenect2/issues/1031
+* https://github.com/microsoft/MixedRealityCompanionKit/blob/master/KinectIPD/README.md
