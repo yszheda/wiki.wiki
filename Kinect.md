@@ -33,4 +33,6 @@
 # Trouble-shooting
 ## exposure
 * [Set Exposure of Kinect 2 Color Camera](https://social.msdn.microsoft.com/Forums/en-US/bc9e345b-6ba9-4094-a2ab-9efd118a71ab/set-exposure-of-kinect-2-color-camera?forum=kinectv2sdk)
+* [How do i turn off Kinect RGB auto exposure](https://forum.openframeworks.cc/t/how-do-i-turn-off-kinect-rgb-auto-exposure/20047)
+* https://github.com/OpenKinect/libfreenect/pull/332
 * https://github.com/OpenKinect/libfreenect2/issues/1031
