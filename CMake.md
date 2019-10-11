@@ -204,6 +204,12 @@ cuda_add_executable(driver ${HELPER_O} ${DRIVER_O})
 * [Run custom shell script with CMake](https://stackoverflow.com/questions/39960173/run-custom-shell-script-with-cmake)
 
 
+# `pkg-config`
+* https://cmake.org/cmake/help/v3.15/module/FindPkgConfig.html
+* [What is the proper way to use `pkg-config` from `cmake`?](https://stackoverflow.com/questions/29191855/what-is-the-proper-way-to-use-pkg-config-from-cmake)
+* [set PKG_CONFIG_PATH in cmake](https://stackoverflow.com/questions/44487053/set-pkg-config-path-in-cmake?rq=1)
+
+
 # Trouble shooting
 ## Link static library
 * Use full path of library
