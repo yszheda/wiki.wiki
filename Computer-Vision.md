@@ -14,6 +14,9 @@
 # Stereo geometry
 * Disparity
 
+# PnP
+* https://en.wikipedia.org/wiki/Perspective-n-Point
+
 # Calibration
 * https://boofcv.org/index.php?title=Tutorial_Camera_Calibration
 * https://github.com/AprilRobotics/apriltag
