@@ -48,10 +48,13 @@ find_program(CMAKE_AR NAMES ${GNU_MACHINE}-ar)
 * https://git.networks.imdea.org/nicola_bui/imdeaowl/blob/c1e3a9624be5b74c837a32876b65078482ee3450/cmake/modules/FindSSE.cmake
 
 
-# include_directories
+# `include_directories`
 * https://stackoverflow.com/questions/19981534/cmake-include-directories
 * https://stackoverflow.com/questions/6921695/how-can-i-build-a-c-project-with-multiple-interdependent-subdirectories
 * https://stackoverflow.com/questions/13703647/how-to-properly-add-include-directories-with-cmake
+
+# `target_include_directories`
+* [What is the difference between include_directories and target_include_directories in CMake?](https://stackoverflow.com/questions/31969547/what-is-the-difference-between-include-directories-and-target-include-directorie)
 
 # `CMAKE_CURRENT_LIST_DIR` `CMAKE_CURRENT_SOURCE_DIR`
 * [Difference between CMAKE_CURRENT_SOURCE_DIR and CMAKE_CURRENT_LIST_DIR](https://stackoverflow.com/questions/15662497/difference-between-cmake-current-source-dir-and-cmake-current-list-dir)
