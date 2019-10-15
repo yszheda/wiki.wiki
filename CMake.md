@@ -31,6 +31,17 @@ find_program(CMAKE_AR NAMES ${GNU_MACHINE}-ar)
 
 * [Switching between GCC and Clang/LLVM using CMake](https://stackoverflow.com/questions/7031126/switching-between-gcc-and-clang-llvm-using-cmake)
 
+# C++ standard
+* [Enabling C++11 And Later In CMake](https://crascit.com/2015/03/28/enabling-cxx11-in-cmake/)
+
+```
+set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+```
+
+* [How to get CMake to pass either std=c++14/c++1y or c++17/c++1z based on GCC version?](https://stackoverflow.com/questions/42834844/how-to-get-cmake-to-pass-either-std-c14-c1y-or-c17-c1z-based-on-gcc-vers/42842447)
+
+
 # CFLAGS
 * [CMake 入门/加入编译选项](https://zh.wikibooks.org/zh-cn/CMake_%E5%85%A5%E9%96%80/%E5%8A%A0%E5%85%A5%E7%B7%A8%E8%AD%AF%E9%81%B8%E9%A0%85)
 * [Disable -Werror for one of CMakeLists.txt](https://stackoverflow.com/questions/41182827/disable-werror-for-one-of-cmakelists-txt)
