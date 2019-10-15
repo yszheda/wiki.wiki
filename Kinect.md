@@ -1,3 +1,5 @@
+* https://openkinect.org/wiki/Getting_Started
+
 # iai_kinect2
 * https://github.com/code-iai/iai_kinect2
 
