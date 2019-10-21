@@ -172,3 +172,4 @@ switch(error){
 
 ## cl::Platform::get(&platforms): -1001
 * https://streamhpc.com/blog/2013-04-28/opencl-error-codes/
+* [ATI-STREAM](https://lp007819.wordpress.com/2010/11/19/ati-stream/)
