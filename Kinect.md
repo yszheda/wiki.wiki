@@ -67,3 +67,9 @@ means USB buffer allocation fails due to memory fragmentation. Reserve memory `s
 * [Depth points are missing and frame ids are not matching #106](https://github.com/code-iai/iai_kinect2/issues/106)
 * https://github.com/code-iai/iai_kinect2/issues/165
 * https://github.com/code-iai/iai_kinect2/issues/535
+
+## [Error] [protocol::CommandTransaction] bulk transfer failed: LIBUSB_ERROR_TIMEOUT Operation timed out
+* https://github.com/OpenKinect/libfreenect2/issues/546
+
+
+## [Warning] [OpenCLKdeDepthPacketProcessorImpl] Your ocl-icd has deadlock bugs. Update to 2.2.4+ is recommended.
