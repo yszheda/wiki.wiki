@@ -37,3 +37,7 @@
 # `compute3dcentroid` `computeCovarianceMatrix`
 * http://docs.pointclouds.org/1.7.0/group__common.html#gaf5729fae15603888b49743b118025290
 * http://docs.pointclouds.org/1.8.1/group__common.html#ga73df83248bb8d4e74347822811be9359
+
+# Trouble-shooting
+## VTK
+* https://vtk.org/Wiki/VTK/Build_System_Migration
