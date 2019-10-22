@@ -41,3 +41,29 @@
 * https://github.com/OpenKinect/libfreenect/pull/332
 * https://github.com/OpenKinect/libfreenect2/issues/1031
 * https://github.com/microsoft/MixedRealityCompanionKit/blob/master/KinectIPD/README.md
+
+## [Error] [usb::TransferPool] failed to submit transfer: LIBUSB_ERROR_IO Input/Output Error
+* https://github.com/OpenKinect/libfreenect2/issues/516
+
+---
+
+* https://github.com/xlz/libfreenect2/commit/fbeb464b3635b898e681952b6f6f1abe9a1ecb90
+
+`failed to submit transfer: LIBUSB_ERROR_IO` followed by `dmesg` messages
+```
+[ 1417.271120] kinect2_bridge: page allocation failure: order:7, mode:0x40d0
+...
+[ 1417.271230]  [<ffffffff815e8f93>] proc_do_submiturb+0x5c3/0xbc0
+[ 1417.271235]  [<ffffffff815ea088>] usbdev_do_ioctl+0xaf8/0xfb0
+```
+means USB buffer allocation fails due to memory fragmentation. Reserve memory `sudo sysctl -w vm.min_free_kbytes=65536` or more (always less than 5% of total memory) to mitigate this.
+
+---
+
+## [Error] [RgbPacketStreamParser] packetsize or sequence doesn't match!
+* https://github.com/code-iai/iai_kinect2/issues/104
+
+
+* [Depth points are missing and frame ids are not matching #106](https://github.com/code-iai/iai_kinect2/issues/106)
+* https://github.com/code-iai/iai_kinect2/issues/165
+* https://github.com/code-iai/iai_kinect2/issues/535
