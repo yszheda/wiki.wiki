@@ -38,6 +38,12 @@
 * http://wiki.ros.org/rqt_plot
 * http://wiki.ros.org/plotjuggler
 
+
+# Docker
+* [Cloud Robotics With ROS and Docker](https://unknownpurpose.github.io/post/cloud-robotics-with-ros-and-docker/)
+* https://googlecloudrobotics.github.io/core/overview.html
+* http://wiki.ros.org/RDBOX
+
 # Trouble-shooting
 ## `-l:/full/path/to/library.so`
 * https://github.com/ros/catkin/issues/694
