@@ -34,6 +34,10 @@
 * [ROS on DDS](https://design.ros2.org/articles/ros_on_dds.html)
 * [ROS 2 and different DDS/RTPS vendors](https://index.ros.org//doc/ros2/Concepts/DDS-and-ROS-middleware-implementations/)
 
+## Fast RTPS
+* https://eprosima-fast-rtps.readthedocs.io/en/latest/index.html
+
+
 # visualization
 * http://wiki.ros.org/rqt_plot
 * http://wiki.ros.org/plotjuggler
