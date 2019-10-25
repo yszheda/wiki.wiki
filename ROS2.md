@@ -61,5 +61,33 @@ Summary: 0 packages finished [0.30s]
 Command '['/usr/bin/python3', '-c', "import sys;sys.path.insert(0, '/usr/lib/python3');from colcon_python_setup_py.package_identification.python_setup_py import get_setup_arguments;output = repr(get_setup_argume
 nts('/home/bot/ros2_ws/src/micro-ROS/ros_tracing/ros2_tracing/tracetools_trace/setup.py'));sys.stdout.buffer.write(output.encode('utf-8'))"]' returned non-zero exit status 1
 ```
+* Clear old ROS-related ENV
+* Upgrade Python to 3.6
 
-Upgrade Python to 3.6
+## vcs
+
+```
+raceback (most recent call last):
+  File "/usr/bin/vcs", line 6, in <module>
+    from pkg_resources import load_entry_point
+  File "/usr/local/lib/python3.6/site-packages/pkg_resources/__init__.py", line 3017, in <module>
+    @_call_aside
+  File "/usr/local/lib/python3.6/site-packages/pkg_resources/__init__.py", line 3003, in _call_aside
+    f(*args, **kwargs)
+  File "/usr/local/lib/python3.6/site-packages/pkg_resources/__init__.py", line 3030, in _initialize_master_working_set
+    working_set = WorkingSet._build_master()
+  File "/usr/local/lib/python3.6/site-packages/pkg_resources/__init__.py", line 659, in _build_master
+    ws.require(__requires__)
+  File "/usr/local/lib/python3.6/site-packages/pkg_resources/__init__.py", line 967, in require
+    needed = self.resolve(parse_requirements(requirements))
+  File "/usr/local/lib/python3.6/site-packages/pkg_resources/__init__.py", line 853, in resolve
+    raise DistributionNotFound(req, requirers)
+pkg_resources.DistributionNotFound: The 'vcstool==0.2.4' distribution was not found and is required by the application
+```
+
+Solution:
+
+```
+$ head /usr/bin/vcs
+#!/usr/bin/python3.5
+```
