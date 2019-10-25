@@ -104,3 +104,24 @@ $ head /usr/bin/vcs
 ## [pip] subprocess.CalledProcessError: Command 'lsb_release -a' returned non-zero exit status 1
 * [pip is showing error 'lsb_release -a' returned non-zero exit status 1](https://stackoverflow.com/questions/44967202/pip-is-showing-error-lsb-release-a-returned-non-zero-exit-status-1?rq=1)
 * https://github.com/pypa/pip/issues/4924
+
+## colcon-core
+
+```
+colcon build --symlink-install           Traceback (most recent call last):
+  File "/usr/bin/colcon", line 6, in <module>                                                                                                                                       
+    from pkg_resources import load_entry_point 
+  File "/usr/local/lib/python3.6/site-packages/pkg_resources/__init__.py", line 3017, in <module>                                                                          
+    @_call_aside                                   
+  File "/usr/local/lib/python3.6/site-packages/pkg_resources/__init__.py", line 3003, in _call_aside                                                                     
+    f(*args, **kwargs)                                 
+  File "/usr/local/lib/python3.6/site-packages/pkg_resources/__init__.py", line 3030, in _initialize_master_working_set                                                        
+    working_set = WorkingSet._build_master()   
+  File "/usr/local/lib/python3.6/site-packages/pkg_resources/__init__.py", line 659, in _build_master                                                                       
+    ws.require(__requires__)                            
+  File "/usr/local/lib/python3.6/site-packages/pkg_resources/__init__.py", line 967, in require
+    needed = self.resolve(parse_requirements(requirements))
+  File "/usr/local/lib/python3.6/site-packages/pkg_resources/__init__.py", line 853, in resolve
+    raise DistributionNotFound(req, requirers)
+pkg_resources.DistributionNotFound: The 'colcon-core==0.4.3' distribution was not found and is required by the application
+```
