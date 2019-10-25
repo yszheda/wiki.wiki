@@ -13,3 +13,51 @@ ament_clang_tidy: No definition of [clang-tidy] for OS version [xenial]
 ```
 
 Solved: `rosdep install --from-paths src --ignore-src --rosdistro eloquent -y --skip-keys "console_bridge fastcdr fastrtps libopensplice67 libopensplice69 rti-connext-dds-5.3.1 urdfdom_headers"  -y --os=debian:stretch`
+
+## tracetools_trace
+
+```
+Starting >>> tracetools_trace                                                                       
+[0.212s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/bot/Code/rviz/install' in the environment variable CMAKE_PREFIX_PATH seems to be a catkin workspace but it doesn't contain any 'local_setup.*
+' files. Maybe the catkin version is not up-to-date?             
+[0.212s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/bot/Development/dr-ros/install_isolated' in the environment variable CMAKE_PREFIX_PATH seems to be a catkin workspace but it doesn't containa
+ny 'local_setup.*' files. Maybe the catkin version is not up-to-date?
+Traceback (most recent call last):trace - 0.1s]    
+  File "<string>", line 1, in <module>                                                        
+  File "/usr/lib/python3/dist-packages/colcon_python_setup_py/package_identification/python_setup_py.py", line 111, in get_setup_arguments
+    runpy.run_path(str(setup_py))                                                         
+  File "/usr/lib/python3.5/runpy.py", line 261, in run_path
+    code, fname = _get_code_from_file(run_name, path_name)                                      
+  File "/usr/lib/python3.5/runpy.py", line 236, in _get_code_from_file
+    code = compile(f.read(), fname, 'exec')                                                                                    
+  File "/home/bot/ros2_ws/src/micro-ROS/ros_tracing/ros2_tracing/tracetools_trace/setup.py", line 33
+    f'trace = {package_name}.trace:main',                                                                
+                                       ^
+SyntaxError: invalid syntax                                                                                                                            
+--- stderr: tracetools_trace                         
+Traceback (most recent call last):                                                                 
+  File "/usr/lib/python3/dist-packages/colcon_core/executor/__init__.py", line 91, in __call__
+    rc = await self.task(*args, **kwargs)                                                                                                                                                                          
+  File "/usr/lib/python3/dist-packages/colcon_core/task/__init__.py", line 92, in __call__                                                                                                                  
+    return await task_method(*args, **kwargs)                                                              
+  File "/usr/lib/python3/dist-packages/colcon_ros/task/ament_python/build.py", line 50, in build
+    setup_py_data = get_setup_data(self.context.pkg, env)                                                                  
+  File "/usr/lib/python3/dist-packages/colcon_core/task/python/__init__.py", line 20, in get_setup_data
+    return dict(pkg.metadata[key](env))                                                              
+  File "/usr/lib/python3/dist-packages/colcon_ros/package_identification/ros.py", line 128, in getter
+    str(desc.path / 'setup.py'), env)                                                                                                                                                                              
+  File "/usr/lib/python3/dist-packages/colcon_python_setup_py/package_identification/python_setup_py.py", line 209, in get_setup_arguments_with_context                      
+    cmd, stdout=subprocess.PIPE, env=env, check=True)                                               
+  File "/usr/lib/python3.5/subprocess.py", line 398, in run                                                                                            
+    output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '-c', "import sys;sys.path.insert(0, '/usr/lib/python3');from colcon_python_setup_py.package_identification.python_setup_py import get_setup_arguments
+;output = repr(get_setup_arguments('/home/bot/ros2_ws/src/micro-ROS/ros_tracing/ros2_tracing/tracetools_trace/setup.py'));sys.stdout.buffer.write(output.encode('utf-8'))"]' returned non-zero exit status 1
+---
+Failed   <<< tracetools_trace   [ Exited with code 1 ]
+
+Summary: 0 packages finished [0.30s]
+  1 package failed: tracetools_trace
+  1 package had stderr output: tracetools_trace
+Command '['/usr/bin/python3', '-c', "import sys;sys.path.insert(0, '/usr/lib/python3');from colcon_python_setup_py.package_identification.python_setup_py import get_setup_arguments;output = repr(get_setup_argume
+nts('/home/bot/ros2_ws/src/micro-ROS/ros_tracing/ros2_tracing/tracetools_trace/setup.py'));sys.stdout.buffer.write(output.encode('utf-8'))"]' returned non-zero exit status 1
+```
