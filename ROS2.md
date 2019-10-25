@@ -61,3 +61,5 @@ Summary: 0 packages finished [0.30s]
 Command '['/usr/bin/python3', '-c', "import sys;sys.path.insert(0, '/usr/lib/python3');from colcon_python_setup_py.package_identification.python_setup_py import get_setup_arguments;output = repr(get_setup_argume
 nts('/home/bot/ros2_ws/src/micro-ROS/ros_tracing/ros2_tracing/tracetools_trace/setup.py'));sys.stdout.buffer.write(output.encode('utf-8'))"]' returned non-zero exit status 1
 ```
+
+Upgrade Python to 3.6
