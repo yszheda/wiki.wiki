@@ -63,6 +63,15 @@ nts('/home/bot/ros2_ws/src/micro-ROS/ros_tracing/ros2_tracing/tracetools_trace/s
 ```
 * Clear old ROS-related ENV
 * Upgrade Python to 3.6
+  * [How to create a Python 3.6 virtual environment on Ubuntu 16.04](https://www.caseylabs.com/how-to-create-a-python-3-6-virtual-environment-on-ubuntu-16-04/)
+
+```
+cd ~
+python3.6 -m venv virtualenv --without-pip
+cd virtualenv/
+source bin/activate
+```
+
 
 ## vcs
 
@@ -91,3 +100,7 @@ Solution:
 $ head /usr/bin/vcs
 #!/usr/bin/python3.5
 ```
+
+## [pip] subprocess.CalledProcessError: Command 'lsb_release -a' returned non-zero exit status 1
+* [pip is showing error 'lsb_release -a' returned non-zero exit status 1](https://stackoverflow.com/questions/44967202/pip-is-showing-error-lsb-release-a-returned-non-zero-exit-status-1?rq=1)
+* https://github.com/pypa/pip/issues/4924
