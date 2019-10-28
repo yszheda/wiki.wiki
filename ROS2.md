@@ -171,3 +171,18 @@ CMake Warning at /home/bot/ros2_dashing/install/ament_cmake_gmock/share/ament_cm
 /usr/lib/x86_64-linux-gnu/libSM.so: undefined reference to `uuid_unparse_lower@UUID_1.0'
 collect2: error: ld returned 1 exit status
 ```
+
+## ros1_bridge
+
+```
+--- stderr: ros1_bridge                                                     
+Traceback (most recent call last):                                                                                            
+  File "bin/ros1_bridge_generate_factories", line 11, in <module>                    
+    from ros1_bridge import generate_cpp                                               
+  File "/home/bot/ros2_dashing/src/ros2/ros1_bridge/ros1_bridge/__init__.py", line 23, in <module>
+    import genmsg                                                           
+ImportError: No module named 'genmsg'                              
+make[2]: *** [generated/get_factory.cpp] Error 1                                     
+make[1]: *** [CMakeFiles/ros1_bridge.dir/all] Error 2
+make: *** [all] Error 2
+```
