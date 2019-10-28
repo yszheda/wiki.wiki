@@ -204,3 +204,29 @@ make: *** [all] Error 2
 Summary: 0 packages finished [1.18s]
 [1.527s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/bot/Development/dr-ros/install_isolated' in the environment variable CMAKE_PREFIX_PATH seems to be a catkin workspace but it doesn't contain any 'local_setup.*' files. Maybe the catkin version is not up-to-date?
 ```
+
+## rqt
+
+```
+Could not import "pyqt" bindings of qt_gui_cpp library - so C++ plugins will not be available:
+Traceback (most recent call last):                                                                           
+  File "/home/bot/ros2_dashing/install/qt_gui_cpp/lib/python3.5/site-packages/qt_gui_cpp/cpp_binding_helper.py", line 43, in <module>
+    from . import libqt_gui_cpp_sip                                                        
+ImportError: /usr/lib/x86_64-linux-gnu/libQt5Core.so.5: version `Qt_5.9' not found (required by /home/bot/ros2_dashing/install/qt_gui_cpp/lib/python3.5/site-packages/qt_gui_cpp/libqt_gui_cpp_sip.so)
+                                                                                       
+RosPluginProvider.load(rqt_gui_py/RosPyPluginProvider) exception raised in __builtin__.__import__(rqt_gui_py.ros_py_plugin_provider, [RosPyPluginProvider]):
+Traceback (most recent call last):                                                         
+  File "/home/bot/ros2_dashing/build/rqt_gui/src/rqt_gui/ros_plugin_provider.py", line 81, in load
+    attributes['module_name'], fromlist=[attributes['class_from_class_type']], level=0)      
+ImportError: No module named 'rqt_gui_py'                                                  
+                                                                                               
+RecursivePluginProvider.discover() loading plugin "rqt_gui_py/RosPyPluginProvider" failed:
+Traceback (most recent call last):                                                     
+  File "/home/bot/ros2_dashing/install/qt_gui/lib/python3.5/site-packages/qt_gui/recursive_plugin_provider.py", line 60, in discover
+    instance = self._plugin_provider.load(plugin_descriptor.plugin_id(), None)
+  File "/home/bot/ros2_dashing/build/rqt_gui/src/rqt_gui/ros_plugin_provider.py", line 91, in load
+    raise e
+  File "/home/bot/ros2_dashing/build/rqt_gui/src/rqt_gui/ros_plugin_provider.py", line 81, in load
+    attributes['module_name'], fromlist=[attributes['class_from_class_type']], level=0)
+ImportError: No module named 'rqt_gui_py'
+```
