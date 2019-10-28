@@ -166,6 +166,15 @@ find . -type d -links 2
 * http://stackoverflow.com/questions/9533679/how-to-insert-a-text-at-the-beginning-of-a-file
 * http://stackoverflow.com/questions/10849297/compare-a-string-in-unix
 * http://stackoverflow.com/questions/20536112/how-to-insert-a-new-line-in-linux-shell-script
+
+* [How to join multiple lines of file names into one with custom delimiter?](https://stackoverflow.com/questions/2764051/how-to-join-multiple-lines-of-file-names-into-one-with-custom-delimiter)
+
+e.g.
+```
+export PATH=`echo $PATH | sed 's/:/\n/g' | grep -v ros | paste -sd ":" -`
+```
+
+
 ## regex ##
 * http://stackoverflow.com/questions/19737675/shell-script-how-to-extract-string-using-regular-expressions
 ## substr ##
