@@ -62,10 +62,11 @@ Command '['/usr/bin/python3', '-c', "import sys;sys.path.insert(0, '/usr/lib/pyt
 nts('/home/bot/ros2_ws/src/micro-ROS/ros_tracing/ros2_tracing/tracetools_trace/setup.py'));sys.stdout.buffer.write(output.encode('utf-8'))"]' returned non-zero exit status 1
 ```
 * Clear old ROS-related ENV
-* Upgrade Python to 3.6
+* <del> Upgrade Python to 3.6 </del>
   * [How to create a Python 3.6 virtual environment on Ubuntu 16.04](https://www.caseylabs.com/how-to-create-a-python-3-6-virtual-environment-on-ubuntu-16-04/)
   * [How to install Python 3.6?](https://unix.stackexchange.com/questions/332641/how-to-install-python-3-6)
   * [How to Install Python 3.6.4 on Debian 9](https://www.rosehosting.com/blog/how-to-install-python-3-6-4-on-debian-9/)
+* Use ROS2 Dashing
 
 ```
 cd ~
@@ -126,4 +127,47 @@ colcon build --symlink-install           Traceback (most recent call last):
   File "/usr/local/lib/python3.6/site-packages/pkg_resources/__init__.py", line 853, in resolve
     raise DistributionNotFound(req, requirers)
 pkg_resources.DistributionNotFound: The 'colcon-core==0.4.3' distribution was not found and is required by the application
+```
+
+## rviz_rendering
+
+```
+--- stderr: rviz_rendering
+CMake Warning at /home/bot/ros2_dashing/install/ament_cmake_gmock/share/ament_cmake_gmock/cmake/ament_add_gmock.cmake:67 (add_executable):
+  Cannot generate a safe runtime search path for target
+  billboard_line_test_target because files in some directories may conflict
+  with libraries in implicit directories:
+
+    runtime library [libfreetype.so.6] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/bot/anaconda2/lib
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/bot/anaconda2/lib
+    runtime library [libcurl.so.4] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/bot/anaconda2/lib
+
+  Some of these libraries may not be found correctly.
+Call Stack (most recent call first):
+  /home/bot/ros2_dashing/install/ament_cmake_gmock/share/ament_cmake_gmock/cmake/ament_add_gmock.cmake:50 (_ament_add_gmock)
+  CMakeLists.txt:203 (ament_add_gmock)
+
+
+CMake Warning at /home/bot/ros2_dashing/install/ament_cmake_gmock/share/ament_cmake_gmock/cmake/ament_add_gmock.cmake:67 (add_executable):
+  Cannot generate a safe runtime search path for target
+  movable_text_test_target because files in some directories may conflict
+  with libraries in implicit directories:
+
+    runtime library [libfreetype.so.6] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/bot/anaconda2/lib
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/bot/anaconda2/lib
+    runtime library [libcurl.so.4] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/bot/anaconda2/lib
+
+...
+
+
+/usr/lib/x86_64-linux-gnu/libSM.so: undefined reference to `uuid_generate@UUID_1.0'
+/home/bot/anaconda2/lib/libpng16.so.16: undefined reference to `inflateValidate@ZLIB_1.2.9'
+/usr/lib/x86_64-linux-gnu/libSM.so: undefined reference to `uuid_unparse_lower@UUID_1.0'
+collect2: error: ld returned 1 exit status
 ```
