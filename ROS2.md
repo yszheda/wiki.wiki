@@ -195,3 +195,12 @@ make[2]: *** [generated/get_factory.cpp] Error 1
 make[1]: *** [CMakeFiles/ros1_bridge.dir/all] Error 2
 make: *** [all] Error 2
 ```
+
+* https://github.com/ros2/ros1_bridge/blob/master/README.md#building-the-bridge-from-source
+
+```
+[0.844s] WARNING:colcon.colcon_core.package_selection:ignoring unknown package 'ros1_bridge' in --packages-select
+                     
+Summary: 0 packages finished [1.18s]
+[1.527s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/bot/Development/dr-ros/install_isolated' in the environment variable CMAKE_PREFIX_PATH seems to be a catkin workspace but it doesn't contain any 'local_setup.*' files. Maybe the catkin version is not up-to-date?
+```
