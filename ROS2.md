@@ -172,6 +172,15 @@ CMake Warning at /home/bot/ros2_dashing/install/ament_cmake_gmock/share/ament_cm
 collect2: error: ld returned 1 exit status
 ```
 
+* Conflict versions of `libpng` (from anaconda and debian package), remove one of them.
+  * https://github.com/BVLC/caffe/issues/6139
+
+```
+conda remove libpng
+sudo apt-get install libpng16-16
+```
+
+
 ## ros1_bridge
 
 ```
