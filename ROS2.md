@@ -230,3 +230,12 @@ Traceback (most recent call last):
     attributes['module_name'], fromlist=[attributes['class_from_class_type']], level=0)
 ImportError: No module named 'rqt_gui_py'
 ```
+
+## rqt_gui
+
+```
+Traceback (most recent call last):
+  File "/home/bot/ros2_dashing/install/rqt_console/lib/rqt_console/rqt_console", line 5, in <module>
+    from rqt_gui.main import Main
+ImportError: No module named 'rqt_gui'
+```
