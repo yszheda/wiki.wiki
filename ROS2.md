@@ -64,6 +64,8 @@ nts('/home/bot/ros2_ws/src/micro-ROS/ros_tracing/ros2_tracing/tracetools_trace/s
 * Clear old ROS-related ENV
 * Upgrade Python to 3.6
   * [How to create a Python 3.6 virtual environment on Ubuntu 16.04](https://www.caseylabs.com/how-to-create-a-python-3-6-virtual-environment-on-ubuntu-16-04/)
+  * [How to install Python 3.6?](https://unix.stackexchange.com/questions/332641/how-to-install-python-3-6)
+  * [How to Install Python 3.6.4 on Debian 9](https://www.rosehosting.com/blog/how-to-install-python-3-6-4-on-debian-9/)
 
 ```
 cd ~
