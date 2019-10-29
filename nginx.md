@@ -1,3 +1,10 @@
+* https://microservices.io/patterns/microservices.html
+
+# service discovery
+* [Service discovery in microservice architecture](https://hackernoon.com/understand-service-discovery-in-microservice-c323e78f47fd)
+* [Service Discovery in a Microservices Architecture](https://www.nginx.com/blog/service-discovery-in-a-microservices-architecture/)
+
+
 # Usage #
 * http://www.cnblogs.com/derekchen/archive/2011/02/17/1957209.html
 
