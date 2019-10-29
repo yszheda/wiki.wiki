@@ -3,7 +3,7 @@
 # service discovery
 * [Service discovery in microservice architecture](https://hackernoon.com/understand-service-discovery-in-microservice-c323e78f47fd)
 * [Service Discovery in a Microservices Architecture](https://www.nginx.com/blog/service-discovery-in-a-microservices-architecture/)
-
+* [Easy routing and service discovery with Docker, Consul and nginx](https://medium.com/@ladislavGazo/easy-routing-and-service-discovery-with-docker-consul-and-nginx-acfd48e1a291)
 
 # Usage #
 * http://www.cnblogs.com/derekchen/archive/2011/02/17/1957209.html
