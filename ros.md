@@ -37,6 +37,9 @@
 ## Fast RTPS
 * https://eprosima-fast-rtps.readthedocs.io/en/latest/index.html
 
+## QUIC
+* [QUIC for robotics and other time-sensitive applications](https://mailarchive.ietf.org/arch/msg/quic/sWbK2spHjQ_G72PV59y5Te6TdoE)
+
 
 # visualization
 * http://wiki.ros.org/rqt_plot
