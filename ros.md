@@ -42,11 +42,9 @@
 
 
 # OPC-UA
+* https://opcfoundation.org/about/opc-technologies/opc-ua/
 * https://github.com/ros-industrial-consortium/articles/blob/master/ros_with_opc-ua.md
 * https://github.com/iirob/ros_opcua_communication
-
-
-
 
 
 # visualization
