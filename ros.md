@@ -41,6 +41,14 @@
 * [QUIC for robotics and other time-sensitive applications](https://mailarchive.ietf.org/arch/msg/quic/sWbK2spHjQ_G72PV59y5Te6TdoE)
 
 
+# OPC-UA
+* https://github.com/ros-industrial-consortium/articles/blob/master/ros_with_opc-ua.md
+* https://github.com/iirob/ros_opcua_communication
+
+
+
+
+
 # visualization
 * http://wiki.ros.org/rqt_plot
 * http://wiki.ros.org/plotjuggler
