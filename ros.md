@@ -40,6 +40,11 @@
 ## QUIC
 * [QUIC for robotics and other time-sensitive applications](https://mailarchive.ietf.org/arch/msg/quic/sWbK2spHjQ_G72PV59y5Te6TdoE)
 
+## iceoryx
+* https://github.com/eclipse/iceoryx
+* https://github.com/ros2/rmw_iceoryx
+
+
 
 # OPC-UA
 * https://opcfoundation.org/about/opc-technologies/opc-ua/
