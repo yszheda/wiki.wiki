@@ -45,6 +45,9 @@
 * https://developers.google.com/protocol-buffers/docs/reference/cpp/google.protobuf.io.coded_stream
 * https://developers.google.com/protocol-buffers/docs/reference/cpp/google.protobuf.io.zero_copy_stream
 
+* [Serialiazing your data with Protobuf](https://blog.conan.io/2019/03/06/Serializing-your-data-with-Protobuf.html)
+* [ZMQ with Google Protocol Buffers Serialization](https://biicode-docs.readthedocs.io/c++/examples/zmq_protobuf.html)
+
 ## from google import protobuf ImportError: No module named google
 * https://github.com/googlesamples/assistant-sdk-python/issues/8
 * https://github.com/tensorflow/tensorflow/issues/6341
