@@ -252,3 +252,8 @@ Traceback (most recent call last):
     from rqt_gui.main import Main
 ImportError: No module named 'rqt_gui'
 ```
+
+## `ros2 run`: No executable found
+* https://github.com/ros2/demos/issues/100
+* [[ros2] ros2 run [package] [executable] cannot find executable](https://answers.ros.org/question/280127/ros2-ros2-run-package-executable-cannot-find-executable/)
+* [ROS2: Cannot run my Python script, “No executable found” error](https://discourse.ros.org/t/ros2-cannot-run-my-python-script-no-executable-found-error/3912/2)
