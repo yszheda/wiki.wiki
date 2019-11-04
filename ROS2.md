@@ -2,6 +2,15 @@
 * https://github.com/ros/ros_tutorials
 * https://github.com/ros2/examples
 
+# ament
+## Cmake option
+* https://github.com/colcon/colcon-core/issues/192
+
+```
+colcon build --cmake-args -DCMAKE_VERBOSE_MAKEFILE:BOOL=ON --packages-select <package>
+```
+
+
 # Installation
 * https://index.ros.org/doc/ros2/Installation/Eloquent/Linux-Development-Setup/
 
