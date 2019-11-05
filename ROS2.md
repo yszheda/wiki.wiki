@@ -10,9 +10,18 @@
 colcon build --cmake-args -DCMAKE_VERBOSE_MAKEFILE:BOOL=ON --packages-select <package>
 ```
 
+# gdb
+* [How can I run ROS2 nodes in a debugger (e.g. gdb)?](https://answers.ros.org/question/267261/how-can-i-run-ros2-nodes-in-a-debugger-eg-gdb/)
+
+```
+ros2 run --prefix 'gdb -ex run --args' package_name executable_name
+```
+
 
 # Installation
 * https://index.ros.org/doc/ros2/Installation/Eloquent/Linux-Development-Setup/
+
+
 
 # Trouble-shooting
 ## ERROR: the following packages/stacks could not have their rosdep keys resolved to system dependencies:
