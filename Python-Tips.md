@@ -537,6 +537,11 @@ if not os.path.exists(directory):
 * [开源包管理系统和环境管理系统 Conda](http://kuanghy.github.io/2016/03/18/conda)
 
 
+# site-packages / dist-packages
+* [How do I find the location of my Python site-packages directory?](https://stackoverflow.com/questions/122327/how-do-i-find-the-location-of-my-python-site-packages-directory)
+* [What is the difference /usr/local/lib/python3.6/dist-packages vs /usr/lib/python3/dist-packages?](https://askubuntu.com/questions/1159307/what-is-the-difference-usr-local-lib-python3-6-dist-packages-vs-usr-lib-python)
+
+
 # Image Diff
 * [How to Create a Diff of an Image in Python](https://dzone.com/articles/how-to-create-a-diff-of-an-image-in-python)
 * [Image Difference with OpenCV and Python](https://www.pyimagesearch.com/2017/06/19/image-difference-with-opencv-and-python/)
