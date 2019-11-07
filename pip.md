@@ -33,6 +33,23 @@ pip list | awk '{print $1}' | xargs pip uninstall -y
 * [How to find a Python package's dependencies](https://stackoverflow.com/questions/29751572/how-to-find-a-python-packages-dependencies)
 * [Listing the dependencies of a package using pip [duplicate]](https://stackoverflow.com/questions/11460681/listing-the-dependencies-of-a-package-using-pip)
 
+# Install Path
+* [How to change default install location for pip](https://stackoverflow.com/questions/24174821/how-to-change-default-install-location-for-pip)
+
+```
+[global]
+target=C:\Users\Bob\Desktop
+```
+
+```
+PIP_TARGET=/path/to/pip/dir
+```
+
+* [Install a Python package into a different directory using pip?](https://stackoverflow.com/questions/2915471/install-a-python-package-into-a-different-directory-using-pip)
+
+
+
+
 # Trouble-shooting
 ## ImportError: cannot import name main
 * [ImportError: cannot import name main when running pip --version command in windows7 32 bit](https://stackoverflow.com/questions/28210269/importerror-cannot-import-name-main-when-running-pip-version-command-in-windo)
