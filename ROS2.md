@@ -21,6 +21,11 @@ ros2 run --prefix 'gdb -ex run --args' package_name executable_name
 # Installation
 * https://index.ros.org/doc/ros2/Installation/Eloquent/Linux-Development-Setup/
 
+# idl msgs
+* https://github.com/ros2/common_interfaces
+## cv_bridge
+* https://github.com/ros2/demos/blob/master/image_tools/src/cam2image.cpp#L272
+
 
 
 # Trouble-shooting
