@@ -214,3 +214,6 @@ typedef struct CVTimer CVTimer;
 
 # Trouble shooting
 ## Corrupt JPEG data: 1 extraneous bytes before marker 0x0d
+
+## `drawContours`: OpenCV Error: Assertion failed (i < 0) in getMat
+* [drawContours vector<Point>](https://answers.opencv.org/question/68788/drawcontours-vectorpoint/)
