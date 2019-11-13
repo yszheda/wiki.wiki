@@ -23,6 +23,16 @@ ros2 run --prefix 'gdb -ex run --args' package_name executable_name
 
 # idl msgs
 * https://github.com/ros2/common_interfaces
+
+* [Change Image (and other) messages to use `byte[]` rather than `uint8[]` #55](https://github.com/ros2/common_interfaces/issues/55)
+* [Review primitive types #190](https://github.com/ros2/rosidl/issues/190)
+
+---
+
+* [image callback in python very slow #509](https://github.com/ros2/ros2/issues/509)
+* [Low bandwith when using FastRTPS #81](https://github.com/ros2/rmw_fastrtps/issues/81)
+* [map Arrays to numpy.ndarray() and Sequences to array.array() #35](https://github.com/ros2/rosidl_python/pull/35)
+
 ## cv_bridge
 * https://github.com/ros2/demos/blob/master/image_tools/src/cam2image.cpp#L272
 * https://github.com/ros-perception/vision_opencv
