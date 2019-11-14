@@ -4,6 +4,10 @@
 # Performance
 * https://github.com/nobleo/ros2_performance
 
+* [SingleThreadedExecutor creates a high CPU overhead in ROS 2](https://discourse.ros.org/t/singlethreadedexecutor-creates-a-high-cpu-overhead-in-ros-2/10077)
+
+* https://gitlab.com/micro-ROS/ros_tracing/ros2_tracing
+
 # DDS
 * [ROS on DDS](https://design.ros2.org/articles/ros_on_dds.html)
 * [ROS 2 and different DDS/RTPS vendors](https://index.ros.org//doc/ros2/Concepts/DDS-and-ROS-middleware-implementations/)
