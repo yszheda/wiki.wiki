@@ -24,31 +24,6 @@
 * [ROS探索总结（三十一）——ros_control](http://www.guyuehome.com/890)
 
 
-# ROS2
-* http://design.ros2.org/
-* https://github.com/ros2/design
-
-
-
-# DDS
-* [ROS on DDS](https://design.ros2.org/articles/ros_on_dds.html)
-* [ROS 2 and different DDS/RTPS vendors](https://index.ros.org//doc/ros2/Concepts/DDS-and-ROS-middleware-implementations/)
-
-## Design
-* https://github.com/osrf/ros_dds/pull/17
-
-## Fast RTPS
-* https://eprosima-fast-rtps.readthedocs.io/en/latest/index.html
-
-## QUIC
-* [QUIC for robotics and other time-sensitive applications](https://mailarchive.ietf.org/arch/msg/quic/sWbK2spHjQ_G72PV59y5Te6TdoE)
-
-## iceoryx
-* https://github.com/eclipse/iceoryx
-* https://github.com/ros2/rmw_iceoryx
-
-
-
 # OPC-UA
 * https://opcfoundation.org/about/opc-technologies/opc-ua/
 * https://github.com/ros-industrial-consortium/articles/blob/master/ros_with_opc-ua.md
