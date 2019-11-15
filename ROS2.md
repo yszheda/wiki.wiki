@@ -12,11 +12,16 @@
 * [ROS on DDS](https://design.ros2.org/articles/ros_on_dds.html)
 * [ROS 2 and different DDS/RTPS vendors](https://index.ros.org//doc/ros2/Concepts/DDS-and-ROS-middleware-implementations/)
 
+* [Introduction to RPC over DDS](https://www.eprosima.com/index.php/resources-all/rpc-over-dds)
+
 ## Design
 * https://github.com/osrf/ros_dds/pull/17
 
 ## Fast RTPS
 * https://eprosima-fast-rtps.readthedocs.io/en/latest/index.html
+
+* [ZMQ vs eProsima Fast RTPS](https://www.eprosima.com/index.php/resources-all/performance/zmq-vs-eprosima-fast-rtps)
+
 
 ## QUIC
 * [QUIC for robotics and other time-sensitive applications](https://mailarchive.ietf.org/arch/msg/quic/sWbK2spHjQ_G72PV59y5Te6TdoE)
@@ -51,6 +56,19 @@ ros2 run --prefix 'gdb -ex run --args' package_name executable_name
 
 # idl msgs
 * https://github.com/ros2/common_interfaces
+
+* [ROS2 message format should support enums #260](https://github.com/ros2/rosidl/issues/260)
+
+```
+// Current way
+int16 FOO=0
+int16 BAR=1
+int16 value
+
+// Proposed way
+enum foo_bar { FOO, BAR }
+```
+
 
 * [Change Image (and other) messages to use `byte[]` rather than `uint8[]` #55](https://github.com/ros2/common_interfaces/issues/55)
 * [Review primitive types #190](https://github.com/ros2/rosidl/issues/190)
