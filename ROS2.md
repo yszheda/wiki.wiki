@@ -83,6 +83,14 @@ enum foo_bar { FOO, BAR }
 * https://github.com/ros2/demos/blob/master/image_tools/src/cam2image.cpp#L272
 * https://github.com/ros-perception/vision_opencv
 
+## Time
+* https://github.com/geoffviola/time_prototype/blob/master/src/Time.cpp
+* https://github.com/bponsler/ros2_time
+
+## UUID
+* https://github.com/ros2/unique_identifier
+
+
 
 # Trouble-shooting
 ## ERROR: the following packages/stacks could not have their rosdep keys resolved to system dependencies:
