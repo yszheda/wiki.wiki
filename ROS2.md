@@ -30,6 +30,11 @@
 * https://github.com/eclipse/iceoryx
 * https://github.com/ros2/rmw_iceoryx
 
+## remote node discovery
+* [Can someone show me an example of remote node discovery using ros2 command?](https://discourse.ros.org/t/can-someone-show-me-an-example-of-remote-node-discovery-using-ros2-command)
+* [How can I test Multicast UDP connectivity between two servers?](https://serverfault.com/questions/294207/how-can-i-test-multicast-udp-connectivity-between-two-servers/315564#315564)
+* [ROS2 - Remote Node Setup](https://answers.ros.org/question/286788/ros2-remote-node-setup/)
+
 
 # Examples
 * https://github.com/ros/ros_tutorials
