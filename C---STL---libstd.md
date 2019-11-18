@@ -365,6 +365,11 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 * [is clock_gettime() call atomic?](https://stackoverflow.com/questions/21427284/is-clock-gettime-call-atomic)
 
 
+* [C++ How do I convert a std::chrono::time_point to long and back](https://stackoverflow.com/questions/31255486/c-how-do-i-convert-a-stdchronotime-point-to-long-and-back)
+* [Get chrono seconds in float](https://stackoverflow.com/questions/35486494/get-chrono-seconds-in-float)
+* [How to get duration, as int milli's and float seconds from <chrono>?](https://stackoverflow.com/questions/14391327/how-to-get-duration-as-int-millis-and-float-seconds-from-chrono)
+
+
 # Finite Num
 * https://en.cppreference.com/w/cpp/numeric/math/isnan
 * https://en.cppreference.com/w/cpp/numeric/math/isinf
