@@ -23,6 +23,23 @@
 * https://stackoverflow.com/questions/4238710/specializing-template-for-enum
 * https://stackoverflow.com/questions/4543720/is-it-possible-to-specialize-a-template-using-a-member-enum
 * https://stackoverflow.com/questions/22721201/specializations-only-for-c-template-function-with-enum-non-type-template-param
+## `enable_if`
+* http://www.enseignement.polytechnique.fr/informatique/INF478/docs/Cpp/en/cpp/types/enable_if.html
+* [(Partially) specializing a non-type template parameter of dependent type](https://stackoverflow.com/questions/22486386/partially-specializing-a-non-type-template-parameter-of-dependent-type/22486607)
+* [std::enable_if to conditionally compile a member function](https://stackoverflow.com/questions/6972368/stdenable-if-to-conditionally-compile-a-member-function)
+
+* [Check if a template parameter is some type of chrono::duration](https://stackoverflow.com/questions/41850985/check-if-a-template-parameter-is-some-type-of-chronoduration)
+
+```cpp
+template<class T>
+struct is_duration : std::false_type {};
+
+template<class Rep, class Period>
+struct is_duration<std::chrono::duration<Rep, Period>> : std::true_type {};
+```
+
+
+* [boost::enable_if_c error: is not a valid type for a template non-type parameter](https://stackoverflow.com/questions/34886353/boostenable-if-c-error-is-not-a-valid-type-for-a-template-non-type-parameter)
 
 
 # `.template`
