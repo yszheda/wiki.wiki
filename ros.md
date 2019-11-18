@@ -40,6 +40,10 @@
 * https://googlecloudrobotics.github.io/core/overview.html
 * http://wiki.ros.org/RDBOX
 
+# nodelet
+* [NODELET EVERYTHING](https://www.clearpathrobotics.com/assets/guides/ros/Nodelet%20Everything.html)
+* [Understanding ROS nodelets](https://medium.com/@waleedmansoor/understanding-ros-nodelets-c43a11c8169e)
+
 # Trouble-shooting
 ## `-l:/full/path/to/library.so`
 * https://github.com/ros/catkin/issues/694
