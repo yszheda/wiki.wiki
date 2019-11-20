@@ -90,3 +90,12 @@ $ ss -xa
 
 # `nmap`
 * [用 NMAP 探测操作系统](https://zhuanlan.zhihu.com/p/27655551)
+
+# `ethtool`
+* https://linuxhint.com/ethtool_commands_examples/
+* [Linux LAN card: Find out full duplex / half speed or mode](https://www.cyberciti.biz/faq/howto-setup-linux-lan-card-find-out-full-duplex-half-speed-or-mode/)
+* [Get maximum bandwidth of a Network Adapter](https://askubuntu.com/questions/171174/get-maximum-bandwidth-of-a-network-adapter)
+
+
+# `iperf`
+* [10Gbps network bandwidth test – Iperf tutorial](https://datapacket.com/blog/10gbps-network-bandwidth-test-iperf-tutorial/)
