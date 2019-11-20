@@ -1,6 +1,12 @@
 * http://design.ros2.org/
 * https://github.com/ros2/design
 
+* https://github.com/fkromer/awesome-ros2
+* https://fkromer.github.io/awesome-ros2/
+
+* [ROS2学习参考](https://blog.csdn.net/haiyinshushe/article/details/88394176)
+* http://wiki.ros.org/cn/community
+
 # Performance
 * https://github.com/nobleo/ros2_performance
 
@@ -8,11 +14,17 @@
 
 * https://gitlab.com/micro-ROS/ros_tracing/ros2_tracing
 
+* [Exploring the performance of ROS2 論文閱讀](https://hackmd.io/@1IzBzEXXRsmj6-nLXZ9opw/HJiWRLwLH)
+* [Latency and throughput in ROS2](https://discourse.ros.org/t/latency-and-throughput-in-ros2/4367)
+
+* https://gitlab.com/ApexAI/performance_test/
+
 # DDS
 * [ROS on DDS](https://design.ros2.org/articles/ros_on_dds.html)
 * [ROS 2 and different DDS/RTPS vendors](https://index.ros.org//doc/ros2/Concepts/DDS-and-ROS-middleware-implementations/)
 
 * [Introduction to RPC over DDS](https://www.eprosima.com/index.php/resources-all/rpc-over-dds)
+* [Difference between DDS communication and UDP/IP](https://community.rti.com/forum-topic/difference-between-dds-communication-and-udpip)
 
 ## Design
 * https://github.com/osrf/ros_dds/pull/17
@@ -22,6 +34,8 @@
 
 * [ZMQ vs eProsima Fast RTPS](https://www.eprosima.com/index.php/resources-all/performance/zmq-vs-eprosima-fast-rtps)
 
+## OpenDDS
+* https://opendds.org/about/articles/Article-Intro.html
 
 ## QUIC
 * [QUIC for robotics and other time-sensitive applications](https://mailarchive.ietf.org/arch/msg/quic/sWbK2spHjQ_G72PV59y5Te6TdoE)
