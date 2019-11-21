@@ -7,6 +7,16 @@
 * [ROS2学习参考](https://blog.csdn.net/haiyinshushe/article/details/88394176)
 * http://wiki.ros.org/cn/community
 
+# Examples
+* https://github.com/ros/ros_tutorials
+* https://github.com/bponsler/ros2-support
+* https://github.com/ros2/examples
+* https://gitlab.com/boldhearts/ros2_v4l2_camera
+
+
+# Installation
+* https://index.ros.org/doc/ros2/Installation/Eloquent/Linux-Development-Setup/
+
 # Performance
 * https://github.com/nobleo/ros2_performance
 
@@ -50,11 +60,6 @@
 * [ROS2 - Remote Node Setup](https://answers.ros.org/question/286788/ros2-remote-node-setup/)
 
 
-# Examples
-* https://github.com/ros/ros_tutorials
-* https://github.com/bponsler/ros2-support
-* https://github.com/ros2/examples
-* https://gitlab.com/boldhearts/ros2_v4l2_camera
 
 # ament
 ## Cmake option
@@ -64,16 +69,20 @@
 colcon build --cmake-args -DCMAKE_VERBOSE_MAKEFILE:BOOL=ON --packages-select <package>
 ```
 
-# gdb
+# `gdb`
 * [How can I run ROS2 nodes in a debugger (e.g. gdb)?](https://answers.ros.org/question/267261/how-can-i-run-ros2-nodes-in-a-debugger-eg-gdb/)
 
 ```
 ros2 run --prefix 'gdb -ex run --args' package_name executable_name
 ```
 
+# serialization
+* [How to get the serialized message size/length in ROS2](https://answers.ros.org/question/303992/how-to-get-the-serialized-message-sizelength-in-ros2/)
 
-# Installation
-* https://index.ros.org/doc/ros2/Installation/Eloquent/Linux-Development-Setup/
+# `industrial_robot_client`
+
+* [Industrial_robot_client porting to ROS2](https://discourse.ros.org/t/industrial-robot-client-porting-to-ros2/6405)
+* [Simple_message porting to ROS2](https://discourse.ros.org/t/simple-message-porting-to-ros2/6420)
 
 # idl msgs
 * https://github.com/ros2/common_interfaces
@@ -356,3 +365,6 @@ ImportError: No module named 'rqt_gui'
 * https://github.com/ros2/demos/issues/100
 * [[ros2] ros2 run [package] [executable] cannot find executable](https://answers.ros.org/question/280127/ros2-ros2-run-package-executable-cannot-find-executable/)
 * [ROS2: Cannot run my Python script, “No executable found” error](https://discourse.ros.org/t/ros2-cannot-run-my-python-script-no-executable-found-error/3912/2)
+
+## combine Python & C++
+* [ros2: C++ and Python in same package. Is it possible?](https://answers.ros.org/question/298740/ros2-c-and-python-in-same-package-is-it-possible/)
