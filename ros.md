@@ -24,6 +24,19 @@
 * [ROS探索总结（三十一）——ros_control](http://www.guyuehome.com/890)
 
 
+# motoman_driver
+
+Summary: http://wiki.ros.org/motoman_driver
+
+* Set-up:
+http://wiki.ros.org/motoman_driver/Tutorials/indigo/InstallServer
+
+* Command-line tutorial: 
+http://wiki.ros.org/motoman_driver/Tutorials/Usage
+
+* Detailed document:
+http://wiki.ros.org/motoman_driver?action=AttachFile&do=view&target=MotoRos_EDS.pdf
+
 # OPC-UA
 * https://opcfoundation.org/about/opc-technologies/opc-ua/
 * https://github.com/ros-industrial-consortium/articles/blob/master/ros_with_opc-ua.md
