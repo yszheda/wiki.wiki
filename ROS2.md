@@ -45,6 +45,10 @@
 
 * [ZMQ vs eProsima Fast RTPS](https://www.eprosima.com/index.php/resources-all/performance/zmq-vs-eprosima-fast-rtps)
 
+## XRCE-DDS
+* https://micro-xrce-dds.readthedocs.io/en/latest/index.html
+
+
 ## OpenDDS
 * https://opendds.org/about/articles/Article-Intro.html
 
