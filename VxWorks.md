@@ -18,3 +18,6 @@
 # Trouble-shooting
 ## telnet
 * [Can't telnet into vxworks from pc client](https://groups.google.com/forum/#!topic/comp.os.vxworks/LhPAj7Ko4Kg)
+
+## ssh
+* [Inquiry:How to enable SSH port-22 on VxWorks?](https://groups.google.com/forum/#!topic/comp.os.vxworks/Z_llaV3KT7g)
