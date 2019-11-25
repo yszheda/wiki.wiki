@@ -40,6 +40,9 @@
 
 * [Avoid copying AnySubscriptionCallback objects for intraprocess comms #916](https://github.com/ros2/rclcpp/pull/916)
 
+* [Why intra-process communication isn't more efficient than standalone nodes #545](https://github.com/ros2/ros2/issues/545)
+* [How to use shared-memory inter-process](https://groups.google.com/forum/#!topic/ros-sig-ng-ros/ui0uG2AAGiw)
+
 # DDS
 * [ROS on DDS](https://design.ros2.org/articles/ros_on_dds.html)
 * [ROS 2 and different DDS/RTPS vendors](https://index.ros.org//doc/ros2/Concepts/DDS-and-ROS-middleware-implementations/)
@@ -54,6 +57,9 @@
 * https://eprosima-fast-rtps.readthedocs.io/en/latest/index.html
 
 * [ZMQ vs eProsima Fast RTPS](https://www.eprosima.com/index.php/resources-all/performance/zmq-vs-eprosima-fast-rtps)
+
+### Intra-process delivery
+* https://eprosima-fast-rtps.readthedocs.io/en/latest/advanced.html#intra-process-delivery
 
 ## XRCE-DDS
 * https://micro-xrce-dds.readthedocs.io/en/latest/index.html
