@@ -4,8 +4,17 @@
 * https://labs.windriver.com/downloads/wrsdk-vxworks7-docs/README.md
 * https://labs.windriver.com/downloads/wrsdk-vxworks7-docs/Application-Developer-Guide.md
 
+* [MVME162 FLASH RAM Resident Bootable VxWorks System](http://www.aoc.nrao.edu/~kryan/vxworks-in-flash.html)
+
 # ROS2
 * [ROS 2 FOR VXWORKS](https://labs.windriver.com/ros2-for-vxworks/)
 * [ROS2 on VxWorks RTOS](https://discourse.ros.org/t/ros2-on-vxworks-rtos/9806)
 * https://github.com/Wind-River/vxworks7-ros2-build
 * https://github.com/Wind-River/vxworks7-layer-for-ros2
+
+# MotoROS
+* [MotoROS on DX200?](https://groups.google.com/forum/#!msg/swri-ros-pkg-dev/o6f9n64SDac/diqk5DlzBAAJ)
+
+# Trouble-shooting
+## telnet
+* [Can't telnet into vxworks from pc client](https://groups.google.com/forum/#!topic/comp.os.vxworks/LhPAj7Ko4Kg)
