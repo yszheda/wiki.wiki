@@ -31,6 +31,15 @@
 * https://gitlab.com/ApexAI/performance_test/
 * https://github.com/piappl/ros2_benchmarking
 
+# intra-process communication
+* https://github.com/ros2/rclcpp/pull/778
+* [Dnae adas/serialized intra process communication #819](https://github.com/ros2/rclcpp/pull/819)
+
+* [Intra_process_demo is not zero-copy if doing external communications as well #412](https://github.com/ros2/demos/issues/412)
+* [[Dashing] Inter-process comms force copies in intra-process comms #912](https://github.com/ros2/rclcpp/issues/912)
+
+* [Avoid copying AnySubscriptionCallback objects for intraprocess comms #916](https://github.com/ros2/rclcpp/pull/916)
+
 # DDS
 * [ROS on DDS](https://design.ros2.org/articles/ros_on_dds.html)
 * [ROS 2 and different DDS/RTPS vendors](https://index.ros.org//doc/ros2/Concepts/DDS-and-ROS-middleware-implementations/)
