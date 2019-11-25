@@ -28,6 +28,7 @@
 * [Latency and throughput in ROS2](https://discourse.ros.org/t/latency-and-throughput-in-ros2/4367)
 
 * https://gitlab.com/ApexAI/performance_test/
+* https://github.com/piappl/ros2_benchmarking
 
 # DDS
 * [ROS on DDS](https://design.ros2.org/articles/ros_on_dds.html)
