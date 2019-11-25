@@ -1,5 +1,6 @@
 * http://design.ros2.org/
 * https://github.com/ros2/design
+* http://docs.ros2.org/dashing/developer_overview.html
 
 * https://github.com/fkromer/awesome-ros2
 * https://fkromer.github.io/awesome-ros2/
