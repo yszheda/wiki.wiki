@@ -60,10 +60,11 @@
 
 ### Intra-process delivery
 * https://eprosima-fast-rtps.readthedocs.io/en/latest/advanced.html#intra-process-delivery
+* https://eprosima-fast-rtps.readthedocs.io/en/latest/xmlprofiles.html#library-settings
 
 * https://github.com/eProsima/Fast-RTPS/blob/master/doc/design/intra-process.md
 
-
+* [Transport Layer with Sharedmemory #312](https://github.com/eProsima/Fast-RTPS/issues/312)
 
 ## XRCE-DDS
 * https://micro-xrce-dds.readthedocs.io/en/latest/index.html
