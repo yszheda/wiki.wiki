@@ -37,6 +37,9 @@ http://wiki.ros.org/motoman_driver/Tutorials/Usage
 * Detailed document:
 http://wiki.ros.org/motoman_driver?action=AttachFile&do=view&target=MotoRos_EDS.pdf
 
+* https://github.com/Danfoa/invite-robotics/wiki/Tutorial---Connect-to-Robot-Controller
+* https://github.com/WPI-ARC/motoman_control/wiki/Initial-Setup-of-Motoman
+
 # OPC-UA
 * https://opcfoundation.org/about/opc-technologies/opc-ua/
 * https://github.com/ros-industrial-consortium/articles/blob/master/ros_with_opc-ua.md
