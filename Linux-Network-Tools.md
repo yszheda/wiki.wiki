@@ -99,3 +99,23 @@ $ ss -xa
 
 # `iperf`
 * [10Gbps network bandwidth test – Iperf tutorial](https://datapacket.com/blog/10gbps-network-bandwidth-test-iperf-tutorial/)
+
+# `telnet`
+## login without typing username and password
+* [remote telnet without password](https://www.linuxquestions.org/questions/linux-newbie-8/remote-telnet-without-password-602707/)
+
+```
+#!/usr/bin/expect
+
+spawn "telnet" "the.host.machine"
+
+expect "Login:"
+send "youruser\r"
+expect "Password:"
+send "yourpassword\r"
+expect "Login successful"
+interact
+```
+
+* [How to automate telnet session using Expect?](https://codeday.me/en/qa/20190306/7800.html)
+* [How to automate telnet session using Expect?](https://stackoverflow.com/questions/11250564/how-to-automate-telnet-session-using-expect)
