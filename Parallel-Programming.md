@@ -495,7 +495,7 @@ Termination at time t, must satisfy:
 * [Acquire and Release Fences Don't Work the Way You'd Expect](https://preshing.com/20131125/acquire-and-release-fences-dont-work-the-way-youd-expect/)
 
 ```cpp
-tmp = new Singuleton;
+tmp = new Singleton;
 // only needs to prevent preceding memory operations from being reordered past itself
 m_instance.store(tmp, std::memory_order_release);
 ```
