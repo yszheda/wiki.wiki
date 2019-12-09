@@ -20,3 +20,22 @@ grep ^ /sys/block/*/queue/rotational
 
 # `dd`
 * [How do I create a 1GB random file in Linux?](https://superuser.com/questions/470949/how-do-i-create-a-1gb-random-file-in-linux)
+
+# Trouble-shooting
+## read-only file system
+
+* [usb drive complains 'read-only file system'](https://www.linuxquestions.org/questions/linux-hardware-18/usb-drive-complains-'read-only-file-system'-4175620681/)
+
+```
+mount -o remount rw /mountpoint
+```
+
+* [read-only file system on USB drive](https://ubuntuforums.org/showthread.php?t=1716391)
+
+```
+1. sudo fdisk -l <--- this tells you the device name i.e. /dev/sdc1 or whatever.
+2. umount /dev/sdc1 <--- You MUST unmount the device.
+3. sudo fsck -y /dev/sdc1 <--- Automatically fix any issues.
+```
+
+* [Fix read only file system usb [closed]](https://unix.stackexchange.com/questions/411647/fix-read-only-file-system-usb)
