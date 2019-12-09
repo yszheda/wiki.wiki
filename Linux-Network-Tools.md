@@ -119,3 +119,5 @@ interact
 
 * [How to automate telnet session using Expect?](https://codeday.me/en/qa/20190306/7800.html)
 * [How to automate telnet session using Expect?](https://stackoverflow.com/questions/11250564/how-to-automate-telnet-session-using-expect)
+* https://github.com/aguther/example-telnet-expect/blob/master/telnet.sh
+* [expect script to telnet into a router](https://www.linuxquestions.org/questions/programming-9/expect-script-to-telnet-into-a-router-822952/)
