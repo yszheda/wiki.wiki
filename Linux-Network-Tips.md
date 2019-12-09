@@ -53,3 +53,12 @@ ONBOOT=yes
 * [How to configure Static routing in Linux](http://www.cloudibee.com/static-route-linux/)
 * [Linux route Add Command Examples](https://www.cyberciti.biz/faq/linux-route-add/)
 * [每天一个linux命令（53）：route命令](http://www.cnblogs.com/peida/archive/2013/03/05/2943698.html)
+
+# close socket
+* [How to kill a process running on particular port in Linux?](https://stackoverflow.com/questions/11583562/how-to-kill-a-process-running-on-particular-port-in-linux)
+
+```
+fuser -k 8080/tcp
+```
+
+* [check all socket opened in linux OS](https://stackoverflow.com/questions/17523389/check-all-socket-opened-in-linux-os/17523444)
