@@ -4,6 +4,16 @@
 * [pcap-savefile](http://www.tcpdump.org/manpages/pcap-savefile.5.html)
 * [A Quick and Practical Reference for tcpdump](http://bencane.com/2014/10/13/quick-and-practical-reference-for-tcpdump/)
 
+# `wireshark`
+## non-root user
+
+* [Wireshark setup Linux for nonroot user](https://osqa-ask.wireshark.org/questions/7976/wireshark-setup-linux-for-nonroot-user)
+
+```
+sudo usermod -a -G wireshark $USER
+```
+
+
 # `ss` #
 
 [《篡权的ss》-linux命令五分钟系列之三十一](http://roclinux.cn/?p=2420)
