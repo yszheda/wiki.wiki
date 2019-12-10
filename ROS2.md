@@ -71,6 +71,7 @@
 
 * [DDS-XRCE demonstration for the Renesas RX65N MCU](https://github.com/godzilla-max/rose_sketch)
 * [ros2arduino](https://github.com/ROBOTIS-GIT/ros2arduino)
+* [Build Micro XRCE-DDS Agent with Raspberry Pi and send / receive Topic](https://qiita.com/lutecia16v/items/5760551dd3a7a0d3e7d3)
 
 ## OpenDDS
 * https://opendds.org/about/articles/Article-Intro.html
