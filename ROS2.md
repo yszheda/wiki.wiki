@@ -69,6 +69,8 @@
 ## XRCE-DDS
 * https://micro-xrce-dds.readthedocs.io/en/latest/index.html
 
+* [DDS-XRCE demonstration for the Renesas RX65N MCU](https://github.com/godzilla-max/rose_sketch)
+* [ros2arduino](https://github.com/ROBOTIS-GIT/ros2arduino)
 
 ## OpenDDS
 * https://opendds.org/about/articles/Article-Intro.html
