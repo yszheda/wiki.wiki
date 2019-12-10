@@ -396,3 +396,18 @@ ImportError: No module named 'rqt_gui'
 
 ## combine Python & C++
 * [ros2: C++ and Python in same package. Is it possible?](https://answers.ros.org/question/298740/ros2-c-and-python-in-same-package-is-it-possible/)
+
+## [xrce dds] can't find ros2 topic
+
+* [Topic and Service name mapping to DDS](http://design.ros2.org/articles/topic_and_service_names.html)
+
+| ROS Subsystem | Prefix |
+| ROS Topics	| rt |
+| ROS Service Request | rq |
+| ROS Service Response | rr |
+| ROS Service	| rs |
+| ROS Parameter	| rp |
+| ROS Action	| ra |
+
+* https://github.com/eProsima/Micro-XRCE-DDS/issues/4
+* https://github.com/eProsima/Fast-RTPS/issues/232
