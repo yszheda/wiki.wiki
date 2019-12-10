@@ -403,6 +403,7 @@ ImportError: No module named 'rqt_gui'
 * [Topic and Service name mapping to DDS](http://design.ros2.org/articles/topic_and_service_names.html)
 
 | ROS Subsystem | Prefix |
+| -- | -- |
 | ROS Topics	| rt |
 | ROS Service Request | rq |
 | ROS Service Response | rr |
