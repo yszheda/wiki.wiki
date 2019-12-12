@@ -50,8 +50,13 @@
 * [Introduction to RPC over DDS](https://www.eprosima.com/index.php/resources-all/rpc-over-dds)
 * [Difference between DDS communication and UDP/IP](https://community.rti.com/forum-topic/difference-between-dds-communication-and-udpip)
 
+* [DDS misc / 2019-10-15](https://hackmd.io/@1IzBzEXXRsmj6-nLXZ9opw/ry7BLvkKr)
+* [eBPF for ROS2 #2 / 2019-11-12](https://hackmd.io/@1IzBzEXXRsmj6-nLXZ9opw/SyxnO3voH)
+
 ## Design
 * https://github.com/osrf/ros_dds/pull/17
+
+* [ROS2 DDS 整體架構](https://hackmd.io/@1IzBzEXXRsmj6-nLXZ9opw/ryteg9D2B)
 
 ## Fast RTPS
 * https://eprosima-fast-rtps.readthedocs.io/en/latest/index.html
