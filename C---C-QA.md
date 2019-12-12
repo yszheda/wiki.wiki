@@ -482,3 +482,16 @@ sprintf(aval,"%d",ival);
 ## Explicit specialization in non-namespace scope
 * [Explicit specialization in non-namespace scope [duplicate]](https://stackoverflow.com/questions/3052579/explicit-specialization-in-non-namespace-scope)
 * [Explicit template specialization cannot have a storage class - member method specialization](https://stackoverflow.com/questions/29041775/explicit-template-specialization-cannot-have-a-storage-class-member-method-spe)
+
+## print `int64_t` in C
+* [How to print a int64_t type in C](https://stackoverflow.com/questions/9225567/how-to-print-a-int64-t-type-in-c)
+
+```c
+#include <inttypes.h>
+
+int64_t t;
+printf("%" PRId64 "\n", t);
+
+uint64_t i;
+printf("%" PRIu64 "\n", i);
+```
