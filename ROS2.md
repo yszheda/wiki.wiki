@@ -113,6 +113,8 @@ ros2 run --prefix 'gdb -ex run --args' package_name executable_name
 * [Industrial_robot_client porting to ROS2](https://discourse.ros.org/t/industrial-robot-client-porting-to-ros2/6405)
 * [Simple_message porting to ROS2](https://discourse.ros.org/t/simple-message-porting-to-ros2/6420)
 
+* [ros-industrial/ur_modern_driver: ROS 2 Support #244](https://github.com/ros-industrial/ur_modern_driver/issues/244)
+
 # idl msgs
 * https://github.com/ros2/common_interfaces
 
