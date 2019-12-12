@@ -78,6 +78,10 @@
 * [ros2arduino](https://github.com/ROBOTIS-GIT/ros2arduino)
 * [Build Micro XRCE-DDS Agent with Raspberry Pi and send / receive Topic](https://qiita.com/lutecia16v/items/5760551dd3a7a0d3e7d3)
 
+### discovery
+* [Discovery simplified [4739] #76](https://github.com/eProsima/Micro-XRCE-DDS-Client/pull/76)
+* [Problem with discovery profile #115](https://github.com/eProsima/Micro-XRCE-DDS-Client/issues/115)
+
 ## OpenDDS
 * https://opendds.org/about/articles/Article-Intro.html
 
