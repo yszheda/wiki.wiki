@@ -116,6 +116,7 @@ ros2 run --prefix 'gdb -ex run --args' package_name executable_name
 
 # `launch`
 * [ROS 2 Launch System](https://design.ros2.org/articles/roslaunch.html)
+* [Architecture of launch](https://github.com/ros2/launch/blob/master/launch/doc/source/architecture.rst)
 
 ## node arguments
 * [ROS2- passing arguments with launch.py file not working](https://answers.ros.org/question/309413/ros2-passing-arguments-with-launchpy-file-not-working/)
