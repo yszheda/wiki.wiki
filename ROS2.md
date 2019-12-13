@@ -114,6 +114,19 @@ colcon build --cmake-args -DCMAKE_VERBOSE_MAKEFILE:BOOL=ON --packages-select <pa
 ros2 run --prefix 'gdb -ex run --args' package_name executable_name
 ```
 
+# `launch`
+* [ROS 2 Launch System](https://design.ros2.org/articles/roslaunch.html)
+
+## node arguments
+* [ROS2- passing arguments with launch.py file not working](https://answers.ros.org/question/309413/ros2-passing-arguments-with-launchpy-file-not-working/)
+
+## parameters
+* [[launch_ros] add ability to pass parameters to Node actions #117](https://github.com/ros2/launch/issues/117)
+
+## environment
+* [Add an environment variable in ExecuteProcess](https://answers.ros.org/question/318416/add-an-environment-variable-in-executeprocess/)
+
+
 # serialization
 * [How to get the serialized message size/length in ROS2](https://answers.ros.org/question/303992/how-to-get-the-serialized-message-sizelength-in-ros2/)
 
