@@ -22,6 +22,7 @@
 
 ## Install
 * http://wiki.ros.org/motoman_driver/Tutorials/indigo/InstallServer
+* [installation: MotoROS ALARM 8003 #143](https://github.com/ros-industrial/motoman/issues/143)
 
 # Trouble-shooting
 ## telnet
