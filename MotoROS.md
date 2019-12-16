@@ -20,6 +20,9 @@
 # MotoROS
 * [MotoROS on DX200?](https://groups.google.com/forum/#!msg/swri-ros-pkg-dev/o6f9n64SDac/diqk5DlzBAAJ)
 
+## Install
+* http://wiki.ros.org/motoman_driver/Tutorials/indigo/InstallServer
+
 # Trouble-shooting
 ## telnet
 * [Can't telnet into vxworks from pc client](https://groups.google.com/forum/#!topic/comp.os.vxworks/LhPAj7Ko4Kg)
