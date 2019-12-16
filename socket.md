@@ -1,3 +1,6 @@
+* [Beej's Guide to Network Programming](http://beej.us/guide/bgnet/html/)
+* [Beej's Guide to Network Programming 简体中文版](http://beej-zhcn.netdpi.net/)
+
 * [Socket programming](https://www.ibm.com/support/knowledgecenter/ssw_ibm_i_72/rzab6/rzab6soxoverview.htm)
 
 # `select`
