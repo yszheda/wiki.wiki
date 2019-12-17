@@ -63,3 +63,11 @@ dpkg -l | grep '^ii' | grep <>
 
 ## ioctl VT_GETSTATE: Inappropriate ioctl for device
 * [How to enable display of framebuffer images (e.g. in w3m, fbi) within byobu (pts)?](https://askubuntu.com/questions/387678/how-to-enable-display-of-framebuffer-images-e-g-in-w3m-fbi-within-byobu-pts)
+
+## [apt] GPG error “NO_PUBKEY”
+* [How do I fix the GPG error “NO_PUBKEY”?](https://askubuntu.com/questions/13065/how-do-i-fix-the-gpg-error-no-pubkey)
+
+```
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys <PUBKEY>
+sudo apt-get update
+```
