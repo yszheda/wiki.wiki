@@ -373,6 +373,13 @@ private:
 ## relaxed memory order
 * [Relaxed Atomics optimizations for the Ticket Lock](http://concurrencyfreaks.blogspot.com/2014/05/relaxed-atomics-optimizations-for.html)
 
+
+# active object pattern
+* https://en.wikipedia.org/wiki/Active_object
+* [Prefer Using Active Objects Instead of Naked Threads](https://www.drdobbs.com/parallel/prefer-using-active-objects-instead-of-n/225700095)
+* [std::async analogue for specified thread](https://stackoverflow.com/questions/49507620/stdasync-analogue-for-specified-thread)
+
+
 # Trouble shooting
 ## terminate called without an active exception Program received signal SIGABRT, Aborted.
 * [thread terminate called without an active exception](https://stackoverflow.com/questions/6257370/thread-terminate-called-without-an-active-exception)
