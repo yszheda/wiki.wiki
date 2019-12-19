@@ -93,6 +93,11 @@
 * https://github.com/eclipse/iceoryx
 * https://github.com/ros2/rmw_iceoryx
 
+### crash when sending big message
+* [When sending big messages, the node will eventually crash due to high delays (not using loaned messages) #5](https://github.com/ros2/rmw_iceoryx/issues/5)
+* https://github.com/eclipse/iceoryx/blob/master/iceoryx_posh/source/mepoo/mepoo_config.cpp#L44-L54
+
+
 ## remote node discovery
 * [Can someone show me an example of remote node discovery using ros2 command?](https://discourse.ros.org/t/can-someone-show-me-an-example-of-remote-node-discovery-using-ros2-command)
 * [How can I test Multicast UDP connectivity between two servers?](https://serverfault.com/questions/294207/how-can-i-test-multicast-udp-connectivity-between-two-servers/315564#315564)
