@@ -29,6 +29,8 @@ thrust::cuda::par.on(stream)
 * https://thrust.github.io/doc/classthrust_1_1counting__iterator.html
 * [Purpose and usage of counting_iterators in CUDA Thrust library](https://stackoverflow.com/questions/18705190/purpose-and-usage-of-counting-iterators-in-cuda-thrust-library)
 
+## `thrust::raw_reference_cast`
+Not needed in CUDA-8 thrust
 
 ## `thrust::max_element` crash
 * [Cuda Thrust min_element crashes](https://stackoverflow.com/questions/36608199/cuda-thrust-min-element-crashes)
