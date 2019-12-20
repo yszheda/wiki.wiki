@@ -370,9 +370,11 @@ toUType(E enumerator) noexcept
 ## Item 11: Prefer deleted functions to private undefined ones. ##
 
 if you have a function template inside a class, and you can’t disable some instantiations by declaring them private (à la classic C++98 convention), because it’s not possible to give a member function template specialization a different access level from that of the main template. 
+
 -------
-* • Prefer deleted functions to private undefined ones.
-* • Any function may be deleted, including non-member functions and template instantiations.
+
+* Prefer deleted functions to private undefined ones.
+* Any function may be deleted, including non-member functions and template instantiations.
 
 ## Item 12: Declare overriding functions `override`. ##
 
@@ -439,9 +441,11 @@ auto cbegin(const C& container)->decltype(std::begin(container))
     return std::begin(container);
 }
 ```
+
 -------
-* • Prefer const_iterators to iterators.
-* • In maximally generic code, prefer non-member versions of begin, end, rbegin, etc., over their member function counterparts.
+
+* Prefer const_iterators to iterators.
+* In maximally generic code, prefer non-member versions of begin, end, rbegin, etc., over their member function counterparts.
 
 ## Item 14: Declare functions noexcept if they won’t emit exceptions. ##
 
