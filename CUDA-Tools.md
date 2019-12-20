@@ -204,6 +204,9 @@ list(APPEND CUDA_NVCC_FLAGS "--compiler-options -fPIC")
 * [慎用 maxrregcount](https://www.cnblogs.com/xingzifei/p/7482454.html)
 * [Limiting register usage in CUDA: __launch_bounds__ vs maxrregcount](https://stackoverflow.com/questions/44704506/limiting-register-usage-in-cuda-launch-bounds-vs-maxrregcount)
 
+## `-Xcompiler`
+* [nvcc test.cu -std=c++11 -Xcompiler "-std=c++14"](https://devtalk.nvidia.com/default/topic/985604/cuda-programming-and-performance/nvcc-test-cu-std-c-11-xcompiler-quot-std-c-14-quot-/)
+
 
 # `cuobjdump` `nvdisasm` `nvprune`
 * https://docs.nvidia.com/cuda/cuda-binary-utilities/index.html
