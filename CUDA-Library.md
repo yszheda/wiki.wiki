@@ -1,5 +1,11 @@
 # Thrust
+* https://docs.nvidia.com/cuda/thrust/index.html
 * [Part B - CUDA Programming Model: Thrust](https://scs.senecac.on.ca/~gpu610/pages/content/cudat.html)
+
+* [GPU PROGRAMMING WITH THRUST TEMPLATE LIBRARY](https://nusit.nus.edu.sg/technus/hpc/gpu-programming-thrust-template-library/)
+
+## Debug
+* https://github.com/thrust/thrust/wiki/Debugging
 
 ## CUDA stream
 ```
@@ -18,6 +24,10 @@ thrust::cuda::par.on(stream)
 
 ### `host_vector`
 * [difference between thrust::host_vector and std::vector?](https://groups.google.com/forum/#!topic/thrust-users/siFgi6m2o24)
+
+## `counting_iterator`
+* https://thrust.github.io/doc/classthrust_1_1counting__iterator.html
+* [Purpose and usage of counting_iterators in CUDA Thrust library](https://stackoverflow.com/questions/18705190/purpose-and-usage-of-counting-iterators-in-cuda-thrust-library)
 
 
 ## `thrust::max_element` crash
