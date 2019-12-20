@@ -29,13 +29,17 @@ thrust::cuda::par.on(stream)
 * https://thrust.github.io/doc/classthrust_1_1counting__iterator.html
 * [Purpose and usage of counting_iterators in CUDA Thrust library](https://stackoverflow.com/questions/18705190/purpose-and-usage-of-counting-iterators-in-cuda-thrust-library)
 
-## `thrust::raw_reference_cast`
+## Trouble-shooting
+
+### `thrust::raw_reference_cast`
 Not needed in CUDA-8 thrust (1.8.1)
 
-## `thrust::max_element` crash
+### `thrust::max_element` crash
 * [Cuda Thrust min_element crashes](https://stackoverflow.com/questions/36608199/cuda-thrust-min-element-crashes)
 * https://github.com/thrust/thrust/issues/776
 
+### 1.9.x: `STATIC_ASSERTION_FAILURE`
+* https://github.com/thrust/thrust/issues/526
 
 # NPP
 * [NVIDIA NPP](http://www.cnblogs.com/hlwfirst/articles/5003576.html)
