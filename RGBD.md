@@ -1,4 +1,5 @@
-Foreign Suppliers ---------------------------------------------------------
+Foreign Suppliers
+---------------------------------------------------------
 
 Pickit
 https://www.pickit3d.com/product
@@ -31,7 +32,8 @@ https://www.sick.com/ag/en/vision/3d-vision/scanningruler/c/g294253
 COGNEX 3D-A5000
 https://www.cognex.com/products/machine-vision/3d-area-scan-cameras/3d-a5000-series-area-scan/specifications
 
-Chinese Suppliers ---------------------------------------------------
+Chinese Suppliers
+---------------------------------------------------
 
 图漾科技
 https://www.percipio.xyz/holocam/
@@ -81,3 +83,7 @@ https://thinklucid.com/helios-time-of-flight-depthsense/
 
 # Percipio
 * https://percipiodc.readthedocs.io/en/latest/index.html
+
+# Intel Realsense
+* [如何评价Intel的实感（realsense）技术？](https://www.zhihu.com/question/29869679)
+* https://www.intelrealsense.com/lidar-camera-l515/
