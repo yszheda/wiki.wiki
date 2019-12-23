@@ -55,6 +55,8 @@
 # Object Detection
 * [一文读懂Faster RCNN](https://zhuanlan.zhihu.com/p/31426458)
 
+# Image Segmentation
+
 ## Mask-RCNN
 * [令人拍案称奇的Mask RCNN](https://zhuanlan.zhihu.com/p/37998710)
 * [A Brief History of CNNs in Image Segmentation: From R-CNN to Mask R-CNN](https://blog.athelas.com/a-brief-history-of-cnns-in-image-segmentation-from-r-cnn-to-mask-r-cnn-34ea83205de4)
@@ -82,6 +84,7 @@
 
 ## PointRend
 * [Ross、何恺明等人提出PointRend：渲染思路做图像分割，显著提升Mask R-CNN性能](https://zhuanlan.zhihu.com/p/98507264)
+* [PointRend: Image Segmentation as Rendering](https://www.reddit.com/r/MachineLearning/comments/ecrzsk/pointrend_image_segmentation_as_rendering/)
 
 ## smooth L1 loss
 * [损失函数：L1 loss, L2 loss, smooth L1 loss](https://zhuanlan.zhihu.com/p/48426076)
