@@ -103,46 +103,8 @@
 * [How can I test Multicast UDP connectivity between two servers?](https://serverfault.com/questions/294207/how-can-i-test-multicast-udp-connectivity-between-two-servers/315564#315564)
 * [ROS2 - Remote Node Setup](https://answers.ros.org/question/286788/ros2-remote-node-setup/)
 
-
-
-# ament
-## Cmake option
-* https://github.com/colcon/colcon-core/issues/192
-
-```
-colcon build --cmake-args -DCMAKE_VERBOSE_MAKEFILE:BOOL=ON --packages-select <package>
-```
-
-# `gdb`
-* [How can I run ROS2 nodes in a debugger (e.g. gdb)?](https://answers.ros.org/question/267261/how-can-i-run-ros2-nodes-in-a-debugger-eg-gdb/)
-
-```
-ros2 run --prefix 'gdb -ex run --args' package_name executable_name
-```
-
-# `launch`
-* [ROS 2 Launch System](https://design.ros2.org/articles/roslaunch.html)
-* [Architecture of launch](https://github.com/ros2/launch/blob/master/launch/doc/source/architecture.rst)
-
-## node arguments
-* [ROS2- passing arguments with launch.py file not working](https://answers.ros.org/question/309413/ros2-passing-arguments-with-launchpy-file-not-working/)
-
-## parameters
-* [[launch_ros] add ability to pass parameters to Node actions #117](https://github.com/ros2/launch/issues/117)
-
-## environment
-* [Add an environment variable in ExecuteProcess](https://answers.ros.org/question/318416/add-an-environment-variable-in-executeprocess/)
-
-
 # serialization
 * [How to get the serialized message size/length in ROS2](https://answers.ros.org/question/303992/how-to-get-the-serialized-message-sizelength-in-ros2/)
-
-# `industrial_robot_client`
-
-* [Industrial_robot_client porting to ROS2](https://discourse.ros.org/t/industrial-robot-client-porting-to-ros2/6405)
-* [Simple_message porting to ROS2](https://discourse.ros.org/t/simple-message-porting-to-ros2/6420)
-
-* [ros-industrial/ur_modern_driver: ROS 2 Support #244](https://github.com/ros-industrial/ur_modern_driver/issues/244)
 
 # idl msgs
 * https://github.com/ros2/common_interfaces
@@ -180,6 +142,56 @@ enum foo_bar { FOO, BAR }
 ## UUID
 * https://github.com/ros2/unique_identifier
 
+-----
+
+# ROS2 parameters
+* [Understanding ROS 2 parameters](https://index.ros.org/doc/ros2/Tutorials/Parameters/Understanding-ROS2-Parameters/)
+
+> All parameters are dynamically reconfigurable, and built off of ROS 2 services.
+
+
+
+-----
+
+
+
+# `ament`
+## Cmake option
+* https://github.com/colcon/colcon-core/issues/192
+
+```
+colcon build --cmake-args -DCMAKE_VERBOSE_MAKEFILE:BOOL=ON --packages-select <package>
+```
+
+# `gdb`
+* [How can I run ROS2 nodes in a debugger (e.g. gdb)?](https://answers.ros.org/question/267261/how-can-i-run-ros2-nodes-in-a-debugger-eg-gdb/)
+
+```
+ros2 run --prefix 'gdb -ex run --args' package_name executable_name
+```
+
+# `launch`
+* [ROS 2 Launch System](https://design.ros2.org/articles/roslaunch.html)
+* [Architecture of launch](https://github.com/ros2/launch/blob/master/launch/doc/source/architecture.rst)
+
+## node arguments
+* [ROS2- passing arguments with launch.py file not working](https://answers.ros.org/question/309413/ros2-passing-arguments-with-launchpy-file-not-working/)
+
+## parameters
+* [[launch_ros] add ability to pass parameters to Node actions #117](https://github.com/ros2/launch/issues/117)
+
+## environment
+* [Add an environment variable in ExecuteProcess](https://answers.ros.org/question/318416/add-an-environment-variable-in-executeprocess/)
+
+
+
+
+# `industrial_robot_client`
+
+* [Industrial_robot_client porting to ROS2](https://discourse.ros.org/t/industrial-robot-client-porting-to-ros2/6405)
+* [Simple_message porting to ROS2](https://discourse.ros.org/t/simple-message-porting-to-ros2/6420)
+
+* [ros-industrial/ur_modern_driver: ROS 2 Support #244](https://github.com/ros-industrial/ur_modern_driver/issues/244)
 
 
 # Trouble-shooting
