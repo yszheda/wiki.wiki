@@ -196,6 +196,11 @@ ros2 run --prefix 'gdb -ex run --args' package_name executable_name
 * [ros-industrial/ur_modern_driver: ROS 2 Support #244](https://github.com/ros-industrial/ur_modern_driver/issues/244)
 
 
+# test
+* https://github.com/ros2/system_tests
+* [Test Framework in ROS2](https://discourse.ros.org/t/test-framework-in-ros2/2667)
+
+
 # Trouble-shooting
 ## ERROR: the following packages/stacks could not have their rosdep keys resolved to system dependencies:
 
