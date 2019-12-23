@@ -149,7 +149,9 @@ enum foo_bar { FOO, BAR }
 
 > All parameters are dynamically reconfigurable, and built off of ROS 2 services.
 
-
+* [ROS2 “Global Parameter Server” Status](https://discourse.ros.org/t/ros2-global-parameter-server-status/10114)
+* [Update Parameter validation features #807](https://github.com/ros2/rclcpp/issues/807)
+* [Check if ROS2 Parameters Exist with RCLCPP](https://answers.ros.org/question/307083/check-if-ros2-parameters-exist-with-rclcpp/)
 
 -----
 
