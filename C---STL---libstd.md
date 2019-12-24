@@ -439,8 +439,12 @@ all_items.erase(
 * https://en.cppreference.com/w/cpp/utility/variant
 
 
+---
 
-# TR
-## `expected`
+# Other libs
+* https://github.com/abseil/abseil-cpp
+
+## TR
+### `expected`
 * https://github.com/TartanLlama/expected
 * [Status of std::expected proposal?](https://www.reddit.com/r/cpp/comments/5oe74y/status_of_stdexpected_proposal/)
