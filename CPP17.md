@@ -8,6 +8,9 @@
 * [C++11/14/17 std::optional with functional-style extensions](https://www.reddit.com/r/cpp/comments/787nuf/c111417_stdoptional_with_functionalstyle/)
 * [GotW #90 Solution: Factories](https://herbsutter.com/2013/05/30/gotw-90-solution-factories/)
 
+# `std::string_view`
+* [Is it possible to use std::string in a constexpr?](https://stackoverflow.com/questions/27123306/is-it-possible-to-use-stdstring-in-a-constexpr)
+
 # pmr
 * https://en.cppreference.com/w/cpp/memory/memory_resource
 * [游戏引擎开发新感觉！(6) c++17内存管理](https://zhuanlan.zhihu.com/p/96089089)
