@@ -9,6 +9,7 @@
 * [GotW #90 Solution: Factories](https://herbsutter.com/2013/05/30/gotw-90-solution-factories/)
 
 # `std::string_view`
+* [C++17 - Avoid Copying with std::string_view](https://www.modernescpp.com/index.php/c-17-avoid-copying-with-std-string-view)
 * [Is it possible to use std::string in a constexpr?](https://stackoverflow.com/questions/27123306/is-it-possible-to-use-stdstring-in-a-constexpr)
 
 # pmr
