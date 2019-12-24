@@ -20,3 +20,6 @@
 * [What is the meaning of the term arena in relation to memory?](https://stackoverflow.com/questions/12825148/what-is-the-meaning-of-the-term-arena-in-relation-to-memory)
 * [Local ('Arena') Memory Allocators (part 1 of 2)](https://channel9.msdn.com/events/GoingNative/CppCon-2017/072?term=allocator&lang-en=true)
 * [Local ('Arena') Memory Allocators (part 2 of 2)](https://channel9.msdn.com/events/GoingNative/CppCon-2017/055?term=allocator&lang-en=true)
+
+# Structured binding
+* https://en.cppreference.com/w/cpp/language/structured_binding
