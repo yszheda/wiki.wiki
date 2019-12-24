@@ -131,16 +131,22 @@ enum foo_bar { FOO, BAR }
 * [Low bandwith when using FastRTPS #81](https://github.com/ros2/rmw_fastrtps/issues/81)
 * [map Arrays to numpy.ndarray() and Sequences to array.array() #35](https://github.com/ros2/rosidl_python/pull/35)
 
-## cv_bridge
-* https://github.com/ros2/demos/blob/master/image_tools/src/cam2image.cpp#L272
-* https://github.com/ros-perception/vision_opencv
-
 ## Time
 * https://github.com/geoffviola/time_prototype/blob/master/src/Time.cpp
 * https://github.com/bponsler/ros2_time
 
 ## UUID
 * https://github.com/ros2/unique_identifier
+
+## type conversion
+* https://github.com/ros-perception/image_pipeline/tree/ros2
+* https://github.com/ros-perception/perception_pcl/tree/eloquent-devel
+* https://github.com/ros-perception/vision_opencv/tree/ros2
+
+### cv_bridge
+* https://github.com/ros2/demos/blob/master/image_tools/src/cam2image.cpp#L272
+* https://github.com/ros-perception/vision_opencv
+
 
 -----
 
