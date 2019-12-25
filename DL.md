@@ -43,6 +43,8 @@
 
 # Metrics
 * [【YOLO学习】召回率（Recall），精确率（Precision），平均正确率（Average_precision(AP) ），交除并（Intersection-over-Union（IoU））](http://lib.csdn.net/article/deeplearning/57869)
+* [Evaluation Metrics for Machine Learning - Accuracy, Precision, Recall, and F1 Defined](https://pathmind.com/wiki/accuracy-precision-recall-f1)
+* [Intersection over Union (IoU) for object detection](https://www.pyimagesearch.com/2016/11/07/intersection-over-union-iou-for-object-detection/)
 
 # NMS
 * [NMS——非极大值抑制](http://blog.csdn.net/shuzfan/article/details/52711706)
