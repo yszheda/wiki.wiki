@@ -191,6 +191,8 @@ ros2 run --prefix 'gdb -ex run --args' package_name executable_name
 ## environment
 * [Add an environment variable in ExecuteProcess](https://answers.ros.org/question/318416/add-an-environment-variable-in-executeprocess/)
 
+## respawn
+* [Support for respawn in `ExecuteProcess` #287](https://github.com/ros2/launch/issues/287)
 
 
 
@@ -200,6 +202,12 @@ ros2 run --prefix 'gdb -ex run --args' package_name executable_name
 * [Simple_message porting to ROS2](https://discourse.ros.org/t/simple-message-porting-to-ros2/6420)
 
 * [ros-industrial/ur_modern_driver: ROS 2 Support #244](https://github.com/ros-industrial/ur_modern_driver/issues/244)
+
+
+# node status monitor
+* [Watchdog to monitor node status](https://answers.ros.org/question/258609/watchdog-to-monitor-node-status/)
+* https://github.com/tue-robotics/node_alive
+* http://wiki.ros.org/bond
 
 
 # test
