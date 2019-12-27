@@ -603,3 +603,6 @@ python -m pdb myscript.py
 
 ## [Numpy] warning: ‘_import_array’ defined but not used
 * [warning: 'int _import_array()' defined but not used](https://cython-users.narkive.com/esPkEz3B/warning-int-import-array-defined-but-not-used)
+
+## relative import
+* [python: use relative imports in generated modules #1491](https://github.com/protocolbuffers/protobuf/issues/1491)
