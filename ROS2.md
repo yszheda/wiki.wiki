@@ -54,6 +54,8 @@
 * [DDS misc / 2019-10-15](https://hackmd.io/@1IzBzEXXRsmj6-nLXZ9opw/ry7BLvkKr)
 * [eBPF for ROS2 #2 / 2019-11-12](https://hackmd.io/@1IzBzEXXRsmj6-nLXZ9opw/SyxnO3voH)
 
+* [Distributed Publish & Subscribe for IoT](https://intel.github.io/dps-for-iot/index.html)
+
 ## Design
 * https://github.com/osrf/ros_dds/pull/17
 
