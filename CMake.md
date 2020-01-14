@@ -158,6 +158,18 @@ LIST(APPEND CUDA_NVCC_FLAGS_RELEASE --use_fast_math )
 # `LIST`
 * https://cmake.org/cmake/help/v3.0/command/list.html
 
+## filter list
+* [How do I exclude a single file from a cmake `file(GLOB … )` pattern?](https://stackoverflow.com/questions/15550777/how-do-i-exclude-a-single-file-from-a-cmake-fileglob-pattern)
+
+```
+list(REMOVE_ITEM <list> <value> [<value> ...])
+```
+
+```
+list(FILTER <list> <INCLUDE|EXCLUDE> REGEX <regular_expression>)
+```
+
+
 # ENV
 ## RPATH
 * [CMake RPATH handling](https://cmake.org/Wiki/CMake_RPATH_handling)
