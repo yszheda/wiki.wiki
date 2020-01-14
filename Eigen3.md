@@ -20,3 +20,14 @@
 * [Call Eigen GEMM over externally allocated data](https://stackoverflow.com/questions/51043842/call-eigen-gemm-over-externally-allocated-data)
 * https://eigen.tuxfamily.org/dox-devel/GeneralProduct_8h_source.html
 * [Call Eigen GEMM over externally allocated data](https://stackoverflow.com/questions/51043842/call-eigen-gemm-over-externally-allocated-data/51046832)
+
+
+# Trouble-shooting
+## gemm crash in qpOASES
+* [Exception throw when using Armadillo and qpOASES](https://stackoverflow.com/questions/30709042/exception-throw-when-using-armadillo-and-qpoases)
+
+`make_linux.mk`:
+
+```
+REPLACE_LINALG = 0 
+```
