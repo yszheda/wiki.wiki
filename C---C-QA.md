@@ -495,3 +495,14 @@ printf("%" PRId64 "\n", t);
 uint64_t i;
 printf("%" PRIu64 "\n", i);
 ```
+
+## call of overloaded ‘abs(const value_type&)’ is ambiguous
+
+```cpp
+#include <cmath>
+#include <cstdlib>
+```
+
+* [Ambiguous overload call to abs(double)](https://stackoverflow.com/questions/1374037/ambiguous-overload-call-to-absdouble)
+* [How to fix “error: call to 'abs' is ambiguous”](https://stackoverflow.com/questions/56978365/how-to-fix-error-call-to-abs-is-ambiguous)
+* [g++ error: call of overloaded 'abs(unsigned int)' is ambiguous](https://stackoverflow.com/questions/50301469/g-error-call-of-overloaded-absunsigned-int-is-ambiguous)
