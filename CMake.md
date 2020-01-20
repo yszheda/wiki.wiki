@@ -276,3 +276,6 @@ set_target_properties(my_target
 
 * https://cmake.org/cmake/help/v3.0/prop_tgt/NO_SYSTEM_FROM_IMPORTED.html
 * [[CMake] Making CMake *not* use -isystem at all](https://cmake.org/pipermail/cmake/2015-December/062166.html)
+
+## All uses of `target_link_libraries` with a target must be either all-keyword or all-plain.
+// TODO
