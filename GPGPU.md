@@ -21,6 +21,11 @@
 # NCCL
 * https://developer.nvidia.com/nccl
 
+# MPS
+* [CUDA 多进程服务工具MPS为啥这么有用？](https://cloud.tencent.com/developer/article/1531537)
+* [找到了救命的东西 NVIDIA MPS (multi-process service)](https://www.cnblogs.com/xingzifei/p/6135472.html)
+* [基于Volta MPS执行资源配置下的多容器共享GPU性能测试](https://blog.csdn.net/beckham999221/article/details/86644970)
+
 # Architecture
 * [Hardware scheduler](https://devtalk.nvidia.com/default/topic/1025994/cuda-programming-and-performance/hardware-scheduler/)
 ## Volta
