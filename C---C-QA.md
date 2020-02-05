@@ -506,3 +506,6 @@ printf("%" PRIu64 "\n", i);
 * [Ambiguous overload call to abs(double)](https://stackoverflow.com/questions/1374037/ambiguous-overload-call-to-absdouble)
 * [How to fix “error: call to 'abs' is ambiguous”](https://stackoverflow.com/questions/56978365/how-to-fix-error-call-to-abs-is-ambiguous)
 * [g++ error: call of overloaded 'abs(unsigned int)' is ambiguous](https://stackoverflow.com/questions/50301469/g-error-call-of-overloaded-absunsigned-int-is-ambiguous)
+
+## warning: ISO C++1 1 requires at least one argument for the "..." in a variadic macro
+* ['ISO C99 requires at least one argument for the “…” in a variadic macro' When specifically using c11 and -Wno-variadic-macros](https://stackoverflow.com/questions/43991106/iso-c99-requires-at-least-one-argument-for-the-in-a-variadic-macro-when)
