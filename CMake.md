@@ -238,6 +238,8 @@ cuda_add_executable(driver ${HELPER_O} ${DRIVER_O})
 * [What is the proper way to use `pkg-config` from `cmake`?](https://stackoverflow.com/questions/29191855/what-is-the-proper-way-to-use-pkg-config-from-cmake)
 * [set PKG_CONFIG_PATH in cmake](https://stackoverflow.com/questions/44487053/set-pkg-config-path-in-cmake?rq=1)
 
+# `configure_file`
+* https://cmake.org/cmake/help/latest/command/configure_file.html
 
 # Trouble shooting
 ## Link static library
