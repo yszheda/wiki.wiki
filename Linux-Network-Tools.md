@@ -66,6 +66,9 @@ $ ss -wa
 $ ss -xa
 ```
 
+
+* [ss command: Display Linux TCP / UDP Network/Socket Information](https://www.cyberciti.biz/tips/linux-investigate-sockets-network-connections.html)
+
 ![](http://roclinux.cn/wp-content/uploads/2012/07/netstat_subsititute.jpg)
 
 # `ip`
@@ -131,3 +134,6 @@ interact
 * [How to automate telnet session using Expect?](https://stackoverflow.com/questions/11250564/how-to-automate-telnet-session-using-expect)
 * https://github.com/aguther/example-telnet-expect/blob/master/telnet.sh
 * [expect script to telnet into a router](https://www.linuxquestions.org/questions/programming-9/expect-script-to-telnet-into-a-router-822952/)
+
+# `netcat`
+* [How To Use Netcat to Establish and Test TCP and UDP Connections on a VPS](https://www.digitalocean.com/community/tutorials/how-to-use-netcat-to-establish-and-test-tcp-and-udp-connections-on-a-vps)
