@@ -481,3 +481,8 @@ ImportError: No module named 'rqt_gui'
 * https://github.com/eProsima/Fast-RTPS/issues/232
 
 ## `Could not determine the type for the passed topic`
+
+## local network
+* [Restrict DDS middleware network traffic to localhost #798](https://github.com/ros2/ros2/issues/798)
+
+`ROS_LOCALHOST_ONLY`
