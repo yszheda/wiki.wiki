@@ -479,3 +479,5 @@ ImportError: No module named 'rqt_gui'
 
 * https://github.com/eProsima/Micro-XRCE-DDS/issues/4
 * https://github.com/eProsima/Fast-RTPS/issues/232
+
+## `Could not determine the type for the passed topic`
