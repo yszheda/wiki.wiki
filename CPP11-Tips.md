@@ -165,6 +165,9 @@ constexpr std::string_view sv = "hello, world";
 * [Undefined reference error for static constexpr member](https://stackoverflow.com/questions/40690260/undefined-reference-error-for-static-constexpr-member?noredirect=1&lq=1)
 * [C++ - Breaking The Rules With Inline Variables and Functions](https://pabloariasal.github.io/2019/02/28/cpp-inlining/)
 
+* [static const in c++ class: undefined reference](https://stackoverflow.com/questions/16957458/static-const-in-c-class-undefined-reference/)
+* [Undefined reference to static constexpr char[]](https://stackoverflow.com/questions/8016780/undefined-reference-to-static-constexpr-char)
+
 # attribute specifier sequence
 * https://en.cppreference.com/w/cpp/language/attributes
 * https://en.cppreference.com/w/cpp/language/attributes/deprecated
