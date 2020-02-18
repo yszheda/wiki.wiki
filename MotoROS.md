@@ -33,3 +33,9 @@
 
 ## alarm 8003
 * [installation: MotoROS ALARM 8003 #143](https://github.com/ros-industrial/motoman/issues/143)
+
+## `in_motion` flag turns `false` before the robot stops
+
+* https://github.com/ros-industrial/motoman/pull/227/commits/fe26038250fc335b550d3392803e0d3520db652a
+
+* [Implications of high Command - Feedback latency #219](https://github.com/ros-industrial/motoman/issues/219)
