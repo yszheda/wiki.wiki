@@ -66,6 +66,12 @@ struct pollfd {
 * `epoll` can behave as level triggered or edge triggered (see man page)
 * `epoll` is Linux specific so non portable
 
+
+# options
+## `MSG_WAITALL`
+* http://man7.org/linux/man-pages/man2/recv.2.html
+* [Socket recv() hang on large message with MSG_WAITALL](https://stackoverflow.com/questions/8470403/socket-recv-hang-on-large-message-with-msg-waitall)
+
 ---
 
 # Trouble-shooting
