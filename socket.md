@@ -67,3 +67,9 @@ struct pollfd {
 * `epoll` is Linux specific so non portable
 
 ---
+
+# Trouble-shooting
+## Transport endpoint is already connected
+* [Error : “Transport endpoint is already connected”](https://stackoverflow.com/questions/7140438/error-transport-endpoint-is-already-connected)
+* [connect: Transport endpoint is already connected](https://www.allegro.cc/forums/thread/412271)
+* [Reconnecting with connect() on restarted server returns -Transport endpoint is already connected](https://stackoverflow.com/questions/16910973/reconnecting-with-connect-on-restarted-server-returns-transport-endpoint-is-a)
