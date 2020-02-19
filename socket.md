@@ -73,3 +73,7 @@ struct pollfd {
 * [Error : “Transport endpoint is already connected”](https://stackoverflow.com/questions/7140438/error-transport-endpoint-is-already-connected)
 * [connect: Transport endpoint is already connected](https://www.allegro.cc/forums/thread/412271)
 * [Reconnecting with connect() on restarted server returns -Transport endpoint is already connected](https://stackoverflow.com/questions/16910973/reconnecting-with-connect-on-restarted-server-returns-transport-endpoint-is-a)
+
+## Bad file descriptor
+* [Bad File Descriptor with Linux Socket write() Bad File Descriptor C](https://stackoverflow.com/questions/11258781/bad-file-descriptor-with-linux-socket-write-bad-file-descriptor-c)
+* [socket programming: 'accept: Bad file descriptor'](https://stackoverflow.com/questions/21596004/socket-programming-accept-bad-file-descriptor/21596147)
