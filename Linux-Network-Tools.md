@@ -13,6 +13,20 @@
 sudo usermod -a -G wireshark $USER
 ```
 
+## filter
+* [filtering out protocol, sequence number, and ack using tshark](https://ask.wireshark.org/question/530/filtering-out-protocol-sequence-number-and-ack-using-tshark/)
+* [set a filter of packet length in wireshark](https://stackoverflow.com/questions/10022710/set-a-filter-of-packet-length-in-wireshark)
+
+```
+frame.len
+```
+
+* [Can we use No in the filter expression?](https://osqa-ask.wireshark.org/questions/7000/can-we-use-no-in-the-filter-expression)
+
+```
+frame.number
+```
+
 
 # `ss` #
 
