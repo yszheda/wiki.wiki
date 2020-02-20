@@ -105,6 +105,14 @@
 * [How can I test Multicast UDP connectivity between two servers?](https://serverfault.com/questions/294207/how-can-i-test-multicast-udp-connectivity-between-two-servers/315564#315564)
 * [ROS2 - Remote Node Setup](https://answers.ros.org/question/286788/ros2-remote-node-setup/)
 
+# QoS
+* [ROS 2 Quality of Service policies](https://design.ros2.org/articles/qos.html)
+* [Use quality-of-service settings to handle lossy networks](https://index.ros.org/doc/ros2/Tutorials/Quality-of-Service/)
+
+* [[ROS1] rospyOverviewPublishers and Subscribers](http://wiki.ros.org/rospy/Overview/Publishers%20and%20Subscribers#Choosing_a_good_queue_size)
+
+* [Reason to set queue size of ROS publisher or subscriver to a large value](https://stackoverflow.com/questions/56444248/reason-to-set-queue-size-of-ros-publisher-or-subscriver-to-a-large-value)
+
 # serialization
 * [How to get the serialized message size/length in ROS2](https://answers.ros.org/question/303992/how-to-get-the-serialized-message-sizelength-in-ros2/)
 
