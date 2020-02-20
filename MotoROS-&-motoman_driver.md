@@ -39,3 +39,13 @@
 * https://github.com/ros-industrial/motoman/pull/227/commits/fe26038250fc335b550d3392803e0d3520db652a
 
 * [Implications of high Command - Feedback latency #219](https://github.com/ros-industrial/motoman/issues/219)
+
+## [simple message] socket implementation issues
+* [Number of received bytes differ from message length (SmplMsgConnection::receiveMsg). #25](https://github.com/ros-industrial/industrial_core/issues/25)
+* [Issue #25 fix #33](https://github.com/ros-industrial/industrial_core/pull/33)
+* https://code.google.com/archive/p/swri-ros-pkg/issues/23
+* [Reading data from a socket](https://faq.cprogramming.com/cgi-bin/smartfaq.cgi?answer=1108255660&id=1044780608)
+* [simple_message should include receive timeout #34](https://github.com/ros-industrial/industrial_core/issues/34)
+
+## [motoman_driver] Failed to init message
+* [Motoman Driver Error: Failed to init message, buffer size too small: 3 #258](https://github.com/ros-industrial/motoman/issues/258)
