@@ -45,6 +45,8 @@ http://wiki.ros.org/motoman_driver?action=AttachFile&do=view&target=MotoRos_EDS.
 * https://github.com/ros-industrial-consortium/articles/blob/master/ros_with_opc-ua.md
 * https://github.com/iirob/ros_opcua_communication
 
+# network
+* http://wiki.ros.org/ROS/NetworkSetup
 
 # visualization
 * http://wiki.ros.org/rqt_plot
