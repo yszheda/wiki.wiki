@@ -369,6 +369,53 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 * [Get chrono seconds in float](https://stackoverflow.com/questions/35486494/get-chrono-seconds-in-float)
 * [How to get duration, as int milli's and float seconds from <chrono>?](https://stackoverflow.com/questions/14391327/how-to-get-duration-as-int-millis-and-float-seconds-from-chrono)
 
+## print current time/date
+* [Print system time in C++ (3 different ways)](https://www.geeksforgeeks.org/print-system-time-c-3-different-ways/)
+* [How to get current time and date in C++?](https://stackoverflow.com/questions/997946/how-to-get-current-time-and-date-in-c)
+
+```
+#include <iostream>
+#include <chrono>
+#include <ctime>    
+
+int main()
+{
+    auto start = std::chrono::system_clock::now();
+    // Some computation here
+    auto end = std::chrono::system_clock::now();
+
+    std::chrono::duration<double> elapsed_seconds = end-start;
+    std::time_t end_time = std::chrono::system_clock::to_time_t(end);
+
+    std::cout << "finished computation at " << std::ctime(&end_time)
+              << "elapsed time: " << elapsed_seconds.count() << "s\n";
+}
+```
+
+* [fprintf and ctime without passing \n from ctime](https://stackoverflow.com/questions/9101590/fprintf-and-ctime-without-passing-n-from-ctime)
+
+```
+#include <iostream>
+#include <chrono>
+#include <iomanip>
+using namespace std;
+using namespace chrono;
+
+// Prints UTC timestamp
+void printTime() {
+    time_point<system_clock> now = system_clock::now();
+    time_t now_time = system_clock::to_time_t(now);
+
+    auto gmt_time = gmtime(&now_time);
+    auto timestamp = std::put_time(gmt_time, "%Y-%m-%d %H:%M:%S");
+    cout << timestamp << endl;
+}
+```
+
+* https://en.cppreference.com/w/cpp/chrono/c/strftime
+* https://en.cppreference.com/w/cpp/io/manip/put_time
+* http://www.cplusplus.com/reference/ctime/gmtime/
+* https://en.cppreference.com/w/cpp/chrono/c/gmtime
 
 # Finite Num
 * https://en.cppreference.com/w/cpp/numeric/math/isnan
