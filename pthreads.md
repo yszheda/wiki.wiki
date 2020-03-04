@@ -34,6 +34,10 @@
 * [How to increase thread priority in pthreads?](https://stackoverflow.com/questions/3649281/how-to-increase-thread-priority-in-pthreads)
 * [Increasing thread priority in Linux](http://www.yonch.com/tech/82-linux-thread-priority)
 
+# `PTHREAD_MUTEX_ERRORCHECK`
+* https://linux.die.net/man/3/pthread_mutexattr_settype
+* [Are PTHREAD_MUTEX_* and PTHREAD_MUTEX_ERRORCHECK mutually exclusive?](https://stackoverflow.com/questions/20181656/are-pthread-mutex-and-pthread-mutex-errorcheck-mutually-exclusive)
+
 
 # Trouble shooting
 ## undefined reference to symbol 'pthread_create@@GLIBC_2.17'
