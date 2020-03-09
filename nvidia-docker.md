@@ -316,3 +316,9 @@ Should not install nvidia driver inside the Docker image.
 ## unknown flag: --gpus
 
 * https://github.com/NVIDIA/nvidia-docker/issues/1165
+
+```
+sudo apt install -y --reinstall docker-ce docker-ce-cli nvidia-container-toolkit
+```
+
+## "--gpus" requires API version 1.40, but the Docker daemon API version is 1.39
