@@ -312,3 +312,7 @@ Should not install nvidia driver inside the Docker image.
 
 ## No CUDA inside container
 `-e NVIDIA_DRIVER_CAPABILITIES=compute,utility`
+
+## unknown flag: --gpus
+
+* https://github.com/NVIDIA/nvidia-docker/issues/1165
