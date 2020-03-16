@@ -380,6 +380,11 @@ private:
 * [std::async analogue for specified thread](https://stackoverflow.com/questions/49507620/stdasync-analogue-for-specified-thread)
 
 
+# `std::execution`
+* https://en.cppreference.com/w/cpp/algorithm/execution_policy_tag
+* [Difference between execution policies and when to use them](https://stackoverflow.com/questions/39954678/difference-between-execution-policies-and-when-to-use-them)
+* [What's the point of std::execution::par_unseq? [duplicate]](https://stackoverflow.com/questions/43488032/whats-the-point-of-stdexecutionpar-unseq)
+
 # Trouble shooting
 ## terminate called without an active exception Program received signal SIGABRT, Aborted.
 * [thread terminate called without an active exception](https://stackoverflow.com/questions/6257370/thread-terminate-called-without-an-active-exception)
@@ -399,7 +404,5 @@ private:
 * https://gcc.gnu.org/bugzilla/show_bug.cgi?id=62100
 * https://gcc.gnu.org/ml/gcc-help/2010-05/msg00029.html
 
-# `std::execution`
-* https://en.cppreference.com/w/cpp/algorithm/execution_policy_tag
-* [Difference between execution policies and when to use them](https://stackoverflow.com/questions/39954678/difference-between-execution-policies-and-when-to-use-them)
-* [What's the point of std::execution::par_unseq? [duplicate]](https://stackoverflow.com/questions/43488032/whats-the-point-of-stdexecutionpar-unseq)
+## terminate called after throwing an instance of 'std::future_error'
+* [std::Future_error when using std::promise](https://stackoverflow.com/questions/45649987/stdfuture-error-when-using-stdpromise)
