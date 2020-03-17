@@ -169,6 +169,18 @@ list(REMOVE_ITEM <list> <value> [<value> ...])
 list(FILTER <list> <INCLUDE|EXCLUDE> REGEX <regular_expression>)
 ```
 
+# `GLOB`
+
+* [Automatically add all files in a folder to a target using CMake?](https://stackoverflow.com/questions/3201154/automatically-add-all-files-in-a-folder-to-a-target-using-cmake)
+
+```
+file(GLOB helloworld_SRC
+    "*.h"
+    "*.cpp"
+)
+
+add_executable(helloworld ${helloworld_SRC})
+```
 
 # ENV
 ## RPATH
