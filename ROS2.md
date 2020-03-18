@@ -498,3 +498,5 @@ ImportError: No module named 'rqt_gui'
 ## [ERROR] [launch]: Caught exception in launch (see debug for traceback): __init__() missing 1 required keyword-only argument: 'node_name'
 
 * [ros2 launchfiles: how to launch nodes that are in the same executable?](https://answers.ros.org/question/334549/ros2-launchfiles-how-to-launch-nodes-that-are-in-the-same-executable/)
+
+## [`ros2 launch`] AttributeError: 'NoneType' object has no attribute 'complete'
