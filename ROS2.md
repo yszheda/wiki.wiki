@@ -500,3 +500,7 @@ ImportError: No module named 'rqt_gui'
 * [ros2 launchfiles: how to launch nodes that are in the same executable?](https://answers.ros.org/question/334549/ros2-launchfiles-how-to-launch-nodes-that-are-in-the-same-executable/)
 
 ## [`ros2 launch`] AttributeError: 'NoneType' object has no attribute 'complete'
+
+## `what():  goal_handle attempted invalid transition from state EXECUTING with event CANCELED`
+* https://github.com/ros-planning/navigation2/issues/911
+* https://github.com/ros-planning/navigation2/pull/918
