@@ -2,6 +2,10 @@
 * https://github.com/ros-industrial/fanuc
 * http://wiki.ros.org/fanuc_driver
 * http://wiki.ros.org/fanuc/Tutorials
+* http://wiki.ros.org/fanuc_driver/Troubleshooting#J3_on_TP_and_joint_3_in_ROS_do_not_match
+
+## joint coupling
+* https://github.com/ros-industrial/fanuc/issues/22
 
 # kawasaki
 * https://discourse.ros.org/t/kawasaki-robot-drivers-and-other-packages/8518
