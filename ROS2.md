@@ -161,6 +161,9 @@ enum foo_bar { FOO, BAR }
 -----
 
 # ROS2 parameters
+* [Parameter API design in ROS](https://design.ros2.org/articles/ros_parameters.html)
+
+* [Passing ROS arguments to nodes via the command-line](https://index.ros.org/doc/ros2/Tutorials/Node-arguments/)
 * [Understanding ROS 2 parameters](https://index.ros.org/doc/ros2/Tutorials/Parameters/Understanding-ROS2-Parameters/)
 
 > All parameters are dynamically reconfigurable, and built off of ROS 2 services.
@@ -168,6 +171,10 @@ enum foo_bar { FOO, BAR }
 * [ROS2 “Global Parameter Server” Status](https://discourse.ros.org/t/ros2-global-parameter-server-status/10114)
 * [Update Parameter validation features #807](https://github.com/ros2/rclcpp/issues/807)
 * [Check if ROS2 Parameters Exist with RCLCPP](https://answers.ros.org/question/307083/check-if-ros2-parameters-exist-with-rclcpp/)
+
+* [How to launch a node with a parameter in ROS2?](https://stackoverflow.com/questions/53917469/how-to-launch-a-node-with-a-parameter-in-ros2)
+
+* [ros2 parameter server](https://answers.ros.org/question/311186/ros2-parameter-server/)
 
 -----
 
