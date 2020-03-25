@@ -335,6 +335,11 @@ private:
 * [C++11 : How to Stop or Terminate a Thread](http://thispointer.com/c11-how-to-stop-or-terminate-a-thread/)
 * [What is a valid way to stop a std::thread by an external signal?](https://stackoverflow.com/questions/34665619/what-is-a-valid-way-to-stop-a-stdthread-by-an-external-signal)
 
+# `std::mutex`
+* [Always declare std::mutex as mutable in C++11?](https://stackoverflow.com/questions/14131572/always-declare-stdmutex-as-mutable-in-c11)
+* [GotW #6a Solution: Const-Correctness, Part 1](https://herbsutter.com/2013/05/24/gotw-6a-const-correctness-part-1-3/)
+* https://github.com/isocpp/CppCoreGuidelines/issues/655
+
 # `std::shared_mutex`
 * https://en.cppreference.com/w/cpp/thread/shared_timed_mutex
 * https://en.cppreference.com/w/cpp/thread/shared_mutex
