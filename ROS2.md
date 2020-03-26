@@ -201,6 +201,7 @@ ros2 run --prefix 'gdb -ex run --args' package_name executable_name
 
 ## node arguments
 * [ROS2- passing arguments with launch.py file not working](https://answers.ros.org/question/309413/ros2-passing-arguments-with-launchpy-file-not-working/)
+* [Selecting log level in ROS2 launch file](https://answers.ros.org/question/311471/selecting-log-level-in-ros2-launch-file/)
 
 ## parameters
 * [[launch_ros] add ability to pass parameters to Node actions #117](https://github.com/ros2/launch/issues/117)
