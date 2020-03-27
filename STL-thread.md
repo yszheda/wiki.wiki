@@ -412,3 +412,5 @@ private:
 
 ## terminate called after throwing an instance of 'std::future_error'
 * [std::Future_error when using std::promise](https://stackoverflow.com/questions/45649987/stdfuture-error-when-using-stdpromise)
+
+## what(): std::future_error: No associated state
