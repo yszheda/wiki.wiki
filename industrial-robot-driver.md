@@ -1,3 +1,6 @@
+# motoman
+* https://github.com/WPI-ARC/motoman_control/wiki/Using-Motoman
+
 # faunc
 * https://github.com/ros-industrial/fanuc
 * http://wiki.ros.org/fanuc_driver
