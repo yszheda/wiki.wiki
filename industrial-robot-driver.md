@@ -13,6 +13,7 @@
 * https://github.com/ros-industrial/abb_libegm
 * http://wiki.ros.org/abb_driver
 * http://wiki.ros.org/abb/Tutorials
+* http://developercenter.robotstudio.com/webservice
 
 
 
