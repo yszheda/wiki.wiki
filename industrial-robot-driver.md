@@ -7,6 +7,15 @@
 ## joint coupling
 * https://github.com/ros-industrial/fanuc/issues/22
 
+# ABB
+* https://github.com/ros-industrial/abb
+* https://github.com/ros-industrial/abb_librws
+* https://github.com/ros-industrial/abb_libegm
+* http://wiki.ros.org/abb_driver
+* http://wiki.ros.org/abb/Tutorials
+
+
+
 # kawasaki
 * https://discourse.ros.org/t/kawasaki-robot-drivers-and-other-packages/8518
 * https://github.com/Kawasaki-Robotics/khi_robot
