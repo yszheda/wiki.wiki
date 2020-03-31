@@ -124,7 +124,13 @@ td::shared_ptr<int> sp( new int[10], std::default_delete<int[]>() );
 ### error: static assertion failed with "constructed with null function pointer deleter"
 * [unique_ptr is not getting init with default deleter](https://stackoverflow.com/questions/17906325/unique-ptr-is-not-getting-init-with-default-deleter)
 
-# `std::decay`
+# type traits
+* https://en.cppreference.com/w/cpp/types/remove_cvref
+* https://en.cppreference.com/w/cpp/types/remove_reference
+
+* [Type trait for strings](https://stackoverflow.com/questions/8097534/type-trait-for-strings)
+
+## `std::decay`
 
 * [What is std::decay and when it should be used?](https://stackoverflow.com/questions/25732386/what-is-stddecay-and-when-it-should-be-used)
 
