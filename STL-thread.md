@@ -379,6 +379,13 @@ private:
 ## relaxed memory order
 * [Relaxed Atomics optimizations for the Ticket Lock](http://concurrencyfreaks.blogspot.com/2014/05/relaxed-atomics-optimizations-for.html)
 
+## std::atomic requires a trivially copyable type
+* [How to use std::atomic<> effectively for non-primitive types?](https://stackoverflow.com/questions/13885617/how-to-use-stdatomic-effectively-for-non-primitive-types)
+* https://cplusplus.github.io/LWG/issue3012
+
+## `std::atomic_bool`
+* [Initializing std::atomic_bool?](https://stackoverflow.com/questions/15750917/initializing-stdatomic-bool)
+
 
 # active object pattern
 * https://en.wikipedia.org/wiki/Active_object
