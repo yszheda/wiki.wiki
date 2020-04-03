@@ -581,3 +581,20 @@ source /usr/share/bash-completion/completions/git
 * [https://stackoverflow.com/questions/14171254/why-would-vim-add-a-new-line-at-the-end-of-a-file Why would Vim add a new line at the end of a file?]
 * [https://stackoverflow.com/questions/8172246/what-is-the-meaning-of-warning-no-new-line-at-end-of-file?lq=1 what is the meaning of “warning : No new line at end of file”? [duplicate]]
 * [https://stackoverflow.com/questions/729692/why-should-text-files-end-with-a-newline Why should text files end with a newline?]
+
+=== `git lfs` smudge filter lfs failed ===
+* https://github.com/git-lfs/git-lfs/issues/911
+
+```
+// Skip smudge - We'll download binary files later in a faster batch
+git lfs install --skip-smudge
+
+// Do git clone here
+git clone ...
+
+// Fetch all the binary files in the new clone
+git lfs pull
+
+// Reinstate smudge
+git lfs install --force
+```
