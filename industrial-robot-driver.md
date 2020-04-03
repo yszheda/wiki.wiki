@@ -39,10 +39,12 @@
 * https://github.com/ros-industrial/fanuc
 * http://wiki.ros.org/fanuc_driver
 * http://wiki.ros.org/fanuc/Tutorials
-* http://wiki.ros.org/fanuc_driver/Troubleshooting#J3_on_TP_and_joint_3_in_ROS_do_not_match
 
 ## joint coupling
 * https://github.com/ros-industrial/fanuc/issues/22
+* http://wiki.ros.org/fanuc_driver/Troubleshooting#J3_on_TP_and_joint_3_in_ROS_do_not_match
+* [Mismatch for axis 3 in R-1000iA #17](https://github.com/ros-industrial/fanuc_experimental/issues/17)
+* [Fanuc J2 & J3 relationship](https://www.robot-forum.com/robotforum/thread/22888-fanuc-j2-j3-relationship/)
 
 # ABB
 * https://github.com/ros-industrial/abb
