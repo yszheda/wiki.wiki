@@ -169,6 +169,10 @@ list(REMOVE_ITEM <list> <value> [<value> ...])
 list(FILTER <list> <INCLUDE|EXCLUDE> REGEX <regular_expression>)
 ```
 
+# CMP0060: link library with full path
+* https://cmake.org/cmake/help/v3.3/policy/CMP0060.html
+* [Force CMake to use the full library path](https://stackoverflow.com/questions/33165270/force-cmake-to-use-the-full-library-path)
+
 # `GLOB`
 
 * [Automatically add all files in a folder to a target using CMake?](https://stackoverflow.com/questions/3201154/automatically-add-all-files-in-a-folder-to-a-target-using-cmake)
