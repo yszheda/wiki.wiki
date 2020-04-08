@@ -5,6 +5,7 @@
 
 * [Effective Modern CMake](https://gist.github.com/mbinna/c61dbb39bca0e4fb7d1f73b0d66a4fd1)
 * [It's Time To Do CMake Right](https://pabloariasal.github.io/2018/02/19/its-time-to-do-cmake-right/)
+* [An Introduction to Modern CMake](https://cliutils.gitlab.io/modern-cmake/)
 
 # compiler
 ```
