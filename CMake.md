@@ -106,6 +106,10 @@ install(
 )
 ```
 
+# component
+* [For CMake's “install” command, what can the COMPONENT argument do?](https://stackoverflow.com/questions/9190098/for-cmakes-install-command-what-can-the-component-argument-do)
+* https://github.com/markeastwood82/nomnoms
+
 
 # regex
 * escape `.` by `\\.`
