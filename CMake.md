@@ -273,6 +273,35 @@ cuda_add_executable(driver ${HELPER_O} ${DRIVER_O})
 * https://cmake.org/cmake/help/v2.8.10/cmake.html#command%3aset_target_properties
 
 
+# `export`
+* [cmake simple config file example](https://stackoverflow.com/questions/49857596/cmake-simple-config-file-example)
+
+```
+install(TARGETS
+        your_target
+    EXPORT YourPackageConfig
+    ARCHIVE DESTINATION ${CMAKE_INSTALL_LIBDIR}
+    LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
+    RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
+)
+export(TARGETS
+        your_target
+    NAMESPACE YourPackage::
+    FILE "${CMAKE_CURRENT_BINARY_DIR}/YourPackageConfig.cmake"
+)
+install(EXPORT
+        YourPackageConfig
+    DESTINATION "${CMAKE_INSTALL_DATADIR}/YourPackage/cmake"
+    NAMESPACE YourPackage::
+)
+```
+
+* [CMake Exported Lib - Cannot find include/lib paths in client app](https://stackoverflow.com/questions/51431013/cmake-exported-lib-cannot-find-include-lib-paths-in-client-app)
+
+# `CMakePackageConfigHelpers`
+* https://cmake.org/cmake/help/latest/module/CMakePackageConfigHelpers.html
+
+
 
 # Trouble shooting
 ## Link static library
