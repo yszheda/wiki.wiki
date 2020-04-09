@@ -68,6 +68,9 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 # `target_include_directories`
 * [What is the difference between include_directories and target_include_directories in CMake?](https://stackoverflow.com/questions/31969547/what-is-the-difference-between-include-directories-and-target-include-directorie)
 
+## `INTERFACE_INCLUDE_DIRECTORIES`
+* https://cmake.org/cmake/help/v3.2/prop_tgt/INTERFACE_INCLUDE_DIRECTORIES.html
+
 # `CMAKE_CURRENT_LIST_DIR` `CMAKE_CURRENT_SOURCE_DIR`
 * [Difference between CMAKE_CURRENT_SOURCE_DIR and CMAKE_CURRENT_LIST_DIR](https://stackoverflow.com/questions/15662497/difference-between-cmake-current-source-dir-and-cmake-current-list-dir)
 
@@ -110,6 +113,10 @@ install(
 # component
 * [For CMake's “install” command, what can the COMPONENT argument do?](https://stackoverflow.com/questions/9190098/for-cmakes-install-command-what-can-the-component-argument-do)
 * https://github.com/markeastwood82/nomnoms
+
+* [How to configure project with COMPONENTS in cmake](https://stackoverflow.com/questions/54702582/how-to-configure-project-with-components-in-cmake)
+* [Naming convention for components and namespaces in cmake](https://stackoverflow.com/questions/48524359/naming-convention-for-components-and-namespaces-in-cmake)
+* [Cmake: Exporting subproject targets to main project](https://stackoverflow.com/questions/36037841/cmake-exporting-subproject-targets-to-main-project)
 
 
 # regex
