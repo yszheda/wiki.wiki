@@ -212,7 +212,9 @@ ros2 run --prefix 'gdb -ex run --args' package_name executable_name
 ## respawn
 * [Support for respawn in `ExecuteProcess` #287](https://github.com/ros2/launch/issues/287)
 
-
+## `emulate_tty`
+* [launch node can't dispaly RCLCPP_INFO infomation immediately #342](https://github.com/ros2/launch/issues/342)
+* [[launch] not wiring python prints to stdout in realtime #188](https://github.com/ros2/launch/issues/188)
 
 # `industrial_robot_client`
 
