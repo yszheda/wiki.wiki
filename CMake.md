@@ -268,6 +268,11 @@ cuda_add_executable(driver ${HELPER_O} ${DRIVER_O})
 # `find_library`
 * [cmake - find_library - custom library location](https://stackoverflow.com/questions/12075371/cmake-find-library-custom-library-location)
 
+# `set_target_properties`
+* https://cmake.org/cmake/help/v2.8.10/cmake.html#prop_tgt%3aCOMPILE_DEFINITIONS
+* https://cmake.org/cmake/help/v2.8.10/cmake.html#command%3aset_target_properties
+
+
 
 # Trouble shooting
 ## Link static library
