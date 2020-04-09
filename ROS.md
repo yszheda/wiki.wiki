@@ -62,6 +62,10 @@ http://wiki.ros.org/motoman_driver?action=AttachFile&do=view&target=MotoRos_EDS.
 * [NODELET EVERYTHING](https://www.clearpathrobotics.com/assets/guides/ros/Nodelet%20Everything.html)
 * [Understanding ROS nodelets](https://medium.com/@waleedmansoor/understanding-ros-nodelets-c43a11c8169e)
 
+# `catkin`
+* http://wiki.ros.org/catkin/CMakeLists.txt
+
+
 # Trouble-shooting
 ## `-l:/full/path/to/library.so`
 * https://github.com/ros/catkin/issues/694
