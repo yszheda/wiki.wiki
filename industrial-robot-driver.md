@@ -60,3 +60,14 @@
 * https://discourse.ros.org/t/kawasaki-robot-drivers-and-other-packages/8518
 * https://github.com/Kawasaki-Robotics/khi_robot
 * https://github.com/ethz-asl/kawasaki
+
+# UR
+* https://github.com/ros-industrial/ur_modern_driver
+
+# sawyer
+* https://github.com/RethinkRobotics/intera_sdk
+
+# kuka
+* http://wiki.ros.org/kuka
+* https://github.com/ros-industrial/kuka_experimental
+* https://github.com/ros-controls/ros_control/wiki/hardware_interface
