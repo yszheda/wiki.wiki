@@ -362,3 +362,7 @@ sudo env PATH=$PATH
 * [Get environment variable of other user [closed]](https://unix.stackexchange.com/questions/78061/get-environment-variable-of-other-user)
 * [How to get another user’s PATH in Bash on Linux?](https://www.systutorials.com/241602/how-to-get-another-users-path-in-bash-on-linux/)
 * [Environment variables when run with 'sudo'](https://askubuntu.com/questions/57915/environment-variables-when-run-with-sudo)
+
+# `stdbuf`
+* https://linux.die.net/man/1/stdbuf
+* [what are practical uses of stdbuf or nohup?](https://unix.stackexchange.com/questions/192995/what-are-practical-uses-of-stdbuf-or-nohup)
