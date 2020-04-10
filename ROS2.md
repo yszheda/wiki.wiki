@@ -245,6 +245,11 @@ def generate_launch_description():
     )
 ```
 
+### cannot pass parameter file?
+* [Cannot load yaml config to composable node in dashing #715](https://github.com/ros2/rclcpp/issues/715#issuecomment-497392626)
+
+
+
 ## `launch.conditions`
 * [ros2 optionally launch node with no arguments](https://answers.ros.org/question/314903/ros2-optionally-launch-node-with-no-arguments/)
 * [ros2 access current LaunchConfiguration](https://answers.ros.org/question/322636/ros2-access-current-launchconfiguration/)
