@@ -216,6 +216,47 @@ ros2 run --prefix 'gdb -ex run --args' package_name executable_name
 * [launch node can't dispaly RCLCPP_INFO infomation immediately #342](https://github.com/ros2/launch/issues/342)
 * [[launch] not wiring python prints to stdout in realtime #188](https://github.com/ros2/launch/issues/188)
 
+## ComposableNode
+* [Cannot load yaml config to composable node in dashing](https://gitmemory.com/issue/ros2/rclcpp/715/497392626)
+* [Cannot load yaml config to composable node in dashing #715](https://github.com/ros2/rclcpp/issues/715)
+* [Can I pass in node options (e.g., IPC=true) when composing nodes using the CLI or launch files](https://answers.ros.org/question/328188/can-i-pass-in-node-options-eg-ipctrue-when-composing-nodes-using-the-cli-or-launch-files/)
+
+```
+def generate_launch_description():
+    """Generate launch description with multiple components."""
+    container = ComposableNodeContainer(
+            node_name='my_container',
+            node_namespace='',
+            package='rclcpp_components',
+            node_executable='component_container',
+            composable_node_descriptions=[
+                ComposableNode(
+                    package='composition',
+                    node_plugin='composition::Talker',
+                    node_name='talker',
+                    extra_arguments=[{'use_intra_process_comms': True}]),
+                ComposableNode(
+                    package='composition',
+                    node_plugin='composition::Listener',
+                    node_name='listener',
+                    extra_arguments=[{'use_intra_process_comms': True}])
+            ],
+            output='screen',
+    )
+```
+
+## `launch.conditions`
+* [ros2 optionally launch node with no arguments](https://answers.ros.org/question/314903/ros2-optionally-launch-node-with-no-arguments/)
+* [ros2 access current LaunchConfiguration](https://answers.ros.org/question/322636/ros2-access-current-launchconfiguration/)
+
+## `IncludeLaunchDescription`
+* [ros2 include a launch file from a launch file](https://answers.ros.org/question/306935/ros2-include-a-launch-file-from-a-launch-file/)
+
+## `DeclareLaunchArgument`
+* [ROS2: How to pass arguments from one launch file to a child launch file](https://stackoverflow.com/questions/57696569/ros2-how-to-pass-arguments-from-one-launch-file-to-a-child-launch-file)
+
+
+
 # `industrial_robot_client`
 
 * [Industrial_robot_client porting to ROS2](https://discourse.ros.org/t/industrial-robot-client-porting-to-ros2/6405)
