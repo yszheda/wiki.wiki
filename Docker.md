@@ -131,6 +131,19 @@ docker system prune
 * [Can you run GUI apps in a docker container?](https://stackoverflow.com/questions/16296753/can-you-run-gui-apps-in-a-docker-container)
 * [Docker Containers on the Desktop](https://blog.jessfraz.com/post/docker-containers-on-the-desktop/)
 
+
+# `docker-compose`
+## uses an image, skipping
+* [uses an image, skipping (docker-compose)](https://stackoverflow.com/questions/47615495/uses-an-image-skipping-docker-compose)
+
+```
+docker-compose up
+```
+
+```
+docker-compose up --force-recreate
+```
+
 # Image
 ## nginx
 * https://www.digitalocean.com/community/tutorials/how-to-run-nginx-in-a-docker-container-on-ubuntu-14-04
