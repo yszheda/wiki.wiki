@@ -397,6 +397,11 @@ if not os.path.exists(directory):
 * http://stackoverflow.com/questions/5086922/python-pretty-xml-printer-with-lxml
 * http://stackoverflow.com/questions/749796/pretty-printing-xml-in-python
 
+### namespace
+* [parse xml with lxml including namespace](https://stackoverflow.com/questions/18190393/parse-xml-with-lxml-including-namespace)
+* [Create XML files which have tags with prefix (python and lxml)](https://stackoverflow.com/questions/16637908/create-xml-files-which-have-tags-with-prefix-python-and-lxml/37465033)
+
+
 # pep8 #
 * http://www.simonzhang.net/?p=1072
 * http://stackoverflow.com/questions/6369602/python-blank-lines-style-convention
