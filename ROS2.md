@@ -560,3 +560,18 @@ ImportError: No module named 'rqt_gui'
 ## `what():  goal_handle attempted invalid transition from state EXECUTING with event CANCELED`
 * https://github.com/ros-planning/navigation2/issues/911
 * https://github.com/ros-planning/navigation2/pull/918
+
+## [parameters] rclcpp::exceptions::ParameterAlreadyDeclaredException Parameter has already been declared
+
+```cpp
+  rclcpp::NodeOptions options;
+  options.allow_undeclared_parameters(true);
+```
+
+```
+terminate called after throwing an instance of 'rclcpp::exceptions::ParameterAlreadyDeclaredException'
+what():  parameter '' has already been declared      
+Aborted (core dumped)
+```
+
+* [Can't set initial parameters when allowing undeclared #730](https://github.com/ros2/rclcpp/issues/730)
