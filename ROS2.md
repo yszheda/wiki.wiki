@@ -580,3 +580,16 @@ Aborted (core dumped)
 * [Setting parameters with AsyncParametersClient fails #8](https://github.com/tocinc/rmw_coredx/issues/8)
 
 > this only happens when I run two of the same node simultaneously and send parameters to that node name. (I wasn't doing that intentionally.)
+
+## kill node
+* [How to kill nodes in ROS2?](https://answers.ros.org/question/323329/how-to-kill-nodes-in-ros2/)
+
+```
+ros2 lifecycle set <nodename> shutdown
+```
+
+* [lucasw/ros2.md](https://gist.github.com/lucasw/76a903f98bce3179da6282baf9021f30)
+
+```
+kill -9 $(pgrep -f "`which ros2` launch")
+```
