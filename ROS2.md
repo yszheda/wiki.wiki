@@ -575,3 +575,8 @@ Aborted (core dumped)
 ```
 
 * [Can't set initial parameters when allowing undeclared #730](https://github.com/ros2/rclcpp/issues/730)
+
+## [parameters] Received invalid sequence number. Ignoring...
+* [Setting parameters with AsyncParametersClient fails #8](https://github.com/tocinc/rmw_coredx/issues/8)
+
+> this only happens when I run two of the same node simultaneously and send parameters to that node name. (I wasn't doing that intentionally.)
