@@ -89,6 +89,11 @@ std::stringstream().swap(m); // swap m with a default constructed stringstream
 m.str(std::string());
 ```
 
+### `stringstream::str()`
+* [std::stringstream.str() is always the same string being returned?](https://stackoverflow.com/questions/32842339/stdstringstream-str-is-always-the-same-string-being-returned)
+* [What is wrong with stringstream str function?](https://stackoverflow.com/questions/22242893/what-is-wrong-with-stringstream-str-function)
+* [Discover the traps when using stringstream.str()](https://www.ibm.com/developerworks/community/blogs/5894415f-be62-4bc0-81c5-3956e82276f3/entry/discover_the_traps_when_using_stringstream_str?lang=en)
+* [[!] stringstream, string, and char* conversion confusion](https://stackoverflow.com/questions/1374468/stringstream-string-and-char-conversion-confusion)
 
 ## `snprintf` / `vsnprintf`
 * http://www.cplusplus.com/reference/cstdio/vsnprintf/
