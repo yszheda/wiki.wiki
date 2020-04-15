@@ -8,7 +8,11 @@
 * [ROS2学习参考](https://blog.csdn.net/haiyinshushe/article/details/88394176)
 * http://wiki.ros.org/cn/community
 
-# Examples
+
+# Example Projects
+* https://github.com/AcutronicRobotics/MARA
+* https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto
+
 * https://github.com/ros/ros_tutorials
 * https://github.com/bponsler/ros2-support
 * https://github.com/ros2/examples
