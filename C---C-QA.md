@@ -509,3 +509,6 @@ printf("%" PRIu64 "\n", i);
 
 ## warning: ISO C++1 1 requires at least one argument for the "..." in a variadic macro
 * ['ISO C99 requires at least one argument for the “…” in a variadic macro' When specifically using c11 and -Wno-variadic-macros](https://stackoverflow.com/questions/43991106/iso-c99-requires-at-least-one-argument-for-the-in-a-variadic-macro-when)
+
+## error: ‘__closure’ is not a constant expression
+* [Why is this nested lambda not considered constexpr?](https://stackoverflow.com/questions/43665610/why-is-this-nested-lambda-not-considered-constexpr)
