@@ -71,3 +71,8 @@
 * http://wiki.ros.org/kuka
 * https://github.com/ros-industrial/kuka_experimental
 * https://github.com/ros-controls/ros_control/wiki/hardware_interface
+
+# elfin
+* http://wiki.ros.org/Robots/Elfin
+* https://github.com/hans-robot/elfin_robot/
+* [Elfin robot range assigment #27](https://github.com/ros-industrial/rep/pull/27)
