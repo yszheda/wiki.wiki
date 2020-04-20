@@ -297,6 +297,19 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 # `std::function`
 * http://zh.cppreference.com/w/cpp/utility/functional/function
 
+## Solutions to `std::function` not equality comparable issue
+
+* [Why is std::function not equality comparable?](https://stackoverflow.com/questions/3629835/why-is-stdfunction-not-equality-comparable/13105074#13105074)
+* [std::function as callback, is unregistration possible?](https://stackoverflow.com/questions/15916175/stdfunction-as-callback-is-unregistration-possible/15935058)
+* [Storing boost::function objects in a container](https://stackoverflow.com/questions/13094720/storing-boostfunction-objects-in-a-container)
+* [How do I remove a C++ std: :function from a vector of std: :function within that same function?](https://www.quora.com/How-do-I-remove-a-C-std-function-from-a-vector-of-std-function-within-that-same-function)
+
+* [remove an item from a vector of std::function](https://stackoverflow.com/questions/39633596/remove-an-item-from-a-vector-of-stdfunction)
+* [How to implement remove handler in C++ event](https://stackoverflow.com/questions/8823327/how-to-implement-remove-handler-in-c-event)
+
+* [C++ trying to get function address from a std::function](https://stackoverflow.com/questions/18039723/c-trying-to-get-function-address-from-a-stdfunction)
+
+* [Using std::function and std::bind to store callback and handle object deletion.](https://stackoverflow.com/questions/34397819/using-stdfunction-and-stdbind-to-store-callback-and-handle-object-deletion/34400239#34400239)
 
 -----
 
