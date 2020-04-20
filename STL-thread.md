@@ -337,9 +337,13 @@ private:
 
 # `std::mutex`
 * [Always declare std::mutex as mutable in C++11?](https://stackoverflow.com/questions/14131572/always-declare-stdmutex-as-mutable-in-c11)
+* [Should mutexes be mutable?](https://stackoverflow.com/questions/4127333/should-mutexes-be-mutable)
 * [GotW #6a Solution: Const-Correctness, Part 1](https://herbsutter.com/2013/05/24/gotw-6a-const-correctness-part-1-3/)
 * https://github.com/isocpp/CppCoreGuidelines/issues/655
 * [How Sutter’s Wrong About const in C++ 11](https://codecraft.co/2013/01/02/how-sutters-wrong-about-const-in-cpp-11/)
+
+
+
 
 # `std::shared_mutex`
 * https://en.cppreference.com/w/cpp/thread/shared_timed_mutex
