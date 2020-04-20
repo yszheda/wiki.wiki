@@ -32,6 +32,12 @@ find_program(CMAKE_AR NAMES ${GNU_MACHINE}-ar)
 
 * [Switching between GCC and Clang/LLVM using CMake](https://stackoverflow.com/questions/7031126/switching-between-gcc-and-clang-llvm-using-cmake)
 
+# linker
+
+## `add_link_options`
+* [How to add linker flag for libraries with CMake?](https://stackoverflow.com/questions/24532853/how-to-add-linker-flag-for-libraries-with-cmake)
+
+
 # C++ standard
 * [Enabling C++11 And Later In CMake](https://crascit.com/2015/03/28/enabling-cxx11-in-cmake/)
 
