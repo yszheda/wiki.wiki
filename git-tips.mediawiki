@@ -456,6 +456,14 @@ git reset --soft HEAD@{1}
 git commit -C HEAD@{1}
 ```
 
+* revert a folder
+* [https://stackoverflow.com/questions/6119036/how-to-revert-a-folder-to-a-particular-commit-by-creating-a-patch How to revert a folder to a particular commit by creating a patch]
+
+```
+git reset e095 -- somefolder
+```
+
+
 * change author for multiple commits
 * [https://stackoverflow.com/questions/750172/how-to-change-the-author-and-committer-name-and-e-mail-of-multiple-commits-in-gi How to change the author and committer name and e-mail of multiple commits in Git?]
 
