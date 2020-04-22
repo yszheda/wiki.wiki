@@ -47,3 +47,5 @@ Ask Question](https://stackoverflow.com/questions/24070400/boostthread-and-stdth
 * [using multiple io_service objects](https://stackoverflow.com/questions/15496950/using-multiple-io-service-objects)
 * [Boost Asio, Multiple threads and multiple io_service](https://stackoverflow.com/questions/33529212/boost-asio-multiple-threads-and-multiple-io-service)
 * [general boost asio stream reads question](https://stackoverflow.com/questions/1990645/general-boost-asio-stream-reads-question)
+
+* [Asio实现浅析](https://zhuanlan.zhihu.com/p/55503053)
