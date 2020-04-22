@@ -463,6 +463,17 @@ if not os.path.exists(directory):
 * https://docs.python.org/2/library/subprocess.html
 * http://stackoverflow.com/questions/89228/calling-an-external-command-in-python
 
+## check error
+* [Get exit code and stderr from subprocess call](https://stackoverflow.com/questions/16198546/get-exit-code-and-stderr-from-subprocess-call)
+* [How to suppress or capture the output of subprocess.run()?](https://stackoverflow.com/questions/41171791/how-to-suppress-or-capture-the-output-of-subprocess-run)
+* [How to catch exception output from Python subprocess.check_output()?](https://stackoverflow.com/questions/24849998/how-to-catch-exception-output-from-python-subprocess-check-output)
+
+## capture output of commands
+* [Running shell command and capturing the output](https://stackoverflow.com/questions/4760215/running-shell-command-and-capturing-the-output)
+* https://docs.python.org/3/library/subprocess.html#using-the-subprocess-module
+* [Why does this bash call from python not work?](https://stackoverflow.com/questions/24340877/why-does-this-bash-call-from-python-not-work)
+
+
 # excel #
 * https://secure.simplistix.co.uk/svn/xlrd/trunk/xlrd/doc/xlrd.html?p=4966
 
