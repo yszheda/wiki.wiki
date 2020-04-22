@@ -401,6 +401,20 @@ if not os.path.exists(directory):
 * [parse xml with lxml including namespace](https://stackoverflow.com/questions/18190393/parse-xml-with-lxml-including-namespace)
 * [Create XML files which have tags with prefix (python and lxml)](https://stackoverflow.com/questions/16637908/create-xml-files-which-have-tags-with-prefix-python-and-lxml/37465033)
 
+### 'lxml.etree._Element' object has no attribute 'write'
+* ['lxml.etree._Element' object has no attribute 'write' ??? (PYTHON) [duplicate]](https://stackoverflow.com/questions/15634580/lxml-etree-element-object-has-no-attribute-write-python)
+
+```
+from lxml import etree
+
+root = etree.Element('root1') 
+element = etree.SubElement(root, 'element1')
+tree = root.getroottree()
+print(type(tree))
+# <type 'lxml.etree._ElementTree'>
+tree.write('xmltree.xml') 
+```
+
 
 # pep8 #
 * http://www.simonzhang.net/?p=1072
