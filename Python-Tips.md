@@ -288,6 +288,11 @@ inspect.getmembers(object[, predicate])
 * http://stackoverflow.com/questions/1994488/copy-file-or-directory-in-python
 * http://stackoverflow.com/questions/123198/how-do-i-copy-a-file-in-python
 
+### deepcopy
+* https://docs.python.org/3/library/copy.html
+* [etree Clone Node](https://stackoverflow.com/questions/4005975/etree-clone-node)
+
+
 ## remove file ##
 * http://stackoverflow.com/questions/6996603/delete-a-file-or-folder-in-python
 
@@ -397,9 +402,57 @@ if not os.path.exists(directory):
 * http://stackoverflow.com/questions/5086922/python-pretty-xml-printer-with-lxml
 * http://stackoverflow.com/questions/749796/pretty-printing-xml-in-python
 
+### find xml element
+* [finding elements by attribute with lxml](https://stackoverflow.com/questions/5093002/finding-elements-by-attribute-with-lxml)
+* [changing element namespace in lxml](https://stackoverflow.com/questions/51655130/changing-element-namespace-in-lxml)
+
+* [Handling nested elements with Python lxml](https://stackoverflow.com/questions/26370098/handling-nested-elements-with-python-lxml)
+
+* [How do I use xml namespaces with find/findall in lxml?](https://stackoverflow.com/questions/4210730/how-do-i-use-xml-namespaces-with-find-findall-in-lxml)
+
 ### namespace
 * [parse xml with lxml including namespace](https://stackoverflow.com/questions/18190393/parse-xml-with-lxml-including-namespace)
 * [Create XML files which have tags with prefix (python and lxml)](https://stackoverflow.com/questions/16637908/create-xml-files-which-have-tags-with-prefix-python-and-lxml/37465033)
+
+* [How to add a namespace to an attribute in lxml](https://stackoverflow.com/questions/1374443/how-to-add-a-namespace-to-an-attribute-in-lxml)
+
+* [lxml etree xmlparser remove unwanted namespace](https://stackoverflow.com/questions/4255277/lxml-etree-xmlparser-remove-unwanted-namespace)
+
+* https://lxml.de/xpathxslt.html#xpath
+
+```python
+from lxml import etree
+
+# http://wiki.tei-c.org/index.php/Remove-Namespaces.xsl
+xslt = """<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+<xsl:output method="xml" indent="no"/>
+
+<xsl:template match="/|comment()|processing-instruction()">
+    <xsl:copy>
+      <xsl:apply-templates/>
+    </xsl:copy>
+</xsl:template>
+
+<xsl:template match="*">
+    <xsl:element name="{local-name()}">
+      <xsl:apply-templates select="@*|node()"/>
+    </xsl:element>
+</xsl:template>
+
+<xsl:template match="@*">
+    <xsl:attribute name="{local-name()}">
+      <xsl:value-of select="."/>
+    </xsl:attribute>
+</xsl:template>
+</xsl:stylesheet>
+"""
+
+def remove_xml_namespaces(xml_root):
+    xslt_doc = etree.parse(io.StringIO(xslt))
+    transform = etree.XSLT(xslt_doc)
+    return transform(xml_root).getroot()
+```
+
 
 ### 'lxml.etree._Element' object has no attribute 'write'
 * ['lxml.etree._Element' object has no attribute 'write' ??? (PYTHON) [duplicate]](https://stackoverflow.com/questions/15634580/lxml-etree-element-object-has-no-attribute-write-python)
@@ -414,6 +467,11 @@ print(type(tree))
 # <type 'lxml.etree._ElementTree'>
 tree.write('xmltree.xml') 
 ```
+
+### expected lxml.etree._Element, got lxml.etree._XSLTResultTree
+* [How to save an etree xml object? saving loading lxml etree objects issue](https://stackoverflow.com/questions/10581444/how-to-save-an-etree-xml-object-saving-loading-lxml-etree-objects-issue)
+
+
 
 
 # pep8 #
