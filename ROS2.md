@@ -17,7 +17,7 @@
 * https://github.com/bponsler/ros2-support
 * https://github.com/ros2/examples
 * https://gitlab.com/boldhearts/ros2_v4l2_camera
-
+* https://www.stereolabs.com/docs/ros2/
 
 # Installation
 * https://index.ros.org/doc/ros2/Installation/Eloquent/Linux-Development-Setup/
