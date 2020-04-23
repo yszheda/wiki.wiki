@@ -95,6 +95,15 @@ m.str(std::string());
 * [Discover the traps when using stringstream.str()](https://www.ibm.com/developerworks/community/blogs/5894415f-be62-4bc0-81c5-3956e82276f3/entry/discover_the_traps_when_using_stringstream_str?lang=en)
 * [[!] stringstream, string, and char* conversion confusion](https://stackoverflow.com/questions/1374468/stringstream-string-and-char-conversion-confusion)
 
+### compare with `string` concatenation
+* [[!] Most optimized way of concatenation in strings](https://stackoverflow.com/questions/18892281/most-optimized-way-of-concatenation-in-strings)
+* [String Concatenation in C++ Done the Right Way](https://www.thecodingdelight.com/string-cplusplus/)
+* [std::stringstream vs std::string for concatenating many strings](https://stackoverflow.com/questions/14741144/stdstringstream-vs-stdstring-for-concatenating-many-strings?lq=1)
+* [c++ std::ostringstream vs std::string::append](https://stackoverflow.com/questions/19844858/c-stdostringstream-vs-stdstringappend)
+
+* [[!] Compile-time string concatenation](https://akrzemi1.wordpress.com/2017/06/28/compile-time-string-concatenation/)
+
+
 ## `snprintf` / `vsnprintf`
 * http://www.cplusplus.com/reference/cstdio/vsnprintf/
 * http://www.cplusplus.com/reference/cstdio/snprintf/
