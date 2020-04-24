@@ -14,6 +14,9 @@
 * [C++17 - Avoid Copying with std::string_view](https://www.modernescpp.com/index.php/c-17-avoid-copying-with-std-string-view)
 * [Is it possible to use std::string in a constexpr?](https://stackoverflow.com/questions/27123306/is-it-possible-to-use-stdstring-in-a-constexpr)
 
+# `ostream_joiner`
+* https://en.cppreference.com/w/cpp/experimental/ostream_joiner
+
 # pmr
 * https://en.cppreference.com/w/cpp/memory/memory_resource
 * [游戏引擎开发新感觉！(6) c++17内存管理](https://zhuanlan.zhihu.com/p/96089089)
