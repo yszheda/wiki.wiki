@@ -45,6 +45,30 @@ int main () {
 
 * http://www.cplusplus.com/reference/iterator/ostream_iterator/
 
+* [Simple string joiner in modern C++](https://codereview.stackexchange.com/questions/142902/simple-string-joiner-in-modern-c)
+
+```
+template<typename InputIt>
+std::string join(InputIt begin,
+                 InputIt end,
+                 const std::string & separator =", ",  // see 1.
+                 const std::string & concluder ="")    // see 1.
+{
+    std::ostringstream ss;
+
+    using value_type = typename std::iterator_traits<InputIt>::value_type;
+
+    std::copy(begin, end, std::ostream_iterator<value_type>(ss, separator.c_str()));
+
+    ss << concluder;
+    return ss.str();
+}
+```
+
+* [How to implode a vector of strings into a string (the elegant way)](https://stackoverflow.com/questions/5689003/how-to-implode-a-vector-of-strings-into-a-string-the-elegant-way/6334153)
+* [std::vector to string with custom delimiter](https://stackoverflow.com/questions/9277906/stdvector-to-string-with-custom-delimiter)
+
+
 ## `streambuf`
 
 ### `rdbuf`
