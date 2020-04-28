@@ -51,9 +51,14 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 # CFLAGS
 * [CMake 入门/加入编译选项](https://zh.wikibooks.org/zh-cn/CMake_%E5%85%A5%E9%96%80/%E5%8A%A0%E5%85%A5%E7%B7%A8%E8%AD%AF%E9%81%B8%E9%A0%85)
+
+## warnings as errors flag
+
 * [Disable -Werror for one of CMakeLists.txt](https://stackoverflow.com/questions/41182827/disable-werror-for-one-of-cmakelists-txt)
 * [disable -Werror ini configure file](https://stackoverflow.com/questions/8132594/disable-werror-ini-configure-file)
 * [Quick way to override -Werror flag?](https://stackoverflow.com/questions/11750988/quick-way-to-override-werror-flag)
+* [Tutorial: Managing Compiler Warnings with CMake](https://foonathan.net/2018/10/cmake-warnings/)
+* [Integrate Clang-Tidy into CMake](https://ortogonal.github.io/cmake-clang-tidy/)
 
 # Check CPU feature flags
 * [How to detect sse availability in CMake](https://stackoverflow.com/questions/6901369/how-to-detect-sse-availability-in-cmake)
