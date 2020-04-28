@@ -64,6 +64,10 @@
 # UR
 * https://github.com/ros-industrial/ur_modern_driver
 
+## servoj
+* [troubles to understand "servoj" command](https://dof.robotiq.com/discussion/950/troubles-to-understand-servoj-command)
+
+
 # sawyer
 * https://github.com/RethinkRobotics/intera_sdk
 
