@@ -280,6 +280,9 @@ def generate_launch_description():
 * http://wiki.ros.org/bond
 * https://github.com/ros/bond_core/blob/ros2/ros2_migration_readme.md
 
+# `ros2bag`: record data
+* [Recording and playing back data](https://index.ros.org/doc/ros2/Tutorials/Ros2bag/Recording-And-Playing-Back-Data/)
+
 # test
 * https://github.com/ros2/system_tests
 * [Test Framework in ROS2](https://discourse.ros.org/t/test-framework-in-ros2/2667)
