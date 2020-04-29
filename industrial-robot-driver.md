@@ -34,6 +34,8 @@
 ### [motoman_driver] Failed to init message
 * [Motoman Driver Error: Failed to init message, buffer size too small: 3 #258](https://github.com/ros-industrial/motoman/issues/258)
 
+### alarm 4414
+* [motoman alarm 4414 after stopping trajectory and restart](https://answers.ros.org/question/322284/motoman-alarm-4414-after-stopping-trajectory-and-restart/)
 
 # faunc
 * https://github.com/ros-industrial/fanuc
