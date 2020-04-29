@@ -151,3 +151,11 @@ interact
 
 # `netcat`
 * [How To Use Netcat to Establish and Test TCP and UDP Connections on a VPS](https://www.digitalocean.com/community/tutorials/how-to-use-netcat-to-establish-and-test-tcp-and-udp-connections-on-a-vps)
+* [Why is “nc -l xxxx” not opening a port?](https://superuser.com/questions/455875/why-is-nc-l-xxxx-not-opening-a-port)
+* [How to Simulate a TCP/UDP Client Using Netcat](https://ubidots.com/blog/how-to-simulate-a-tcpudp-client-using-netcat/)
+* [Three ways to check whether a port is open on remote Linux system?](https://www.2daygeek.com/how-to-check-whether-a-port-is-open-on-the-remote-linux-system-server/)
+* [How to Check Remote Ports are Reachable Using ‘nc’ Command](https://www.tecmint.com/check-remote-port-in-linux/)
+
+
+# `nmap`
+* https://nmap.org/book/man.html
