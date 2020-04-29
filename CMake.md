@@ -319,6 +319,10 @@ install(EXPORT
 # `CMakePackageConfigHelpers`
 * https://cmake.org/cmake/help/latest/module/CMakePackageConfigHelpers.html
 
+# Python
+* [Building the CMake Python wheel](https://cmake-python-distributions.readthedocs.io/en/latest/building.html)
+* [CMake and distutils](https://bloerg.net/2012/11/10/cmake-and-distutils.html)
+* [Build a python package with setup.py in CMake](https://stackoverflow.com/questions/29232614/build-a-python-package-with-setup-py-in-cmake)
 
 
 # Trouble shooting
