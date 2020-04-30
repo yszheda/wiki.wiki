@@ -45,6 +45,8 @@ int main () {
 
 * http://www.cplusplus.com/reference/iterator/ostream_iterator/
 
+----
+
 * [Simple string joiner in modern C++](https://codereview.stackexchange.com/questions/142902/simple-string-joiner-in-modern-c)
 
 ```
@@ -64,6 +66,73 @@ std::string join(InputIt begin,
     return ss.str();
 }
 ```
+
+### Pitfalls
+
+```cpp
+#include <string>
+#include <vector>
+#include <sstream>
+#include <iterator>
+#include <iostream>
+
+std::string joint_strings(
+    const std::vector<std::string>& str_vector,
+    const char separator = ',',
+    const char concluder = ';')
+{
+#if 1
+  std::ostringstream ss;
+  auto sep = std::string(&separator);
+  std::copy(
+      str_vector.begin(),
+      str_vector.end(),
+      // std::ostream_iterator<std::string>(ss, &separator));
+      // std::ostream_iterator<std::string>(ss, ","));
+      std::ostream_iterator<std::string>(ss, sep.c_str()));
+  ss << concluder;
+  return ss.str();
+#else
+  std::string result;
+  for (const auto& str : str_vector)
+  {
+    result += str + separator;
+  }
+  result += concluder;
+  return result;
+#endif
+}
+
+int main()
+{
+  std::vector<std::string> str_vector;
+  str_vector.push_back("GrpPowerOn");
+  str_vector.push_back("0");
+
+  for (auto i = 0; i < 10; i++)
+  {
+    auto str = joint_strings(str_vector);
+    std::cout << "size: " << str.size() << " string: " << str << std::endl;
+  }
+
+  return 0;
+}
+```
+
+```
+$ ./a.out                  
+size: 16 string: GrpPowerOn,0,;
+size: 14 string: GrpPowerOn,0,;
+size: 14 string: GrpPowerOn,0,;
+size: 14 string: GrpPowerOn,0,;
+size: 14 string: GrpPowerOn,0,;
+size: 14 string: GrpPowerOn,0,;
+size: 14 string: GrpPowerOn,0,;
+size: 14 string: GrpPowerOn,0,;
+size: 14 string: GrpPowerOn,0,;
+size: 14 string: GrpPowerOn,0,;
+```
+----
 
 * [How to implode a vector of strings into a string (the elegant way)](https://stackoverflow.com/questions/5689003/how-to-implode-a-vector-of-strings-into-a-string-the-elegant-way/6334153)
 * [std::vector to string with custom delimiter](https://stackoverflow.com/questions/9277906/stdvector-to-string-with-custom-delimiter)
