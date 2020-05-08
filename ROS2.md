@@ -161,6 +161,12 @@ enum foo_bar { FOO, BAR }
 * https://github.com/ros2/demos/blob/master/image_tools/src/cam2image.cpp#L272
 * https://github.com/ros-perception/vision_opencv
 
+### point cloud
+* https://github.com/paplhjak/point_cloud_transport
+* https://github.com/google/draco
+
+* [New message format for compressed pointcloud2?](https://answers.ros.org/question/298352/new-message-format-for-compressed-pointcloud2/)
+
 
 -----
 
