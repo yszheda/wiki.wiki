@@ -507,8 +507,16 @@ printf("%" PRIu64 "\n", i);
 * [How to fix “error: call to 'abs' is ambiguous”](https://stackoverflow.com/questions/56978365/how-to-fix-error-call-to-abs-is-ambiguous)
 * [g++ error: call of overloaded 'abs(unsigned int)' is ambiguous](https://stackoverflow.com/questions/50301469/g-error-call-of-overloaded-absunsigned-int-is-ambiguous)
 
-## warning: ISO C++1 1 requires at least one argument for the "..." in a variadic macro
+## warning: ISO C++11 requires at least one argument for the "..." in a variadic macro
 * ['ISO C99 requires at least one argument for the “…” in a variadic macro' When specifically using c11 and -Wno-variadic-macros](https://stackoverflow.com/questions/43991106/iso-c99-requires-at-least-one-argument-for-the-in-a-variadic-macro-when)
+* [Variadic macros with 0 arguments in C99](https://stackoverflow.com/questions/3576396/variadic-macros-with-0-arguments-in-c99)
+* [Variadic macro warning](https://stackoverflow.com/questions/43435497/variadic-macro-warning)
+* https://gcc.gnu.org/onlinedocs/gcc/Variadic-Macros.html
+* [Standard alternative to GCC's ##__VA_ARGS__ trick?](https://stackoverflow.com/questions/5588855/standard-alternative-to-gccs-va-args-trick)
+* [Variadic macros with zero arguments](https://stackoverflow.com/questions/5891221/variadic-macros-with-zero-arguments)
+* [Variadic macro with no arguments for its variadic parameter](https://stackoverflow.com/questions/16767901/variadic-macro-with-no-arguments-for-its-variadic-parameter)
+* [Bug 44317 - ,##__VA_ARGS__ comma not eaten with -std=c++0x](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=44317)
+* [Comma omission and comma deletion](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0306r4.html)
 
 ## error: ‘__closure’ is not a constant expression
 * [Why is this nested lambda not considered constexpr?](https://stackoverflow.com/questions/43665610/why-is-this-nested-lambda-not-considered-constexpr)
