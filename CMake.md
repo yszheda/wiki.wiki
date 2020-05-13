@@ -365,3 +365,10 @@ set_target_properties(my_target
 
 ## All uses of `target_link_libraries` with a target must be either all-keyword or all-plain.
 // TODO
+
+```
+CMake Error at CMakeLists.txt: (target_link_libraries):                                                                                                                   
+  The plain signature for target_link_libraries has already been used with
+  the target "".  All uses of target_link_libraries with
+  a target must be either all-keyword or all-plain.
+```
