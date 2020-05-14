@@ -258,6 +258,10 @@ def generate_launch_description():
 ### cannot pass parameter file?
 * [Cannot load yaml config to composable node in dashing #715](https://github.com/ros2/rclcpp/issues/715#issuecomment-497392626)
 
+### LifecycleNode
+* [Composable LifeCycle Node](https://answers.ros.org/question/333498/composable-lifecycle-node/)
+* [Make OnStateTransition work with the new ComposableNode descriptions #41](https://github.com/ros2/launch_ros/issues/41)
+* [Allow LifecycleNodes to be added to ComposableNodeContainers #139](https://github.com/ros2/launch_ros/issues/139)
 
 
 ## `launch.conditions`
