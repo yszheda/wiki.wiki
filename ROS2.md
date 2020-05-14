@@ -209,6 +209,9 @@ ros2 run --prefix 'gdb -ex run --args' package_name executable_name
 * [ROS 2 Launch System](https://design.ros2.org/articles/roslaunch.html)
 * [Architecture of launch](https://github.com/ros2/launch/blob/master/launch/doc/source/architecture.rst)
 
+## on_exit
+* [How can I make ROS2 launch quit on node crash?](https://answers.ros.org/question/343727/how-can-i-make-ros2-launch-quit-on-node-crash/)
+
 ## node arguments
 * [ROS2- passing arguments with launch.py file not working](https://answers.ros.org/question/309413/ros2-passing-arguments-with-launchpy-file-not-working/)
 * [Selecting log level in ROS2 launch file](https://answers.ros.org/question/311471/selecting-log-level-in-ros2-launch-file/)
