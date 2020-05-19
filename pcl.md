@@ -29,6 +29,7 @@
 # `RegionGrowing`
 * https://en.wikipedia.org/wiki/Region_growing
 * http://docs.pointclouds.org/trunk/classpcl_1_1_region_growing.html
+* https://pcl-tutorials.readthedocs.io/en/latest/region_growing_segmentation.html#region-growing-segmentation
 
 # `NormalEstimation`
 * http://docs.pointclouds.org/trunk/classpcl_1_1_normal_estimation.html
