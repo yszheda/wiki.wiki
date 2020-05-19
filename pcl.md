@@ -34,6 +34,7 @@
 # `NormalEstimation`
 * http://docs.pointclouds.org/trunk/classpcl_1_1_normal_estimation.html
 * http://docs.pointclouds.org/trunk/classpcl_1_1_normal_estimation_o_m_p.html
+* https://pcl-tutorials.readthedocs.io/en/latest/normal_estimation.html#normal-estimation
 
 # `compute3dcentroid` `computeCovarianceMatrix`
 * http://docs.pointclouds.org/1.7.0/group__common.html#gaf5729fae15603888b49743b118025290
