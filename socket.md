@@ -80,6 +80,10 @@ struct pollfd {
 * [connect: Transport endpoint is already connected](https://www.allegro.cc/forums/thread/412271)
 * [Reconnecting with connect() on restarted server returns -Transport endpoint is already connected](https://stackoverflow.com/questions/16910973/reconnecting-with-connect-on-restarted-server-returns-transport-endpoint-is-a)
 
+* [一个人也可以建立 TCP 连接呢](https://blog.lilydjwg.me/2015/8/19/tcp-fun.180084.html)
+* [Linux下Socket通信中非阻塞connect的注意事项](https://blog.csdn.net/u012892086/article/details/17100463)
+* [socket TCP编程中connect的一些坑](https://blog.csdn.net/tc725210/article/details/43274267)
+
 ## Bad file descriptor
 * [Bad File Descriptor with Linux Socket write() Bad File Descriptor C](https://stackoverflow.com/questions/11258781/bad-file-descriptor-with-linux-socket-write-bad-file-descriptor-c)
 * [socket programming: 'accept: Bad file descriptor'](https://stackoverflow.com/questions/21596004/socket-programming-accept-bad-file-descriptor/21596147)
