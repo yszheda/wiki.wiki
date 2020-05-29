@@ -22,6 +22,8 @@
 * https://github.com/kyle-github/libplctag
 * [What is the difference between a Canbus and a PLC?](https://www.quora.com/What-is-the-difference-between-a-Canbus-and-a-PLC)
 
+## HslCommunication
+* https://github.com/dathlin/HslCommunication
 
 # com
 ## minicom
