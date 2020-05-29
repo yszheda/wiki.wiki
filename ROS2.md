@@ -188,7 +188,11 @@ enum foo_bar { FOO, BAR }
 
 -----
 
-
+# `colcon`
+## python dependencies
+* [How does colcon install Python dependencies in ROS2?](https://answers.ros.org/question/343575/how-does-colcon-install-python-dependencies-in-ros2/)
+* [Best practices to manage ROS2 package python dependencies](https://answers.ros.org/question/334235/best-practices-to-manage-ros2-package-python-dependencies/)
+* https://github.com/ros/rosdistro/blob/master/rosdep/python.yaml
 
 # `ament`
 ## Cmake option
