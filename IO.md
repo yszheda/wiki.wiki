@@ -25,6 +25,9 @@
 ## HslCommunication
 * https://github.com/dathlin/HslCommunication
 
+# modbus
+* https://en.wikipedia.org/wiki/Modbus
+
 # com
 ## minicom
 * [linux minicom usb串口](http://blog.csdn.net/liang890319/article/details/8258518)
