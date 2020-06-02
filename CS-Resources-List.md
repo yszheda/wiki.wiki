@@ -17,3 +17,10 @@
 * https://github.com/huyubing/books-pdf
 * https://github.com/crafts-dev/software-development-ebooks-1
 * https://github.com/AlexGalhardo/ICMC-USP
+
+---
+
+* https://cyc2018.github.io/CS-Notes/
+* https://github.com/CyC2018/CS-Notes
+* https://github.com/huihut/interview
+* https://github.com/0voice/interview_internal_reference
