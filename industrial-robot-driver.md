@@ -37,6 +37,11 @@
 ### alarm 4414
 * [motoman alarm 4414 after stopping trajectory and restart](https://answers.ros.org/question/322284/motoman-alarm-4414-after-stopping-trajectory-and-restart/)
 
+### Trajectory start position doesn't match current robot position (3011)
+* https://github.com/ros-industrial/motoman/issues/312
+* https://github.com/ros-industrial/motoman/issues/324
+
+
 # faunc
 * https://github.com/ros-industrial/fanuc
 * http://wiki.ros.org/fanuc_driver
