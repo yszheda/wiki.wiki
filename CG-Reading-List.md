@@ -3,4 +3,7 @@
 * [RTR Resources](http://www.realtimerendering.com/)
 
 # Courses
+
+* [GAMES101: 现代计算机图形学入门](https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html)
 * https://www.bilibili.com/video/BV1X7411F744/?p=3
+* https://github.com/peng00bo00/GAMES101/tree/master/slides
