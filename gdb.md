@@ -190,6 +190,15 @@ print {var1,var2,var3,var4}
 # build id
 * https://sourceware.org/gdb/current/onlinedocs/gdb/Separate-Debug-Files.html
 * [当debug信息单独存放为一个文件时使用gdb调试CoreDump](https://blog.csdn.net/caspiansea/article/details/45767613)
+* [How to generate gcc debug symbol outside the build target?](https://stackoverflow.com/questions/866721/how-to-generate-gcc-debug-symbol-outside-the-build-target)
+
+
+```
+objcopy --only-keep-debug "${tostripfile}" "${debugdir}/${debugfile}"
+strip --strip-debug --strip-unneeded "${tostripfile}"
+objcopy --add-gnu-debuglink="${debugdir}/${debugfile}" "${tostripfile}"
+```
+
 
 
 # Trouble-shooting
