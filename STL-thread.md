@@ -390,6 +390,9 @@ private:
 ## `std::atomic_bool`
 * [Initializing std::atomic_bool?](https://stackoverflow.com/questions/15750917/initializing-stdatomic-bool)
 
+# `std::promise`
+* [C++ std::future_error and std::future_errc](https://riptutorial.com/cplusplus/example/30288/std--future-error-and-std--future-errc)
+* [Capture std::promise in a lambda C++14](https://stackoverflow.com/questions/33436336/capture-stdpromise-in-a-lambda-c14)
 
 # active object pattern
 * https://en.wikipedia.org/wiki/Active_object
