@@ -212,6 +212,9 @@ add_executable(helloworld ${helloworld_SRC})
 # `CONFIGURE_DEPENDS`
 * [Is it better to specify source files with GLOB or each file individually in CMake?](https://stackoverflow.com/questions/1027247/is-it-better-to-specify-source-files-with-glob-or-each-file-individually-in-cmak)
 
+# build id
+* [CMake save stripped debug information](https://stackoverflow.com/questions/32861480/cmake-save-stripped-debug-information)
+
 # ENV
 ## RPATH
 * [CMake RPATH handling](https://cmake.org/Wiki/CMake_RPATH_handling)
