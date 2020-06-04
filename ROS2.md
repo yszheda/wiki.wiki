@@ -300,9 +300,17 @@ def generate_launch_description():
 # `ros2bag`: record data
 * [Recording and playing back data](https://index.ros.org/doc/ros2/Tutorials/Ros2bag/Recording-And-Playing-Back-Data/)
 
-# test
+# Test
 * https://github.com/ros2/system_tests
 * [Test Framework in ROS2](https://discourse.ros.org/t/test-framework-in-ros2/2667)
+
+
+# Deployment / Packaging
+## `snap`
+* [How to build ROS 2 Eloquent Snaps](https://snapcraft.io/blog/how-to-build-ros-2-eloquent-snaps)
+* https://snapcraft.io/docs/ros2-applications
+* [Packaging your ROS project as a snap](http://wiki.ros.org/ROS/Tutorials/Packaging%20your%20ROS%20project%20as%20a%20snap)
+* [Deploying ROS solution without source](https://answers.ros.org/question/264744/deploying-ros-solution-without-source/)
 
 
 # Trouble-shooting
