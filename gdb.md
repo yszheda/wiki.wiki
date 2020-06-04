@@ -188,6 +188,7 @@ print {var1,var2,var3,var4}
 ```
 
 # build id
+* https://sourceware.org/gdb/current/onlinedocs/gdb/Separate-Debug-Files.html
 * [当debug信息单独存放为一个文件时使用gdb调试CoreDump](https://blog.csdn.net/caspiansea/article/details/45767613)
 
 
