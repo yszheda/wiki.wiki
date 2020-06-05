@@ -19,3 +19,9 @@
 
 * [Nvidia GPU如何在Kubernetes 里工作](https://www.jianshu.com/p/8b84c597ce03)
 * [nvidia-docker2.0 GPU 隔离](https://hacpai.com/article/1511781062916)
+
+---
+
+* [Kubernetes的共享GPU集群调度](https://zhuanlan.zhihu.com/p/57101049)
+* [百度凤巢之分布式层次GPU参数服务器架构](https://zhuanlan.zhihu.com/p/115187253)
+* [助力深度学习！阿里开源可插拔 GPU 共享调度工具](https://zhuanlan.zhihu.com/p/58240202)
