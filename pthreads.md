@@ -38,6 +38,11 @@
 * https://linux.die.net/man/3/pthread_mutexattr_settype
 * [Are PTHREAD_MUTEX_* and PTHREAD_MUTEX_ERRORCHECK mutually exclusive?](https://stackoverflow.com/questions/20181656/are-pthread-mutex-and-pthread-mutex-errorcheck-mutually-exclusive)
 
+# Spurious wakeup
+* https://en.wikipedia.org/wiki/Spurious_wakeup
+* [Why does pthread_cond_wait have spurious wakeups?](https://stackoverflow.com/questions/8594591/why-does-pthread-cond-wait-have-spurious-wakeups)
+* [条件变量的虚假唤醒(spurious wakeups)问题](https://blog.csdn.net/leeds1993/article/details/52738845)
+
 
 # Trouble shooting
 ## undefined reference to symbol 'pthread_create@@GLIBC_2.17'
