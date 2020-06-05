@@ -625,3 +625,7 @@ ros2 lifecycle set <nodename> shutdown
 ```
 kill -9 $(pgrep -f "`which ros2` launch")
 ```
+
+## [action] Executing action client but nothing is ready
+
+* https://github.com/ros2/rclcpp/pull/594#discussion_r349225802
