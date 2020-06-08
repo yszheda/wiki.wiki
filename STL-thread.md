@@ -299,7 +299,8 @@ template<typename R>
 * [std::this_thread::yield() vs std::this_thread::sleep_for()?](https://stackoverflow.com/questions/11048946/stdthis-threadyield-vs-stdthis-threadsleep-for)
 * [Giving up the time slice for current thread in C++ [duplicate]](https://stackoverflow.com/questions/11048657/giving-up-the-time-slice-for-current-thread-in-c)
 
-# `wait_for`
+# `std::condition_variable`
+## `wait_for`
 * http://en.cppreference.com/w/cpp/thread/condition_variable/wait_until
 * http://en.cppreference.com/w/cpp/thread/condition_variable/wait_for
 * [Stopping long-sleep threads](https://stackoverflow.com/questions/29775153/stopping-long-sleep-threads)
@@ -334,6 +335,11 @@ private:
 
 * [C++11 : How to Stop or Terminate a Thread](http://thispointer.com/c11-how-to-stop-or-terminate-a-thread/)
 * [What is a valid way to stop a std::thread by an external signal?](https://stackoverflow.com/questions/34665619/what-is-a-valid-way-to-stop-a-stdthread-by-an-external-signal)
+
+## Spurious wakeup
+* [C++ Core Guidelines: Be Aware of the Traps of Condition Variables](https://www.modernescpp.com/index.php/c-core-guidelines-be-aware-of-the-traps-of-condition-variables)
+* [How does condition_variable::wait_for() deal with spurious wakeups?](https://stackoverflow.com/questions/31871267/how-does-condition-variablewait-for-deal-with-spurious-wakeups)
+
 
 # `std::mutex`
 * [Always declare std::mutex as mutable in C++11?](https://stackoverflow.com/questions/14131572/always-declare-stdmutex-as-mutable-in-c11)
