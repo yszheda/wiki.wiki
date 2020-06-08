@@ -281,6 +281,17 @@ def generate_launch_description():
 ## `DeclareLaunchArgument`
 * [ROS2: How to pass arguments from one launch file to a child launch file](https://stackoverflow.com/questions/57696569/ros2-how-to-pass-arguments-from-one-launch-file-to-a-child-launch-file)
 
+# log
+* [Logging and logger configuration demo](https://index.ros.org/doc/ros2/Tutorials/Logging-and-logger-configuration/)
+
+```
+export RCUTILS_CONSOLE_OUTPUT_FORMAT="[{severity} {time}] [{name}]: {message} ({function_name}() at {file_name}:{line_number})"
+```
+
+* [ROS2 Logging Format](https://discourse.ros.org/t/ros2-logging-format/11549)
+* [changing default logging format to include timestamp #190](https://github.com/ros2/rcutils/pull/190)
+* [Set log format for test executables. #395](https://github.com/ros2/system_tests/pull/395)
+
 
 
 # `industrial_robot_client`
