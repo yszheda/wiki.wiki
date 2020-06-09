@@ -140,7 +140,7 @@ install(
 * [CMake: Project structure with unit tests](https://stackoverflow.com/questions/14446495/cmake-project-structure-with-unit-tests)
 * https://cmake.org/Wiki/CMake/Testing_With_CTest
 
-# DEBUG RELEASE
+#  `CMAKE_BUILD_TYPE` DEBUG RELEASE
 ```
 mkdir Release
 cd Release
@@ -153,6 +153,16 @@ cd Debug
 cmake -DCMAKE_BUILD_TYPE=Debug ..
 make
 ```
+
+* [What are CMAKE_BUILD_TYPE: Debug, Release, RelWithDebInfo and MinSizeRel?](https://stackoverflow.com/questions/48754619/what-are-cmake-build-type-debug-release-relwithdebinfo-and-minsizerel/48755129)
+
+```
+1. Release: `-O3 -DNDEBUG`
+2. Debug: `-O0 -g`
+3. RelWithDebInfo: `-O2 -g -DNDEBUG`
+4. MinSizeRel: `-Os -DNDEBUG`
+```
+
 
 * [Change default value of CMAKE_CXX_FLAGS_DEBUG and friends in CMake](https://stackoverflow.com/questions/28732209/change-default-value-of-cmake-cxx-flags-debug-and-friends-in-cmake)
 * [ [Cmake] Setting different compiler flags for Debug vs Release builds ](https://cmake.org/pipermail/cmake/2003-October/004395.html)
