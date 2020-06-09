@@ -65,6 +65,9 @@
 
 * [ROS2 DDS 整體架構](https://hackmd.io/@1IzBzEXXRsmj6-nLXZ9opw/ryteg9D2B)
 
+## Executor
+* https://github.com/ros2/rclcpp/issues/491#issuecomment-420094486
+
 ## Fast RTPS
 * https://eprosima-fast-rtps.readthedocs.io/en/latest/index.html
 
