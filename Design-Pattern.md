@@ -1,3 +1,8 @@
+# Principles
+* [设计模式六大原则：开闭原则](https://www.cnblogs.com/az4215/p/11489712.html)
+
+---
+
 * [What is a wrapper class?](https://stackoverflow.com/questions/889160/what-is-a-wrapper-class)
 * [How do the Proxy, Decorator, Adapter, and Bridge Patterns differ?](https://stackoverflow.com/questions/350404/how-do-the-proxy-decorator-adapter-and-bridge-patterns-differ/350471#350471)
 
