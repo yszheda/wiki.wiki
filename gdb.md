@@ -225,3 +225,6 @@ unset PYTHONPATH
 
 ## reload warning: Source file is more recent than executable.
 * [How to 'reload' source files in GDB](https://stackoverflow.com/questions/4118207/how-to-reload-source-files-in-gdb/6044513)
+
+## exit code 139
+* [Counter exit code 139 when running, but gdb make it through](https://stackoverflow.com/questions/15600296/counter-exit-code-139-when-running-but-gdb-make-it-through)
