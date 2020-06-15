@@ -225,6 +225,8 @@ https://github.com/NVIDIA/cutlass
 * https://github.com/NVlabs/xmp
 * [Big Integer Support on CUDA?](https://www.reddit.com/r/CUDA/comments/dex4xp/big_integer_support_on_cuda/)
 
+* [Modular exponentiation & BigInteger](https://forums.developer.nvidia.com/t/modular-exponentiation-biginteger/30827)
+* [large integer addition with CUDA](https://stackoverflow.com/questions/12957116/large-integer-addition-with-cuda)
 
 # static link CUDA libs
 
