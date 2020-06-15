@@ -643,3 +643,7 @@ kill -9 $(pgrep -f "`which ros2` launch")
 ## [action] Executing action client but nothing is ready
 
 * https://github.com/ros2/rclcpp/pull/594#discussion_r349225802
+
+## [action] `ClientGoalHandle::async_result()`
+* [rclcpp_action: async_send_goal makes the goal handle available to caller before making it result aware #955](https://github.com/ros2/rclcpp/issues/955)
+* https://github.com/ros2/rclcpp/pull/1120
