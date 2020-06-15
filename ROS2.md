@@ -647,3 +647,10 @@ kill -9 $(pgrep -f "`which ros2` launch")
 ## [action] `ClientGoalHandle::async_result()`
 * [rclcpp_action: async_send_goal makes the goal handle available to caller before making it result aware #955](https://github.com/ros2/rclcpp/issues/955)
 * https://github.com/ros2/rclcpp/pull/1120
+
+## [action] UnknownGoalHandleError
+
+```
+terminate called after throwing an instance of 'rclcpp_action::exceptions::UnknownGoalHandleError'                                            
+[singulation_app-5]   what():  Goal handle is not known to this client.
+```
