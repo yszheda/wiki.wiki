@@ -220,6 +220,11 @@ https://github.com/NVIDIA/cutlass
 * [高性能深度学习支持引擎实战——TensorRT](https://yq.aliyun.com/articles/580307?utm_content=m_46063)
 * [入门必读！一堂来自NVIDIA的深度学习公开课](http://baijiahao.baidu.com/s?id=1562762102523402&wfr=spider&for=pc)
 
+# Big number
+* https://github.com/NVlabs/CGBN
+* https://github.com/NVlabs/xmp
+* [Big Integer Support on CUDA?](https://www.reddit.com/r/CUDA/comments/dex4xp/big_integer_support_on_cuda/)
+
 
 # static link CUDA libs
 
