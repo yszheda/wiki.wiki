@@ -283,6 +283,9 @@ What are some disciplines for using multiple inheritance?
 * [Getting base name of the source file at compile time](https://stackoverflow.com/questions/237542/getting-base-name-of-the-source-file-at-compile-time)
 * [How do I use __FILE__ and __LINE__ as default parameters in a constructor in c++?](https://stackoverflow.com/questions/11497438/how-do-i-use-file-and-line-as-default-parameters-in-a-constructor-in-c/11497549#11497549)
 
+## `__PRETTY_FUNCTION__` `__FUNCTION__`
+* [6.50 Function Names as Strings](https://gcc.gnu.org/onlinedocs/gcc/Function-Names.html)
+* https://www.boost.org/doc/libs/1_58_0/boost/current_function.hpp
 
 # OS-specified macros
 * [How to check if the current operating system is Windows, Linux, or OSX?](https://stackoverflow.com/questions/3898778/how-to-check-if-the-current-operating-system-is-windows-linux-or-osx)
