@@ -133,8 +133,9 @@
 
 * ***[[MySQL]]***
 
-* ***[[Image Processing]]***
+* ***[[Image / Point Cloud Processing]]***
 * * ***[[OpenCV]]***
+* * ***[[pcl]]***
 
 * ***[[Manipulation]]***
 * * ***[[Collision Detection]]***
