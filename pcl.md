@@ -1,6 +1,7 @@
 # Tutorial
 * [Using a matrix to transform a point cloud](http://pointclouds.org/documentation/tutorials/matrix_transform.php)
 
+* https://legacy.gitbook.com/book/mnewbie/pcl-notes
 
 # Build
 ## CUDA
