@@ -1,5 +1,46 @@
 # Chap. 3 从二战到冷战
 
+* Andre Fougeron
+* Bernard Buffet
+* Boris Taslitzky
+* Zoran Music
+
+## 政治热情
+
+* 弗朗西斯*格吕贝：《约伯（1944）》
+* Fernand Leger：《建设者（1950）》
+* Andre Fougeron：《法官们（1950）》
+* Aleksandr Laktionov
+* Geli M. Jorzhev
+* Renato Guttuso：“地中海表现主义”
+
+## 绘画的行为
+
+* Alberto Giacometti：《艺术家之母（1950）》（在线性度上保留了透视结构的图像特性）
+* Jean Helion
+
+## 简单的真实
+
+* Kenneth Clark
+* Meredith Frampton
+* Laura Knight
+* Roger Fry
+* William Coldstream：20世纪30年代末加入Claude Rogers和Victor Pasmore创立的Euston Road School
+* Richard Hamilton
+* David Bomberg
+* “厨房水槽”
+  * Jack Smith
+  * John Bratby
+  * Derrick Greaves
+  * Edward Middleditch
+* Peter de Francia
+* Joan Eardley
+
+## 美国：被边缘化的现实主义
+
+* Fairfield Porter
+* Andrew Wyeth
+
 
 
 # Chap. 4 新现实
