@@ -1,3 +1,65 @@
+# Chap. 1 现代主义的现实主义：从世纪之交到一战
+
+## 始于19世纪
+
+* Thomas Eakins：《葛罗斯医生的临床课（1875）》。Eakins是一个致力于无修饰表现的艺术家。和Eadweard Muybridge合作发明了电影摄影机。
+* Winslow Homer：后期油画主要是海洋主题《左与右（1909）》。他的画频繁涉及死亡、孤独和壮志未酬的英雄主义。
+* George Bellows
+* Reginald Marsh
+
+## 社会结构
+
+* George Bellows：《俱乐部两对手（1909）》《蓝色的早晨（1909）》
+* Robert Henri
+* Rockwell Kent：《海上劳工（1907）》
+* Edward Hopper
+* John Sloan
+* William Glackens
+* Everett Shinn
+* George Luks
+* 垃圾箱画派
+
+* Jacobs Riis
+
+* Alfred Stieglitz
+* Edward J. Steichen
+
+## 主观和伪造
+
+* 学院现实主义者Alma-Tadema：《最爱的习俗（1909）》
+* 马奈
+* Edouard Vuillard
+* Pierre Bonnard
+* Felix Vallotton：《胭脂色房子（1898）》影形分离表现出了一种异化。《博马舍大商场（Le Bon marche 1898）》
+
+* 纳比（“先知”）派。
+* 象征主义文化运动：在绘画意义上，象征主义的审美宗旨是从自然转向技巧，即从马奈的日光色转向高更的装饰色彩。
+* “情感画家”：Bonnard、Vuillard
+
+* Walter Sickert：《安布罗希亚那的夜晚（Noctes Ambrosianae 1908）》
+* Frederick Spencer Gore：《高更和鉴赏家在斯塔福德画廊（1911-1912）》
+* Everett Shinn：《伦敦竞技场（1902）》
+* Mary Cassatt
+* Gwen John：《窗前读书的女孩（1911）》《裸体的女孩（1909-1910）》
+
+## 形体的存在
+
+* Griselda Pollock
+* Paula Modersohn-Becker：《跪坐着的母亲和儿童（1906）》对高更和塞尚的模仿
+* Lovis Corinth：《母爱（1911）》（父亲的凝视）《盲参孙（1912）》
+* Fritz Mackensen
+* Ferdinand Hodler
+* Egon Schiele
+* Gustav Klimt
+* Oskar Kokoschka
+
+## 立体主义和现实主义
+
+* Picasso
+* Georges Braque：《桌上的单簧管、玻璃和报纸》
+* Duchamp
+
+
 # Chap. 3 从二战到冷战
 
 * Andre Fougeron
