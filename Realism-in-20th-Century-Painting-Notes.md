@@ -1,11 +1,74 @@
-# Chap. 4
+# Chap. 3 从二战到冷战
+
+
+
+# Chap. 4 新现实
+
 * James Rosenquist
 * Clement Greenberg: 以把“单调”作为现代主义绘画的定义而著名
 * Jasper Johns：《白色旗帜（1955）》
 * Malcolm Morley
 * 波普艺术 vs. 照相写实主义 vs. 20世纪80年代新表现主义
+
+## 重新定义现实：波普时代的现实主义
+
 * Daniel Spoerri
 * Roy Lichtenstein
 * Wayne Thiebaud
 * Andy Warhol
 * Gerhard Richter、Konrad Lueg：“论证资本主义现实主义（1963）”
+* Gerhard Richter：《1977年10月18日（1988）》、《厨房椅（1965）》（延续杜尚最突出的理念，就是拿现成品进行艺术创作，是一种“现实的发明”，而“唯一重要的事就是现实与世界观相比较”）
+* 伴随波普艺术的特定的现实主义呈现出增强或加倍的幻觉主义倾向
+  * Jacques Monory：借鉴了摄影和美国流行文化
+  * Patrick Caulfield：《圣玛格丽塔*利古雷（1964）》
+
+## 光线与物质
+
+* 1972年德国卡塞尔第五届“文献”展
+  * Robert Cottingham
+  * Robert Bechtle
+  * Richard McLean
+* Linda Nochlin成为现实主义主要倡导者，反格林伯格形式主义。Linda Nochlin固执地持所谓现实主义有违反抽象主义“法律”的“罪行”之见，实际上也反映出Greenberg学说在感知上的局限性。
+* Philip Pearlstein
+* Alfred Leslie
+* Jack Beal
+* Alex Katz
+* 照相写实主义者Richard Estes
+* Ed Ruscha
+* 照相写实主义是画面上表象意识的描绘者
+* 在美国艺术史学家Hal Foster《现实的回归》（1996）中，按照Jacques Lacan现实、象征和想象三维结构精神分析法，得出照相写实主义（他更喜欢术语“超级现实主义”）以追求作品外观上的夸张来掩盖压抑的现实，这个精神分析意义上的现实，就是我们希望避免的，而且是无法表现的处于现实中新的阴暗面。
+* Chuck Close：《自画像》（1967-1968）
+* Chuck Close的绘画解决了这个深入我们皮肤的原始的亲密感
+* Robert Ryman
+* Vija Celmins
+
+## 嵌入的现实
+
+* Lucian Freud
+* 英国艺术史学家和理论家、批评家Norman Bryson：“凝视”
+* Lucian Freud、Francis Bacon和Frank Auerbach都在向巴洛克现实主义、委拉斯凯兹、伦勃朗的方向发展
+* Avigdor Arikha
+* Frank Auerbach和Leon Kossoff都防止他们的人物形象以一个假设的自由站姿出现在绘画里。在深度上没有影子，人物和场景似乎在颜料表皮以外没有别的地方了。
+
+## 批判现实主义和现实主义批判
+
+* Georg Baselitz
+* Francesco Clemente
+* Julian Schnabel
+* Mark Tansey：《纽约学院的胜利（1984）》、《细读》
+* 英国“艺术和语言”组织
+* Leon Golub：《审问II（1981）》
+* Gerhard Richter
+
+## 肉身和图像
+
+* 《机器复制时代的艺术作品》：aura（光晕）
+* Audrey Flack
+* Cindy Sherman：《无题#224（1990）》（再现卡拉瓦乔《酒神巴克科斯》）
+* Alice Neel
+* David Hockney
+* Alex Katz
+* Paula Rego
+* 绘画性的戏剧：Hockney和Katz是社会和公众的，Rego是室内和私人的
+* Mark Fairnington
+* Marlene Dumas
