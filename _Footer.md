@@ -1,3 +1,3 @@
 ----
-* profile: http://yszheda.github.io/
-* blog: http://galoisplusplus.coding.me
+* profile: https://yszheda.github.io/
+* blog: https://yszheda.github.io/blog/
