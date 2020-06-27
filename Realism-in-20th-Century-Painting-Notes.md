@@ -97,6 +97,42 @@
   * Georgia O'Keeffe
   * Edward Hoppe：《纽约电影院（1939）》《走进城市（1946）》
 
+## 人类的现实——个人和政治
+
+* Stanley Spencer
+* Otto Dix
+* Henry Tonks
+* Felix Nussbaum：《持犹太生份证的自画像（1943）》
+* 成为20世纪30年代主要的艺术潮流——美国的社会写实主义，恰恰也集中在识别问题和契约担保的实质上。
+* Grant Wood
+* Reginald Marsh
+* Isabel Bishop
+* Raphael Soyer
+* 菲利普*埃弗古德：“社会艺术家”《美国的悲剧（1937）》《裸体的厄尔（1934）》
+* Jacob Lawrence
+* Ben Shahn
+* Edward Laning
+* Walker Evans
+* James Agee
+* Mark Rothko
+
+## 社会现实、公共空间和集体认同
+
+* Thomas Hart Benton：《城市大厦（1930）》
+* 墨西哥三大主流壁画家
+  * José Clemente Orozco
+  * Diego Rivera
+  * David Alfaro Siqueiros
+* Fernand Leger
+* Constantin Brancusi
+* Aleksandr Deineka：《纺织女工（1927）》
+* “现实主义” vs “英雄现实主义”（AKhRR提出的） vs “合成现实主义”（OSt提出的）
+* Yuri Pimenov
+* Arkadi Plastov
+* Adolf Ziegler
+* Serafima Ryangina：《越来越高（1934）》
+
+## 现实主义的寓言
 
 # Chap. 3 从二战到冷战
 
