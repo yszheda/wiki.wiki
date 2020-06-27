@@ -6,3 +6,4 @@
 * Music
 * * ***[[Early Music]]***
 * * ***[[Jonas Kaufmann Recital]]***
+* * [From << I Grandi Directtori d'Orchestra >> by Enrico Stinchelli](http://yszheda.github.io/wiki/conductor-history)
