@@ -64,6 +64,39 @@
 
 # Chap. 2 两次世界大战之间：现实主义、现代性与政治性
 
+* “重返秩序”运动
+* Carlo Carra
+* Mario Sironi
+* 普及现代主义的发起人：Le Corbusier (Charles-Edouard Jeanneret) & Amedee Ozenfant
+
+## 被暂停了的现实：先验论和批判
+
+* 法国和意大利的“重返秩序（rappela l'ordre）”运动，要求画家回归以前传统模式的秩序，以抵制立体主义的无政府状态。
+  * Andre Derain：《星期六（1913）》、《Harlequin and Pierrot（1924）》（喜剧艺术）
+  * Giorgio de Chirico同样注重表象和实质的对立，和Derain一样探索象征性的几何结构：《爱之歌（1914）》
+  * “形而上绘画” 未来主义 文化民族主义
+    * Carlo Carra：《形而上女神（1917）》
+    * Giotto di Bondone
+    * Paolo Uccello
+  * Felice Casorati：《菲利斯*卡索拉蒂（1922）》
+  * Dod Procter
+* 德国“新客观”
+  * Rudolf Schlichter：《屋顶工作室（1920）》
+  * George Grosz：《阴天（1921）》
+  * John Heatfield
+  * Hannah Hoch：《美丽女孩（1919-1920）》
+  * Vladimir Tatlin：塔特林新机器艺术
+  * Christian Schad：《与模特在一起的自画像（1927）》
+  * Max Beckmann：《穿燕尾服的自画像（1927）》
+  * Erwin Piscator
+  * Balthus：《街道（1933）》
+* 美国
+  * Charles Sheeler：《城市内部（1935）》
+  * Charles Demuth
+  * Gerald Murphy
+  * Georgia O'Keeffe
+  * Edward Hoppe：《纽约电影院（1939）》《走进城市（1946）》
+
 
 # Chap. 3 从二战到冷战
 
