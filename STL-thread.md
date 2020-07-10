@@ -264,6 +264,8 @@ int main()
 * [Obtaining thread Core affinity in C++ 11 through pthreads](https://stackoverflow.com/questions/16034448/obtaining-thread-core-affinity-in-c-11-through-pthreads)
 * [How to ensure that std::thread are created in multi core?](https://stackoverflow.com/questions/15802208/how-to-ensure-that-stdthread-are-created-in-multi-core)
 
+# `std::async`
+* [Does async always use another thread/core/process in C++?](https://stackoverflow.com/questions/42951452/does-async-always-use-another-thread-core-process-in-c)
 
 # `std::future`
 * http://en.cppreference.com/w/cpp/thread/future/wait_for
