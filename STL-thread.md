@@ -266,6 +266,16 @@ int main()
 
 # `std::async`
 * [Does async always use another thread/core/process in C++?](https://stackoverflow.com/questions/42951452/does-async-always-use-another-thread-core-process-in-c)
+* [What is the issue with std::async?](https://stackoverflow.com/questions/12508653/what-is-the-issue-with-stdasync/27462300)
+* [std::async not executing when specifying launch::async](https://stackoverflow.com/questions/21023477/stdasync-not-executing-when-specifying-launchasync)
+* [std::async doesn't work asynchronously](https://stackoverflow.com/questions/44654548/stdasync-doesnt-work-asynchronously)
+
+* [The promises and challenges of std::async task-based parallelism in C++11](https://eli.thegreenplace.net/2016/the-promises-and-challenges-of-stdasync-task-based-parallelism-in-c11/)
+* [threads, promises, futures, async, C++](https://putridparrot.com/blog/threads-promises-futures-async-c/)
+
+* [Broken promises–C++0x futures](https://bartoszmilewski.com/2009/03/03/broken-promises-c0x-futures/)
+* [The Future of C++ Concurrency and Parallelism](https://bartoszmilewski.com/2012/05/11/the-future-of-c-concurrency-and-parallelism/)
+
 
 # `std::future`
 * http://en.cppreference.com/w/cpp/thread/future/wait_for
