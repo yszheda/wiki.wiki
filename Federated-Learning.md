@@ -21,3 +21,5 @@
 
 * https://github.com/FederatedAI/FATE
 * https://github.com/vernamlab/cuHE
+
+* https://nufhe.readthedocs.io/en/latest/
