@@ -10,6 +10,10 @@
 * https://cs.stanford.edu/groups/manips/teaching/cs223a/
 * http://khatib.stanford.edu/teaching/cs327a/index.html
 
+# Rotation / Quaternion
+* https://www.andre-gaschler.com/rotationconverter/
+* https://quaternions.online/
+
 # Terms
 ## (non)holonomic
 * https://en.wikipedia.org/wiki/Holonomic_constraints
