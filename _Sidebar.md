@@ -137,9 +137,12 @@
 * * ***[[pcl]]***
 
 * ***[[robotics]]***
+* * ***[[A Mathematical Introduction to Robotic Manipulation]]***
+* * ***[[Introduction to Robotics Mechanics and Control Notes]]***
 * * ***[[Manipulation]]***
 * * * ***[[Collision Detection]]***
 * * * * ***[[Real Time Collision Detection Notes]]***
+* * ***[[industrial robot driver]]***
 
 * ***[[DL]]***
 * * ***[[Caffe]]***
