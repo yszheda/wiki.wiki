@@ -4,6 +4,7 @@
 Hope some tips can also be useful for you. XD
 
 ----
+
 # Table of Contents
 * Vim
 * * ***[[Vim Tips]]***
@@ -13,6 +14,7 @@ Hope some tips can also be useful for you. XD
 * * ***[[Bash]]***
 * * ***[[awk tips]]***
 * * ***[[strace]]***
+* * ***[[ftrace]]***
 * * ***[[gcc ld]]***
 * * ***[[gdb]]***
 * * ***[[ssh]]***
@@ -27,6 +29,7 @@ Hope some tips can also be useful for you. XD
 * * ***[[Doxygen]]***
 
 * ***[[DevOps]]***
+* * ***[[Linux DevOps]]***
 * * ***[[Docker]]***
 * * ***[[Kubernetes]]***
 
@@ -36,6 +39,8 @@ Hope some tips can also be useful for you. XD
 * * ***[[Chef]]***
 * * ***[[Fabric]]***
 
+* * ***[[Nix]]***
+
 * * ***[[vagrant]]***
 
 * * ***[[tmux]]***
@@ -43,6 +48,9 @@ Hope some tips can also be useful for you. XD
 
 * * ***[[PBS]]***
 * * ***[[Slurm]]***
+* * ***[[LSF]]***
+
+* * ***[[nagios]]***
 
 * * ***[[Graphviz DOT]]***
 
@@ -62,7 +70,7 @@ Hope some tips can also be useful for you. XD
 * * ***[[C GotW]]***
 * * ***[[google cppguide]]***
 
-* Lua
+* ***[[ Lua ]]***
 * * ***[[ [Lua]debug ]]***
 
 * ***[[Python Tips]]***
@@ -89,11 +97,27 @@ Hope some tips can also be useful for you. XD
 * * ***[[pthreads]]***
 
 
+* ***[[Embedded Linux]]***
+* * ***[[v4l2 (Video For Linux Two)]]***
+
+* Devboard
+* * ***[[Firefly RK3288]]***
+* * ***[[RK3399]]***
+* * ***[[ALINX FPGA ZYNQ XC7Z 7010]]***
+* * ***[[Intel Movidius]]***
+* * ***[[Jetson TX1 TK1]]***
+
+* ***[[FPGA]]***
+* * ***[[Verilog]]***
+* * ***[[FPGA Tools]]***
+
 
 * Android
 * * ***[[adb tips]]***
 * * ***[[Android NDK tips]]***
 * * ***[[Android tips]]***
+* * ***[[Android Java]]***
+* * ***[[Android Tools]]***
 * * ***[[Android Performance]]***
 * * ***[[jni]]***
 
@@ -103,22 +127,33 @@ Hope some tips can also be useful for you. XD
 * Build Tools
 * * ***[[CMake]]***
 * * ***[[SCons]]***
+* * ***[[autotools autoconf automake]]***
+* * ***[[qmake]]***
 
-* Devboard
-* * ***[[Firefly RK3288]]***
-* * ***[[RK3399]]***
 
 * ***[[Python Tips]]***
 * * ***[[Scrapy Tips]]***
 * * ***[[pip]]***
+* * ***[[Anaconda]]***
 
 * ***[[MySQL]]***
 
 * ***[[Image Processing]]***
 * * ***[[OpenCV]]***
+* Point Cloud Processing
+* * ***[[pcl]]***
+
+* ***[[robotics]]***
+* * ***[[A Mathematical Introduction to Robotic Manipulation]]***
+* * ***[[Introduction to Robotics Mechanics and Control Notes]]***
+* * ***[[Manipulation]]***
+* * * ***[[Collision Detection]]***
+* * * * ***[[Real Time Collision Detection Notes]]***
+* * ***[[industrial robot driver]]***
 
 * ***[[DL]]***
 * * ***[[Caffe]]***
+* * ***[[TensorFlow]]***
 
 * Math
 * * ***[[Algebra]]***
@@ -137,11 +172,12 @@ Hope some tips can also be useful for you. XD
 * * ***[[CA AQA Reading Notes]]***
 
 * ***[[Memory Tips]]***
-* ***[[Linux Disk Tools]]***
+* ***[[Linux Disk]]***
 * ***[[Linux Network Tips]]***
 * ***[[Linux Network Tools]]***
 * ***[[Linux kernel]]***
-* ***[[Loader]]***
+* [Linker & Loader](https://github.com/yszheda/wiki/wiki/Linker-&-Loader)
+* ***[[Advanced C and CPP Compiling Notes]]***
 * ***[[Software Testing]]***
 
 * Game
