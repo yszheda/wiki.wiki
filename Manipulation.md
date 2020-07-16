@@ -42,6 +42,9 @@
 * https://github.com/hungpham2511/toppra
 * http://docs.ros.org/kinetic/api/moveit_tutorials/html/doc/time_parameterization/time_parameterization_tutorial.html
 
+# Force Control
+* [Robotics Research 101: Getting Started with Force Control](https://blog.robotiq.com/robotics-research-101-getting-started-with-force-control)
+
 # Libraries
 * https://github.com/ros-industrial-consortium/tesseract
 * https://github.com/roboticslibrary/rl
