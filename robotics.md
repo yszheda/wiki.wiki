@@ -14,6 +14,8 @@
 * https://www.andre-gaschler.com/rotationconverter/
 * https://quaternions.online/
 
+* [Understanding Quaternions](http://www.chrobotics.com/library/understanding-quaternions)
+
 # Terms
 ## (non)holonomic
 * https://en.wikipedia.org/wiki/Holonomic_constraints
