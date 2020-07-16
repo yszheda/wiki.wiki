@@ -93,7 +93,12 @@
 * ***[[Embedded Linux]]***
 * * ***[[v4l2 (Video For Linux Two)]]***
 
-
+* Devboard
+* * ***[[Firefly RK3288]]***
+* * ***[[RK3399]]***
+* * ***[[ALINX FPGA ZYNQ XC7Z 7010]]***
+* * ***[[Intel Movidius]]***
+* * ***[[Jetson TX1 TK1]]***
 
 * ***[[FPGA]]***
 * * ***[[Verilog]]***
@@ -118,13 +123,6 @@
 * * ***[[autotools autoconf automake]]***
 * * ***[[qmake]]***
 
-* Devboard
-* * ***[[Firefly RK3288]]***
-* * ***[[RK3399]]***
-* * ***[[ALINX FPGA ZYNQ XC7Z 7010]]***
-* * ***[[Intel Movidius]]***
-* * ***[[Jetson TX1 TK1]]***
-
 
 * ***[[Python Tips]]***
 * * ***[[Scrapy Tips]]***
@@ -138,9 +136,10 @@
 * Point Cloud Processing
 * * ***[[pcl]]***
 
-* ***[[Manipulation]]***
-* * ***[[Collision Detection]]***
-* * * ***[[Real Time Collision Detection Notes]]***
+* ***[[robotics]]***
+* * ***[[Manipulation]]***
+* * * ***[[Collision Detection]]***
+* * * * ***[[Real Time Collision Detection Notes]]***
 
 * ***[[DL]]***
 * * ***[[Caffe]]***
