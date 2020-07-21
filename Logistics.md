@@ -17,6 +17,9 @@
 * http://en.mech-mind.net/solution.aspx?TypeId=143&Id=143&FId=t25:143:25
 * [Mech Mind](https://www.youtube.com/watch?v=pub059-1e_o&feature=emb_title)
 
+* FedEx: [FedEx installs robotic arms for automated parcel sorting to handle rising e-commerce volume](https://www.supplychaindive.com/news/fedex-robotic-arm-sortation-parcel-coronavirus/581836/)
+  * https://youtu.be/CmGeOulJrbw
+
 # Piece picking
 * [Dematic](https://www.youtube.com/watch?v=_PjI_gH4I1Q)
 * [Mujin](https://www.youtube.com/watch?v=h1_aZhmL5vw)
