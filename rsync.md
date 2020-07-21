@@ -54,3 +54,12 @@ rsync -avreH --progress 'ssh -p Port' root@remoteip:/remotepath/ /localpath/
 
 # Trouble-shooting
 ## rsync: connection unexpectedly closed (0 bytes received so far)
+
+## mkstemp failed Operation not permitted
+* [Rsync: mkstemp failed Operation not permitted](https://www.ixsystems.com/community/threads/rsync-mkstemp-failed-operation-not-permitted.43269/)
+* [rsync to ftp - Operation not supported (95)](http://jotschi.de/2012/04/17/rsync-to-ftp-operation-not-supported-95/)
+
+```
+# mkdir -p /var/tmp/rsync
+# rsync -rav --temp-dir=/var/tmp/rsync /tmp/somedata .
+```
