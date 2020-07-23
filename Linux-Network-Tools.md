@@ -27,6 +27,12 @@ frame.len
 frame.number
 ```
 
+## time display format
+
+* https://www.wireshark.org/docs/wsug_html_chunked/ChWorkTimeFormatsSection.html
+
+
+
 # `tcpreplay`
 * https://tcpreplay.appneta.com/wiki/howto.html
 * http://tcpreplay.synfin.net/wiki/manual
