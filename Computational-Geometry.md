@@ -1,4 +1,4 @@
-
+* [Geometric approximation algorithms](https://sarielhp.org/book/)
 
 * https://www.hackerearth.com/zh/practice/notes/computational-geometry-i-1/
 
