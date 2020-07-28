@@ -18,6 +18,9 @@
 * https://en.wikipedia.org/wiki/NVLink
 * [总线间的竞争——NVLINK for NVIDIA](http://bbs.expreview.com/thread-64213-1-1.html)
 
+# MIG
+* [Ride the Fast Lane to AI Productivity with Multi-Instance GPUs](https://blogs.nvidia.com/blog/2020/05/14/multi-instance-gpus/)
+
 # NCCL
 * https://developer.nvidia.com/nccl
 
