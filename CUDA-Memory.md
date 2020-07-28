@@ -41,6 +41,9 @@
 * [Converting array to texture representation](https://stackoverflow.com/questions/27586173/converting-array-to-texture-representation/27586872)
 
 * [CUDA streams, texture binding and async memcpy](https://stackoverflow.com/questions/12411896/cuda-streams-texture-binding-and-async-memcpy)
+
+* [CUDA texture memory performance](https://forums.developer.nvidia.com/t/cuda-texture-memory-performance/7201)
+
 ## Texture Object
 -----
 
