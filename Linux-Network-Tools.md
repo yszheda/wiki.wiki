@@ -166,7 +166,7 @@ interact
 * [How to Simulate a TCP/UDP Client Using Netcat](https://ubidots.com/blog/how-to-simulate-a-tcpudp-client-using-netcat/)
 * [Three ways to check whether a port is open on remote Linux system?](https://www.2daygeek.com/how-to-check-whether-a-port-is-open-on-the-remote-linux-system-server/)
 * [How to Check Remote Ports are Reachable Using ‘nc’ Command](https://www.tecmint.com/check-remote-port-in-linux/)
-
+* [How to Use Netcat Commands: Examples and Cheat Sheets](https://blogvaronis2.wpengine.com/netcat-commands/)
 
 # `nmap`
 * https://nmap.org/book/man.html
