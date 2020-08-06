@@ -24,3 +24,8 @@
 * https://github.com/CyC2018/CS-Notes
 * https://github.com/huihut/interview
 * https://github.com/0voice/interview_internal_reference
+
+# Blogs
+* http://nginx.taohui.org.cn
+* https://tech.meituan.com/
+
