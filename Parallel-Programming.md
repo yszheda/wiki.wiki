@@ -1,3 +1,9 @@
+# Courses
+* http://pstl.cs.uh.edu/
+* https://www-users.cs.umn.edu/~karypis/parbook/
+
+---
+
 # “Big Ideas”
 * Scale “out”, not “up”
 * * Scale out: add more computers
@@ -518,7 +524,3 @@ m_instance.store(tmp, std::memory_order_relaxed);
 
 * [從硬體觀點了解 memory barrier 的實作和效果](https://medium.com/fcamels-notes/%E5%BE%9E%E7%A1%AC%E9%AB%94%E8%A7%80%E9%BB%9E%E4%BA%86%E8%A7%A3-memry-barrier-%E7%9A%84%E5%AF%A6%E4%BD%9C%E5%92%8C%E6%95%88%E6%9E%9C-416ff0a64fc1)
 
----
-
-# Courses
-* http://pstl.cs.uh.edu/
