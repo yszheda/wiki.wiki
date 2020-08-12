@@ -1,3 +1,22 @@
+# Predicate Register
+
+* https://www.sciencedirect.com/topics/computer-science/predicate-register
+
+# Scratchpad Memory
+
+* https://en.wikipedia.org/wiki/Scratchpad_memory
+* https://www.sciencedirect.com/topics/computer-science/scratchpad-memory
+
+| Cache Type |	Addressing Scheme |	Management Scheme |
+| --- | --- | --- |
+| Transparent cache | Transparent | Implicit (by cache) |
+| Software-managed cache | Transparent | Explicit (by application) |
+| Self-managed scratch-pad | Non-transparent | Implicit (by cache) |
+| Scratch-pad memory | Non-transparent | Explicit (by application) |
+
+
+---
+
 # Cache
 
 * [L1，L2，L3 Cache究竟在哪里？](https://zhuanlan.zhihu.com/p/31422201)
