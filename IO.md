@@ -88,3 +88,6 @@
 # InifiBand
 * [infiniband学习总结](https://www.cnblogs.com/D-Tec/p/3157582.html)
 * [一文掌握InfiniBand技术和架构](https://cloud.tencent.com/developer/news/384580)
+
+# AXI
+* [Introduction to AXI Protocol: Understanding the AXI interface](https://community.arm.com/developer/ip-products/system/b/soc-design-blog/posts/introduction-to-axi-protocol-understanding-the-axi-interface)
