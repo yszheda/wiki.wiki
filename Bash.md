@@ -366,3 +366,11 @@ sudo env PATH=$PATH
 # `stdbuf`
 * https://linux.die.net/man/1/stdbuf
 * [what are practical uses of stdbuf or nohup?](https://unix.stackexchange.com/questions/192995/what-are-practical-uses-of-stdbuf-or-nohup)
+
+# auto complete
+* [Bash autocomplete like zsh](https://superuser.com/questions/288714/bash-autocomplete-like-zsh)
+
+```
+bind 'set show-all-if-ambiguous on'
+bind 'TAB:menu-complete'
+```
