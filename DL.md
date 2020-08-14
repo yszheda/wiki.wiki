@@ -91,3 +91,8 @@
 ## smooth L1 loss
 * [损失函数：L1 loss, L2 loss, smooth L1 loss](https://zhuanlan.zhihu.com/p/48426076)
 * [请问faster rcnn和ssd 中为什么用smooth l1 loss，和l2有什么区别？](https://www.zhihu.com/question/58200555)
+
+# RNN
+* https://en.wikipedia.org/wiki/Recurrent_neural_network
+* https://stanford.edu/~shervine/teaching/cs-230/cheatsheet-recurrent-neural-networks
+* [Understanding RNN and LSTM](https://towardsdatascience.com/understanding-rnn-and-lstm-f7cdf6dfc14e)
