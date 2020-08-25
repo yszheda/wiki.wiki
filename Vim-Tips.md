@@ -26,6 +26,12 @@
 :%s/\s\+$//e
 ```
 
+# highlight space errors
+
+* [Highlight unwanted spaces](https://vim.fandom.com/wiki/Highlight_unwanted_spaces)
+
+* http://www.pixelbeat.org/settings/.vimrc
+
 # YouCompleteMe (YCM)
 ## YCM: python crash
 * https://github.com/Homebrew/legacy-homebrew/issues/13654
