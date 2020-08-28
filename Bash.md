@@ -250,6 +250,8 @@ export PATH=`echo $PATH | sed 's/:/\n/g' | grep -v ros | paste -sd ":" -`
 
 * [BASH: launch background process and check when it ends](https://unix.stackexchange.com/questions/76717/bash-launch-background-process-and-check-when-it-ends)
 
+* [How to run command or code in parallel in bash shell under Linux or Unix](https://www.cyberciti.biz/faq/how-to-run-command-or-code-in-parallel-in-bash-shell-under-linux-or-unix/)
+
 
 # loop through alphabet #
 * http://stackoverflow.com/questions/7300070/bash-script-looping-through-alphabet
@@ -314,15 +316,23 @@ export LC_ALL=C
 
 # `diff`
 * [Difference between two directories in Linux](https://stackoverflow.com/questions/16787916/difference-between-two-directories-in-linux)
+
 ```
 diff -rq dir1 dir2
 ```
 
 * [How do I diff the output of two commands?](https://askubuntu.com/questions/229447/how-do-i-diff-the-output-of-two-commands/229450)
+
 ```
 diff <(ls old) <(ls new)
 ```
 
+* [How to compare binary files to check if they are the same?](https://stackoverflow.com/questions/12118403/how-to-compare-binary-files-to-check-if-they-are-the-same)
+* [How do I compare binary files in Linux?](https://superuser.com/questions/125376/how-do-i-compare-binary-files-in-linux)
+
+```
+diff -y <(xxd foo1.bin) <(xxd foo2.bin)
+```
 
 # `$IFS`
 * [BASH Shell: For Loop File Names With Spaces](https://www.cyberciti.biz/tips/handling-filenames-with-spaces-in-bash.html)
@@ -366,6 +376,9 @@ sudo env PATH=$PATH
 # `stdbuf`
 * https://linux.die.net/man/1/stdbuf
 * [what are practical uses of stdbuf or nohup?](https://unix.stackexchange.com/questions/192995/what-are-practical-uses-of-stdbuf-or-nohup)
+
+# `less`
+* [How to enable syntax highlighting in less](https://linux-tips.com/t/how-to-enable-syntax-highlighting-in-less/208)
 
 # zsh-like configuration
 ## auto complete
