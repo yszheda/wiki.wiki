@@ -8,6 +8,16 @@
 * [Linux 中高效编写 Bash 脚本的 10 个技巧](https://zhuanlan.zhihu.com/p/27450075)
 * [关于 Linux 你可能不是非常了解的七件事](https://zhuanlan.zhihu.com/p/29896452)
 
+# key binding
+## delete last word
+* [Adventures with bash's word erase](https://shallowsky.com/blog/linux/bash-word-erase.html)
+* [Delete last word (Ctrl-W): Make bash shell behave like vim command line](https://superuser.com/questions/705807/delete-last-word-ctrl-w-make-bash-shell-behave-like-vim-command-line)
+* [Is it possible to configure ctrl-w (delete word)?](https://unix.stackexchange.com/questions/27927/is-it-possible-to-configure-ctrl-w-delete-word)
+
+```
+Alt + Backspace
+```
+
 # echo line break #
 * http://stackoverflow.com/questions/3005963/how-can-i-have-a-newline-in-a-string-in-sh
 * http://stackoverflow.com/questions/9139401/trying-to-embed-newline-in-a-variable-in-bash
