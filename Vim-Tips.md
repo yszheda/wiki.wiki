@@ -61,6 +61,10 @@
 * [How to edit binary files with Vim?](https://vi.stackexchange.com/questions/343/how-to-edit-binary-files-with-vim)
 * [Display file in binary format](https://stackoverflow.com/questions/8953369/display-file-in-binary-format)
 
+```
+:%!xxd
+```
+
 # show color console
 * [How to make Vim display colors as indicated by color codes?](https://unix.stackexchange.com/questions/7695/how-to-make-vim-display-colors-as-indicated-by-color-codes)
 
