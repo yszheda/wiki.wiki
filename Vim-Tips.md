@@ -61,6 +61,13 @@
 * [How to edit binary files with Vim?](https://vi.stackexchange.com/questions/343/how-to-edit-binary-files-with-vim)
 * [Display file in binary format](https://stackoverflow.com/questions/8953369/display-file-in-binary-format)
 
+# show color console
+* [How to make Vim display colors as indicated by color codes?](https://unix.stackexchange.com/questions/7695/how-to-make-vim-display-colors-as-indicated-by-color-codes)
+
+`:terminal` in vim8
+
+* [Can Vim interpret terminal color escape codes?](https://vi.stackexchange.com/questions/485/can-vim-interpret-terminal-color-escape-codes)
+
 # reload config
 ```
 " open .vimrc in vim
