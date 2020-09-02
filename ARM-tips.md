@@ -217,6 +217,7 @@ $ gdb <prog>
 * [ARM7TDMI cross development with OpenOCD 0.5.0](http://www.bolatdinc.com/?tag=arm-linux-gdb)
 
 * [[!] DEBUGGING WITH GDB](https://azeria-labs.com/debugging-with-gdb-introduction/)
+* [[!] Use GDB on an ARM assembly program](https://jacobmossberg.se/posts/2017/01/17/use-gdb-on-arm-assembly-program.html)
 
 ### registers
 
