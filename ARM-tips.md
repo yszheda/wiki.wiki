@@ -176,7 +176,16 @@ $ readelf -a <executable file> | grep interpreter
 * https://stackoverflow.com/questions/38287313/error-when-compiling-linux-kernel-3-2-for-arm
 
 # debug
+
+## `BKPT`
+
+* [BKPT instruction](https://www.keil.com/support/man/docs/armasm/armasm_dom1361289865326.htm)
+* [What is the behavior for a "BKPT" instruction in a HardFault handler](https://community.arm.com/developer/ip-products/processors/f/cortex-m-forum/13615/what-is-the-behavior-for-a-bkpt-instruction-in-a-hardfault-handler)
+* [How do I set a software breakpoint on an ARM processor?](https://stackoverflow.com/questions/11345371/how-do-i-set-a-software-breakpoint-on-an-arm-processor)
+
 ## gdb
+
+* https://www-zeuthen.desy.de/unix/unixguide/infohtml/gdb/ARM.html
 
 * On device:
 ```
@@ -207,6 +216,7 @@ $ gdb <prog>
 * [arm-linux-gdb+gdbserver环境搭建以及远程调试](http://www.cnblogs.com/lidabo/p/4497876.html)
 * [ARM7TDMI cross development with OpenOCD 0.5.0](http://www.bolatdinc.com/?tag=arm-linux-gdb)
 
+* [[!] DEBUGGING WITH GDB](https://azeria-labs.com/debugging-with-gdb-introduction/)
 
 ### registers
 
