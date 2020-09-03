@@ -10,3 +10,7 @@
 
 # Anaconda
 * [Install TensorFlow with GPU Support the Easy Way on Ubuntu 18.04 (without installing CUDA)](https://www.pugetsystems.com/labs/hpc/Install-TensorFlow-with-GPU-Support-the-Easy-Way-on-Ubuntu-18-04-without-installing-CUDA-1170/)
+
+# GPU
+* https://www.tensorflow.org/guide/gpu
+* [What exactly is a device in TensorFlow?](https://stackoverflow.com/questions/40061895/what-exactly-is-a-device-in-tensorflow)
