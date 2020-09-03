@@ -22,3 +22,9 @@ $(error   VAR is $(VAR))
 $(warning VAR is $(VAR))
 $(info    VAR is $(VAR))
 ```
+
+# assembly
+
+* [Makefiles - ar: *.a: No such file or directory… but there is… it's right there](https://stackoverflow.com/questions/21446206/makefiles-ar-a-no-such-file-or-directory-but-there-is-its-right-th)
+* [How to make a Makefile for a program for assembly Language?](https://stackoverflow.com/questions/18652832/how-to-make-a-makefile-for-a-program-for-assembly-language)
+* [Makefile for building ASM/C project](https://codereview.stackexchange.com/questions/156479/makefile-for-building-asm-c-project)
