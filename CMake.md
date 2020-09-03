@@ -298,6 +298,18 @@ cuda_add_executable(driver ${HELPER_O} ${DRIVER_O})
 * [CMake add_custom_command not being run](https://stackoverflow.com/questions/2937128/cmake-add-custom-command-not-being-run/6785560#6785560)
 * [Run custom shell script with CMake](https://stackoverflow.com/questions/39960173/run-custom-shell-script-with-cmake)
 
+* [CMake: dependencies between targets and files and custom commands](https://samthursfield.wordpress.com/2015/11/21/cmake-dependencies-between-targets-and-files-and-custom-commands/)
+
+* https://gist.github.com/baiwfg2/39881ba703e9c74e95366ed422641609
+* https://gist.github.com/socantre/7ee63133a0a3a08f3990
+
+## clean custom target `ADDITIONAL_MAKE_CLEAN_FILES`
+
+* [clean custom_target](http://cmake.3232098.n2.nabble.com/clean-custom-target-td7594459.html)
+* https://cmake.org/cmake/help/v2.8.8/cmake.html#command%3aset_directory_properties
+
+* https://cmake.org/cmake/help/latest/prop_dir/ADDITIONAL_MAKE_CLEAN_FILES.html
+* [ADDITIONAL_MAKE_CLEAN_FILES on multiple targets](https://stackoverflow.com/questions/40501523/additional-make-clean-files-on-multiple-targets)
 
 # `pkg-config`
 * https://cmake.org/cmake/help/v3.15/module/FindPkgConfig.html
@@ -348,12 +360,14 @@ install(EXPORT
 * [CMake and distutils](https://bloerg.net/2012/11/10/cmake-and-distutils.html)
 * [Build a python package with setup.py in CMake](https://stackoverflow.com/questions/29232614/build-a-python-package-with-setup-py-in-cmake)
 
-# assembly
+# assembly / asm
 * https://cmake.org/cmake/help/v3.14/envvar/ASM_DIALECT.html
 * https://cmake.org/cmake/help/latest/command/enable_language.html
 * https://gitlab.kitware.com/cmake/community/-/wikis/doc/cmake/languages/Assembler
 
 * https://wiki.osdev.org/CMake_Build_System#Building_Assembly_Code
+
+* https://chromium.googlesource.com/external/github.com/DynamoRIO/dynamorio/+/refs/heads/master/make/cpp2asm_support.cmake
 
 ## CMAKE_ASM_COMPILER
 
