@@ -337,6 +337,10 @@ install(EXPORT
 * [CMake and distutils](https://bloerg.net/2012/11/10/cmake-and-distutils.html)
 * [Build a python package with setup.py in CMake](https://stackoverflow.com/questions/29232614/build-a-python-package-with-setup-py-in-cmake)
 
+# assembly
+* https://cmake.org/cmake/help/v3.14/envvar/ASM_DIALECT.html
+* https://cmake.org/cmake/help/latest/command/enable_language.html
+* https://gitlab.kitware.com/cmake/community/-/wikis/doc/cmake/languages/Assembler
 
 # Trouble shooting
 ## Link static library
