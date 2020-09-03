@@ -135,6 +135,17 @@ install(
 
 * [CMake: escaping symbols inside a variable, in regular expressions](https://stackoverflow.com/questions/13569660/cmake-escaping-symbols-inside-a-variable-in-regular-expressions)
 
+# `get_filename_component`
+
+* https://cmake.org/cmake/help/v3.14/command/get_filename_component.html
+* https://gist.github.com/abravalheri/11214134
+* [Get target filename without extension with CMake](https://stackoverflow.com/questions/32676291/get-target-filename-without-extension-with-cmake)
+
+```
+get_filename_component(lib_we ${lib_loc} NAME_WE)
+```
+
+
 
 # test
 * [CMake: Project structure with unit tests](https://stackoverflow.com/questions/14446495/cmake-project-structure-with-unit-tests)
