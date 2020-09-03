@@ -342,6 +342,21 @@ install(EXPORT
 * https://cmake.org/cmake/help/latest/command/enable_language.html
 * https://gitlab.kitware.com/cmake/community/-/wikis/doc/cmake/languages/Assembler
 
+* https://wiki.osdev.org/CMake_Build_System#Building_Assembly_Code
+
+## CMAKE_ASM_COMPILER
+
+* https://cmake.org/cmake/help/v3.14/envvar/ASM_DIALECT.html
+
+# language checking
+* [Let CMake not detect C++ compiler](https://stackoverflow.com/questions/12023879/let-cmake-not-detect-c-compiler)
+
+```
+project(XXX LANGUAGES NONE)
+```
+
+* https://github.com/conan-io/conan/pull/4276
+
 # Trouble shooting
 ## Link static library
 * Use full path of library
