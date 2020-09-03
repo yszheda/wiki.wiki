@@ -303,6 +303,26 @@ PROMPT_COMMAND="history -a; $PROMPT_COMMAND"
 * http://www.faqs.org/docs/bashman/bashref_60.html
 * [Unlimited Bash History](https://stackoverflow.com/questions/9457233/unlimited-bash-history)
 
+## Multiple terminals
+* [Preserve bash history in multiple terminal windows](https://unix.stackexchange.com/questions/1288/preserve-bash-history-in-multiple-terminal-windows)
+
+```
+# Avoid duplicates
+HISTCONTROL=ignoredups:erasedups
+# When the shell exits, append to the history file instead of overwriting it
+shopt -s histappend
+
+# After each command, append to the history file and reread it
+PROMPT_COMMAND="${PROMPT_COMMAND:+$PROMPT_COMMAND$'\n'}history -a; history -c; history -r"
+```
+
+* [Bash history handling with multiple terminals](https://askubuntu.com/questions/80371/bash-history-handling-with-multiple-terminals)
+
+
+## Remove duplicate
+* [How can I remove duplicates in my .bash_history, preserving order?](https://unix.stackexchange.com/questions/48713/how-can-i-remove-duplicates-in-my-bash-history-preserving-order)
+
+
 # LANG, LC_CTYPE, LC_ALL
 * [Explain the effects of export LANG, LC_CTYPE, LC_ALL](https://stackoverflow.com/questions/30479607/explain-the-effects-of-export-lang-lc-ctype-lc-all)
 ## Terminal language
