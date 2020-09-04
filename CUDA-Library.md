@@ -228,6 +228,10 @@ https://github.com/NVIDIA/cutlass
 * [Modular exponentiation & BigInteger](https://forums.developer.nvidia.com/t/modular-exponentiation-biginteger/30827)
 * [large integer addition with CUDA](https://stackoverflow.com/questions/12957116/large-integer-addition-with-cuda)
 
+# DALI
+* https://docs.nvidia.com/deeplearning/dali/user-guide/docs/examples/getting%20started.html#Defining-the-pipeline
+* [Case Study: ResNet50 with DALI](https://developer.nvidia.com/blog/case-study-resnet50-dali/)
+
 # static link CUDA libs
 
 * [How to link host code with a static CUDA library after separable compilation?](https://stackoverflow.com/questions/16289086/how-to-link-host-code-with-a-static-cuda-library-after-separable-compilation)
