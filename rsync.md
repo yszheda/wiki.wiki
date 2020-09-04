@@ -63,3 +63,7 @@ rsync -avreH --progress 'ssh -p Port' root@remoteip:/remotepath/ /localpath/
 # mkdir -p /var/tmp/rsync
 # rsync -rav --temp-dir=/var/tmp/rsync /tmp/somedata .
 ```
+
+## Windows
+* [How to use rsync from Windows PC to remote Linux server?](https://superuser.com/questions/300263/how-to-use-rsync-from-windows-pc-to-remote-linux-server)
+* [Why hasn't rsync caught on in the Windows world? [closed]](https://serverfault.com/questions/35336/why-hasnt-rsync-caught-on-in-the-windows-world)
