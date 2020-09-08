@@ -10,6 +10,8 @@
 * http://ieng9.ucsd.edu/~cs30x/Non-modifiable%20Lvalues.htm
 * http://eli.thegreenplace.net/2011/12/15/understanding-lvalues-and-rvalues-in-c-and-c
 
+* [GNU GDB Debugger Command Cheat Sheet](http://www.yolinux.com/TUTORIALS/GDB-Commands.html)
+
 # conditional breakpoint
 * [How do I set a conditional breakpoint in gdb, when char* x points to a string whose value equals “hello”?](https://stackoverflow.com/questions/4183871/how-do-i-set-a-conditional-breakpoint-in-gdb-when-char-x-points-to-a-string-wh)
 * [GDB: break if variable equal value](https://stackoverflow.com/questions/14390256/gdb-break-if-variable-equal-value)
@@ -133,6 +135,14 @@ max mmap bytes   =          0
 * [GDB printing STL data](https://stackoverflow.com/questions/26567110/gdb-printing-stl-data)
 * [gdb查看stl容器中的内容](http://blog.csdn.net/hitzhang/article/details/5355129)
 * [gdb pretty printer for stl throw a “TypeError”](https://stackoverflow.com/questions/24352541/gdb-pretty-printer-for-stl-throw-a-typeerror)
+
+* [Inspecting standard container (std::map) contents with gdb](https://stackoverflow.com/questions/427589/inspecting-standard-container-stdmap-contents-with-gdb)
+* [How to pretty-print STL containers in GDB?](https://stackoverflow.com/questions/11606048/how-to-pretty-print-stl-containers-in-gdb)
+
+## STL pretty-print config
+
+* http://www.yolinux.com/TUTORIALS/src/dbinit_stl_views-1.03.txt
+* https://gist.github.com/skyscribe/3978082
 
 # deadlock
 * [一个 Linux 上分析死锁的简单方法](https://www.ibm.com/developerworks/cn/linux/l-cn-deadlock/index.html)
