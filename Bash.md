@@ -18,6 +18,9 @@
 Alt + Backspace
 ```
 
+# color console
+* [How to change the output color of echo in Linux](https://stackoverflow.com/questions/5947742/how-to-change-the-output-color-of-echo-in-linux)
+
 # echo line break #
 * http://stackoverflow.com/questions/3005963/how-can-i-have-a-newline-in-a-string-in-sh
 * http://stackoverflow.com/questions/9139401/trying-to-embed-newline-in-a-variable-in-bash
