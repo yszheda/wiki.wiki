@@ -32,3 +32,8 @@ select-layout even-horizontal
 # Trouble shooting
 ## protocol version mismatch
 * [protocol version mismatch (client 8, server 6) when trying to upgrade](https://unix.stackexchange.com/questions/122238/protocol-version-mismatch-client-8-server-6-when-trying-to-upgrade)
+
+## not loading `.bashrc`
+* [New tmux sessions do not source bashrc file](https://unix.stackexchange.com/questions/320465/new-tmux-sessions-do-not-source-bashrc-file)
+
+> By default, `~/.bashrc` is used in an interactive, non-login shell. It won't be sourced in a login shell. Tmux uses a login shell by default. Hence, shells started by tmux skip `~/.bashrc`.
