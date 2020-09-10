@@ -38,6 +38,10 @@
 * https://github.com/Valloric/YouCompleteMe/issues/18
 * http://stackoverflow.com/questions/11148403/homebrew-macvim-with-python2-7-3-support-not-working/
 * http://bbs.pku.edu.cn/fox/bbs/bbstcon.php?board=Apple&threadid=15511527
+
+## undefined symbol: PyUnicode_FromFormat
+* https://github.com/vim/vim/issues/2840
+
 ## .ycm_extra_conf.py
 * [Vim + YouCompleteMe + C: a minimal .ycm_extra_conf.py?](https://stackoverflow.com/questions/25593632/vim-youcompleteme-c-a-minimal-ycm-extra-conf-py)
 * [A better YouCompleteMe Config](https://jonasdevlieghere.com/a-better-youcompleteme-config/)
