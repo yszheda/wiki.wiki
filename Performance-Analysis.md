@@ -7,6 +7,10 @@
 * [Roofline Performance Model](https://crd.lbl.gov/departments/computer-science/PAR/research/roofline)
 * https://github.com/GeorgOfenbeck/perfplot
 
+* [让深度学习更高效运行的两个视角 | Paper Reading第二季第一期](https://zhuanlan.zhihu.com/p/33693725)
+* [Roofline Model与深度学习模型的性能分析](https://zhuanlan.zhihu.com/p/34204282)
+
+
 # Profiling
 * https://en.wikipedia.org/wiki/Profiling_(computer_programming)
 
