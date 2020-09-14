@@ -106,3 +106,6 @@
 # Yolo v3
 * [YOLOV3剪枝源码阅读---模型部署加速](https://www.jianshu.com/p/d2d0d230eb74)
 * https://github.com/tanluren/yolov3-channel-and-layer-pruning
+* [How to Implement a YOLO (v3) Object Detector from Scratch in PyTorch: Part 1](https://www.kdnuggets.com/2018/05/implement-yolo-v3-object-detector-pytorch-part-1.html)
+* [How to implement a YOLO (v3) object detector from scratch in PyTorch: Part 2](https://blog.paperspace.com/how-to-implement-a-yolo-v3-object-detector-from-scratch-in-pytorch-part-2/)
+* [How to implement a YOLO (v3) object detector from scratch in PyTorch: Part 3](https://blog.paperspace.com/how-to-implement-a-yolo-v3-object-detector-from-scratch-in-pytorch-part-3/)
