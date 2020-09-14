@@ -102,3 +102,7 @@
 * [RNN 的梯度消失问题](https://zhuanlan.zhihu.com/p/44163528)
 
 * [Optimizing Recurrent Neural Networks in cuDNN 5](https://developer.nvidia.com/blog/optimizing-recurrent-neural-networks-cudnn-5/)
+
+# Yolo v3
+* [YOLOV3剪枝源码阅读---模型部署加速](https://www.jianshu.com/p/d2d0d230eb74)
+* https://github.com/tanluren/yolov3-channel-and-layer-pruning
