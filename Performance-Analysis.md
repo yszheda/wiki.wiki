@@ -3,6 +3,8 @@
 * https://danluu.com/perf-tracing/
 
 # Roofline Performance Model
+* https://crd.lbl.gov/departments/computer-science/par/research/roofline/introduction/
+
 * https://en.wikipedia.org/wiki/Roofline_model
 * [Roofline Performance Model](https://crd.lbl.gov/departments/computer-science/PAR/research/roofline)
 * [Applying the Roofline Model](http://spiral.net/software/roofline.html)
@@ -12,6 +14,17 @@
 * [让深度学习更高效运行的两个视角 | Paper Reading第二季第一期](https://zhuanlan.zhihu.com/p/33693725)
 * [Roofline Model与深度学习模型的性能分析](https://zhuanlan.zhihu.com/p/34204282)
 
+* https://crd.lbl.gov/assets/Uploads/ECP18-Roofline-1-intro.pdf
+* https://blogs.fau.de/hager/files/2019/11/sc19_tutorial_NLPE-updated.pdf
+* https://arxiv.org/pdf/1901.06955.pdf
+* https://arxiv.org/abs/1704.04760
+
+* https://github.com/ARM-software/SCALE-Sim
+
+* https://www.cs.colostate.edu/~cs575dl/Sp2013/schedule.html
+
+* [[一周一paper][ISCA] In-Datacenter Performance Analysis of a Tensor Processing Unit​](https://zhuanlan.zhihu.com/p/26900025)
+* [论做AI芯片的正确姿势](https://zhuanlan.zhihu.com/p/150190806)
 
 # Profiling
 * https://en.wikipedia.org/wiki/Profiling_(computer_programming)
