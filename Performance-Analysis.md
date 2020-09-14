@@ -5,6 +5,8 @@
 # Roofline Performance Model
 * https://en.wikipedia.org/wiki/Roofline_model
 * [Roofline Performance Model](https://crd.lbl.gov/departments/computer-science/PAR/research/roofline)
+* [Applying the Roofline Model](http://spiral.net/software/roofline.html)
+
 * https://github.com/GeorgOfenbeck/perfplot
 
 * [让深度学习更高效运行的两个视角 | Paper Reading第二季第一期](https://zhuanlan.zhihu.com/p/33693725)
@@ -28,6 +30,8 @@
 * https://github.com/Erdk/introtoprofiling
 
 ## Profilers
+
+* https://software.intel.com/content/www/us/en/develop/articles/intel-performance-counter-monitor.html
 
 * https://github.com/andikleen/pmu-tools
 * [SSE loop to walk likely primes](https://codereview.stackexchange.com/questions/169819/sse-loop-to-walk-likely-primes)
