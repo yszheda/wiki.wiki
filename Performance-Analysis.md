@@ -14,11 +14,6 @@
 * [让深度学习更高效运行的两个视角 | Paper Reading第二季第一期](https://zhuanlan.zhihu.com/p/33693725)
 * [Roofline Model与深度学习模型的性能分析](https://zhuanlan.zhihu.com/p/34204282)
 
-* https://crd.lbl.gov/assets/Uploads/ECP18-Roofline-1-intro.pdf
-* https://blogs.fau.de/hager/files/2019/11/sc19_tutorial_NLPE-updated.pdf
-* https://arxiv.org/pdf/1901.06955.pdf
-* https://arxiv.org/abs/1704.04760
-
 * https://github.com/ARM-software/SCALE-Sim
 
 * https://www.cs.colostate.edu/~cs575dl/Sp2013/schedule.html
