@@ -642,6 +642,18 @@ tree.write('xmltree.xml')
 * [numpy教程：数组操作](http://blog.csdn.net/pipisorry/article/details/39496831)
 * [Python Numpy的数组array和矩阵matrix](http://blog.csdn.net/zhihaoma/article/details/51002742)
 
+* [Numpy I/O: convert % percentage to float between 0 and 1](https://stackoverflow.com/questions/38585336/numpy-i-o-convert-percentage-to-float-between-0-and-1)
+
+```
+convertfunc = lambda x: float(x.strip(b"%"))/100
+b = np.genfromtxt(io.BytesIO(data.encode()), names = names, delimiter = ",", converters = {1:convertfunc})
+```
+
+## correlation
+* [Correlation in Python](https://benalexkeen.com/correlation-in-python/)
+* https://matplotlib.org/3.1.0/api/_as_gen/matplotlib.pyplot.xcorr.html
+* [Plot correlation matrix using pandas](https://stackoverflow.com/questions/29432629/plot-correlation-matrix-using-pandas)
+
 # Matplot
 * [Pyplot tutorial](http://matplotlib.org/users/pyplot_tutorial.html)
 * https://matplotlib.org/api/pyplot_api.html
