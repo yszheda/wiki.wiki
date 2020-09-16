@@ -91,3 +91,6 @@
 
 # AXI
 * [Introduction to AXI Protocol: Understanding the AXI interface](https://community.arm.com/developer/ip-products/system/b/soc-design-blog/posts/introduction-to-axi-protocol-understanding-the-axi-interface)
+
+# DDR
+* [What are the data transfer rates for DDR, DDR2, DDR3 and DDR4?](https://www.transcend-info.com/Support/FAQ-292)
