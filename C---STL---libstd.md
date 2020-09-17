@@ -606,6 +606,15 @@ all_items.erase(
 * https://en.cppreference.com/w/cpp/utility/variant
 
 
+# RTTI
+## `typeinfo`
+* https://en.cppreference.com/w/cpp/types/type_info/name
+* [Strange output of std::typeid::name()](https://stackoverflow.com/questions/16396304/strange-output-of-stdtypeidname)
+
+```
+c++filt -t
+```
+
 ---
 
 # Other libs
