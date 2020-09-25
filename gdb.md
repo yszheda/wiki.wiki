@@ -238,3 +238,7 @@ unset PYTHONPATH
 
 ## exit code 139
 * [Counter exit code 139 when running, but gdb make it through](https://stackoverflow.com/questions/15600296/counter-exit-code-139-when-running-but-gdb-make-it-through)
+
+## Warning: couldn't activate thread debugging using libthread_db: Cannot find new threads: generic error
+* [設置被調試程序的環境變量](https://www.cntofu.com/book/46/100_gdb_tips/set-program-env.md)
+* [gdb: Cannot find new threads: generic error after system update](https://stackoverflow.com/questions/10840621/gdb-cannot-find-new-threads-generic-error-after-system-update)
