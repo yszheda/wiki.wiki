@@ -30,6 +30,10 @@
 * [基于Volta MPS执行资源配置下的多容器共享GPU性能测试](https://blog.csdn.net/beckham999221/article/details/86644970)
 
 # Architecture
+* [移动设备GPU架构知识汇总](https://zhuanlan.zhihu.com/p/112120206)
+* [Intel核显的一些解析](https://zhuanlan.zhihu.com/p/102049728)
+* [NVIDIA GPU的一些解析（一）](https://zhuanlan.zhihu.com/p/258196004)
+
 * [Hardware scheduler](https://devtalk.nvidia.com/default/topic/1025994/cuda-programming-and-performance/hardware-scheduler/)
 ## Volta
 * https://images.nvidia.com/content/volta-architecture/pdf/volta-architecture-whitepaper.pdf
