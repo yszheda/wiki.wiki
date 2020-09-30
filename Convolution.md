@@ -12,9 +12,11 @@
 
 * https://github.com/vdumoulin/conv_arithmetic
 
-# depthwise convolution
-* [为什么depthwise convolution 比 convolution更加耗时？](https://www.zhihu.com/question/265434464)
+# convolution types
+* [A Comprehensive Introduction to Different Types of Convolutions in Deep Learning](https://towardsdatascience.com/a-comprehensive-introduction-to-different-types-of-convolutions-in-deep-learning-669281e58215)
 
+## depthwise convolution
+* [为什么depthwise convolution 比 convolution更加耗时？](https://www.zhihu.com/question/265434464)
 
 
 # Winograd
