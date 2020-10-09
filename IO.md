@@ -92,5 +92,8 @@
 # AXI
 * [Introduction to AXI Protocol: Understanding the AXI interface](https://community.arm.com/developer/ip-products/system/b/soc-design-blog/posts/introduction-to-axi-protocol-understanding-the-axi-interface)
 
+# ring bus
+* [How do Intel CPUs that use the ring bus topology decode and handle port I/O operations](https://stackoverflow.com/questions/55042577/how-do-intel-cpus-that-use-the-ring-bus-topology-decode-and-handle-port-i-o-oper)
+
 # DDR
 * [What are the data transfer rates for DDR, DDR2, DDR3 and DDR4?](https://www.transcend-info.com/Support/FAQ-292)
