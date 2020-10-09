@@ -94,6 +94,7 @@
 
 # ring bus
 * [How do Intel CPUs that use the ring bus topology decode and handle port I/O operations](https://stackoverflow.com/questions/55042577/how-do-intel-cpus-that-use-the-ring-bus-topology-decode-and-handle-port-i-o-oper)
+* [破茧化蝶，从Ring Bus到Mesh网络，CPU片内总线的进化之路](https://zhuanlan.zhihu.com/p/32216294)
 
 # DDR
 * [What are the data transfer rates for DDR, DDR2, DDR3 and DDR4?](https://www.transcend-info.com/Support/FAQ-292)
