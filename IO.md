@@ -92,6 +92,9 @@
 # AXI
 * [Introduction to AXI Protocol: Understanding the AXI interface](https://community.arm.com/developer/ip-products/system/b/soc-design-blog/posts/introduction-to-axi-protocol-understanding-the-axi-interface)
 
+* [AMBA低功耗接口（一）Q_Channel](http://www.lujun.org.cn/?p=3606)
+* [AMBA低功耗接口（二）P_Channel](http://www.lujun.org.cn/?p=3634)
+
 # ring bus
 * [How do Intel CPUs that use the ring bus topology decode and handle port I/O operations](https://stackoverflow.com/questions/55042577/how-do-intel-cpus-that-use-the-ring-bus-topology-decode-and-handle-port-i-o-oper)
 * [破茧化蝶，从Ring Bus到Mesh网络，CPU片内总线的进化之路](https://zhuanlan.zhihu.com/p/32216294)
