@@ -4,6 +4,7 @@
 * http://deeplearning.net/tutorial/contents.html
 * http://neuralnetworksanddeeplearning.com
 * [SEE](https://see.stanford.edu)
+* https://leonardoaraujosantos.gitbook.io/artificial-inteligence/
 
 ------
 * [值得收藏的 27 个机器学习的小抄](https://zhuanlan.zhihu.com/p/28467910)
