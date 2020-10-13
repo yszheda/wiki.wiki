@@ -26,6 +26,7 @@
 ## atrous convolution
 * [总结-空洞卷积(Dilated/Atrous Convolution)](https://zhuanlan.zhihu.com/p/50369448)
 * [atrous convolution是什么？](https://www.zhihu.com/question/49630217)
+* [Atrous Convolution](https://medium.com/%E8%BD%89%E8%81%B7%E8%B3%87%E5%B7%A5%E8%BF%B7%E9%80%94%E8%A8%98/atrous-convolution-bc03c31b0a03)
 
 # Winograd
 * https://www.encyclopediaofmath.org/index.php/Winograd_small_convolution_algorithm
