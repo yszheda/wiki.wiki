@@ -18,9 +18,14 @@
 
 * [An Illustrated Explanation of Performing 2D Convolutions Using Matrix Multiplications](https://medium.com/@_init_/an-illustrated-explanation-of-performing-2d-convolutions-using-matrix-multiplications-1e8de8cd2544)
 
+* [An Introduction to different Types of Convolutions in Deep Learning](https://towardsdatascience.com/types-of-convolutions-in-deep-learning-717013397f4d)
+
 ## depthwise convolution
 * [为什么depthwise convolution 比 convolution更加耗时？](https://www.zhihu.com/question/265434464)
 
+## atrous convolution
+* [总结-空洞卷积(Dilated/Atrous Convolution)](https://zhuanlan.zhihu.com/p/50369448)
+* [atrous convolution是什么？](https://www.zhihu.com/question/49630217)
 
 # Winograd
 * https://www.encyclopediaofmath.org/index.php/Winograd_small_convolution_algorithm
