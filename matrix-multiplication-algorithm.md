@@ -21,3 +21,5 @@
 
 # Performance Upper Bound Analysis and Optimization of SGEMM on Fermi and Kepler GPUs
 
+# Systolic Array
+* [Experiment 3: Systolic-Array Implementation of Matrix-By-Matrix Multiplication](http://ecelabs.njit.edu/ece459/lab3.php)
