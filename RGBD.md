@@ -87,3 +87,8 @@ https://thinklucid.com/helios-time-of-flight-depthsense/
 # Intel Realsense
 * [如何评价Intel的实感（realsense）技术？](https://www.zhihu.com/question/29869679)
 * https://www.intelrealsense.com/lidar-camera-l515/
+
+# VCSEL
+* https://en.wikipedia.org/wiki/Vertical-cavity_surface-emitting_laser
+
+# Diffractive optical element（DOE）
