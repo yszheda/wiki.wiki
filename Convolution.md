@@ -44,6 +44,11 @@
 * [黄教主的开源NVDLA，“核”爆还是“核”平？](http://36kr.com/p/5096377.html)
 
 
+# Paper
+## Communication Lower Bound in Convolution Accelerators
+* [论文笔记 -- Communication Lower Bound in Convolution Accelerators 卷积加速器中的通信下界](https://www.cnblogs.com/lyc-seu/p/12928997.html)
+* [CNN加速器设计新突破，逼近能效理论极限](https://zhuanlan.zhihu.com/p/141725317)
+
 # Implementation
 ## RenderScript
 * https://developer.android.com/reference/android/renderscript/ScriptIntrinsicConvolve3x3.html
