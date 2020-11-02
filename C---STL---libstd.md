@@ -602,7 +602,8 @@ all_items.erase(
 
 ## `value_type`
 * [What is the use of value_type in STL containers?](https://stackoverflow.com/questions/44571362/what-is-the-use-of-value-type-in-stl-containers)
-
+* [Declare template function to accept any container but only one contained type
+](https://stackoverflow.com/questions/46485084/declare-template-function-to-accept-any-container-but-only-one-contained-type/46485265)
 
 # `std::conditional`
 * https://en.cppreference.com/w/cpp/types/conditional
