@@ -64,6 +64,8 @@ struct is_container<
         > : public std::true_type {};
 ```
 
+* [Determine if a type is an STL container at compile time](https://stackoverflow.com/questions/9407367/determine-if-a-type-is-an-stl-container-at-compile-time/31105859#31105859)
+
 * [How can I know the C++ template is a container or a type? [duplicate]](https://stackoverflow.com/questions/38077228/how-can-i-know-the-c-template-is-a-container-or-a-type)
 
 ```cpp
