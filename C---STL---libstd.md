@@ -210,6 +210,8 @@ m.str(std::string());
 # `std::string`
 * [std::string to char*](https://stackoverflow.com/questions/7352099/stdstring-to-char)
 
+* [C++ Is a std::string a container?](https://stackoverflow.com/questions/17259595/c-is-a-stdstring-a-container)
+
 # `std::regex`
 * https://en.cppreference.com/w/cpp/regex/syntax_option_type
 ## Performance
