@@ -17,6 +17,114 @@
 # `ostream_joiner`
 * https://en.cppreference.com/w/cpp/experimental/ostream_joiner
 
+
+# `std::void_t`
+
+* https://en.cppreference.com/w/cpp/types/void_t
+
+```
+// primary template handles types that do not support pre-increment:
+template< class, class = void >
+struct has_pre_increment_member : std::false_type { };
+// specialization recognizes types that do support pre-increment:
+template< class T >
+struct has_pre_increment_member<T,
+           std::void_t<decltype( ++std::declval<T&>() )>
+       > : std::true_type { };
+```
+
+* [How to write a type trait `is_container` or `is_vector`?](https://stackoverflow.com/questions/12042824/how-to-write-a-type-trait-is-container-or-is-vector)
+
+```cpp
+template<typename T, typename _ = void>
+struct is_container : std::false_type {};
+
+template<typename... Ts>
+struct is_container_helper {};
+
+template<typename T>
+struct is_container<
+        T,
+        std::conditional_t<
+            false,
+            is_container_helper<
+                typename T::value_type,
+                typename T::size_type,
+                typename T::allocator_type,
+                typename T::iterator,
+                typename T::const_iterator,
+                decltype(std::declval<T>().size()),
+                decltype(std::declval<T>().begin()),
+                decltype(std::declval<T>().end()),
+                decltype(std::declval<T>().cbegin()),
+                decltype(std::declval<T>().cend())
+                >,
+            void
+            >
+        > : public std::true_type {};
+```
+
+* [How can I know the C++ template is a container or a type? [duplicate]](https://stackoverflow.com/questions/38077228/how-can-i-know-the-c-template-is-a-container-or-a-type)
+
+```cpp
+#include <iostream>
+#include <type_traits>
+#include <vector>
+
+template<typename ...>
+using to_void = void; // maps everything to void, used in non-evaluated contexts
+
+template<typename T, typename = void>
+struct is_container : std::false_type
+{};
+
+template<typename T>
+struct is_container<T,
+        to_void<decltype(std::declval<T>().begin()),
+                decltype(std::declval<T>().end()),
+                typename T::value_type
+        >> : std::true_type // will  be enabled for iterable objects
+{};
+
+template<typename T>
+void f(T param, typename std::enable_if<is_container<T>::value>::type* = nullptr)
+{
+    std::cout << "Container\n";
+}
+
+template<typename T>
+void f(T param, typename std::enable_if<std::is_fundamental<T>::value>::type* = nullptr)
+{
+    std::cout << "Fundamental\n";
+}
+
+template<typename T>
+void f(T param, 
+    typename std::enable_if<!std::is_fundamental<T>::value>::type* = nullptr, 
+    typename std::enable_if<!is_container<T>::value>::type* = nullptr)
+{
+    std::cout << "Other\n";
+}
+
+struct Foo{};
+
+int main()
+{
+    int x{};            // fundamental
+    std::vector<int> v; // container
+    Foo s{};    // other
+
+    f(x);
+    f(v);
+    f(s);
+}
+```
+
+* [c++ template class; function with arbitrary container type, how to define it?](https://stackoverflow.com/questions/7728478/c-template-class-function-with-arbitrary-container-type-how-to-define-it)
+
+* [Template class with template container](https://stackoverflow.com/questions/16596422/template-class-with-template-container)
+
+
 # pmr
 * https://en.cppreference.com/w/cpp/memory/memory_resource
 * [游戏引擎开发新感觉！(6) c++17内存管理](https://zhuanlan.zhihu.com/p/96089089)
