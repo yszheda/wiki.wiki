@@ -47,6 +47,9 @@ int main () {
 
 ----
 
+* [How to implode a vector of strings into a string (the elegant way)](https://stackoverflow.com/questions/5689003/how-to-implode-a-vector-of-strings-into-a-string-the-elegant-way)
+* [std::vector to string with custom delimiter](https://stackoverflow.com/questions/9277906/stdvector-to-string-with-custom-delimiter)
+
 * [Simple string joiner in modern C++](https://codereview.stackexchange.com/questions/142902/simple-string-joiner-in-modern-c)
 
 ```
@@ -596,6 +599,10 @@ all_items.erase(
 
 ## `is_trivial`
 * https://en.cppreference.com/w/cpp/types/is_trivial
+
+## `value_type`
+* [What is the use of value_type in STL containers?](https://stackoverflow.com/questions/44571362/what-is-the-use-of-value-type-in-stl-containers)
+
 
 # `std::conditional`
 * https://en.cppreference.com/w/cpp/types/conditional
