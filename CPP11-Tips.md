@@ -43,56 +43,6 @@ struct is_duration<std::chrono::duration<Rep, Period>> : std::true_type {};
 * [How to use std::enable_if with a condition which itself depends on another condition?](https://stackoverflow.com/questions/29111250/how-to-use-stdenable-if-with-a-condition-which-itself-depends-on-another-condi)
 * [Best way to handle multiple conditions for conditional compilation](https://stackoverflow.com/questions/47043769/best-way-to-handle-multiple-conditions-for-conditional-compilation)
 
-# `std::void_t`
-
-* https://en.cppreference.com/w/cpp/types/void_t
-
-```
-// primary template handles types that do not support pre-increment:
-template< class, class = void >
-struct has_pre_increment_member : std::false_type { };
-// specialization recognizes types that do support pre-increment:
-template< class T >
-struct has_pre_increment_member<T,
-           std::void_t<decltype( ++std::declval<T&>() )>
-       > : std::true_type { };
-```
-
-* [How to write a type trait `is_container` or `is_vector`?](https://stackoverflow.com/questions/12042824/how-to-write-a-type-trait-is-container-or-is-vector)
-
-```cpp
-template<typename T, typename _ = void>
-struct is_container : std::false_type {};
-
-template<typename... Ts>
-struct is_container_helper {};
-
-template<typename T>
-struct is_container<
-        T,
-        std::conditional_t<
-            false,
-            is_container_helper<
-                typename T::value_type,
-                typename T::size_type,
-                typename T::allocator_type,
-                typename T::iterator,
-                typename T::const_iterator,
-                decltype(std::declval<T>().size()),
-                decltype(std::declval<T>().begin()),
-                decltype(std::declval<T>().end()),
-                decltype(std::declval<T>().cbegin()),
-                decltype(std::declval<T>().cend())
-                >,
-            void
-            >
-        > : public std::true_type {};
-```
-
-* [c++ template class; function with arbitrary container type, how to define it?](https://stackoverflow.com/questions/7728478/c-template-class-function-with-arbitrary-container-type-how-to-define-it)
-
-* [Template class with template container](https://stackoverflow.com/questions/16596422/template-class-with-template-container)
-
 # `.template`
 * [Leading typename, “dot template,” and why they are necessary.](https://makecleanandmake.com/2015/07/20/leading-typename-dot-template-and-why-they-are-necessary/)
 * [When do we need a .template construct](https://stackoverflow.com/questions/3499101/when-do-we-need-a-template-construct)
