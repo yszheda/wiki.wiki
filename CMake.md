@@ -100,6 +100,11 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 # install
 * https://cmake.org/cmake/help/v3.0/command/install.html
 * [[7] CMake总结 - 4 INSTALL](https://blog.csdn.net/yangfeng2014/article/details/50638601)
+
+* [How can I install a hierarchy of files using CMake?](https://stackoverflow.com/questions/11096471/how-can-i-install-a-hierarchy-of-files-using-cmake/23766303)
+
+* [How to get the list of files that will be installed when installing a CMake component](https://stackoverflow.com/questions/25904074/how-to-get-the-list-of-files-that-will-be-installed-when-installing-a-cmake-comp)
+
 ## `CMAKE_INSTALL_PREFIX`
 * [What is cmake equivalent of 'configure --prefix=DIR && make all install '?](https://stackoverflow.com/questions/6003374/what-is-cmake-equivalent-of-configure-prefix-dir-make-all-install)
 * [How to use CMAKE_INSTALL_PREFIX](https://stackoverflow.com/questions/6241922/how-to-use-cmake-install-prefix)
