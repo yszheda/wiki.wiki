@@ -82,10 +82,6 @@ $ git diff -S"<string>"
 
 == Commit ==
 
-* 
-```
-$ git bisect [start | bad | good]
-```
 
 
 * [https://stackoverflow.com/questions/5678699/creating-branches-on-an-empty-project-in-git Creating branches on an empty project in git]
@@ -279,6 +275,15 @@ $ git push origin :refs/heads/v2.0
 
 * [https://stackoverflow.com/questions/2003505/how-do-i-delete-a-git-branch-both-locally-and-remotely How do I delete a Git branch both locally and remotely?]
 * [https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches 3.5 Git Branching - Remote Branches]
+
+== bisect ==
+
+* 
+```
+$ git bisect [start | bad | good]
+```
+
+* [https://stackoverflow.com/questions/4713088/how-to-use-git-bisect How to use git bisect?]
 
 == Submodule ==
 
