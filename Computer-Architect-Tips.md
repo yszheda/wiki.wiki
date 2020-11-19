@@ -14,6 +14,10 @@
 | Self-managed scratch-pad | Non-transparent | Implicit (by cache) |
 | Scratch-pad memory | Non-transparent | Explicit (by application) |
 
+---
+
+# Memory-level parallelism
+* https://en.wikipedia.org/wiki/Memory-level_parallelism
 
 ---
 
