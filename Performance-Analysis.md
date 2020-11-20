@@ -22,6 +22,8 @@
 * [[一周一paper][ISCA] In-Datacenter Performance Analysis of a Tensor Processing Unit​](https://zhuanlan.zhihu.com/p/26900025)
 * [论做AI芯片的正确姿势](https://zhuanlan.zhihu.com/p/150190806)
 
+* [Accelerating HPC Applications with NVIDIA Nsight Compute Roofline Analysis](https://developer.nvidia.com/blog/accelerating-hpc-applications-with-nsight-compute-roofline-analysis/)
+
 # Profiling
 * https://en.wikipedia.org/wiki/Profiling_(computer_programming)
 
