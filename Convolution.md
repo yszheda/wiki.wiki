@@ -2,15 +2,9 @@
 * [How does 3D convolution really works in CAFFE, a detailed analysis](https://yunmingzhang.wordpress.com/2015/03/13/how-does-3d-convolution-really-works-in-caffe-a-detailed-analysis/)
 * [Why GEMM is at the heart of deep learning](https://petewarden.com/2015/04/20/why-gemm-is-at-the-heart-of-deep-learning/)
 
-
-* [The fastest convolutions in Theano with meta-optimization](https://benanne.github.io/2014/12/09/theano-metaopt.html)
-
-* [CUDA并行算法系列之FFT快速卷积](http://www.cnblogs.com/5long/p/algorithms-on-cuda-fft-convolution.html)
+* [Convolution: understand the mathematics](https://www.gaussianwaves.com/2014/02/polynomials-convolution-and-toeplitz-matrices-connecting-the-dots/)
 
 
-* https://github.com/chrischoy/CUDA-FFT-Convolution
-
-* https://github.com/vdumoulin/conv_arithmetic
 
 # convolution types
 * [A Comprehensive Introduction to Different Types of Convolutions in Deep Learning](https://towardsdatascience.com/a-comprehensive-introduction-to-different-types-of-convolutions-in-deep-learning-669281e58215)
@@ -43,6 +37,15 @@
 
 * [黄教主的开源NVDLA，“核”爆还是“核”平？](http://36kr.com/p/5096377.html)
 
+# FFT
+
+* [The fastest convolutions in Theano with meta-optimization](https://benanne.github.io/2014/12/09/theano-metaopt.html)
+
+* [CUDA并行算法系列之FFT快速卷积](http://www.cnblogs.com/5long/p/algorithms-on-cuda-fft-convolution.html)
+
+* https://github.com/chrischoy/CUDA-FFT-Convolution
+
+* https://github.com/vdumoulin/conv_arithmetic
 
 # Paper
 ## Communication Lower Bound in Convolution Accelerators
