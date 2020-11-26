@@ -654,6 +654,16 @@ b = np.genfromtxt(io.BytesIO(data.encode()), names = names, delimiter = ",", con
 * https://matplotlib.org/3.1.0/api/_as_gen/matplotlib.pyplot.xcorr.html
 * [Plot correlation matrix using pandas](https://stackoverflow.com/questions/29432629/plot-correlation-matrix-using-pandas)
 
+## print numpy array
+
+* [How to print the full NumPy array, without truncation?](https://stackoverflow.com/questions/1987694/how-to-print-the-full-numpy-array-without-truncation)
+
+```
+import sys
+import numpy
+numpy.set_printoptions(threshold=sys.maxsize)
+```
+
 # Matplot
 * [Pyplot tutorial](http://matplotlib.org/users/pyplot_tutorial.html)
 * https://matplotlib.org/api/pyplot_api.html
