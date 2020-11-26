@@ -658,11 +658,19 @@ b = np.genfromtxt(io.BytesIO(data.encode()), names = names, delimiter = ",", con
 
 * [How to print the full NumPy array, without truncation?](https://stackoverflow.com/questions/1987694/how-to-print-the-full-numpy-array-without-truncation)
 
-```
+```python
 import sys
 import numpy
 numpy.set_printoptions(threshold=sys.maxsize)
 ```
+
+* [Print an integer array as hexadecimal numbers](https://stackoverflow.com/questions/9448029/print-an-integer-array-as-hexadecimal-numbers)
+
+```python
+import numpy as np
+np.set_printoptions(formatter={'int':hex})
+```
+
 
 # Matplot
 * [Pyplot tutorial](http://matplotlib.org/users/pyplot_tutorial.html)
