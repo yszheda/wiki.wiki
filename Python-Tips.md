@@ -671,6 +671,12 @@ import numpy as np
 np.set_printoptions(formatter={'int':hex})
 ```
 
+* [How to set max output width in numpy?](https://stackoverflow.com/questions/37149933/how-to-set-max-output-width-in-numpy)
+
+```python
+import numpy as np
+np.set_printoptions(edgeitems=3)
+```
 
 # Matplot
 * [Pyplot tutorial](http://matplotlib.org/users/pyplot_tutorial.html)
