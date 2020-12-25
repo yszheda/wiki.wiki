@@ -285,8 +285,7 @@ info all-registers
 ### PMU
 
 * [How to Use Performance Monitor Unit(PMU) of 64-bit ARMv8-A in Linux](http://zhiyisun.github.io/2016/03/02/How-to-Use-Performance-Monitor-Unit-(PMU)-of-64-bit-ARMv8-A-in-Linux.html)
-
-
+* [ARMv8-A PMU Worksheet](https://docs.google.com/spreadsheets/d/1vvCls006UOz_VdgnBP624E_FY63JKwwwdbzLB16a2Bc/edit#gid=0)
 
 
 # ASIMD
