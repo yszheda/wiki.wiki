@@ -28,6 +28,17 @@ select-layout even-horizontal
 
 * [Tmux - dynamically split vertically and horizontally based on # of commands?](https://superuser.com/questions/686600/tmux-dynamically-split-vertically-and-horizontally-based-on-of-commands)
 
+# Detach other users
+
+* [How do I disconnect all other users in tmux?](https://stackoverflow.com/questions/22138211/how-do-i-disconnect-all-other-users-in-tmux)
+
+```
+<prefix> D
+```
+
+```
+tmux a -dt <session-name>
+```
 
 # Trouble shooting
 ## protocol version mismatch
