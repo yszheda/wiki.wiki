@@ -8,10 +8,16 @@
 * [An Introduction to Modern CMake](https://cliutils.gitlab.io/modern-cmake/)
 
 # compiler
+
+* [How to specify a compiler in CMake?](https://stackoverflow.com/questions/45933732/how-to-specify-a-compiler-in-cmake)
+* [How do you set CMAKE_C_COMPILER and CMAKE_CXX_COMPILER for building Assimp for iOS?](https://stackoverflow.com/questions/11588855/how-do-you-set-cmake-c-compiler-and-cmake-cxx-compiler-for-building-assimp-for-i)
+* [How to find compiler path automatically in cmake?](https://stackoverflow.com/questions/56230175/how-to-find-compiler-path-automatically-in-cmake)
+
 ```
 set(CMAKE_C_COMPILER "gcc")
 set(CMAKE_CXX_COMPILER "g++")
 ```
+
 * [How can I make CMake use GCC instead of Clang on Mac OS X?](https://stackoverflow.com/questions/24380456/how-can-i-make-cmake-use-gcc-instead-of-clang-on-mac-os-x)
 
 指定从某一路径中寻找toolchain
@@ -34,8 +40,17 @@ find_program(CMAKE_AR NAMES ${GNU_MACHINE}-ar)
 
 # linker
 
+* [CMake: use a custom linker](https://stackoverflow.com/questions/1867745/cmake-use-a-custom-linker)
+
 ## `add_link_options`
 * [How to add linker flag for libraries with CMake?](https://stackoverflow.com/questions/24532853/how-to-add-linker-flag-for-libraries-with-cmake)
+
+## skip linking
+* [cmake: how to define target without linking (compilation only)](https://stackoverflow.com/questions/29634101/cmake-how-to-define-target-without-linking-compilation-only)
+
+```
+add_library(dummy OBJECT <source files>)
+```
 
 
 # C++ standard
@@ -81,6 +96,11 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 ## `INTERFACE_INCLUDE_DIRECTORIES`
 * https://cmake.org/cmake/help/v3.2/prop_tgt/INTERFACE_INCLUDE_DIRECTORIES.html
+
+# `target_compile_definitions`
+* https://cmake.org/cmake/help/latest/command/target_compile_definitions.html
+* [cmake的四个命令:add_compile_options、add_definitions、target_compile_definitions、build_command](https://www.cnblogs.com/the-capricornus/p/4766331.html)
+
 
 # `CMAKE_CURRENT_LIST_DIR` `CMAKE_CURRENT_SOURCE_DIR`
 * [Difference between CMAKE_CURRENT_SOURCE_DIR and CMAKE_CURRENT_LIST_DIR](https://stackoverflow.com/questions/15662497/difference-between-cmake-current-source-dir-and-cmake-current-list-dir)
@@ -433,4 +453,18 @@ CMake Error at CMakeLists.txt: (target_link_libraries):
   The plain signature for target_link_libraries has already been used with
   the target "".  All uses of target_link_libraries with
   a target must be either all-keyword or all-plain.
+```
+
+## CMakeTestCCompiler
+
+```
+CMake Error at /arm/tools/gnu/cmake/3.14.3/share/cmake-3.14/Modules/CMakeTestCCompiler.cmake:60 (message):                                                    
+  The C compiler
+  is not able to compile a simple test program.
+```
+
+* [Can I skip cmake compiler tests or avoid “error: unrecognized option '-rdynamic'”](https://stackoverflow.com/questions/10599038/can-i-skip-cmake-compiler-tests-or-avoid-error-unrecognized-option-rdynamic)
+
+```
+set(CMAKE_C_COMPILER_WORKS 1)
 ```
