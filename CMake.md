@@ -101,6 +101,9 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 * https://cmake.org/cmake/help/latest/command/target_compile_definitions.html
 * [cmake的四个命令:add_compile_options、add_definitions、target_compile_definitions、build_command](https://www.cnblogs.com/the-capricornus/p/4766331.html)
 
+# Public VS Private VS Interface
+* [cmake：target_** 中的 PUBLIC，PRIVATE，INTERFACE](https://zhuanlan.zhihu.com/p/82244559)
+* [CMake: Public VS Private VS Interface](https://leimao.github.io/blog/CMake-Public-Private-Interface/)
 
 # `CMAKE_CURRENT_LIST_DIR` `CMAKE_CURRENT_SOURCE_DIR`
 * [Difference between CMAKE_CURRENT_SOURCE_DIR and CMAKE_CURRENT_LIST_DIR](https://stackoverflow.com/questions/15662497/difference-between-cmake-current-source-dir-and-cmake-current-list-dir)
@@ -411,6 +414,9 @@ project(XXX LANGUAGES NONE)
 ```
 
 * https://github.com/conan-io/conan/pull/4276
+
+# function
+* [CMake Functions and Macros](https://asitdhal.medium.com/cmake-functions-and-macros-22293041519f)
 
 # Trouble shooting
 ## Link static library
