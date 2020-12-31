@@ -160,6 +160,8 @@ install(
 
 * [CMake: escaping symbols inside a variable, in regular expressions](https://stackoverflow.com/questions/13569660/cmake-escaping-symbols-inside-a-variable-in-regular-expressions)
 
+* [cmake string token inclusion check](https://stackoverflow.com/questions/28532444/cmake-string-token-inclusion-check)
+
 # `get_filename_component`
 
 * https://cmake.org/cmake/help/v3.14/command/get_filename_component.html
