@@ -154,6 +154,9 @@ install(
 * [Naming convention for components and namespaces in cmake](https://stackoverflow.com/questions/48524359/naming-convention-for-components-and-namespaces-in-cmake)
 * [Cmake: Exporting subproject targets to main project](https://stackoverflow.com/questions/36037841/cmake-exporting-subproject-targets-to-main-project)
 
+# string
+
+* https://cmake.org/cmake/help/v3.7/command/string.html
 
 # regex
 * escape `.` by `\\.`
