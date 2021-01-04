@@ -162,6 +162,11 @@ install(
 
 * https://cmake.org/cmake/help/v3.7/command/string.html
 
+# `STREQUAL`
+* [CMake compare to empty string with STREQUAL failed](https://stackoverflow.com/questions/19982340/cmake-compare-to-empty-string-with-strequal-failed?lq=1)
+* [CMAKE string comparison fails](https://stackoverflow.com/questions/36087987/cmake-string-comparison-fails)
+* [If value not equal in cmake 2.8](https://stackoverflow.com/questions/11741325/if-value-not-equal-in-cmake-2-8)
+
 # regex
 * escape `.` by `\\.`
 
