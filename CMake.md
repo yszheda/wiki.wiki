@@ -176,7 +176,7 @@ install(
 
 # `get_filename_component`
 
-* https://cmake.org/cmake/help/v3.14/command/get_filename_component.html
+* https://cmake.org/cmake/help/latest/command/get_filename_component.html
 * https://gist.github.com/abravalheri/11214134
 * [Get target filename without extension with CMake](https://stackoverflow.com/questions/32676291/get-target-filename-without-extension-with-cmake)
 
@@ -423,6 +423,13 @@ project(XXX LANGUAGES NONE)
 
 # function
 * [CMake Functions and Macros](https://asitdhal.medium.com/cmake-functions-and-macros-22293041519f)
+## global var
+* [How to set the global variable in a function for cmake?](https://stackoverflow.com/questions/10031953/how-to-set-the-global-variable-in-a-function-for-cmake)
+
+```
+set_property(GLOBAL PROPERTY source_list_property "${source_list}")
+get_property(source_list GLOBAL PROPERTY source_list_property)
+```
 
 # Trouble shooting
 ## Link static library
