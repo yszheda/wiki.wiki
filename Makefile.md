@@ -28,3 +28,11 @@ $(info    VAR is $(VAR))
 * [Makefiles - ar: *.a: No such file or directory… but there is… it's right there](https://stackoverflow.com/questions/21446206/makefiles-ar-a-no-such-file-or-directory-but-there-is-its-right-th)
 * [How to make a Makefile for a program for assembly Language?](https://stackoverflow.com/questions/18652832/how-to-make-a-makefile-for-a-program-for-assembly-language)
 * [Makefile for building ASM/C project](https://codereview.stackexchange.com/questions/156479/makefile-for-building-asm-c-project)
+
+# GNU Make Parallelization
+* [Is it possible to make -jN dynamic based on CPU load?](https://unix.stackexchange.com/questions/558453/is-it-possible-to-make-jn-dynamic-based-on-cpu-load)
+* [How to determine the maximum number to pass to make -j option?](https://unix.stackexchange.com/questions/208568/how-to-determine-the-maximum-number-to-pass-to-make-j-option)
+* [How to speed up compilation time in linux](https://stackoverflow.com/questions/17743547/how-to-speed-up-compilation-time-in-linux/17749621#17749621)
+* [How to use GNU make --max-load on a multicore Linux machine?](https://stackoverflow.com/questions/13909355/how-to-use-gnu-make-max-load-on-a-multicore-linux-machine)
+* [How to determine a good value for --load-average using gnu Make?](https://stackoverflow.com/questions/3413384/how-to-determine-a-good-value-for-load-average-using-gnu-make)
+* [The Pitfalls and Benefits of GNU Make Parallelization](https://www.cmcrossroads.com/article/pitfalls-and-benefits-gnu-make-parallelization?__cf_chl_captcha_tk__=2612bb538da28a96ddf7573f78c04d39d4b5c656-1609901734-0-AaD35ItAcKKiPKg4iSUfJYCVqFEKjWHz8ueR5QOXPHTU6GlwehI3KXUzKd3SGFHi_5pmYZac3jJLYburnom8yf8uuIzUDLVoqIHUJGlF3oBa0QVL2SfemM6ppQQaj3uES3xUoXEYY3BUz8HbSu77Ill1K-l-puXgxaXU-PvdBpXOk9ZZ785fp4o53-KBUA8XL5L60Zf3NNYD7rLhrOQhuC2u2r_ouvjWPLg-iw5yg8DXJKeUQsAS4TF6r4tunS-L19VJCxcf8TzkuVOj_Bk8hw8DmLgqARgFgDD9nXEqVwtGBaREPYz6DTCBpF6HFMsJkQVR_cILLQeR8XDRRFbz-3cnlecDHyZolUbfN0O-4byPTYYpuuQVjjtg2Y7Cz1odc8wMpaq927scjWKzvjZYRWhQMW8xdWgY6gsrARBwBWIg4Oq5aaPE4lMXX1zNNx2ZEtfQ5Wxqz9uGhSFoJMCpfKcjT0cueXLn2t0xOXVCeutFV9aEXXmEApYdfH4voXqK0IEcjKirzth5Nw9wGFy9-OPD2N6iA1fKF8o9c_CZYmFSSvbQ5CbYBMCUWYOzlnAx7pCZ6gSa5uk7D8TxZtNAn7Q)
