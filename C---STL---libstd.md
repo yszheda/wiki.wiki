@@ -235,10 +235,12 @@ m.str(std::string());
 * [creating an std::array with size calculated during run time](https://stackoverflow.com/questions/26535139/creating-an-stdarray-with-size-calculated-during-run-time)
 ### Pass reference to `std::array`
 * https://stackoverflow.com/questions/17156282/passing-a-stdarray-of-unknown-size-to-a-function
-## initialize
+### initialize
 * [Why can't simple initialize (with braces) 2D std::array? [duplicate]](https://stackoverflow.com/questions/12844475/why-cant-simple-initialize-with-braces-2d-stdarray)
 * [Initializer-list for initializing 2D std::array member](https://stackoverflow.com/questions/19756652/initializer-list-for-initializing-2d-stdarray-member)
 * [Initializer list on two dimensional std::array](https://stackoverflow.com/questions/21944003/initializer-list-on-two-dimensional-stdarray)
+### `std::array` of class without default ctor
+* [Class with std::array of objects without default constructors](https://stackoverflow.com/questions/38255040/class-with-stdarray-of-objects-without-default-constructors)
 
 ## `std::dynarray` `valarray`
 * [std::dynarray vs std::vector](https://stackoverflow.com/questions/19111028/stddynarray-vs-stdvector)
