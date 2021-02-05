@@ -371,6 +371,12 @@ diff <(ls old) <(ls new)
 diff -y <(xxd foo1.bin) <(xxd foo2.bin)
 ```
 
+# `xxd` / `hexdump`
+
+* https://www.man7.org/linux/man-pages/man1/hexdump.1.html
+* [hexdump vs xxd format difference](https://superuser.com/questions/315120/hexdump-vs-xxd-format-difference)
+* [Hexdump reverse command](https://stackoverflow.com/questions/43724144/hexdump-reverse-command/52834021#52834021)
+
 # `$IFS`
 * [BASH Shell: For Loop File Names With Spaces](https://www.cyberciti.biz/tips/handling-filenames-with-spaces-in-bash.html)
 
