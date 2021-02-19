@@ -52,6 +52,13 @@ Alt + Backspace
 * http://stackoverflow.com/questions/27161454/silver-searcher-how-to-return-filename-without-path
 * http://stackoverflow.com/questions/18713316/search-for-files-file-names-using-silver-searcher
 
+## search in a given file type
+* [How do I use ag to look for text in files with certain extensions?](https://unix.stackexchange.com/questions/343570/how-do-i-use-ag-to-look-for-text-in-files-with-certain-extensions)
+
+```
+   -G --file-search-regex PATTERN
+          Only search files whose names match PATTERN.
+```
 
 ## surrounding lines
 * [grep a file, but show several surrounding lines?](https://stackoverflow.com/questions/9081/grep-a-file-but-show-several-surrounding-lines)
