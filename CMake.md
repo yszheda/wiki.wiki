@@ -446,7 +446,9 @@ project(XXX LANGUAGES NONE)
 * https://github.com/conan-io/conan/pull/4276
 
 # function
+* https://cmake.org/cmake/help/latest/command/function.html
 * [CMake Functions and Macros](https://asitdhal.medium.com/cmake-functions-and-macros-22293041519f)
+
 ## global var
 * [How to set the global variable in a function for cmake?](https://stackoverflow.com/questions/10031953/how-to-set-the-global-variable-in-a-function-for-cmake)
 
@@ -454,6 +456,14 @@ project(XXX LANGUAGES NONE)
 set_property(GLOBAL PROPERTY source_list_property "${source_list}")
 get_property(source_list GLOBAL PROPERTY source_list_property)
 ```
+
+## cmake_parse_arguments
+* https://cmake.org/cmake/help/latest/command/cmake_parse_arguments.html
+* [cmake学习之- cmake_parse_arguments](https://www.cnblogs.com/gaox97329498/p/10991449.html)
+* [More Modern CMake - Functions in CMake](https://hsf-training.github.io/hsf-training-cmake-webpage/11-functions/index.html)
+* [Calling a CMake function: number of arguments](https://stackoverflow.com/questions/57415761/calling-a-cmake-function-number-of-arguments)
+* [CMake macro : how to iterate over arguments](https://stackoverflow.com/questions/42682912/cmake-macro-how-to-iterate-over-arguments)
+* [cmake_parse_arguments storing empty strings](https://stackoverflow.com/questions/58105230/cmake-parse-arguments-storing-empty-strings)
 
 # Trouble shooting
 ## Link static library
