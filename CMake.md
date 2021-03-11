@@ -526,3 +526,13 @@ CMake Error at /arm/tools/gnu/cmake/3.14.3/share/cmake-3.14/Modules/CMakeTestCCo
 ```
 set(CMAKE_C_COMPILER_WORKS 1)
 ```
+
+## `add_executable` Cannot find source file
+
+* [Cmake can't find source files where they exists](https://stackoverflow.com/questions/42953465/cmake-cant-find-source-files-where-they-exists)
+* [When should I quote CMake variables?](https://stackoverflow.com/questions/35847655/when-should-i-quote-cmake-variables)
+
+* `set(_my_text "A B C")` with `message("${_my_text}")` would give A B C
+* `set(_my_list A B C)` with `message("${_my_list}")` would give A;B;C
+* `set(_my_list "A" "B" "C")` with `message("${_my_list}")` would give A;B;C
+* `set(_my_list "A" "B" "C")` with `message(${_my_list})` would give ABC
