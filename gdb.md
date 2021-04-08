@@ -242,3 +242,11 @@ unset PYTHONPATH
 ## Warning: couldn't activate thread debugging using libthread_db: Cannot find new threads: generic error
 * [設置被調試程序的環境變量](https://www.cntofu.com/book/46/100_gdb_tips/set-program-env.md)
 * [gdb: Cannot find new threads: generic error after system update](https://stackoverflow.com/questions/10840621/gdb-cannot-find-new-threads-generic-error-after-system-update)
+
+## Could not find operator[]
+
+* [gdb Could not find operator[]](https://stackoverflow.com/questions/24130093/gdb-could-not-find-operator)
+
+```
+print *(x._M_impl._M_start+0)
+```
