@@ -132,6 +132,8 @@ IMPORTANT!
 # `__PRETTY_FUNCTION__`
 * [What's the difference between __PRETTY_FUNCTION__, __FUNCTION__, __func__?](https://stackoverflow.com/questions/4384765/whats-the-difference-between-pretty-function-function-func)
 
+# GCC Inline Assembly
+* https://gcc.gnu.org/onlinedocs/gcc/Extended-Asm.html
 
 # Trouble-shooting
 ## cstdlib : fatal error: stdlib.h: No such file or directory
