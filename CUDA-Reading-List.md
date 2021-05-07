@@ -86,6 +86,10 @@ _To avoid race conditions, memory which can be read by the child should not be w
 * [Fung et al., “Dynamic Warp Formation and Scheduling for Efficient GPU Control Flow”, MICRO 2007.](https://safari.ethz.ch/architecture/fall2020/lib/exe/fetch.php?media=30470407.pdf)
 * [Narasiman et al., “Improving GPU Performance via Large Warps and Two-Level Warp Scheduling”, MICRO 2011]()
 
+# Reduce Shared Memory Bank Conflict
+* Randomized mapping: [Rau, “Pseudo-randomly interleaved memory,” ISCA 1991]()
+* Hash functions: V.d.Braak+, “Configurable XOR Hash Functions for Banked Scratchpad Memories in GPUs,” IEEE TC, 2016
+
 
 # C++11
 * https://devblogs.nvidia.com/parallelforall/tag/c11/
