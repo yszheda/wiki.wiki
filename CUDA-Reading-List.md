@@ -84,6 +84,10 @@ _To avoid race conditions, memory which can be read by the child should not be w
 
 # Warp
 * [Fung et al., “Dynamic Warp Formation and Scheduling for Efficient GPU Control Flow”, MICRO 2007.](https://safari.ethz.ch/architecture/fall2020/lib/exe/fetch.php?media=30470407.pdf)
+
+
+
+
 * [Narasiman et al., “Improving GPU Performance via Large Warps and Two-Level Warp Scheduling”, MICRO 2011]()
 
 # Reduce Shared Memory Bank Conflict
