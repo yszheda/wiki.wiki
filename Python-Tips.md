@@ -502,6 +502,9 @@ tree.write('xmltree.xml')
 * http://programmers.stackexchange.com/questions/182093/why-store-a-function-inside-a-python-dictionary
 * http://stackoverflow.com/questions/279237/import-a-module-from-a-relative-path
 
+### TypeError: module.__init__() takes at most 2 arguments (3 given)
+* [TypeError: module.__init__() takes at most 2 arguments (3 given)](https://stackoverflow.com/questions/14583761/typeerror-module-init-takes-at-most-2-arguments-3-given)
+
 # pyc #
 * http://gmingzhe.blog.51cto.com/810664/163444
 * http://stackoverflow.com/questions/2998215/if-python-is-interpreted-what-are-pyc-files/2998544
