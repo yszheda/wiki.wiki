@@ -78,12 +78,23 @@ grep -C 3 foo README.txt
 * http://snailwarrior.blog.51cto.com/680306/154704
 * http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_10_02.html
 * http://wiki.bash-hackers.org/syntax/arrays
-## associative array ##
+## associative array / hashtable ##
 * http://www.artificialworlds.net/blog/2012/10/17/bash-associative-array-examples/
 * http://unix.stackexchange.com/questions/91943/is-there-a-way-to-list-all-indexes-ids-keys-on-a-bash-associative-array-vari
 * http://linuxpoison.blogspot.sg/2012/07/bash-script-create-use-associative.html
 * http://stackoverflow.com/questions/3112687/how-to-iterate-over-associative-array-in-bash
 * http://stackoverflow.com/questions/13648410/how-can-i-get-unique-values-from-an-array-in-linux-bash
+
+* [How to define hash tables in Bash?](https://stackoverflow.com/questions/1494178/how-to-define-hash-tables-in-bash)
+
+```
+# Bash 4
+animals=( ["moo"]="cow" ["woof"]="dog")
+# animals['key']='value' to set value
+# "${animals[@]}" to expand the values
+# "${!animals[@]}" (notice the !) to expand the keys
+```
+
 ## has element ##
 * http://stackoverflow.com/questions/14366390/bash-if-condition-check-if-element-is-present-in-array
 * http://stackoverflow.com/questions/3685970/check-if-an-array-contains-a-value
