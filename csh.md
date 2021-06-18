@@ -1,0 +1,39 @@
+# loop
+* [Unix: csh Shell Loop Example](https://www.cyberciti.biz/faq/csh-shell-scripting-loop-example/)
+
+* [loop over directories in cshell](https://stackoverflow.com/questions/48255688/loop-over-directories-in-cshell)
+
+```
+#!/bin/csh
+set z="/a/b/c/"
+foreach i (`ls -d $z`)
+ echo $i
+end
+```
+
+# string
+## extract chars
+* [Get first character of a string SHELL](https://stackoverflow.com/questions/27791251/get-first-character-of-a-string-shell)
+
+## upper case / lower case
+
+* [[Solved] Change Upper case to Lower case in C shell](https://www.unix.com/shell-programming-and-scripting/147780-solved-change-upper-case-lower-case-c-shell.html)
+
+```
+set ac `echo $AC | tr "[:upper:]" "[:lower:]"`
+```
+
+# file
+## absolute path
+
+* [How to retrieve absolute path given relative](https://stackoverflow.com/questions/4175264/how-to-retrieve-absolute-path-given-relative)
+
+```
+readlink -f relative_file_name
+```
+
+* [Converting relative path into absolute path?](https://stackoverflow.com/questions/4045253/converting-relative-path-into-absolute-path)
+
+```
+ABS_PATH=`cd "$1"; pwd`
+```
