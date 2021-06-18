@@ -219,6 +219,15 @@ export PATH=`echo $PATH | sed 's/:/\n/g' | grep -v ros | paste -sd ":" -`
 * http://stackoverflow.com/questions/3320416/how-to-extract-a-value-from-a-string-using-regex-and-a-shell
 * http://stackoverflow.com/questions/20237966/extract-substring-using-regex-shell
 * http://unix.stackexchange.com/questions/193223/regular-expression-to-extract-information-in-shell-script
+
+* [How to extract the first two characters of a string in shell scripting?](https://stackoverflow.com/questions/1405611/how-to-extract-the-first-two-characters-of-a-string-in-shell-scripting)
+
+```
+$ long="USCAGol.blah.blah.blah"
+$ short="${long:0:2}" ; echo "${short}"
+US
+```
+
 ## occurrences ##
 * http://stackoverflow.com/questions/16679369/count-occurrences-of-char-in-string-using-bash
 * http://stackoverflow.com/questions/8629410/unix-count-occurrences-of-character-per-line-field
