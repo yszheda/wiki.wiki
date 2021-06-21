@@ -37,3 +37,11 @@ readlink -f relative_file_name
 ```
 ABS_PATH=`cd "$1"; pwd`
 ```
+
+# IO redirect
+* [Redirect stderr to stdout in C shell](https://stackoverflow.com/questions/13720246/redirect-stderr-to-stdout-in-c-shell)
+
+```
+# redirect both standard output and error to a file with:
+xxx >& filename
+```
