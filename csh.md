@@ -1,3 +1,5 @@
+* https://www.cs.uleth.ca/~holzmann/C/shells/csh_avoidit.html
+
 # loop
 * [Unix: csh Shell Loop Example](https://www.cyberciti.biz/faq/csh-shell-scripting-loop-example/)
 
