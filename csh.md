@@ -45,3 +45,23 @@ ABS_PATH=`cd "$1"; pwd`
 # redirect both standard output and error to a file with:
 xxx >& filename
 ```
+
+# if
+* [Shell script to search for a pattern in a file using if else](https://askubuntu.com/questions/1069789/shell-script-to-search-for-a-pattern-in-a-file-using-if-else)
+
+```
+if ( { grep -q 'Pattern' file } ) then
+  echo "Pattern found"
+else
+  echo "Pattern not found"
+endif
+```
+
+```
+grep -q 'Pattern' file
+if ( $status == 0 ) then
+  echo "Pattern found"
+else
+  echo "Pattern not found"
+endif
+```
