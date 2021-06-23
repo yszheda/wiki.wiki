@@ -67,3 +67,10 @@ else
   echo "Pattern not found"
 endif
 ```
+
+# `PATH`
+* [set path in tcsh](https://sites.google.com/site/xiangyangsite/home/technical-tips/linux-unix/common-tips/set-path-in-tcsh)
+
+```
+set path = ($path /usr/local/bin)
+```
