@@ -74,3 +74,15 @@ endif
 ```
 set path = ($path /usr/local/bin)
 ```
+
+# `history`
+* [How do I set an unlimited size to the history file for tcsh?](https://unix.stackexchange.com/questions/20982/how-do-i-set-an-unlimited-size-to-the-history-file-for-tcsh)
+
+```
+set history = 2000          # History remembered is 2000
+set savehist = (2000 merge) # Save and merge with existing saved 
+set histfile = ~/.tcsh_history
+ ...in .tcshrc and this line... 
+history -S
+ ...in .logout solved the problem. 
+```
