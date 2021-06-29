@@ -49,3 +49,7 @@ Ask Question](https://stackoverflow.com/questions/24070400/boostthread-and-stdth
 * [general boost asio stream reads question](https://stackoverflow.com/questions/1990645/general-boost-asio-stream-reads-question)
 
 * [Asio实现浅析](https://zhuanlan.zhihu.com/p/55503053)
+
+# `intrusive_ptr`
+* https://www.boost.org/doc/libs/1_60_0/libs/smart_ptr/intrusive_ptr.html
+* [intrusive_ptr in c++11](https://stackoverflow.com/questions/13912286/intrusive-ptr-in-c11)
