@@ -23,6 +23,10 @@
 (gdb) p ('MyScope::MyClass'*) ptr;
 ```
 
+# watch point
+* [Is it possible to set a gdb watchpoint programmatically?](https://stackoverflow.com/questions/8941711/is-it-possible-to-set-a-gdb-watchpoint-programmatically)
+* [Debugging in AMD64 64-bit Mode in Theory](http://x86asm.net/articles/debugging-in-amd64-64-bit-mode-in-theory/)
+
 # catch exception
 
 * https://sourceware.org/gdb/onlinedocs/gdb/Set-Catchpoints.html
