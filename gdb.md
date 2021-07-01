@@ -143,6 +143,9 @@ max mmap bytes   =          0
 * [Inspecting standard container (std::map) contents with gdb](https://stackoverflow.com/questions/427589/inspecting-standard-container-stdmap-contents-with-gdb)
 * [How to pretty-print STL containers in GDB?](https://stackoverflow.com/questions/11606048/how-to-pretty-print-stl-containers-in-gdb)
 
+## smart pointer
+* [How to debug C++11 code with unique_ptr in DDD (or gdb)?](https://stackoverflow.com/questions/22798601/how-to-debug-c11-code-with-unique-ptr-in-ddd-or-gdb)
+
 ## STL pretty-print config
 
 * http://www.yolinux.com/TUTORIALS/src/dbinit_stl_views-1.03.txt
