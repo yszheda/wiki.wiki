@@ -702,6 +702,12 @@ np.set_printoptions(edgeitems=3)
 * [如何实现 C/C++ 与 Python 的通信？](https://www.zhihu.com/question/23003213)
 * http://www.swig.org/
 
+## pybind11
+* https://pybind11.readthedocs.io/en/stable/classes.html
+* [PyBind - Overloaded functions](https://stackoverflow.com/questions/46388755/pybind-overloaded-functions)
+* [Pybind11 bind lvalue const function to python](https://stackoverflow.com/questions/68281433/pybind11-bind-lvalue-const-function-to-python)
+* [Overload class member function marked const](https://stackoverflow.com/questions/49652710/overload-class-member-function-marked-const)
+
 
 # Debug
 * https://wiki.python.org/moin/DebuggingWithGdb
