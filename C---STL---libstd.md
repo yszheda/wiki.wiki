@@ -377,6 +377,18 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 * https://stackoverflow.com/questions/7285952/efficiency-of-stdcopy-vs-memcpy
 * https://stackoverflow.com/questions/4707012/is-it-better-to-use-stdmemcpy-or-stdcopy-in-terms-to-performance
 
+# `std::memcmp`
+* https://en.cppreference.com/w/cpp/string/byte/memcmp
+* [How to check whether all bytes in a memory block are zero](https://stackoverflow.com/questions/6938219/how-to-check-whether-all-bytes-in-a-memory-block-are-zero)
+
+```
+static int memvcmp(void *memory, unsigned char val, unsigned int size)
+{
+    unsigned char *mm = (unsigned char*)memory;
+    return (*mm == val) && memcmp(mm, mm + 1, size - 1) == 0;
+}
+```
+
 # `std::for_each`
 * http://zh.cppreference.com/w/cpp/algorithm/for_each
 * [Advantages of std::for_each over for loop](https://stackoverflow.com/questions/2047414/advantages-of-stdfor-each-over-for-loop)
