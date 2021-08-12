@@ -103,6 +103,10 @@
 
 * [Optimizing Recurrent Neural Networks in cuDNN 5](https://developer.nvidia.com/blog/optimizing-recurrent-neural-networks-cudnn-5/)
 
+# LSTM
+* [Transformer模型详解（图解最完整版）](https://zhuanlan.zhihu.com/p/338817680)
+* [详解Transformer （Attention Is All You Need）](https://zhuanlan.zhihu.com/p/48508221)
+
 # Yolo v3
 
 * https://github.com/tanluren/yolov3-channel-and-layer-pruning
