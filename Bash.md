@@ -404,6 +404,13 @@ diff -y <(xxd foo1.bin) <(xxd foo2.bin)
 * [hexdump vs xxd format difference](https://superuser.com/questions/315120/hexdump-vs-xxd-format-difference)
 * [Hexdump reverse command](https://stackoverflow.com/questions/43724144/hexdump-reverse-command/52834021#52834021)
 
+* [Linux Bash: Fill a binary file with copies of the same byte string](http://zeroset.mnim.org/2014/01/09/linux-bash-fill-a-binary-file-with-copies-of-the-same-byte-string/)
+* [Write hexadecimal values to binary file with bash](https://unix.stackexchange.com/questions/377452/write-hexadecimal-values-to-binary-file-with-bash)
+
+```
+printf '01%.0s' {1..31616} | xxd -r -p - input0.bin
+```
+
 # `$IFS`
 * [BASH Shell: For Loop File Names With Spaces](https://www.cyberciti.biz/tips/handling-filenames-with-spaces-in-bash.html)
 
