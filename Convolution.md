@@ -39,6 +39,9 @@
 
 * [[DL]Winograd快速卷积算法](https://martin20150405.github.io/2019/11/13/dl-winograd-kuai-su-juan-ji-suan-fa)
 
+* https://github.com/chasingegg/Winconv
+
+
 # FFT
 
 * [The fastest convolutions in Theano with meta-optimization](https://benanne.github.io/2014/12/09/theano-metaopt.html)
