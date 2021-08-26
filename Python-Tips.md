@@ -713,6 +713,8 @@ np.set_printoptions(edgeitems=3)
 * https://wiki.python.org/moin/DebuggingWithGdb
 * https://devguide.python.org/gdb/
 
+## pdb
+
 * [Catching segfault with debugger in Python](https://stackoverflow.com/questions/28108851/catching-segfault-with-debugger-in-python)
 ```
 python -m pdb myscript.py
@@ -726,6 +728,10 @@ python -m pdb myscript.py
 
 * [Simpler way to put PDB breakpoints in Python code?](https://stackoverflow.com/questions/6980749/simpler-way-to-put-pdb-breakpoints-in-python-code)
 * [pdb: set a breakpoint on file which isn't in sys.path](https://stackoverflow.com/questions/46317180/pdb-set-a-breakpoint-on-file-which-isnt-in-sys-path)
+
+* [conditional breakpoint using pdb](https://stackoverflow.com/questions/25275410/conditional-breakpoint-using-pdb)
+* [Is it possible to skip breakpoints in pdb / ipdb?](https://stackoverflow.com/questions/39371646/is-it-possible-to-skip-breakpoints-in-pdb-ipdb)
+
 
 # Web
 ## download file
