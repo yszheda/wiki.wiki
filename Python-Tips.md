@@ -719,8 +719,13 @@ python -m pdb myscript.py
 ```
 * https://github.com/lmmx/devnotes/wiki/Debugging-Python-SegFault-with-gdb
 * https://docs.python.org/2.0/lib/module-pdb.html
+* [Python Debugging With Pdb](https://realpython.com/python-debugging-pdb/)
+* [Setting a breakpoint in Python](https://poweruser.blog/setting-a-breakpoint-in-python-438e23fe6b28)
 
 * [How can I get python stack trace information using GDB?](https://askubuntu.com/questions/175412/how-can-i-get-python-stack-trace-information-using-gdb)
+
+* [Simpler way to put PDB breakpoints in Python code?](https://stackoverflow.com/questions/6980749/simpler-way-to-put-pdb-breakpoints-in-python-code)
+* [pdb: set a breakpoint on file which isn't in sys.path](https://stackoverflow.com/questions/46317180/pdb-set-a-breakpoint-on-file-which-isnt-in-sys-path)
 
 # Web
 ## download file
