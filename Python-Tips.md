@@ -729,6 +729,11 @@ python -m pdb myscript.py
 * [Simpler way to put PDB breakpoints in Python code?](https://stackoverflow.com/questions/6980749/simpler-way-to-put-pdb-breakpoints-in-python-code)
 * [pdb: set a breakpoint on file which isn't in sys.path](https://stackoverflow.com/questions/46317180/pdb-set-a-breakpoint-on-file-which-isnt-in-sys-path)
 
+```
+(Pdb) import sys                                                                                                                                              
+(Pdb) sys.path.append('')
+```
+
 * [conditional breakpoint using pdb](https://stackoverflow.com/questions/25275410/conditional-breakpoint-using-pdb)
 * [Is it possible to skip breakpoints in pdb / ipdb?](https://stackoverflow.com/questions/39371646/is-it-possible-to-skip-breakpoints-in-pdb-ipdb)
 
