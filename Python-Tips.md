@@ -681,6 +681,18 @@ import numpy as np
 np.set_printoptions(edgeitems=3)
 ```
 
+## save / load
+* [numpy.fromfile](https://numpy.org/doc/stable/reference/generated/numpy.fromfile.html)
+
+```
+np.save(fname, x)
+np.load(fname + '.npy')
+```
+
+* [How to convert a binary file to a numpy file?](https://stackoverflow.com/questions/42156900/how-to-convert-a-binary-file-to-a-numpy-file)
+* [How do i save a numpy tensor to a file](https://stackoverflow.com/questions/64733224/how-do-i-save-a-numpy-tensor-to-a-file)
+
+
 # Matplot
 * [Pyplot tutorial](http://matplotlib.org/users/pyplot_tutorial.html)
 * https://matplotlib.org/api/pyplot_api.html
