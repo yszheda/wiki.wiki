@@ -389,6 +389,11 @@ cuda_add_executable(driver ${HELPER_O} ${DRIVER_O})
 * https://cmake.org/cmake/help/v2.8.10/cmake.html#prop_tgt%3aCOMPILE_DEFINITIONS
 * https://cmake.org/cmake/help/v2.8.10/cmake.html#command%3aset_target_properties
 
+* [Disable CMake auto add `lib` prefix when using `add_library`](https://coderwall.com/p/gtcfva/disable-cmake-auto-add-lib-prefix-when-using-add_library)
+
+```
+SET_TARGET_PROPERTIES(name PROPERTIES PREFIX "")
+```
 
 # `export`
 * [cmake simple config file example](https://stackoverflow.com/questions/49857596/cmake-simple-config-file-example)
