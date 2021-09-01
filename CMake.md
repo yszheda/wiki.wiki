@@ -536,3 +536,13 @@ set(CMAKE_C_COMPILER_WORKS 1)
 * `set(_my_list A B C)` with `message("${_my_list}")` would give A;B;C
 * `set(_my_list "A" "B" "C")` with `message("${_my_list}")` would give A;B;C
 * `set(_my_list "A" "B" "C")` with `message(${_my_list})` would give ABC
+
+## CMake Error: Cannot determine link language for target
+* [CMake unable to determine linker language with C++](https://stackoverflow.com/questions/11801186/cmake-unable-to-determine-linker-language-with-c)
+* [How do I add objects with a custom extension to a cmake library?](https://stackoverflow.com/questions/25935811/how-do-i-add-objects-with-a-custom-extension-to-a-cmake-library)
+* [CMake Error: CMake can not determine linker language for target: myapp](https://stackoverflow.com/questions/31130612/cmake-error-cmake-can-not-determine-linker-language-for-target-myapp)
+* [How to add in a CMake project a global file extension (*.pde) to GCC which is treated like C++ code](https://stackoverflow.com/questions/30556429/how-to-add-in-a-cmake-project-a-global-file-extension-pde-to-gcc-which-is-tr)
+
+```
+set_source_files_properties(${SOURCE} PROPERTIES LANGUAGE CXX)
+```
