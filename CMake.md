@@ -385,6 +385,12 @@ cuda_add_executable(driver ${HELPER_O} ${DRIVER_O})
 # `find_library`
 * [cmake - find_library - custom library location](https://stackoverflow.com/questions/12075371/cmake-find-library-custom-library-location)
 
+# `set_source_files_properties`
+## `OBJECT_OUTPUTS`
+* https://cmake.org/cmake/help/v3.3/prop_sf/OBJECT_OUTPUTS.html
+* [Different compile flags for same file in different targets](https://stackoverflow.com/questions/6665887/different-compile-flags-for-same-file-in-different-targets)
+* [Creating multiple objects from a single source file using cmake](https://stackoverflow.com/questions/57058329/creating-multiple-objects-from-a-single-source-file-using-cmake/57063927)
+
 # `set_target_properties`
 * https://cmake.org/cmake/help/v2.8.10/cmake.html#prop_tgt%3aCOMPILE_DEFINITIONS
 * https://cmake.org/cmake/help/v2.8.10/cmake.html#command%3aset_target_properties
