@@ -111,6 +111,11 @@ animals=( ["moo"]="cow" ["woof"]="dog")
 * http://unix.stackexchange.com/questions/1645/is-there-any-option-with-ls-command-that-i-see-only-the-directories
 * http://stackoverflow.com/questions/14352290/listing-only-directories-using-ls-in-bash-an-examination
 
+## numerical sort
+* [List files sorted numerically](https://unix.stackexchange.com/questions/33909/list-files-sorted-numerically)
+
+> `-v` — natural sort of (version) numbers within text
+
 # default var #
 * http://stackoverflow.com/questions/2013547/assigning-default-values-to-shell-variables-with-a-single-command-in-bash
 * http://www.cyberciti.biz/faq/bash-ksh-if-variable-is-not-defined-set-default-variable/
