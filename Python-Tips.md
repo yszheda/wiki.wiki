@@ -749,6 +749,24 @@ python -m pdb myscript.py
 * [conditional breakpoint using pdb](https://stackoverflow.com/questions/25275410/conditional-breakpoint-using-pdb)
 * [Is it possible to skip breakpoints in pdb / ipdb?](https://stackoverflow.com/questions/39371646/is-it-possible-to-skip-breakpoints-in-pdb-ipdb)
 
+* [PDB.run - restarting a pdb session](https://stackoverflow.com/questions/12783321/pdb-run-restarting-a-pdb-session)
+
+```
+(Pdb) restart
+```
+
+### frame
+
+```
+w(here)
+Print a stack trace, with the most recent frame at the bottom. An arrow indicates the current frame, which determines the context of most commands.
+
+d(own) [count]
+Move the current frame count (default one) levels down in the stack trace (to a newer frame).
+
+u(p) [count]
+Move the current frame count (default one) levels up in the stack trace (to an older frame).
+```
 
 # Web
 ## download file
