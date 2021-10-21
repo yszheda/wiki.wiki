@@ -755,6 +755,12 @@ python -m pdb myscript.py
 (Pdb) restart
 ```
 
+* [Is it possible to automatically break into the debugger when a exception is thrown?](https://stackoverflow.com/questions/18960242/is-it-possible-to-automatically-break-into-the-debugger-when-a-exception-is-thro)
+
+```
+import pdb; pdb.pm()
+```
+
 ### frame
 
 ```
