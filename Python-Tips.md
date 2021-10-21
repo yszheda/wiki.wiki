@@ -641,6 +641,13 @@ tree.write('xmltree.xml')
 * https://gist.github.com/attilaolah/1940208
 
 # Numpy
+
+* [How to identify numpy types in python?](https://stackoverflow.com/questions/12569452/how-to-identify-numpy-types-in-python)
+
+```
+isinstance(y, (np.ndarray, np.generic) )
+```
+
 * [python矩阵转换为一维数组](http://blog.csdn.net/lql0716/article/details/52595590)
 * [numpy教程：数组操作](http://blog.csdn.net/pipisorry/article/details/39496831)
 * [Python Numpy的数组array和矩阵matrix](http://blog.csdn.net/zhihaoma/article/details/51002742)
@@ -651,6 +658,12 @@ tree.write('xmltree.xml')
 convertfunc = lambda x: float(x.strip(b"%"))/100
 b = np.genfromtxt(io.BytesIO(data.encode()), names = names, delimiter = ",", converters = {1:convertfunc})
 ```
+
+
+## `numpy.vectorize`
+
+* [Most efficient way to map function over numpy array](https://stackoverflow.com/questions/35215161/most-efficient-way-to-map-function-over-numpy-array)
+* [Calling a lambda with a numpy array](https://stackoverflow.com/questions/42920602/calling-a-lambda-with-a-numpy-array)
 
 ## correlation
 * [Correlation in Python](https://benalexkeen.com/correlation-in-python/)
@@ -691,6 +704,28 @@ np.load(fname + '.npy')
 
 * [How to convert a binary file to a numpy file?](https://stackoverflow.com/questions/42156900/how-to-convert-a-binary-file-to-a-numpy-file)
 * [How do i save a numpy tensor to a file](https://stackoverflow.com/questions/64733224/how-do-i-save-a-numpy-tensor-to-a-file)
+
+## round
+
+**numpy.round is round half to even (IEEE 754)**
+
+* [Rounding to nearest int with numpy.rint() not consistent for .5](https://stackoverflow.com/questions/28617841/rounding-to-nearest-int-with-numpy-rint-not-consistent-for-5)
+* [Round number to nearest integer](https://stackoverflow.com/questions/31818050/round-number-to-nearest-integer)
+* [How to properly round-up half float numbers?](https://stackoverflow.com/questions/33019698/how-to-properly-round-up-half-float-numbers/33019948#33019948)
+* [Error "TypeError: type numpy.ndarray doesn't define __round__ method"](https://stackoverflow.com/questions/41319292/error-typeerror-type-numpy-ndarray-doesnt-define-round-method)
+* [Round number to nearest integer](https://stackoverflow.com/questions/31818050/round-number-to-nearest-integer)
+
+```
+import numpy as np
+
+def round_half_up(x):
+    round_lambda = lambda z: (int(z > 0) - int(z < 0)) * int(abs(z) + 0.5)
+    if isinstance(x, (np.ndarray, np.generic)):
+        return np.vectorize(round_lambda)(x)
+    else:
+        return round_lambda(x)
+```
+
 
 
 # Matplot
