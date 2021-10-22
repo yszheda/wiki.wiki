@@ -35,6 +35,13 @@
 
 * http://www.pixelbeat.org/settings/.vimrc
 
+# repeat last substitution
+* [How can I repeat last substitution and with the same flags](https://vi.stackexchange.com/questions/18106/how-can-i-repeat-last-substitution-and-with-the-same-flags)
+
+```
+:&&
+```
+
 # YouCompleteMe (YCM)
 ## YCM: python crash
 * https://github.com/Homebrew/legacy-homebrew/issues/13654
