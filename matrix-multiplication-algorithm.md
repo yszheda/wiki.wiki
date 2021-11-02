@@ -11,6 +11,10 @@
 * [BLAS-level CPU Performance in 100 Lines of C](https://cs.stanford.edu/people/shadjis/blas.html)
 * https://github.com/HazyResearch/blocking-tutorial
 
+# Optimization
+* https://github.com/flame/how-to-optimize-gemm/wiki
+
+* [通用矩阵乘（GEMM）优化算法](https://jackwish.net/2019/gemm-optimization.html)
 
 # BLAS
 * https://stackoverflow.com/questions/1303182/how-does-blas-get-such-extreme-performance
