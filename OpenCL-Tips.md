@@ -5,6 +5,8 @@
 * https://www.gitbook.com/book/chenxiaowei/heterogeneous-computing-with-opencl2-0/details
 * [机器学习的新捷径：通过 SYCL 在 GPU 上加速 C++](https://zhuanlan.zhihu.com/p/27383571)
 
+* [OpenCL 2.0 异构计算 [第三版] （Heterogeneous Computing with OpenCL 2.0）](https://www.bookstack.cn/books/Heterogeneous-Computing-with-OpenCL-2.0)
+
 # Install
 * [Getting Started with OpenCL on Android](http://arrayfire.com/getting-started-with-opencl-on-android/)
 * [OpenCL library no provided](https://github.com/arrayfire/androidcl/issues/1)
