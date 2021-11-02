@@ -13,6 +13,9 @@
 
 # Optimization
 * https://github.com/flame/how-to-optimize-gemm/wiki
+* [QNNPACK: Open source library for optimized mobile deep learning](https://engineering.fb.com/2018/10/29/ml-applications/qnnpack/)
+
+* [Tutorial: OpenCL SGEMM tuning for Kepler](https://cnugteren.github.io/tutorial/pages/page15.html)
 
 * [通用矩阵乘（GEMM）优化算法](https://jackwish.net/2019/gemm-optimization.html)
 
