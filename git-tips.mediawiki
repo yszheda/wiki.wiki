@@ -389,6 +389,10 @@ $ git read-tree
 $ git index-pack
 ```
 
+* Recover from `git reset`
+* * [https://stackoverflow.com/questions/5788037/recover-from-git-reset-hard Recover from git reset --hard?]
+
+
 * Move commits to another branch
 * * [https://stackoverflow.com/questions/1628563/move-the-most-recent-commits-to-a-new-branch-with-git Move the most recent commit(s) to a new branch with Git]
 ```
