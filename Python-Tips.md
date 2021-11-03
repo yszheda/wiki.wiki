@@ -762,6 +762,8 @@ def round_half_up(x):
 
 ## pdb
 
+* [Become a pdb power-user](https://medium.com/instamojo-matters/become-a-pdb-power-user-e3fc4e2774b2)
+
 * [Catching segfault with debugger in Python](https://stackoverflow.com/questions/28108851/catching-segfault-with-debugger-in-python)
 ```
 python -m pdb myscript.py
