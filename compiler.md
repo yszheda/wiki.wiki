@@ -1,3 +1,6 @@
+# Frontend Parser
+* [LL and LR Parsing Demystified](https://blog.reverberate.org/2013/07/ll-and-lr-parsing-demystified.html)
+
 # Optimization
 
 ## (N)RVO
