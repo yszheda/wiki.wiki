@@ -1,4 +1,5 @@
 * [What are the new features in C++17?](https://stackoverflow.com/questions/38060436/what-are-the-new-features-in-c17)
+* https://github.com/changkun/modern-cpp-tutorial
 
 # `std::any`
 * https://en.cppreference.com/w/cpp/utility/any
