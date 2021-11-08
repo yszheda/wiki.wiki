@@ -241,6 +241,25 @@ $ short="${long:0:2}" ; echo "${short}"
 US
 ```
 
+## PCRE
+* [古代简明魔法：bash](https://mp.weixin.qq.com/s/iveQMgSXJPytyqKo6_FGoQ)
+
+```bash
+echo 'time="2020-07-24 14:38:16" level=info msg="Networks: map[live:10.142.128.12]"' \
+| grep -Po "(?<=live:).*(?=])"
+
+# equivalent to:
+echo 'time="2020-07-24 14:38:16" level=info msg="Networks: map[live:10.142.128.12]"' \
+| grep -o "live:.*\]" \
+| cut -d':' -f 2 \
+| cut -d']' -f 1
+```
+
+* `(?=pattern)`: positive lookahead
+* `(?!pattern)`: negative lookahead
+* `(?<=)`: positive lookbehind
+* `(?!=)`: negative lookbehind
+
 ## occurrences ##
 * http://stackoverflow.com/questions/16679369/count-occurrences-of-char-in-string-using-bash
 * http://stackoverflow.com/questions/8629410/unix-count-occurrences-of-character-per-line-field
