@@ -1,12 +1,20 @@
 * http://tldp.org/LDP/Bash-Beginners-Guide/html/index.html
 * http://www.tldp.org/LDP/abs/html/special-chars.html
 
-# Tools
-* [ShellCheck – A Tool That Shows Warnings and Suggestions for Shell Scripts](https://www.tecmint.com/shellcheck-shell-script-code-analyzer-for-linux/)
-
 # Tip Docs
 * [Linux 中高效编写 Bash 脚本的 10 个技巧](https://zhuanlan.zhihu.com/p/27450075)
 * [关于 Linux 你可能不是非常了解的七件事](https://zhuanlan.zhihu.com/p/29896452)
+
+# Tools
+* [ShellCheck – A Tool That Shows Warnings and Suggestions for Shell Scripts](https://www.tecmint.com/shellcheck-shell-script-code-analyzer-for-linux/)
+
+# Debug Bash
+* `set -n` or `set -o noexec`: checks for syntax errors without actually running the script
+* `set -v` or `set -o verbose`: echoes each command before executing it.
+* `set -x` or `set -o xtrace`: echoes the result each command, but in an abbreviated manner.
+* `set -u` or `set -o nounset`: gives an unbound variable error message and aborts the script
+* `set -e` or `set -o errexit`: Abort script at first error, when a command exits with non-zero status (except in until or while loops, if-tests, list constructs)
+
 
 # key binding
 ## delete last word
