@@ -699,3 +699,8 @@ jle       top_of_loop
 #### 4.6.1 SIMD Optimizations and Microarchitectures
 > Recommendation: When targeting code generation for Intel Core Solo and Intel Core Duo processors, favor instructions consisting of two μ ops over those with more than two μ ops.
 > Recommendation: With the proliferation of 128-bit SIMD hardware in Intel Core microarchitecture and Enhanced Intel Core microarchitecture, integer SIMD code written using MMX instructions should consider more efficient implementations using 128-bit SIMD instructions.
+
+------
+
+# RISC-V
+* [SIMD Instructions Considered Harmful](https://www.sigarch.org/simd-instructions-considered-harmful/)
