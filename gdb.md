@@ -197,6 +197,18 @@ Done logging to gdb.txt
 (gdb) set trace-commands on
 ```
 
+# user-defined commands
+
+* [Multiple commands in gdb separated by some sort of delimiter ';'?](https://stackoverflow.com/questions/1262639/multiple-commands-in-gdb-separated-by-some-sort-of-delimiter)
+
+```
+(gdb) define fn
+> finish
+> next
+> end
+```
+
+
 # print
 * [Print multiple variables with one command in GDB](https://stackoverflow.com/questions/1882857/print-multiple-variables-with-one-command-in-gdb)
 
@@ -265,3 +277,8 @@ print *(x._M_impl._M_start+0)
 ```
 break x:20 if strcmp(y, "hello") == 0
 ```
+
+## call function containing string params
+
+* [How to call a C++ function in GDB?](https://stackoverflow.com/questions/47877788/how-to-call-a-c-function-in-gdb)
+* [In gdb, I can call some class functions, but others "cannot be resolved". Why?](https://stackoverflow.com/questions/16734783/in-gdb-i-can-call-some-class-functions-but-others-cannot-be-resolved-why/30002872)
