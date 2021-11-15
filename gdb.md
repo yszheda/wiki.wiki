@@ -257,3 +257,11 @@ unset PYTHONPATH
 ```
 print *(x._M_impl._M_start+0)
 ```
+
+## string compare in conditional breakpoints
+
+* [How do I set a conditional breakpoint in gdb, when char* x points to a string whose value equals "hello"?](https://stackoverflow.com/questions/4183871/how-do-i-set-a-conditional-breakpoint-in-gdb-when-char-x-points-to-a-string-wh)
+
+```
+break x:20 if strcmp(y, "hello") == 0
+```
