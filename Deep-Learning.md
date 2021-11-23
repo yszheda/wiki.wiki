@@ -15,51 +15,85 @@
 * [How to understand / calculate FLOPs of the neural network model?](https://stats.stackexchange.com/questions/291843/how-to-understand-calculate-flops-of-the-neural-network-model)
 
 
-
-# Mobile
-* [F-CNN：用FPGA框架训练卷积神经网络](http://www.ssdfans.com/?p=6171)
-
-# SeetaFace
-* https://github.com/seetaface/SeetaFaceEngine
-* [【开源】SEETAFACE开源人脸识别引擎！｜XTECHER要闻](http://www.anyv.net/index.php/article-722650)
-* [Jetson ARM SeetaFace编译](http://www.cnblogs.com/makefile/p/6084784.html)
-
-# mtcnn
-* [人脸检测——MTCNN](http://blog.csdn.net/u014696921/article/details/65446250)
-* https://github.com/Seanlinx/mtcnn
-* https://github.com/kpzhang93/MTCNN_face_detection_alignment
-* [MTCNN人脸及特征点检测---代码应用详解（基于ncnn架构）](http://blog.csdn.net/fuwenyan/article/details/77573755)
-
-## FDDB
-* https://github.com/hualitlc/MTCNN-on-FDDB-Dataset
-* https://github.com/itlab-vision/FDDB/tree/master/fddb_evaluate
-
-# Mini-Caffe
-* https://github.com/luoyetx/mini-caffe
-* [【C++版】采用mini-caffe框架实现的人脸对齐源码下载，mini-caffe框架介绍](http://www.thinkface.cn/thread-4567-1-1.html)
-
-# ncnn
-* [Ubuntu16.04---腾讯NCNN框架入门到应用](http://blog.csdn.net/Best_Coder/article/details/76201275)
-
 # Metrics
 * [【YOLO学习】召回率（Recall），精确率（Precision），平均正确率（Average_precision(AP) ），交除并（Intersection-over-Union（IoU））](http://lib.csdn.net/article/deeplearning/57869)
 * [Evaluation Metrics for Machine Learning - Accuracy, Precision, Recall, and F1 Defined](https://pathmind.com/wiki/accuracy-precision-recall-f1)
 * [Intersection over Union (IoU) for object detection](https://www.pyimagesearch.com/2016/11/07/intersection-over-union-iou-for-object-detection/)
 
+## smooth L1 loss
+* [损失函数：L1 loss, L2 loss, smooth L1 loss](https://zhuanlan.zhihu.com/p/48426076)
+* [请问faster rcnn和ssd 中为什么用smooth l1 loss，和l2有什么区别？](https://www.zhihu.com/question/58200555)
+
 # NMS
 * [NMS——非极大值抑制](http://blog.csdn.net/shuzfan/article/details/52711706)
 
-# LSTM
+# Frameworks
+
+## Mini-Caffe
+* https://github.com/luoyetx/mini-caffe
+* [【C++版】采用mini-caffe框架实现的人脸对齐源码下载，mini-caffe框架介绍](http://www.thinkface.cn/thread-4567-1-1.html)
+
+## ncnn
+* [Ubuntu16.04---腾讯NCNN框架入门到应用](http://blog.csdn.net/Best_Coder/article/details/76201275)
+
+## Mobile
+* [F-CNN：用FPGA框架训练卷积神经网络](http://www.ssdfans.com/?p=6171)
+
+## SeetaFace
+* https://github.com/seetaface/SeetaFaceEngine
+* [【开源】SEETAFACE开源人脸识别引擎！｜XTECHER要闻](http://www.anyv.net/index.php/article-722650)
+* [Jetson ARM SeetaFace编译](http://www.cnblogs.com/makefile/p/6084784.html)
+
+# OP
+
+## RNN
+* https://en.wikipedia.org/wiki/Recurrent_neural_network
+* https://stanford.edu/~shervine/teaching/cs-230/cheatsheet-recurrent-neural-networks
+* [Understanding RNN and LSTM](https://towardsdatascience.com/understanding-rnn-and-lstm-f7cdf6dfc14e)
+
+* [Illustrated Guide to LSTM’s and GRU’s: A step by step explanation](https://towardsdatascience.com/illustrated-guide-to-lstms-and-gru-s-a-step-by-step-explanation-44e9eb85bf21)
+
+* [RNN 的梯度消失问题](https://zhuanlan.zhihu.com/p/44163528)
+
+* [Optimizing Recurrent Neural Networks in cuDNN 5](https://developer.nvidia.com/blog/optimizing-recurrent-neural-networks-cudnn-5/)
+
+## LSTM
 * [谷歌大脑科学家亲解 LSTM：一个关于“遗忘”与“记忆”的故事](https://www.leiphone.com/news/201701/UIlrDBnwiqoQUbqB.html)
 * [LSTM模型与前向反向传播算法](http://www.cnblogs.com/pinard/p/6519110.html)
 * https://developer.nvidia.com/discover/lstm
 
-# Object Detection
+## RROI Pooling
+* https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_pooling_layer.cpp
+* https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_pooling_layer.cu
+## RROI Align
+* https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_align_layer.cu
+
+* [Image segmentation with Mask R-CNN](https://medium.com/@jonathan_hui/image-segmentation-with-mask-r-cnn-ebe6d793272)
+
+* https://github.com/facebookresearch/Detectron
+* https://github.com/ShaoqingRen/faster_rcnn
+
+
+# Networks
+
+## mtcnn
+* [人脸检测——MTCNN](http://blog.csdn.net/u014696921/article/details/65446250)
+* https://github.com/Seanlinx/mtcnn
+* https://github.com/kpzhang93/MTCNN_face_detection_alignment
+* [MTCNN人脸及特征点检测---代码应用详解（基于ncnn架构）](http://blog.csdn.net/fuwenyan/article/details/77573755)
+
+### FDDB
+* https://github.com/hualitlc/MTCNN-on-FDDB-Dataset
+* https://github.com/itlab-vision/FDDB/tree/master/fddb_evaluate
+
+## Object Detection
+
+### Faster-RCNN
 * [一文读懂Faster RCNN](https://zhuanlan.zhihu.com/p/31426458)
 
-# Image Segmentation
+## Image Segmentation
 
-## Mask-RCNN
+### Mask-RCNN
 * [令人拍案称奇的Mask RCNN](https://zhuanlan.zhihu.com/p/37998710)
 * [A Brief History of CNNs in Image Segmentation: From R-CNN to Mask R-CNN](https://blog.athelas.com/a-brief-history-of-cnns-in-image-segmentation-from-r-cnn-to-mask-r-cnn-34ea83205de4)
 
@@ -73,43 +107,17 @@
 
 * [Position Detection and Direction Prediction for Arbitrary-Oriented Ships via Multitask Rotation Region Convolutional Neural Network](https://arxiv.org/abs/1806.04828)
 
-## RROI Pooling
-* https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_pooling_layer.cpp
-* https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_pooling_layer.cu
-## RROI Align
-* https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_align_layer.cu
-
-* [Image segmentation with Mask R-CNN](https://medium.com/@jonathan_hui/image-segmentation-with-mask-r-cnn-ebe6d793272)
-
-* https://github.com/facebookresearch/Detectron
-* https://github.com/ShaoqingRen/faster_rcnn
-
-## PointRend
+### PointRend
 * [Ross、何恺明等人提出PointRend：渲染思路做图像分割，显著提升Mask R-CNN性能](https://zhuanlan.zhihu.com/p/98507264)
 * [PointRend: Image Segmentation as Rendering](https://www.reddit.com/r/MachineLearning/comments/ecrzsk/pointrend_image_segmentation_as_rendering/)
 
-## smooth L1 loss
-* [损失函数：L1 loss, L2 loss, smooth L1 loss](https://zhuanlan.zhihu.com/p/48426076)
-* [请问faster rcnn和ssd 中为什么用smooth l1 loss，和l2有什么区别？](https://www.zhihu.com/question/58200555)
-
-# RNN
-* https://en.wikipedia.org/wiki/Recurrent_neural_network
-* https://stanford.edu/~shervine/teaching/cs-230/cheatsheet-recurrent-neural-networks
-* [Understanding RNN and LSTM](https://towardsdatascience.com/understanding-rnn-and-lstm-f7cdf6dfc14e)
-
-* [Illustrated Guide to LSTM’s and GRU’s: A step by step explanation](https://towardsdatascience.com/illustrated-guide-to-lstms-and-gru-s-a-step-by-step-explanation-44e9eb85bf21)
-
-* [RNN 的梯度消失问题](https://zhuanlan.zhihu.com/p/44163528)
-
-* [Optimizing Recurrent Neural Networks in cuDNN 5](https://developer.nvidia.com/blog/optimizing-recurrent-neural-networks-cudnn-5/)
-
-# Transformer
+## Transformer
 * [Transformer: A Novel Neural Network Architecture for Language Understanding](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html)
 * [The Illustrated Transformer](http://jalammar.github.io/illustrated-transformer/)
 * [Transformer模型详解（图解最完整版）](https://zhuanlan.zhihu.com/p/338817680)
 * [详解Transformer （Attention Is All You Need）](https://zhuanlan.zhihu.com/p/48508221)
 
-# Yolo v3
+## Yolo v3
 
 * https://github.com/tanluren/yolov3-channel-and-layer-pruning
 * [How to Implement a YOLO (v3) Object Detector from Scratch in PyTorch: Part 1](https://www.kdnuggets.com/2018/05/implement-yolo-v3-object-detector-pytorch-part-1.html)
@@ -120,5 +128,5 @@
 * [YOLOV3算法详解](https://www.cnblogs.com/ywheunji/p/10809695.html)
 * [万字长文，用代码的思想讲解Yolo3算法实现原理，Visdrone数据集和自己制作数据集两种方式在Pytorch训练Yolo模型](https://cloud.tencent.com/developer/news/679140)
 
-# DCN
+## DCN
 * [论文阅读：DCNv1：Deformable Convolutional Networks](https://zhuanlan.zhihu.com/p/93336768)
