@@ -6,7 +6,7 @@
 # Environment Setup
 * [GPU深度学习环境搭建之软件篇](https://zhuanlan.zhihu.com/p/26393710)
 
-# 算力 FLOPS
+# Performance Metrics (e.g. FLOPS)
 * [FLOPS与GOPS：各平台及神经网络算力算量调研](https://www.twblogs.net/a/5c2e0023bd9eee35b21c47aa/zh-cn)
 * [玩转 FLOPS – ARM 如何测量 GPU 计算性能](https://community.arm.com/cn/b/blog/posts/flops-arm-gpu)
 * [how to calculate a net's FLOPs in CNN](https://stackoverflow.com/questions/43490555/how-to-calculate-a-nets-flops-in-cnn)
@@ -14,8 +14,7 @@
 * https://github.com/1adrianb/pytorch-estimate-flops
 * [How to understand / calculate FLOPs of the neural network model?](https://stats.stackexchange.com/questions/291843/how-to-understand-calculate-flops-of-the-neural-network-model)
 
-
-# Metrics
+# Accuracy Metrics
 * [【YOLO学习】召回率（Recall），精确率（Precision），平均正确率（Average_precision(AP) ），交除并（Intersection-over-Union（IoU））](http://lib.csdn.net/article/deeplearning/57869)
 * [Evaluation Metrics for Machine Learning - Accuracy, Precision, Recall, and F1 Defined](https://pathmind.com/wiki/accuracy-precision-recall-f1)
 * [Intersection over Union (IoU) for object detection](https://www.pyimagesearch.com/2016/11/07/intersection-over-union-iou-for-object-detection/)
@@ -65,6 +64,7 @@
 ## RROI Pooling
 * https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_pooling_layer.cpp
 * https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_pooling_layer.cu
+
 ## RROI Align
 * https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_align_layer.cu
 
@@ -72,6 +72,9 @@
 
 * https://github.com/facebookresearch/Detectron
 * https://github.com/ShaoqingRen/faster_rcnn
+
+## Resize
+* [是什么引起了各个框架 Resize 操作的结果不同？——来自 ONNX 的标准化尝试](https://aijishu.com/a/1060000000116597)
 
 
 # Networks
