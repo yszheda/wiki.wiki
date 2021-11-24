@@ -61,6 +61,9 @@
 * [LSTM模型与前向反向传播算法](http://www.cnblogs.com/pinard/p/6519110.html)
 * https://developer.nvidia.com/discover/lstm
 
+## ROI Align
+* [图解RoI Align & RoI Warp](https://zhuanlan.zhihu.com/p/269443392)
+
 ## RROI Pooling
 * https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_pooling_layer.cpp
 * https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_pooling_layer.cu
