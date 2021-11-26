@@ -30,6 +30,7 @@ rsync -av --delete `mktemp -d`/ source/
 * [How to delete empty source directories when moving folders with rsync?](https://serverfault.com/questions/384110/how-to-delete-empty-source-directories-when-moving-folders-with-rsync)
 * [Linux / Unix rsync: Delete Source File After Transfer](https://www.cyberciti.biz/faq/linux-unix-bsd-appleosx-rsync-delete-file-after-transfer/)
 * [Move files and delete directories with rsync?](https://unix.stackexchange.com/questions/78375/move-files-and-delete-directories-with-rsync)
+* [rsync delete files on sending side after transfer](https://stackoverflow.com/questions/24801243/rsync-delete-files-on-sending-side-after-transfer)
 
 # filter
 * [Complex includes/excludes with rsync](https://serverfault.com/questions/150269/complex-includes-excludes-with-rsync)
