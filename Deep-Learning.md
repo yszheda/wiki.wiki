@@ -67,6 +67,8 @@
 * [图解RoI Align & RoI Warp](https://zhuanlan.zhihu.com/p/269443392)
 * [图解 RoIPooling、RoIAlign 和 RoIWarp](https://zhuanlan.zhihu.com/p/273587749)
 
+* [Region of interest pooling explained](https://blog.deepsense.ai/region-of-interest-pooling-explained/)
+
 ## RROI Pooling
 * https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_pooling_layer.cpp
 * https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_pooling_layer.cu
