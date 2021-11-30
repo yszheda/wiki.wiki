@@ -68,6 +68,8 @@
 * [图解 RoIPooling、RoIAlign 和 RoIWarp](https://zhuanlan.zhihu.com/p/273587749)
 
 * [Region of interest pooling explained](https://blog.deepsense.ai/region-of-interest-pooling-explained/)
+* [Faster RCNN原理篇（二）——RoIPooling和RoIAlign的学习和理解](https://blog.csdn.net/weixin_42782150/article/details/110946903)
+* [【摘记】ROI Pooling and ROI Align](https://www.pianshen.com/article/31151187981/)
 
 ## RROI Pooling
 * https://github.com/mjq11302010044/RRPN/blob/master/caffe-fast-rcnn/src/caffe/layers/rotate_roi_pooling_layer.cpp
