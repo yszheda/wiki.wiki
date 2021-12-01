@@ -40,6 +40,23 @@ select-layout even-horizontal
 tmux a -dt <session-name>
 ```
 
+# vi copy mode
+* [The Easy Way to Copy Text in Tmux](https://dev.to/iggredible/the-easy-way-to-copy-text-in-tmux-319g)
+
+```
+setw -g mode-keys vi
+```
+
+* `h / j / k / l` to move left/down/up/right
+* `w / W / e / E / b / B` to move forward to the start / to the end / backward a word or WORD
+* `{ / }` to move backward / forward a paragraph
+* `Ctrl + e / d / f` to scroll down a line / half screen / whole screen
+* `Ctrl + y / u / b` to scroll up a line / half screen / whole screen
+* `/ / ?` to search forward / backward
+* `n / N` to repeat the previous search forward / backward
+
+
+
 # Trouble shooting
 ## protocol version mismatch
 * [protocol version mismatch (client 8, server 6) when trying to upgrade](https://unix.stackexchange.com/questions/122238/protocol-version-mismatch-client-8-server-6-when-trying-to-upgrade)
