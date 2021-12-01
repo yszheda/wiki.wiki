@@ -32,6 +32,11 @@ getconf LONG_BIT
 * [64-bit kernel, but all 32-bit ELF executable running processes, how is this?](https://unix.stackexchange.com/questions/134391/64-bit-kernel-but-all-32-bit-elf-executable-running-processes-how-is-this/134394#134394)
 
 -------
+
+# Simulator
+* https://developer.arm.com/tools-and-software/simulation-models/fixed-virtual-platforms
+
+-------
 # Architect
 ## register
 * [What are SP (stack) and LR in ARM?](https://stackoverflow.com/questions/8236959/what-are-sp-stack-and-lr-in-arm)
