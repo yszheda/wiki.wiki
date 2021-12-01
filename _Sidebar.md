@@ -1,7 +1,21 @@
 # Table of Contents
-* Vim
-* * ***[[Vim Tips]]***
-* * ***[[PracticalVim]]***
+
+* Tech Reading
+* * ***[[Programming Reading List]]***
+* * ***[[CS Resources List]]***
+* * ***[[Computer Architect Tips]]***
+* * ***[[CG Reading List]]***
+* * ***[[DL Reading List]]***
+* * ***[[CA AQA Reading Notes]]***
+
+* ***[[Memory Tips]]***
+* ***[[Linux Disk]]***
+* ***[[Linux Network Tips]]***
+* ***[[Linux Network Tools]]***
+* ***[[Linux kernel]]***
+* [Linker & Loader](https://github.com/yszheda/wiki/wiki/Linker-&-Loader)
+* ***[[Advanced C and CPP Compiling Notes]]***
+* ***[[Software Testing]]***
 
 * Tech Tools
 * * ***[[Bash]]***
@@ -47,10 +61,17 @@
 
 * * ***[[Graphviz DOT]]***
 
+
+
 * Performance
 * * ***[[perf]]***
 * * ***[[oProfile]]***
 * * ***[[gprof]]***
+
+* Vim
+* * ***[[Vim Tips]]***
+* * ***[[PracticalVim]]***
+
 
 * ***[[C++]]***
 * * ***[[EMC++ Reading Notes]]***
@@ -67,6 +88,9 @@
 * * ***[[ [Lua]debug ]]***
 
 * ***[[Python Tips]]***
+* * ***[[Scrapy Tips]]***
+* * ***[[pip]]***
+* * ***[[Anaconda]]***
 
 * ***[[Parallel Programming]]***
 * * ARM NEON
@@ -124,11 +148,6 @@
 * * ***[[qmake]]***
 
 
-* ***[[Python Tips]]***
-* * ***[[Scrapy Tips]]***
-* * ***[[pip]]***
-* * ***[[Anaconda]]***
-
 * ***[[MySQL]]***
 
 * ***[[Image Processing]]***
@@ -156,22 +175,6 @@
 * * ***[[floating point]]***
 * * ***[[Convolution]]***
 
-* Tech Reading
-* * ***[[Programming Reading List]]***
-* * ***[[CS Resources List]]***
-* * ***[[Computer Architect Tips]]***
-* * ***[[CG Reading List]]***
-* * ***[[DL Reading List]]***
-* * ***[[CA AQA Reading Notes]]***
-
-* ***[[Memory Tips]]***
-* ***[[Linux Disk]]***
-* ***[[Linux Network Tips]]***
-* ***[[Linux Network Tools]]***
-* ***[[Linux kernel]]***
-* [Linker & Loader](https://github.com/yszheda/wiki/wiki/Linker-&-Loader)
-* ***[[Advanced C and CPP Compiling Notes]]***
-* ***[[Software Testing]]***
 
 * Game
 * * ***[[A star]]***
