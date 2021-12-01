@@ -67,6 +67,12 @@
 * [图解RoI Align & RoI Warp](https://zhuanlan.zhihu.com/p/269443392)
 * [图解 RoIPooling、RoIAlign 和 RoIWarp](https://zhuanlan.zhihu.com/p/273587749)
 
+* onnx实现
+  * https://github.com/microsoft/onnxruntime/blob/master/onnxruntime/core/providers/cpu/object_detection/roialign.cc
+* tensorflow实现
+  * https://github.com/tensorpack/tensorpack/blob/6d5ba6a970710eaaa14b89d24aace179eb8ee1af/examples/FasterRCNN/model.py#L301
+  * https://github.com/longcw/RoIAlign.pytorch/blob/master/roi_align/roi_align.py
+
 * [Region of interest pooling explained](https://blog.deepsense.ai/region-of-interest-pooling-explained/)
 * [Faster RCNN原理篇（二）——RoIPooling和RoIAlign的学习和理解](https://blog.csdn.net/weixin_42782150/article/details/110946903)
 * [【摘记】ROI Pooling and ROI Align](https://www.pianshen.com/article/31151187981/)
