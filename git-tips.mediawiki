@@ -524,6 +524,8 @@ git reflog show --all | grep <commit>
 * [https://www.void.gr/kargig/blog/2013/12/02/creating-a-new-gpg-key-with-subkeys/ Creating a new GPG key with subkeys]
 * [https://riseup.net/en/security/message-security/openpgp/best-practices OpenPGP Best Practices]
 
+* [https://stackoverflow.com/questions/61849061/no-secret-key-error-when-signing-git-commit-on-windows "No secret key" error when signing git commit on Windows]
+
 == hook ==
 * [利用 git hook 在 git commit 之前用 cpplint 自动检查代码](https://blog.brickgao.com/2016/10/11/ccplint-git-hook/)
 
