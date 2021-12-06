@@ -26,6 +26,3 @@
 
 # Books
 * [Sutton & Barto, Reinforcement Learning: An Introduction](http://incompleteideas.net/sutton/book/the-book.html)
-
-# Darknet
-* [darknet yolo v2 训练自己的数据](http://blog.csdn.net/q6324266/article/details/54375452)
