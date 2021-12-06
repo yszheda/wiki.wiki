@@ -136,6 +136,8 @@
 * [Transformer模型详解（图解最完整版）](https://zhuanlan.zhihu.com/p/338817680)
 * [详解Transformer （Attention Is All You Need）](https://zhuanlan.zhihu.com/p/48508221)
 
+* [Introduction to Attention Mechanism](https://erdem.pl/2021/05/introduction-to-attention-mechanism)
+
 ## Yolo v3
 
 * https://github.com/tanluren/yolov3-channel-and-layer-pruning
@@ -149,3 +151,6 @@
 
 ## DCN
 * [论文阅读：DCNv1：Deformable Convolutional Networks](https://zhuanlan.zhihu.com/p/93336768)
+
+# Darknet
+* [darknet yolo v2 训练自己的数据](http://blog.csdn.net/q6324266/article/details/54375452)
