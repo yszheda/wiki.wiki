@@ -24,6 +24,8 @@
 
 * [Accelerating HPC Applications with NVIDIA Nsight Compute Roofline Analysis](https://developer.nvidia.com/blog/accelerating-hpc-applications-with-nsight-compute-roofline-analysis/)
 
+* [Understanding Roofline Charts](https://www.telesens.co/2018/07/26/understanding-roofline-charts/)
+
 # Profiling
 * https://en.wikipedia.org/wiki/Profiling_(computer_programming)
 
