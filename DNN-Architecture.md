@@ -1,3 +1,6 @@
+# Systolic Array
+* [Understanding Matrix Multiplication on a Weight-Stationary Systolic Architecture](https://www.telesens.co/2018/07/30/systolic-architectures/)
+
 # EyerissF
 * https://github.com/jneless/EyerissF
 
