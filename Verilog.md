@@ -21,5 +21,4 @@
 
 ## Booth's multiplication algorithm
 * https://en.wikipedia.org/wiki/Booth%27s_multiplication_algorithm
-* [Booth算法运算](https://wenku.baidu.com/view/7f4bae6acaaedd3383c4d3d3.html)
 
