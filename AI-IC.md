@@ -1,1 +1,0 @@
-* [Hot Chips 31 Live Blogs: Habana's Approach to AI Scaling](https://www.anandtech.com/show/14760/hot-chips-31-live-blogs-habanas-approach-to-ai-scaling)
