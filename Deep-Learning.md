@@ -90,7 +90,10 @@
 * https://github.com/ShaoqingRen/faster_rcnn
 
 ## Resize
+* https://github.com/onnx/onnx/blob/master/docs/Operators.md#Resize
 * [是什么引起了各个框架 Resize 操作的结果不同？——来自 ONNX 的标准化尝试](https://zhuanlan.zhihu.com/p/107761106)
+* https://github.com/onnx/onnx/pull/3026
+* https://github.com/onnx/onnx/blob/master/onnx/backend/test/case/node/resize.py
 
 
 # Networks
