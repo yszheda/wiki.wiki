@@ -90,7 +90,7 @@
 * https://github.com/ShaoqingRen/faster_rcnn
 
 ## Resize
-* [是什么引起了各个框架 Resize 操作的结果不同？——来自 ONNX 的标准化尝试](https://aijishu.com/a/1060000000116597)
+* [是什么引起了各个框架 Resize 操作的结果不同？——来自 ONNX 的标准化尝试](https://zhuanlan.zhihu.com/p/107761106)
 
 
 # Networks
