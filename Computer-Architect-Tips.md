@@ -1,5 +1,7 @@
 # Courses
+* [18-447 Introduction to Computer Architecture – Spring 2015](https://course.ece.cmu.edu/~ece447/s15/doku.php?id=start)
 * [CMPT 295 : Introduction to Computer System](https://www.cs.sfu.ca/~ashriram/Courses/CS295/index.html)
+* [CS 758 Advanced Topics in Computer Architecture Fall 2019 Section 1](https://pages.cs.wisc.edu/~sinclair/courses/cs758/fall2019/)
 
 # Predicate Register
 
