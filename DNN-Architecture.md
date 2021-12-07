@@ -5,6 +5,17 @@
 * https://scalesim-project.github.io/tutorials-2021-isca.html
 * https://github.com/scalesim-project/scale-sim-v2
 
+### Notes on "SCALE-Sim: Systolic CNN Accelerator Simulator"
+#### III. B. Modelling Dataflow
+![Fig. 2: Schematic showing the mapping in various dataflows (a) Output stationary; (b) Weight stationary; (c) Input stationary](https://user-images.githubusercontent.com/1416342/144999015-5f70c73c-f094-45fb-95af-5b89cf2f7a59.PNG)
+
+##### Output Stationary (OS)
+##### Weight Stationary (WS)
+* The number of SRAM banks needed to support this implementation is lower than output stationary implementation for a given array.
+* However, partial sums corresponding multiple output pixels are now required to be kept in the array, until they are reduced, which leads to increase in implementation cost.
+##### Input Stationary (IS)
+* This dataflow also enjoys the benefits of lower SRAM bank requirements, as compared to OS.
+* However the cost and runtime compared to WS varies by workload.
 
 # EyerissF
 * https://github.com/jneless/EyerissF
