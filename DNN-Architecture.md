@@ -1,6 +1,11 @@
 # Systolic Array
 * [Understanding Matrix Multiplication on a Weight-Stationary Systolic Architecture](https://www.telesens.co/2018/07/30/systolic-architectures/)
 
+## Simulator
+* https://scalesim-project.github.io/tutorials-2021-isca.html
+* https://github.com/scalesim-project/scale-sim-v2
+
+
 # EyerissF
 * https://github.com/jneless/EyerissF
 
