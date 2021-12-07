@@ -10,6 +10,7 @@
 ![Fig. 2: Schematic showing the mapping in various dataflows (a) Output stationary; (b) Weight stationary; (c) Input stationary](https://user-images.githubusercontent.com/1416342/144999015-5f70c73c-f094-45fb-95af-5b89cf2f7a59.PNG)
 
 ##### Output Stationary (OS)
+> The data is fed from left and top edges of the array, where the left edges stream in input pixels while the top edge streams in pixels from the filter or weight matrices. In a given column PEs in each row are responsible for generating adjacent output pixels in a single channel. Each column however generates pixels corresponding to different output channels.
 ##### Weight Stationary (WS)
 * The number of SRAM banks needed to support this implementation is lower than output stationary implementation for a given array.
 * However, partial sums corresponding multiple output pixels are now required to be kept in the array, until they are reduced, which leads to increase in implementation cost.
