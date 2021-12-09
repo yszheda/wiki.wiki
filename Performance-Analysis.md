@@ -83,6 +83,13 @@
 
 * [让CPU黑盒不再黑——【TMA_自顶向下的CPU架构性能瓶颈分析方法】（三）Frontend](https://zhuanlan.zhihu.com/p/61015720)
 
+* * Frontend Latency
+    1. ICache Misses
+    2. ITLB Misses
+    3. Branch Resteers
+    4. DSB Switches
+    5. LCP
+    6. MS Switches
 * * Decoded Stream Buffer (DSB)：存放已经被decode的uops
 * * Length Changing Prefixes (LCP)
 * * * [Does a Length-Changing Prefix (LCP) incur a stall on a simple x86_64 instruction?](https://stackoverflow.com/questions/65530097/does-a-length-changing-prefix-lcp-incur-a-stall-on-a-simple-x86-64-instruction#:~:text=A%20Length%20Changing%20Prefix%20is,the%20rest%20of%20the%20instruction.)
