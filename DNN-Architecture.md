@@ -1,6 +1,22 @@
 # Systolic Array
 * [Understanding Matrix Multiplication on a Weight-Stationary Systolic Architecture](https://www.telesens.co/2018/07/30/systolic-architectures/)
 
+> weight stationary: A downside of both these designs is that either each element of the input must be broadcast to all PEs (in the first design) or the partial outputs must be collected and sent to the accumulator. Doing so requires the use of a bus, which must scale as the size of the correlation window increases.
+
+![weight stationary 1](https://www.telesens.co/wp-content/uploads/2018/09/img_5ba6bcc7c8faa.png)
+
+![weight stationary 2](https://www.telesens.co/wp-content/uploads/2018/09/img_5ba7b57ed9c7d.png)
+
+> output stationary: This design doesn’t require a bus or any other global network for collecting output from the PEs. A systolic output path, indicated by the broken arrows is sufficient.
+> While this design solves the problem of the global bus, it suffers from the drawback that each PE is performing useful work only one half of the time (as indicated by the red dots). Extra logic is also necessary to reset the accumulator in a PE once it completes calculation of a y_i. 
+
+![output stationary](https://www.telesens.co/wp-content/uploads/2018/09/img_5ba8394ee98e7.png)
+
+![PE design comparision](https://www.telesens.co/wp-content/uploads/2018/09/img_5ba7c54016854-1024x526.png)
+
+---
+
+
 ## Simulator
 * https://scalesim-project.github.io/tutorials-2021-isca.html
 * https://github.com/scalesim-project/scale-sim-v2
