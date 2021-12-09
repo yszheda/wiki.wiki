@@ -1,6 +1,8 @@
 # Systolic Array
 * [Understanding Matrix Multiplication on a Weight-Stationary Systolic Architecture](https://www.telesens.co/2018/07/30/systolic-architectures/)
 
+## Systolic Architectures
+
 > weight stationary: A downside of both these designs is that either each element of the input must be broadcast to all PEs (in the first design) or the partial outputs must be collected and sent to the accumulator. Doing so requires the use of a bus, which must scale as the size of the correlation window increases.
 
 ![weight stationary 1](https://www.telesens.co/wp-content/uploads/2018/09/img_5ba6bcc7c8faa.png)
@@ -13,6 +15,10 @@
 ![output stationary](https://www.telesens.co/wp-content/uploads/2018/09/img_5ba8394ee98e7.png)
 
 ![PE design comparision](https://www.telesens.co/wp-content/uploads/2018/09/img_5ba7c54016854-1024x526.png)
+
+## Matrix Multiplication on a Weight Stationary 2D Systolic Array (MXU on a Google TPU)
+
+It takes 2N-1 cycles to read all elements of the product of two N\times N matrices.
 
 ---
 
