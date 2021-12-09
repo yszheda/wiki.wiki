@@ -26,3 +26,4 @@
 
 # Books
 * [Sutton & Barto, Reinforcement Learning: An Introduction](http://incompleteideas.net/sutton/book/the-book.html)
+* [Christoph Molnar: Interpretable Machine Learning - A Guide for Making Black Box Models Explainable.](https://christophm.github.io/interpretable-ml-book/)
