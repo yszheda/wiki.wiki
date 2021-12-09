@@ -71,6 +71,10 @@
 
 ---
 
+* [Top-Down performance analysis methodology.](https://easyperf.net/blog/2019/02/09/Top-Down-performance-analysis-methodology)
+
+---
+
 * [让CPU黑盒不再黑——【TMA_自顶向下的CPU架构性能瓶颈分析方法】（一）What & Why](https://zhuanlan.zhihu.com/p/60569271)
 
 ---
