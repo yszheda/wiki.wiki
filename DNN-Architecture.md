@@ -18,7 +18,25 @@
 
 ## Matrix Multiplication on a Weight Stationary 2D Systolic Array (MXU on a Google TPU)
 
-It takes 2N-1 cycles to read all elements of the product of two N\times N matrices.
+It takes 2N-1 cycles to read all elements of the product of two N x N matrices.
+
+## Advantages and Disadvantages of a TPU
+### Disadvantages
+
+* Latency Depends on Matrix Dimensions
+
+![Latency Depends on Matrix Dimensions](https://www.telesens.co/wp-content/uploads/2018/09/img_5ba805fe9267d.png)
+
+* Poor MXU Utilization and Wasted Memory BW for Non-Standard Matrix Dimensions
+
+![Poor MXU Utilization and Wasted Memory BW for Non-Standard Matrix Dimensions](https://www.telesens.co/wp-content/uploads/2018/09/img_5ba812c434a89.png)
+
+* Implementing Convolutions as Matrix-Multiplications may not be Optimal
+* No Direct Support for Sparsity
+
+## Pipelining of Weight Reads
+
+> The basic idea is to load the weights for the next network layer while processing the computations for the current layer. The TPU implements a 4 tile weight FIFO to transfer the weights from the off-chip DRAM to the on-chip unified buffer. The matrix unit is double-buffered so it can hold the weights for the next layer while processing the current layer.
 
 ---
 
