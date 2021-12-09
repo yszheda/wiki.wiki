@@ -66,3 +66,6 @@
 # Clock Cycle
 * [How to count clock cycles with RDTSC in GCC x86? [duplicate]](https://stackoverflow.com/questions/9887839/how-to-count-clock-cycles-with-rdtsc-in-gcc-x86)
 * [Get CPU cycle count?](https://stackoverflow.com/questions/13772567/get-cpu-cycle-count)
+
+# TMA (Top-down Microarchitecture Analysis) Method
+* [让CPU黑盒不再黑——【TMA_自顶向下的CPU架构性能瓶颈分析方法】（一）What & Why](https://zhuanlan.zhihu.com/p/60569271)
