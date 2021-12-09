@@ -68,6 +68,9 @@
 * [Get CPU cycle count?](https://stackoverflow.com/questions/13772567/get-cpu-cycle-count)
 
 # TMA (Top-down Microarchitecture Analysis) Method
+
+---
+
 * [让CPU黑盒不再黑——【TMA_自顶向下的CPU架构性能瓶颈分析方法】（一）What & Why](https://zhuanlan.zhihu.com/p/60569271)
 
 ---
@@ -79,6 +82,7 @@
 * * 对于CPU中的前端和后端划分，一般将micro-op Queue往后的部分划分为后端，micro-op Queue模块及其之前的部分为前端。micro-op Queue模块往后的带宽，便是CPU的发射宽度。
 
 * * https://wiki.osdev.org/X86-64_Instruction_Encoding
+
 ---
 
 * [让CPU黑盒不再黑——【TMA_自顶向下的CPU架构性能瓶颈分析方法】（三）Frontend](https://zhuanlan.zhihu.com/p/61015720)
@@ -93,3 +97,23 @@
 * * Decoded Stream Buffer (DSB)：存放已经被decode的uops
 * * Length Changing Prefixes (LCP)
 * * * [Does a Length-Changing Prefix (LCP) incur a stall on a simple x86_64 instruction?](https://stackoverflow.com/questions/65530097/does-a-length-changing-prefix-lcp-incur-a-stall-on-a-simple-x86-64-instruction#:~:text=A%20Length%20Changing%20Prefix%20is,the%20rest%20of%20the%20instruction.)
+* * Microcode Sequencer (MS)
+
+* * Frontend Bandwidth
+    1. Micro-instruction Translation Engine (MITE)
+    2. Decoded Stream Buffer (DSB)
+    3. Loop Stream Detector (LSD)
+
+---
+
+* [让CPU黑盒不再黑——【TMA_自顶向下的CPU架构性能瓶颈分析方法】（四）Speculation](https://zhuanlan.zhihu.com/p/64529137)
+
+1. Branch Mispredicts
+2. Machine Clears: e.g. memory ordering violations, self-modifying code, load illegal address ranges
+
+---
+
+* [让CPU黑盒不再黑——【TMA_自顶向下的CPU架构性能瓶颈分析方法】（五）Retiring](https://zhuanlan.zhihu.com/p/64576459)
+
+1. Base
+2. Microcode Sequencer：MS用于解析默认decoders不支持的CISC指令，比如对string重复执行move操作的指令，CPUID指令等，这些类型的指令均由MS生成。
