@@ -71,6 +71,9 @@
 
 * https://github.com/andikleen/pmu-tools/wiki/toplev-manual
 * [pmu-tools, part II: toplev](http://halobates.de/blog/p/262)
+* [Understanding How General Exploration Works in Intel® VTune™ Amplifier](https://www.intel.com/content/www/us/en/developer/articles/technical/understanding-how-general-exploration-works-in-intel-vtune-amplifier-xe.html)
+
+* [Intel CPU 上使用 pmu-tools 进行 TopDown 分析](https://oskernellab.com/2021/01/24/2021/0127-0001-Topdown_analysis_as_performed_on_Intel_CPU_using_pmu-tools/)
 
 ---
 
