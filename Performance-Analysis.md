@@ -121,5 +121,7 @@
 
 * * [What does Intel mean by "retired"?](https://stackoverflow.com/questions/22368835/what-does-intel-mean-by-retired)
 
+* * 现代x86 CPU内部会将CISC指令转换成RISC指令来执行，变成一条条uops，但是有些复杂的CISC指令，并不会通过Frontend中的Decoder来得到相应的uops，而是通过Microcode Sequencer (MS) unit来生成相应的uops指令。
+
 1. Base
 2. Microcode Sequencer：MS用于解析默认decoders不支持的CISC指令，比如对string重复执行move操作的指令，CPUID指令等，这些类型的指令均由MS生成。
