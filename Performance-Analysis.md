@@ -119,5 +119,7 @@
 
 * [让CPU黑盒不再黑——【TMA_自顶向下的CPU架构性能瓶颈分析方法】（五）Retiring](https://zhuanlan.zhihu.com/p/64576459)
 
+* * [What does Intel mean by "retired"?](https://stackoverflow.com/questions/22368835/what-does-intel-mean-by-retired)
+
 1. Base
 2. Microcode Sequencer：MS用于解析默认decoders不支持的CISC指令，比如对string重复执行move操作的指令，CPUID指令等，这些类型的指令均由MS生成。
