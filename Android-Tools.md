@@ -69,3 +69,8 @@ Run `asan_device_setup` script from NDK.
 * https://github.com/google/sanitizers/issues/620
 * [address-sanitizer maillist › Issue 324 in address-sanitizer: Asan support for Chrome on Android](https://groups.google.com/forum/#!topic/address-sanitizer/XruJQjh0WHI)
 * http://www.chromium.org/developers/testing/addresssanitizer
+
+# Perfetto
+* https://perfetto.dev/
+* https://github.com/google/perfetto
+* [Perfetto for linux-使用 Perfetto 分析调度问题](https://oskernellab.com/2020/11/21/2020/1121-0002-Perfetto_for_linux/)
