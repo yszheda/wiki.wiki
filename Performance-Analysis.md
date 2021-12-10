@@ -69,6 +69,9 @@
 
 # TMA (Top-down Microarchitecture Analysis) Method
 
+* https://github.com/andikleen/pmu-tools/wiki/toplev-manual
+* [pmu-tools, part II: toplev](http://halobates.de/blog/p/262)
+
 ---
 
 * [Top-Down performance analysis methodology.](https://easyperf.net/blog/2019/02/09/Top-Down-performance-analysis-methodology)
