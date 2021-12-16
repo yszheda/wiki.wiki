@@ -72,3 +72,6 @@ map are then fed in from the left edge. During this phase, the partial sums for 
 # Habana
 * https://habana.ai/
 * [Hot Chips 31 Live Blogs: Habana's Approach to AI Scaling](https://www.anandtech.com/show/14760/hot-chips-31-live-blogs-habanas-approach-to-ai-scaling)
+
+# XiangShan
+* https://github.com/OpenXiangShan/XiangShan
