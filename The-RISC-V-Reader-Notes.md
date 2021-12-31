@@ -3,13 +3,13 @@
 At the core is a base ISA, called RV32I, which runs a full software stack. RV32I is frozen and will never change, which gives compiler writers, operating system developers, and assembly language programmers a stable target.
 ## 1.3 ISA Design 101
 
-• cost (US dollar coin icon)
-• simplicity (wheel)
-• performance (speedometer)
-• isolation of architecture from implementation (detached halves of a circle)
-• room for growth (accordion)
-• program size (opposing arrows compressing line)
-• ease of programming / compiling / linking (children’s blocks for “as easy as ABC”).
+* cost (US dollar coin icon)
+* simplicity (wheel)
+* performance (speedometer)
+* isolation of architecture from implementation (detached halves of a circle)
+* room for growth (accordion)
+* program size (opposing arrows compressing line)
+* ease of programming / compiling / linking (children’s blocks for “as easy as ABC”).
 
 
 # Chap 8. RV32V: Vector
