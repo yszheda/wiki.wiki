@@ -12,6 +12,8 @@ At the core is a base ISA, called RV32I, which runs a full software stack. RV32I
 * ease of programming / compiling / linking (children’s blocks for “as easy as ABC”).
 
 
+
+
 # Chap 8. RV32V: Vector
 ## 8.3 Vector Registers and Dynamic Typing
 RV32V takes the novel approach of associating the data type and length with the _vector registers_ rather than with the _instruction opcodes_.
