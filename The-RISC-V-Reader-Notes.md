@@ -11,6 +11,10 @@ At the core is a base ISA, called RV32I, which runs a full software stack. RV32I
 * program size (opposing arrows compressing line)
 * ease of programming / compiling / linking (children’s blocks for “as easy as ABC”).
 
+---
+
+* macro-fusion: High-end processors can gain performance by combining simple instructions together without burdening all lower-end implementations with a larger, more complicated ISA.
+
 
 
 
