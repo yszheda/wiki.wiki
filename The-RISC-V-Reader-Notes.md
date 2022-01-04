@@ -18,6 +18,20 @@ At the core is a base ISA, called RV32I, which runs a full software stack. RV32I
 * It’s useful for an ISA to support position independent code (PIC), because it supports dynamic linking, since shared library code can reside at different addresses in different programs. PC-relative branches and data addressing are a boon to PIC.
 
 # Chap 2. RV32I: RISC-V Base Integer ISA
+## 2.3 RV32I Registers
+* Dedicating a register to zero is a surprisingly large factor in simplifying the RISC-V ISA.
+* The PC is one of ARM-32’s 16 registers, which means that any instruction that changes a register may also as a side effect be a branch instruction. The PC as a register complicates hardware branch prediction, whose accuracy is vital for good pipelined-performance, since every instruction might be a branch instead of 10–20% of instructions executed in programs for typical ISAs. It also means one less general-purpose register.
+
+## 2.4 RV32I Integer Computation
+* First, there are no byte or half-word integer computation operations. The operations are always the full register width. Memory accesses take orders of magnitude more energy than arithmetic operations, so narrow data accesses can save significant energy, but narrow operations do not.
+* Nor does RV32I include multiply and divide; they comprise the optional RV32M extension.
+* RV32I also omits rotate instructions and detection of integer arithmetic overflow.
+
+## 2.5 RV32I Loads and Stores
+* The only addressing mode for loads and stores is adding a sign-extended 12-bit immediate to a register, called displacement addressing mode in x86-32.
+* Unlike x86-32, RISC-V has no special stack instructions. By using one of the 31 registers as the stack pointer, the standard addressing mode gets most of the benefits of push and pop instructions without the added ISA complexity.
+* Unlike MIPS-32, RISC-V rejected delayed load.
+* While ARM-32 and MIPS-32 require data to be aligned naturally to data-sized boundaries in memory, RISC-V does not.
 
 
 # Chap 8. RV32V: Vector
