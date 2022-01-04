@@ -98,6 +98,9 @@ keep everything in registers without “spilling” any to memory.
 
 # Chap 4. RV32M: Multiply and Divide
 
+# Chap 5. RV32F and RV32D: Single- and Double-Precision Floating Point
+## 5.2 Floating-Point Registers
+### Elaboration: RV32FD allows the rounding mode to be set per instruction. (**static rounding**)
 
 
 
