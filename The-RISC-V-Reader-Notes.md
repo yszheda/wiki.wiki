@@ -62,6 +62,20 @@ bne t3, t4, overflow  # overflow if (t2<0) && (t1+t2>=t1)
                       # || (t2>=0) && (t1+t2<t1)
 ```
 
+## 2.7 RV32I Unconditional Jump
+The single jump and link instruction (`jal`) serves dual functions:
+1. To support procedure calls, it saves the address of the next instruction PC+4 into the destination register, normally the return address register `ra`.
+2. To support unconditional jumps, we use the zero register (`x0`) instead of `ra` as the destination register, as `x0` can’t be changed.
+
+* RV32I shunned intricate procedure call instructions, such as the `enter` and `leave` instructions of the x86-32, or register windows as found in the Intel Itanium, Oracle SPARC, and Cadence Tensilica.
+* Register windows: accelerated function call by having many more registers than 32. A new function would get a new set or window of 32 registers
+on a call. To pass arguments, the windows overlapped, meaning some registers were in two adjacent windows.
+
+## 2.8 RV32I Miscellaneous
+* RISC-V uses memory mapped I/O instead of the in, ins, insb, insw and out, outs, outsb, outsw instructions of the x86-32.
+* It supports strings using byte loads and stores instead of the 16 special string instructions of the x86-32 rep, movs, coms, scas, lods, ....
+
+# Chap 3. RISC-V Assembly Language
 
 
 # Chap 8. RV32V: Vector
