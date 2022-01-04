@@ -102,6 +102,22 @@ keep everything in registers without “spilling” any to memory.
 ## 5.2 Floating-Point Registers
 ### Elaboration: RV32FD allows the rounding mode to be set per instruction. (**static rounding**)
 
+## 5.3 Floating-Point Loads, Stores, and Arithmetic
+Instead of floating-point branch instructions, RV32F and RV32D supply comparison instructions that set an integer register to 1 or 0 based on comparison of two floating-point registers: `feq.s`, `feq.d`, `flt.s`, `flt.d`, `fle.s`, `fle.d`.
+
+# Chap 6. RV32A: Atomic Instructions
+RV32A has two types of atomic operations for synchronization:
+* atomic memory operations (AMO)
+* load reserved / store conditional
+
+> The AMO instructions atomically perform an operation on an operand in memory and set the destination register to the original memory value. Atomic means there can be no interrupt between the read and the write of memory, nor could other processors modify the memory value between the memory read and write of the AMO instruction.
+
+Load reserved reads a word from memory, writes it to the destination register, and records a reservation on that word in memory.
+
+// TODO
+
+
+# Chap 7. 
 
 
 # Chap 8. RV32V: Vector
