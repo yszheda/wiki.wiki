@@ -161,3 +161,5 @@ RV32V takes the novel approach of associating the data type and length with the 
 * SIMD vs. vector:
   * dynamic instruction count
   * SIMD violates the ISA design principle of isolating the architecture from implementation
+
+# Chap 9. RV64: 64-bit Address Instructions
