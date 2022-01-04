@@ -15,7 +15,7 @@ At the core is a base ISA, called RV32I, which runs a full software stack. RV32I
 
 * macro-fusion: High-end processors can gain performance by combining simple instructions together without burdening all lower-end implementations with a larger, more complicated ISA.
 
-
+* It’s useful for an ISA to support position independent code (PIC), because it supports dynamic linking, since shared library code can reside at different addresses in different programs. PC-relative branches and data addressing are a boon to PIC.
 
 
 # Chap 8. RV32V: Vector
