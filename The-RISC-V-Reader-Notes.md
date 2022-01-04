@@ -88,6 +88,8 @@ on a call. To pass arguments, the windows overlapped, meaning some registers wer
 * Functions that avoid calling other functions are called _leaf functions_. When a leaf function has only a few arguments and local variables, we can
 keep everything in registers without “spilling” any to memory.
 
+## 3.3 Assembly
+
 
 
 # Chap 8. RV32V: Vector
