@@ -33,6 +33,36 @@ At the core is a base ISA, called RV32I, which runs a full software stack. RV32I
 * Unlike MIPS-32, RISC-V rejected delayed load.
 * While ARM-32 and MIPS-32 require data to be aligned naturally to data-sized boundaries in memory, RISC-V does not.
 
+## 2.6 RV32I Conditional Branch
+the branch addressing mode multiplies the 12-bit immediate by 2, sign-extends it, and then adds it to the PC. PC-relative addressing helps with position independent code and thereby reduces the work of the linker and loader.
+* RISC-V excluded the infamous delayed branch of MIPS-32, Oracle SPARC, and others.
+* It also avoided the condition codes of ARM-32 and x86-32 for conditional branches. They add extra state that is implicitly set by most instructions,
+which needlessly complicate the dependence calculation for out-of-order execution.
+* Finally, it omitted the loop instructions of the x86-32: loop, loope, loopz, loopne, loopnz.
+
+---
+### Elaboration: Reading the PC
+* The current PC can be obtained by setting the U-immediate field of `auipc` to 0.
+
+### Elaboration: Software checking of overflow
+* unsigned
+
+```
+addu t0, t1, t2
+bltu t0, t1, overflow
+```
+
+* signed
+
+```
+add t0, t1, t2
+slti t3, t2, 0        # t3 = (t2<0)
+slt t4, t0, t1        # t4 = (t1+t2<t1)
+bne t3, t4, overflow  # overflow if (t2<0) && (t1+t2>=t1)
+                      # || (t2>=0) && (t1+t2<t1)
+```
+
+
 
 # Chap 8. RV32V: Vector
 ## 8.3 Vector Registers and Dynamic Typing
