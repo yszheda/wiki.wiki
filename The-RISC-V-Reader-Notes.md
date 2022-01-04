@@ -76,6 +76,18 @@ on a call. To pass arguments, the windows overlapped, meaning some registers wer
 * It supports strings using byte loads and stores instead of the 16 special string instructions of the x86-32 rep, movs, coms, scas, lods, ....
 
 # Chap 3. RISC-V Assembly Language
+## 3.2 Calling convention
+1. Place the arguments where the function can access them.
+2. Jump to the function (using RV32I’s `jal`).
+3. Acquire local storage resources the function needs, saving registers as required.
+4. Perform the desired task of the function.
+5. Place the function result value where the calling program can access it, restore any registers, and release any local storage resources.
+6. Since a function can be called from several points in a program, return control to the point of origin (using `ret`).
+
+* have some registers that are not guaranteed to be preserved across a function call, called _temporary registers_, and some that are, called _saved registers_.
+* Functions that avoid calling other functions are called _leaf functions_. When a leaf function has only a few arguments and local variables, we can
+keep everything in registers without “spilling” any to memory.
+
 
 
 # Chap 8. RV32V: Vector
