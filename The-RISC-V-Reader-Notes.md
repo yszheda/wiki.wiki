@@ -106,18 +106,45 @@ keep everything in registers without “spilling” any to memory.
 Instead of floating-point branch instructions, RV32F and RV32D supply comparison instructions that set an integer register to 1 or 0 based on comparison of two floating-point registers: `feq.s`, `feq.d`, `flt.s`, `flt.d`, `fle.s`, `fle.d`.
 
 # Chap 6. RV32A: Atomic Instructions
+## 6.1 Introduction
 RV32A has two types of atomic operations for synchronization:
 * atomic memory operations (AMO)
 * load reserved / store conditional
 
 > The AMO instructions atomically perform an operation on an operand in memory and set the destination register to the original memory value. Atomic means there can be no interrupt between the read and the write of memory, nor could other processors modify the memory value between the memory read and write of the AMO instruction.
 
-Load reserved reads a word from memory, writes it to the destination register, and records a reservation on that word in memory.
+> Load reserved reads a word from memory, writes it to the destination register, and records a reservation on that word in memory.
 
-// TODO
+> Store conditional stores a word at the address in a source register provided there exists a load reservation on that memory address. It writes zero to the destination register if the store succeeded, or a nonzero error code otherwise.
+
+```
+# Compare-and-swap (CAS) memory word M[a0] using lr/sc.
+# Expected old value in a1; desired new value in a2.
+0: 100526af lr.w a3,(a0)       # Load old value
+4: 06b69e63 bne a3,a1,80       # Old value equals a1?
+8: 18c526af sc.w a3,a2,(a0)    # Swap in new value if so
+c: fe069ae3 bnez a3,0          # Retry if store failed
+... code following successful CAS goes here ...
+80:                            # Unsuccessful CAS.
+```
+
+> The rationale for also having AMO instructions is that they scale better to large multiprocessor systems than load reserved and store conditional. They can also be used to implement reduction operations efficiently. AMOs are useful as well for communicating with I/O devices, because they perform a read and a write in a single atomic bus transaction. This atomicity can both simplify device drivers and improve I/O performance.
+
+```
+# Critical section guarded by test-and-set spinlock using an AMO.
+0: 00100293 li t0,1                    # Initialize lock value
+4: 0c55232f amoswap.w.aq t1,t0,(a0)    # Attempt to acquire lock
+8: fe031ee3 bnez t1,4                  # Retry if unsuccessful
+... critical section goes here ...
+20: 0a05202f amoswap.w.rl x0,x0,(a0)   # Release lock.
+```
+
+### Elaboration: Memory consistency models
+RISC-V has a relaxed memory consistency model, so other threads may view some memory accesses out of order. An atomic operation with the `aq` bit (acquire bit) set guarantees that other threads`will see the AMO in-order with subsequent memory accesses. If the `rl` bit (release bit) is set, other threads will see the atomic operation in-order with previous memory accesses.
 
 
-# Chap 7. 
+# Chap 7. RV32C: Compressed Instructions
+RV32C takes a novel approach: every short instruction must map to one single standard 32-bit RISC-V instruction. Moreover, only the assembler and linker are aware of the 16-bit instructions, and it is up to them to replace a wide instruction with its narrow cousin.
 
 
 # Chap 8. RV32V: Vector
