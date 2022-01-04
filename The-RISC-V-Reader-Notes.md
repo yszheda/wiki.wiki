@@ -90,6 +90,15 @@ keep everything in registers without “spilling” any to memory.
 
 ## 3.3 Assembly
 
+## 3.4 Linker
+
+### Elaboration: Linker relaxation
+
+## 3.5 Static vs. Dynamic Linking
+
+# Chap 4. RV32M: Multiply and Divide
+
+
 
 
 # Chap 8. RV32V: Vector
