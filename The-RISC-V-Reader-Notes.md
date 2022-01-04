@@ -17,6 +17,8 @@ At the core is a base ISA, called RV32I, which runs a full software stack. RV32I
 
 * It’s useful for an ISA to support position independent code (PIC), because it supports dynamic linking, since shared library code can reside at different addresses in different programs. PC-relative branches and data addressing are a boon to PIC.
 
+# Chap 2. RV32I: RISC-V Base Integer ISA
+
 
 # Chap 8. RV32V: Vector
 ## 8.3 Vector Registers and Dynamic Typing
