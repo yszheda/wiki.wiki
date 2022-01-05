@@ -208,4 +208,9 @@ When a hart takes an exception, the hardware atomically undergoes several state 
 ---
 
 ## 10.4 User Mode and Process Isolation in Embedded Systems
+an additional privilege mode, _User mode (U-mode)_, denies access to these features, generating an illegal instruction exception when attempting to use an M-mode instruction or CSR.
 
+> Untrusted code must also be restricted to access only its own memory. Processors that implement M and U modes have a feature called _Physical Memory Protection (PMP)_, which allows M-mode to specify which memory addresses U-mode can access.
+> When a processor in U-mode attempts to fetch an instruction, or execute a load or store, the address is compared against all of the PMP address registers. If the address is greater than or equal to PMP address i, but less than PMP address i+1, then PMPi+1’s configuration register decides whether that access may proceed; otherwise, it raises an access exception.
+
+## 10.5 Supervisor Mode for Modern Operating Systems
