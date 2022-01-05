@@ -246,8 +246,10 @@ If a hart takes an exception and it is delegated to S-mode, the hardware atomica
 * The PPN field holds a physical page number, which is part of a physical address.
 
 ---
+
 The OS relies on the A and D bits to decide which pages to swap to secondary storage.
 Periodically clearing the A bits helps the OS approximate which pages have been least recently used. The D bit indicates a page is even more expensive to swap out, because it must be written back to secondary storage.
+
 ---
 
 An S-mode CSR, `satp` (Supervisor Address Translation and Protection), controls the paging system.
