@@ -163,3 +163,37 @@ RV32V takes the novel approach of associating the data type and length with the 
   * SIMD violates the ISA design principle of isolating the architecture from implementation
 
 # Chap 9. RV64: 64-bit Address Instructions
+
+# Chap 10. RV32/64 Privileged Architecture
+## 10.2 Machine Mode for Simple Embedded Systems
+> _Machine mode_, abbreviated as M-mode, is the most privileged mode that a RISC-V hart (hardware thread) can execute in. Harts running in M-mode have full access to memory, I/O, and low-level system features necessary to boot and configure the system. As such, it is the only privilege mode that all standard RISC-V processors implement; indeed, simple RISC-V microcontrollers support only M-mode.
+
+* _Hart_ is a contraction of hardware thread. Software threads are timemultiplexed on harts. Most processor cores have only one hart.
+
+The most important feature of machine mode is the ability to intercept and handle exceptions: unusual runtime events.
+1. _Synchronous exceptions_ arise as a result of instruction execution, as when accessing an invalid memory address or executing an instruction with an invalid opcode.
+2. _Interrupts_ are external events that are asynchronous with the instruction stream, like a mouse button click.
+
+Synchronous exceptions:
+1. Access fault exceptions arise when a physical memory address doesn’t support the access type—for example, attempting to store to a ROM.
+2. Breakpoint exceptions arise from executing an `ebreak` instruction, or when an address or datum matches a debug trigger.
+3. Environment call exceptions arise from executing an `ecall` instruction.
+4. Illegal instruction exceptions result from decoding an invalid opcode.
+5. Misaligned address exceptions occur when the effective address isn’t divisible by the access size—for example, `amoadd.w` with an address of 0x12.
+
+There are three standard sources of interrupts:
+1. software. Software interrupts are triggered by storing to a memory-mapped register and are generally used by one hart to interrupt another hart, a mechanism other architectures refer to as an _interprocessor interrupt_.
+2. timer. Timer interrupts are raised when a hart’s time comparator, a memory-mapped register named `mtimecmp`, exceeds the real-time counter `mtime`.
+3. external
+
+## 10.3 Machine-Mode Exception Handling
+Eight control and status registers (CSRs):
+1. `mtvec`, Machine Trap Vector, holds the address the processor jumps to when an exception occurs.
+2. `mepc`, Machine Exception PC, points to the instruction where the exception occurred.
+3. `mcause`, Machine Exception Cause, indicates which exception occurred.
+4. `mie`, Machine Interrupt Enable, lists which interrupts the processor can take and which it must ignore.
+5. `mip`, Machine Interrupt Pending, lists the interrupts currently pending.
+6. `mtval`, Machine Trap Value, holds additional trap information: the faulting address for address exceptions, the instruction itself for illegal instruction exceptions, and zero for other exceptions.
+7. `mscratch`, Machine Scratch, holds one word of data for temporary storage.
+8. `mstatus`, Machine Status, holds the global interrupt enable, along with a plethora of other state
+
