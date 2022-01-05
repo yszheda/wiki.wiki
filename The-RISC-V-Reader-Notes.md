@@ -3,13 +3,13 @@
 At the core is a base ISA, called RV32I, which runs a full software stack. RV32I is frozen and will never change, which gives compiler writers, operating system developers, and assembly language programmers a stable target.
 ## 1.3 ISA Design 101
 
-* cost (US dollar coin icon)
-* simplicity (wheel)
-* performance (speedometer)
-* isolation of architecture from implementation (detached halves of a circle)
-* room for growth (accordion)
-* program size (opposing arrows compressing line)
-* ease of programming / compiling / linking (children’s blocks for “as easy as ABC”).
+1. cost (US dollar coin icon)
+1. simplicity (wheel)
+1. performance (speedometer)
+1. isolation of architecture from implementation (detached halves of a circle)
+1. room for growth (accordion)
+1. program size (opposing arrows compressing line)
+1. ease of programming / compiling / linking (children’s blocks for “as easy as ABC”).
 
 ---
 
@@ -196,4 +196,16 @@ Eight control and status registers (CSRs):
 6. `mtval`, Machine Trap Value, holds additional trap information: the faulting address for address exceptions, the instruction itself for illegal instruction exceptions, and zero for other exceptions.
 7. `mscratch`, Machine Scratch, holds one word of data for temporary storage.
 8. `mstatus`, Machine Status, holds the global interrupt enable, along with a plethora of other state
+
+When a hart takes an exception, the hardware atomically undergoes several state transitions:
+1. The PC of the exceptional instruction is preserved in `mepc`, and the PC is set to `mtvec`. (For synchronous exceptions, `mepc` points to the instruction that caused the exception; for interrupts, it points where execution should resume after the interrupt is handled.)
+2. `mcause` is set to the exception cause, and `mtval` is set to the faulting address or some other exception-specific word of information.
+3. Interrupts are disabled by setting `MIE=0` in the `mstatus` CSR, and the previous value of `MIE` is preserved in `MPIE`.
+4. The pre-exception privilege mode is preserved in `mstatus`’ `MPP` field, and the privilege mode is changed to M. (If the processor only implements M-mode, this step is effectively skipped.)
+
+---
+* Elaboration: `wfi` works whether or not interrupts are globally enabled.
+---
+
+## 10.4 User Mode and Process Isolation in Embedded Systems
 
