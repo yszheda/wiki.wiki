@@ -225,8 +225,10 @@ More sophisticated RISC-V processors handle these problems the same way as nearl
 RISC-V provides an _exception delegation mechanism_, by which interrupts and synchronous exceptions can be delegated to S-mode selectively, bypassing M-mode software altogether.
 
 ---
+
 Why not unconditionally delegate interrupts to S-mode?
 One reason is virtualization: if M-mode wants to virtualize a device for S-mode, its interrupts should go to M-mode, not S-mode.
+
 ---
 
 If a hart takes an exception and it is delegated to S-mode, the hardware atomically undergoes several similar state transitions, using S-mode CSRs instead of M-mode ones:
