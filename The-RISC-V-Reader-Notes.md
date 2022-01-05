@@ -214,3 +214,48 @@ an additional privilege mode, _User mode (U-mode)_, denies access to these featu
 > When a processor in U-mode attempts to fetch an instruction, or execute a load or store, the address is compared against all of the PMP address registers. If the address is greater than or equal to PMP address i, but less than PMP address i+1, then PMPi+1’s configuration register decides whether that access may proceed; otherwise, it raises an access exception.
 
 ## 10.5 Supervisor Mode for Modern Operating Systems
+PMP scheme has several drawbacks that limit its use in general-purpose computing.
+* Since PMP supports only a fixed number of memory regions, it doesn’t scale to complex applications.
+* Since these regions must be contiguous in physical memory, the system can suffer from memory fragmentation.
+* Finally, PMP doesn’t efficiently support paging to secondary storage.
+
+More sophisticated RISC-V processors handle these problems the same way as nearly all general-purpose architectures: using _page-based virtual memory_. This feature forms the core of _supervisor mode (S-mode)_, an optional privilege mode designed to support modern Unixlike operating systems, such as Linux, FreeBSD, and Windows.
+
+
+RISC-V provides an _exception delegation mechanism_, by which interrupts and synchronous exceptions can be delegated to S-mode selectively, bypassing M-mode software altogether.
+
+---
+Why not unconditionally delegate interrupts to S-mode?
+One reason is virtualization: if M-mode wants to virtualize a device for S-mode, its interrupts should go to M-mode, not S-mode.
+---
+
+If a hart takes an exception and it is delegated to S-mode, the hardware atomically undergoes several similar state transitions, using S-mode CSRs instead of M-mode ones:
+* The PC of the exceptional instruction is preserved in `sepc`, and the PC is set to `stvec`.
+* `scause` is set to the exception cause, and `stval` is set to the faulting address or some other exception-specific word of information.
+* Interrupts are disabled by setting `SIE=0` in the `sstatus` CSR, and the previous value of `SIE` is preserved in `SPIE`.
+* The pre-exception privilege mode is preserved in `sstatus`’ `SPP` field, and the privilege mode is changed to S.
+
+## 10.6 Page-Based Virtual Memory
+
+![page-table entry (PTE)](https://user-images.githubusercontent.com/1416342/148181371-11a3c01f-e978-4221-bacd-98183c9bc8f5.PNG)
+
+* The U bit indicates whether this page is a user page. If U=0, U-mode cannot access this page, but S-mode can. If U=1, U-mode can access this page, but S-mode cannot.
+* The G bit indicates this mapping exists in all virtual-address spaces, information the hardware can use to improve address-translation performance. It is typically only used for pages that belong to the operating system.
+* The A bit indicates whether the page has been accessed since the last time the A bit was cleared.
+* The D bit indicates whether the page has been dirtied (i.e., written) since the last time the D bit was cleared.
+* The PPN field holds a physical page number, which is part of a physical address.
+
+---
+The OS relies on the A and D bits to decide which pages to swap to secondary storage.
+Periodically clearing the A bits helps the OS approximate which pages have been least recently used. The D bit indicates a page is even more expensive to swap out, because it must be written back to secondary storage.
+---
+
+An S-mode CSR, `satp` (Supervisor Address Translation and Protection), controls the paging system.
+1. The MODE field enables paging and selects the page-table depth
+1. The ASID (Address Space Identifier) field is optional and can be used to reduce the cost of context switches.
+1. the PPN field holds the physical address of the root page table, divided by the 4 KiB page size. Typically, M-mode software will write zero to satp before entering S-mode for the first time, disabling paging, then S-mode software will write it again after setting up the page tables.
+
+![Diagram of the Sv32 address-translation process.](https://user-images.githubusercontent.com/1416342/148183435-c81c5be8-f27f-47b3-a706-5c4b9db4f5af.PNG)
+
+### Elaboration: Address-translation cache coherence in multiprocessors
+`sfence.vma` only affects the address-translation hardware for the hart that executed the instruction. When a hart changes a page table that another hart is using, the first hart must use an interprocessor interrupt to inform the second hart that it should execute an `sfence.vma` instruction. This procedure is often referred to as a _TLB shootdown_.
