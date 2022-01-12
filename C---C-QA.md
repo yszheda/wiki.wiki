@@ -287,6 +287,8 @@ What are some disciplines for using multiple inheritance?
 * [6.50 Function Names as Strings](https://gcc.gnu.org/onlinedocs/gcc/Function-Names.html)
 * https://www.boost.org/doc/libs/1_58_0/boost/current_function.hpp
 
+* [What's the difference between __PRETTY_FUNCTION__, __FUNCTION__, __func__?](https://stackoverflow.com/questions/4384765/whats-the-difference-between-pretty-function-function-func)
+
 # OS-specified macros
 * [How to check if the current operating system is Windows, Linux, or OSX?](https://stackoverflow.com/questions/3898778/how-to-check-if-the-current-operating-system-is-windows-linux-or-osx)
 * [Which Cross Platform Preprocessor Defines? (__WIN32__ or __WIN32 or WIN32 )?](https://stackoverflow.com/questions/2989810/which-cross-platform-preprocessor-defines-win32-or-win32-or-win32)
