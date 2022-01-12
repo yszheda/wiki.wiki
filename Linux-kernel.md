@@ -1,4 +1,6 @@
 # References
+* [The Linux Kernel documentation](https://01.org/linuxgraphics/gfx-docs/drm/index.html)
+
 * [The Linux Kernel Module Programming Guide](https://linux.die.net/lkmpg/index.html)
 
 # Interrupt
