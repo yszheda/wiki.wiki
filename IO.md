@@ -108,6 +108,8 @@
 
 > Read and write accesses to the DDR SDRAM are burst oriented. Accesses start at a selected location and continue for a programmed number of locations in a programmed sequence. The burst length can be programmed to 2, 4, or 8 locations. Accesses begin with the registration of an _Active_ command, which is then followed by a _Read_ or _Write_ command. The address bits registered with an _Active_ command are used to select the bank and row to be accessed. The address bits registered with a Read or Write command are used to select the bank and the starting column location for the burst access. An _Auto Precharge_ function may be enabled to provide a row precharge that is initiated at the end of the burst access.
 
+> Because of the high data-transition speeds, on a heavily loaded bus the low voltage TTL interface cannot be used for the I/O buffers. For that reason, DDR SDRAM uses an I/O interface called SSTL_2 (_Stub-Series Terminated Logic_).
+
 ### Read Operation
 
 > Burst read operations are initiated with a _Read_ command. The starting column and bank addresses are provided with this command. The _Auto Precharge_ operation is either enabled or disabled for that burst access. If _Auto Precharge_ is enabled, the row that is accessed will start precharge at the completion of the burst operation.
