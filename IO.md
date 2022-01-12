@@ -101,3 +101,8 @@
 
 # DDR
 * [What are the data transfer rates for DDR, DDR2, DDR3 and DDR4?](https://www.transcend-info.com/Support/FAQ-292)
+
+## DDR SDRAM
+
+> DDR SDRAM is essentially a 2n prefetch architecture with an interface designed to transfer two data words per clock cycle at the I/O pins. A single read or write access for the DDR SDRAM consists of a single 2n–bit wide data transfer at the internal DRAM array during one clock cycle, and two corresponding n–bit wide data transfers at the I/O pins, each during one-half of the clock cycle. Therefore, the internal data bus is twice as wide as the external interface would indicate.
+
