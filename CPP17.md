@@ -27,6 +27,7 @@
 # `std::string_view`
 * [C++17 - Avoid Copying with std::string_view](https://www.modernescpp.com/index.php/c-17-avoid-copying-with-std-string-view)
 * [Is it possible to use std::string in a constexpr?](https://stackoverflow.com/questions/27123306/is-it-possible-to-use-stdstring-in-a-constexpr)
+* [C++17中的string_view](http://purecpp.org/detail?id=1315)
 
 # `ostream_joiner`
 * https://en.cppreference.com/w/cpp/experimental/ostream_joiner
