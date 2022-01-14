@@ -164,3 +164,33 @@ constexpr T make_from_tuple( Tuple&& t )
         std::make_index_sequence<std::tuple_size_v<std::remove_reference_t<Tuple>>>{});
 }
 ```
+
+# `constexpr`
+* [C++17中的constexpr](http://purecpp.org/detail?id=1308)
+
+```cpp
+// before C++17
+template<typename T>
+std::enable_if_t<std::is_integral<T>::value, std::string> to_str(T t)
+{
+    return std::to_string(t);
+}
+
+template<typename T>
+std::enable_if_t<!std::is_integral<T>::value, std::string> to_str(T t)
+{
+    return t;
+}
+```
+
+```cpp
+// since C++17
+template<typename T>
+auto to_str17(T t)
+{
+    if constexpr(std::is_integral<T>::value)
+        return std::to_string(t);
+    else
+        return t;
+}
+```
