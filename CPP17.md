@@ -168,6 +168,8 @@ constexpr T make_from_tuple( Tuple&& t )
 # `constexpr`
 * [C++17中的constexpr](http://purecpp.org/detail?id=1308)
 
+## constexpr if
+
 ```cpp
 // before C++17
 template<typename T>
@@ -194,3 +196,5 @@ auto to_str17(T t)
         return t;
 }
 ```
+
+## constexpr lambda
