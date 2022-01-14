@@ -139,3 +139,28 @@ int main()
 
 # Structured binding
 * https://en.cppreference.com/w/cpp/language/structured_binding
+
+
+# `std::make_from_tuple`
+* https://en.cppreference.com/w/cpp/utility/make_from_tuple
+* [C++14实现c++17的make_from_tuple](http://purecpp.org/detail?id=995)
+
+```cpp
+
+namespace detail {
+template <class T, class Tuple, std::size_t... I>
+constexpr T make_from_tuple_impl( Tuple&& t, std::index_sequence<I...> )
+{
+    static_assert(std::is_constructible_v<T,
+        decltype(std::get<I>(std::declval<Tuple>()))...>);
+    return T(std::get<I>(std::forward<Tuple>(t))...);
+}
+} // namespace detail
+ 
+template <class T, class Tuple>
+constexpr T make_from_tuple( Tuple&& t )
+{
+    return detail::make_from_tuple_impl<T>(std::forward<Tuple>(t),
+        std::make_index_sequence<std::tuple_size_v<std::remove_reference_t<Tuple>>>{});
+}
+```
