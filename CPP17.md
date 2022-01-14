@@ -1,6 +1,19 @@
 * [What are the new features in C++17?](https://stackoverflow.com/questions/38060436/what-are-the-new-features-in-c17)
 * https://github.com/changkun/modern-cpp-tutorial
 
+
+# pmr
+* https://en.cppreference.com/w/cpp/memory/memory_resource
+* [游戏引擎开发新感觉！(6) c++17内存管理](https://zhuanlan.zhihu.com/p/96089089)
+
+# Arena
+* [What is the meaning of the term arena in relation to memory?](https://stackoverflow.com/questions/12825148/what-is-the-meaning-of-the-term-arena-in-relation-to-memory)
+* [Local ('Arena') Memory Allocators (part 1 of 2)](https://channel9.msdn.com/events/GoingNative/CppCon-2017/072?term=allocator&lang-en=true)
+* [Local ('Arena') Memory Allocators (part 2 of 2)](https://channel9.msdn.com/events/GoingNative/CppCon-2017/055?term=allocator&lang-en=true)
+
+# Structured binding
+* https://en.cppreference.com/w/cpp/language/structured_binding
+
 # `std::any`
 * https://en.cppreference.com/w/cpp/utility/any
 
@@ -128,17 +141,6 @@ int main()
 * [Template class with template container](https://stackoverflow.com/questions/16596422/template-class-with-template-container)
 
 
-# pmr
-* https://en.cppreference.com/w/cpp/memory/memory_resource
-* [游戏引擎开发新感觉！(6) c++17内存管理](https://zhuanlan.zhihu.com/p/96089089)
-
-# Arena
-* [What is the meaning of the term arena in relation to memory?](https://stackoverflow.com/questions/12825148/what-is-the-meaning-of-the-term-arena-in-relation-to-memory)
-* [Local ('Arena') Memory Allocators (part 1 of 2)](https://channel9.msdn.com/events/GoingNative/CppCon-2017/072?term=allocator&lang-en=true)
-* [Local ('Arena') Memory Allocators (part 2 of 2)](https://channel9.msdn.com/events/GoingNative/CppCon-2017/055?term=allocator&lang-en=true)
-
-# Structured binding
-* https://en.cppreference.com/w/cpp/language/structured_binding
 
 
 # `std::make_from_tuple`
@@ -198,3 +200,7 @@ auto to_str17(T t)
 ```
 
 ## constexpr lambda
+
+# `std::visit`
+* https://en.cppreference.com/w/cpp/utility/variant/visit
+* [How To Use std::visit With Multiple Variants and Parameters](https://www.cppstories.com/2018/09/visit-variants/)
