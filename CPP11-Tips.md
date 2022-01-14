@@ -65,6 +65,7 @@ struct is_duration<std::chrono::duration<Rep, Period>> : std::true_type {};
 * https://en.wikipedia.org/wiki/Copy_elision
 
 
+
 # lambda
 ## recursive
 cannot use `auto`
@@ -77,6 +78,9 @@ error: use of ‘get_factorial’ before deduction of ‘auto’
 
 # STL
 * [What's New in the C++11 Standard Template Library?](https://www.quantstart.com/articles/Whats-New-in-the-C11-Standard-Template-Library)
+
+# `std::tie`
+* https://en.cppreference.com/w/cpp/utility/tuple/tie
 
 # smart ptr
 * [GotW #91 Solution: Smart Pointer Parameters](https://herbsutter.com/2013/06/05/gotw-91-solution-smart-pointer-parameters/)
