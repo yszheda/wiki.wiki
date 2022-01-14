@@ -207,3 +207,7 @@ auto to_str17(T t)
 # `std::visit`
 * https://en.cppreference.com/w/cpp/utility/variant/visit
 * [How To Use std::visit With Multiple Variants and Parameters](https://www.cppstories.com/2018/09/visit-variants/)
+
+# `std::is_invocable`
+* https://en.cppreference.com/w/cpp/types/is_invocable
+* [C++17实现is_invokable](http://purecpp.org/detail?id=2188)
