@@ -14,6 +14,7 @@
 # structured binding
 * https://en.cppreference.com/w/cpp/language/structured_binding
 * [C++17中的structured bindings](http://purecpp.org/detail?id=1313)
+* [Serializing structs with C++17 structured bindings](https://playfulprogramming.blogspot.com/2016/12/serializing-structs-with-c17-structured.html)
 
 # `std::any`
 * https://en.cppreference.com/w/cpp/utility/any
