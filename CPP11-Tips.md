@@ -5,6 +5,9 @@
 * http://stackoverflow.com/questions/39792417/what-does-this-three-dots-means-in-c
 * [!]https://monoinfinito.wordpress.com/category/programming/c/c0x/
 * [Variadic templates in C++](http://eli.thegreenplace.net/2014/variadic-templates-in-c/)
+
+* [C++17中的Fold Expression](http://purecpp.org/detail?id=1289)
+
 ## variadic function `va_start`, `va_end`, `va_list`, `va_arg` ##
 * http://stackoverflow.com/questions/16337459/undefined-number-of-arguments-in-c#16337614
 * http://stackoverflow.com/questions/20901811/function-with-three-dots-argument
