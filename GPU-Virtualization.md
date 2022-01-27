@@ -16,3 +16,5 @@
 ---
 
 * [GTC2018参会小结](https://yq.aliyun.com/articles/585470)
+
+* [GPU 共享二：调度](https://github.com/zw0610/zw0610.github.io/blob/master/notes-cn/gpu-sharing-2.md)
