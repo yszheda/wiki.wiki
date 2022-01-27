@@ -10,6 +10,9 @@
 
 * https://www.nvidia.com/en-us/data-center/virtual-gpu-technology/
 
+* [盘点来自工业界的GPU共享方案](https://zhuanlan.zhihu.com/p/398369404)
+* [针对深度学习的GPU共享](https://zhuanlan.zhihu.com/p/285994980)
+
 ---
 
 * [GTC2018参会小结](https://yq.aliyun.com/articles/585470)
