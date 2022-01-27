@@ -11,3 +11,4 @@
 * https://github.com/music-suite/music-suite
 
 * https://github.com/lewj85/PocketBach
+* https://github.com/babysnakes/Bach---Cello-Suites
