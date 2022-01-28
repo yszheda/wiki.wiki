@@ -15,6 +15,7 @@
 
 * [异构编程模型(3)：溯游从之，宛在水中央](https://mp.weixin.qq.com/s/FFbI6ufIZr4GCck_7SjKWw)
 
+* [【智算芯闻】异构编程模型(4): 孰能浊以静之，徐清](https://mp.weixin.qq.com/s/oCHV8nxMo0kIF1wYTJf7eQ)
 
 
 # Predicate Register
