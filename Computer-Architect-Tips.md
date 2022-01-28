@@ -3,6 +3,20 @@
 * [CMPT 295 : Introduction to Computer System](https://www.cs.sfu.ca/~ashriram/Courses/CS295/index.html)
 * [CS 758 Advanced Topics in Computer Architecture Fall 2019 Section 1](https://pages.cs.wisc.edu/~sinclair/courses/cs758/fall2019/)
 
+# Reading Materials
+* [【智算芯闻】异构编程模型 (1)：软件到硬件，天堑变通途](https://mp.weixin.qq.com/s/0TpihlPkHN1tHdjzSPmHdg)
+* [【智算芯闻】异构编程模型(2)：溯洄从之，道阻且长](https://mp.weixin.qq.com/s/PZ2c7nZOof_Y6GBW_wyQnQ)
+
+> 1974年，Robert Dennard提出，当芯片的尺寸缩小S倍，频率提升S倍，只要芯片的工作电压相应地降低S倍，单位面积的功耗就会保持恒定。在新一代工艺下，单位面积的晶体管数量会增大S^2倍，频率提升S倍，单位面积的功耗却能保持不变。
+>
+> 为了克服功耗墙的问题，2005年以后的芯片设计中普遍采用了“暗硅”（dark silicon）的思路：通过多核和异构架构等设计，限制了芯片上全速工作（点亮）的工作区域，从而使得芯片满足了功耗约束。
+>
+> 对于GPGPU等面积巨大的芯片而言，另一堵由于半导体工艺约束而产生的高墙已经近在咫尺：光刻墙，指的是光刻设备在一次曝光中能支持的最大芯片面积 (reticle limit)。
+
+* [异构编程模型(3)：溯游从之，宛在水中央](https://mp.weixin.qq.com/s/FFbI6ufIZr4GCck_7SjKWw)
+
+
+
 # Predicate Register
 
 * https://www.sciencedirect.com/topics/computer-science/predicate-register
