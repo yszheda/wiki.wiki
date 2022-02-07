@@ -319,3 +319,53 @@ ErrorCode SystemCall(std::string_view text);
 > There is a reasonable fear that attributes will be used to create language dialects. The recommendation is to use attributes to only control things that do not affect the meaning of a program but might help detect errors (e.g. `[[noreturn]]`) or help optimizers (e.g. `[[carries_dependency]]`).
 
 # Part 2 - The Standard Library Changes
+## 6. `std::optional`
+
+### When to Use
+#### If you want to represent a nullable type.
+#### Return a result of some computation (processing) that fails to produce a value and is not an error.
+#### To perform lazy-loading of resources.
+#### To pass optional parameters into functions.
+
+### `std::optional` Creation
+
+* Initialise as empty
+* Directly with a value
+* With a value using deduction guides
+* By using `make_optional`
+* With `std::in_place`
+* From other `optional`
+
+So what’s the advantage of using `std::in_place_t` in `std::optional`?
+There are at least two important reasons:
+* Default constructor
+* Efficient construction for constructors with many arguments
+
+```cpp
+auto opt = std::make_optional<UserName>();
+auto opt = std::make_optional<Point>(0, 0);
+
+// Is as efficient as:
+
+std::optional<UserName> opt{std::in_place};
+std::optional<Point> opt{std::in_place_t, 0, 0};
+```
+
+### Be Careful With Braces when Returning
+
+```cpp
+std::optional<std::string> CreateString()
+{
+  std::string str {"Hello Super Awesome Long String"};
+  return {str}; // this one will cause a copy
+  // return str; // this one moves
+}
+```
+
+**According to the Standard if you wrap a return value into braces {} then you prevent move operations from happening. The returned object will be copied only.**
+
+### Accessing The Stored Value
+
+* `operator*` and `operator->` - if there’s no value the behaviour is undefined!
+* `value() - returns the value, or throws std::bad_optional_access
+• value_or(defaultVal) - returns the value if available, or defaultVal otherwise
