@@ -521,3 +521,18 @@ std::visit(
 
 `std::variant` uses the memory in a similar way to union: so it will take the max size of the underlying types. But since we need something that will know what the currently active alternative is, then we need to use some more space.
 
+What’s more interesting is that **`std::variant` won’t allocate any extra space**! No dynamic allocation happens to hold variants or the discriminator.
+
+### Wrap Up
+
+* It holds one of several alternatives in a type-safe way
+* No extra memory allocation is needed. The `variant` needs the size of the max of the sizes of the alternatives, plus some little extra space for knowing the currently active value
+* By default, it initialises with the default value of the first alternative
+* You can assess the value by using `std::get`, std::get_if`` or by using a form of a visitor
+* To check the currently active type you can use `std::holds_alternative` or `std::variant::index`
+* `std::visit` is a way to invoke an operation on the currently active type in the `variant`. It’s a callable object with overloads for all the possible types in the `variant`(s)
+* Rarely `std::variant` might get into invalid state, you can check it via `valueless_by_`-exception
+
+## 8. `std::any`
+
+### The Basics
