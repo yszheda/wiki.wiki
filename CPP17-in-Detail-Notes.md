@@ -42,3 +42,240 @@ the following expressions are evaluated in the order a, then b:
 * [ES.43: Avoid expressions with undefined order of evaluation](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Res-order)
 * [ES.44: Don’t depend on order of evaluation of function arguments](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es44-dont-depend-on-order-of-evaluation-of-function-arguments)
 
+### Guaranteed Copy Elision
+* Return Value Optimisation - RVO (disable RVO for `gcc`: `-fno-elide-constructors`)
+* Named Return Value Optimisation - NRVO
+
+Currently, the standard allows eliding in cases like:
+* when a temporary object is used to initialise another object (including the object returned by a function, or the exception object created by a throw-expression)
+* when a variable that is about to go out of scope is returned or thrown
+* when an exception is caught by value
+
+Why might this be useful?
+* to allow returning objects that are not movable/copyable - because we could now skip copy/move constructors
+* to improve code portability - as every conformant compiler supports the same rule
+* to support the ‘return by value’ pattern rather than using output arguments
+* to improve performance
+
+**In C++17 copy elision works only for temporary objects, not for Named RVO.**
+
+### Updated Value Categories
+
+![Value Categories](https://user-images.githubusercontent.com/1416342/152749414-39f82efe-d434-4ff0-a35b-055eb9fac650.PNG)
+
+* lvalue - an expression that has an identity, and which we can take the address of
+* xvalue - “eXpiring lvalue” - an object that we can move from, which we can reuse. Usually, its lifetime ends soon
+* prvalue - pure rvalue - something without a name, which we cannot take the address of, we can move from such expression
+* glvalue - “generalised” lvalue - A glvalue is an expression whose evaluation computes the location of an object, bit-field, or function
+* prvalue - “pure” rvalue - A prvalue is an expression whose evaluation initialises an object, bit-field, or operand of an operator, as specified by the context in which it appears
+
+_In short: prvalues perform initialisation, glvalues describe locations._
+
+> The C++17 Standard specifies that when there’s a prvalue of some class or array there’s no need to create any temporary copies, the initialisation from that prvalue can happen directly. There’s no move or copy involved (so there’s no need to have a copy and move constructors); the compiler can safely do the elision.
+> 
+> It can happen:
+> * in initialisation of an object from a prvalue: `Type t = T()`
+> * in a function call where the function returns a prvalue.
+> 
+> There are several exceptions where the temporary is still needed:
+> * when a prvalue is bound to a reference
+> * when member access is performed on a class prvalue
+> * when array subscripting is performed on an array prvalue
+> * when an array prvalue is decayed to a pointer
+> * when a derived-to-base conversions performed on a class prvalue
+> * when a prvalue is used as a discarded value expression
+
+### Dynamic Memory Allocation for Over-Aligned Data
+* https://en.cppreference.com/w/cpp/language/alignas
+
+### Exception Specifications as Part of the Type System
+
+```cpp
+void (*p)();
+void (**pp)() noexcept = &p; // error: cannot convert to
+                             // pointer to noexcept function
+
+struct S { typedef void (*p)(); operator p(); };
+void (*q)() noexcept = S(); // error: cannot convert to
+                            // pointer to noexcept
+```
+
+## 3. General Language Features
+### Structured Binding Declarations
+
+```cpp
+// before C++17
+std::set<int> mySet;
+std::set<int>::iterator iter;
+bool inserted;
+std::tie(iter, inserted) = mySet.insert(10);
+if (inserted)
+{
+  std::cout << "Value was inserted\n";
+}
+
+// since C++17
+std::set<int> mySet;
+auto [iter, inserted] = mySet.insert(10);
+```
+
+Structured Binding Declaration cannot be declared `constexpr` (might be solved in C++20 by the proposal P1481)
+
+#### Binding
+1. If the initializer is an array
+2. If the initializer supports `std::tuple_size<>` and provides `get<N>()` and `std::tuple_-element` functions
+
+```cpp
+class UserEntry {
+public:
+  void Load() { }
+  std::string GetName() const { return name; }
+  unsigned GetAge() const { return age; }
+private:
+  std::string name;
+  unsigned age { 0 };
+  size_t cacheEntry { 0 }; // not exposed
+};
+
+// The interface for Structured Bindings
+// with if constexpr:
+template <size_t I> auto get(const UserEntry& u) {
+  if constexpr (I == 0) return u.GetName();
+  else if constexpr (I == 1) return u.GetAge();
+}
+namespace std {
+  template <> struct tuple_size<UserEntry> : std::integral_constant<size_t, 2> { };
+  template <> struct tuple_element<0,UserEntry> { using type = std::string; };
+  template <> struct tuple_element<1,UserEntry> { using type = unsigned; };
+}
+
+// Usage example:
+UserEntry u;
+u.Load();
+auto [name, age] = u; // read access
+std:: cout << name << ", " << age << '\n';
+```
+
+3. If the initializer’s type contains only non static, public members. The class doesn’t have to be POD, but the number of identifiers must equal the number of non-static data members.
+
+```cpp
+struct Point {
+  double x;
+  double y;
+};
+Point GetStartPoint() {
+  return { 0.0, 0.0 };
+}
+const auto [x, y] = GetStartPoint();
+```
+
+### Init Statement for `if` and `switch`
+* `if (init; condition)`
+* `switch (init; condition)`
+
+* [Trip report: Summer ISO C++ standards meeting (Oulu)](https://herbsutter.com/2016/06/30/trip-report-summer-iso-c-standards-meeting-oulu/)
+
+### Inline Variables
+
+```cpp
+// inside a header file:
+struct MyClass
+{
+  static const int sValue;
+};
+// later in the same header file:
+inline int const MyClass::sValue = 777;
+```
+
+```cpp
+// there’s no need to use constexpr
+struct MyClass
+{
+  inline static const int sValue = 777;
+};
+```
+
+### `constexpr` Lambda Expressions
+
+### Nested Namespaces
+
+## 4. Templates
+### Template Argument Deduction for Class Templates
+
+Note, that partial deduction cannot happen, you have to specify all the template parameters or none:
+```cpp
+std::tuple t(1, 2, 3); // OK: deduction
+std::tuple<int,int,int> t(1, 2, 3); // OK: all arguments are provided
+std::tuple<int> t(1, 2, 3); // Error: partial deduction
+```
+
+```cpp
+// control block and int might be in different places in memory
+std::shared_ptr<int> p(new int{10});
+
+// the control block and int are in the same contiguous memory section
+auto p2 = std::make_shared<int>(10);
+```
+
+### Deduction Guides
+
+```cpp
+template<typename T>
+struct MyType
+{
+  T str;
+};
+// custom deduction guide
+MyType(const char *) -> MyType<std::string>;
+MyType t{"Hello World"};
+```
+
+```cpp
+template<class... Ts>
+struct overload : Ts... { using Ts::operator()...; };
+
+template<class... Ts>
+overload(Ts...) -> overload<Ts...>; // deduction guide
+```
+
+### Fold Expressions
+
+```cpp
+template<typename ...Args>
+void FoldSeparateLine(Args&&... args)
+{
+  auto separateLine = [](const auto& v) {
+    std::cout << v << '\n';
+  };
+  (... , separateLine (std::forward<Args>(args))); // over comma operator
+}
+```
+
+### if constexpr
+
+### Declaring Non-Type Template Parameters With `auto`
+
+```cpp
+// In C++11/C++14
+template <typename Type, Type value> constexpr Type TConstant = value;
+constexpr auto const MySuperConst = TConstant<int, 100>;
+
+// Since C++17
+template <auto value> constexpr auto TConstant = value;
+constexpr auto const MySuperConst = TConstant<100>;
+
+template <auto ... vs> struct HeterogenousValueList {};
+using MyList = HeterogenousValueList<'a', 100, 'b'>;
+```
+
+### Other Changes
+#### Allow `typename` in a template template parameters.
+#### Allow constant evaluation for all non-type template arguments
+#### Variable templates for traits
+#### Pack expansions in using-declarations
+
+```cpp
+template<class... Ts> struct overloaded : Ts... {
+  using Ts::operator()...;
+};
+```
