@@ -367,5 +367,157 @@ std::optional<std::string> CreateString()
 ### Accessing The Stored Value
 
 * `operator*` and `operator->` - if there’s no value the behaviour is undefined!
-* `value() - returns the value, or throws std::bad_optional_access
-• value_or(defaultVal) - returns the value if available, or defaultVal otherwise
+* `value()` - returns the value, or throws `std::bad_optional_access`
+* `value_or(defaultVal)` - returns the value if available, or defaultVal otherwise
+
+```cpp
+// compute string function:
+std::optional<std::string> maybe_create_hello();
+// ...
+if (auto ostr = maybe_create_hello(); ostr)
+{
+  std::cout << "ostr " << *ostr << '\n';
+}
+else
+{
+  std::cout << "ostr is null\n";
+}
+```
+
+### Examples of `std::optional`
+* [A Wall of Your `std::optional` Examples](https://www.cppstories.com/2018/06/optional-examples-wall/)
+
+### Performance & Memory Consideration
+```cpp
+template <typename T>
+class optional
+{
+  bool _initialized;
+  std::aligned_storage_t<sizeof(t), alignof(T)> _storage;
+public:
+  // operations
+};
+```
+
+### Special case: `optional<bool>` and `optional<T*>`
+
+### Summary
+* `std::optional` is a wrapper type to express “null-able” types
+* `std::optional` won’t use any dynamic allocation
+* `std::optional` contains a value or it’s empty
+  – use `operator *`, `operator-`>, `value()` or `value_or()` to access the underlying value.
+* `std::optional` is implicitly converted to bool so that you can easily check if it contains a value or not
+
+## 7. `std::variant`
+
+### The Basics
+
+> C.183: Don’t use a `union` for type punning
+>
+> Reason: It is undefined behaviour to read a union member with a different type from the one with which it was written. Such punning is invisible, or at least harder to spot than using a named cast. Type punning using a union is a source of errors.
+
+### When to Use
+* All the places where you might get a few types for a single field: so things like parsing command lines, ini files, language parsers, etc.
+* Expressing several possible outcomes of a computation efficiently: like finding roots of equations.
+* Error handling - for example you can return `variant<Object, ErrorCode>`. If the value is available, then you return Object otherwise you assign some error code.
+* Finite State Machines.
+* Polymorphism without vtables and inheritance (thanks to the visitor pattern).
+
+### A Functional Background
+variant types (also called a tagged union, a discriminated union, or a sum type) come from the functional language world and [Type Theory](https://en.wikipedia.org/wiki/Algebraic_data_type)
+
+### `std::variant` Creation
+
+when the first alternative doesn’t have a default constructor, you can place `std::monostate` as the first alternative (or you can also shuffle the types, and find the type with a default constructor).
+
+```cpp
+// monostate for default initialisation:
+class NotSimple
+{
+public:
+  NotSimple(int, float) { }
+};
+
+// std::variant<NotSimple, int> cannotInit; // error
+std::variant<std::monostate, NotSimple, int> okInit;
+std::cout << okInit.index() << '\n';
+```
+
+### Changing the Values
+* the assignment operator
+* `emplace`
+* `get` and then assign a new value for the currently active type
+* a visitor (you cannot change the type, but you can change the value of the current alternative)
+
+### Object Lifetime
+
+```cpp
+std::variant<std::string, int> v { "Hello A Quite Long String" };
+// v allocates some memory for the string
+v = 10; // we call destructor for the string!
+// no memory leak
+```
+
+### Visitors for `std::variant`
+```cpp
+template <class Visitor, class... Variants>
+constexpr visit(Visitor&& vis, Variants&&... vars);
+```
+
+```cpp
+auto PrintVisitor = [](const auto& t) { std::cout << t << '\n'; };
+auto TwiceMoreVisitor = [](auto& t) { t*= 2; };
+
+std::variant<int, float> intFloat { 20.4f };
+std::visit(PrintVisitor, intFloat);
+std::visit(TwiceMoreVisitor, intFloat);
+std::visit(PrintVisitor, intFloat);
+
+struct MultiplyVisitor
+{
+  float mFactor;
+  MultiplyVisitor(float factor) : mFactor(factor) { }
+  void operator()(int& i) const {
+    i *= static_cast<int>(mFactor);
+  }
+  void operator()(float& f) const {
+    f *= mFactor;
+  }
+  void operator()(std::string& ) const {
+    // nothing to do here...
+  }
+};
+std::visit(MultiplyVisitor(0.5f), intFloat);
+std::visit(PrintVisitor, intFloat);
+```
+
+#### Overload
+
+```cpp
+
+template<class... Ts> struct overload : Ts... { using Ts::operator()...; };
+template<class... Ts> overload(Ts...) -> overload<Ts...>;
+
+std::variant<int, float, std::string> myVariant;
+std::visit(
+  overload {
+    [](const int& i) { std::cout << "int: " << i; },
+    [](const std::string& s) { std::cout << "string: " << s; },
+    [](const float& f) { std::cout << "float: " << f; }
+  },
+  myVariant
+);
+
+```
+
+`overload` uses three C++17 features:
+* Pack expansions in using declarations - short and compact syntax with variadic templates.
+* Custom template argument deduction rules - this allows the compiler to deduce types of lambdas that are the base classes for the pattern. Without it we’d have to define a “make” function.
+* Extension to aggregate Initialisation - the overload pattern uses aggregate initialisation to init base classes. Before C++17 it was not possible.
+
+* [2 Lines Of Code and 3 C++17 Features - The overload Pattern](https://www.bfilipek.com/2019/02/2lines3featuresoverload.html)
+
+### Performance & Memory Considerations
+
+`std::variant` uses the memory in a similar way to union: so it will take the max size of the underlying types. But since we need something that will know what the currently active alternative is, then we need to use some more space.
+
