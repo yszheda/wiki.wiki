@@ -279,3 +279,43 @@ template<class... Ts> struct overloaded : Ts... {
   using Ts::operator()...;
 };
 ```
+
+#### Logical operation metafunctions
+* `template<class... B> struct conjunction;` - logical AND
+* `template<class... B> struct disjunction;` - logical OR
+* `template<class B> struct negation;` - logical negation
+
+## 5. Standard Attributes
+C++11:
+* `[[noreturn]]`
+* `[[carries_dependency]]`: Indicates that the dependency chain in release-consume std::memory_order propagates in and out of the function, which allows the compiler to skip unnecessary memory fence instructions. Mostly to help to optimise multi-threaded code and when using different memory models.
+
+C++14:
+* `[[deprecated]]` and `[[deprecated("reason")]]`
+
+C++17:
+* `[[fallthrough]]`
+* `[[maybe_unused]]`
+* `[[nodiscard]]`
+
+```cpp
+enum class [[nodiscard]] ErrorCode {
+  OK,
+  Fatal,
+  System,
+  FileIssue
+};
+
+ErrorCode OpenFile(std::string_view fileName);
+ErrorCode SendEmail(std::string_view sendto, std::string_view text);
+ErrorCode SystemCall(std::string_view text);
+```
+
+### Attributes for namespaces and enumerators
+### Ignore unknown attributes
+### Using attribute namespaces without repetition
+
+* https://stroustrup.com/C++11FAQ.html#attributes
+> There is a reasonable fear that attributes will be used to create language dialects. The recommendation is to use attributes to only control things that do not affect the meaning of a program but might help detect errors (e.g. `[[noreturn]]`) or help optimizers (e.g. `[[carries_dependency]]`).
+
+# Part 2 - The Standard Library Changes
