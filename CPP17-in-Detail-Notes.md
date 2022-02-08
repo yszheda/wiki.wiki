@@ -536,3 +536,157 @@ What’s more interesting is that **`std::variant` won’t allocate any extra sp
 ## 8. `std::any`
 
 ### The Basics
+
+* `std::any` is not a template class like `std::optional` or `std::variant`.
+* by default it contains no value, and you can check it via `.has_value()`.
+* you can reset an any object via `.reset()`.
+* it works on “decayed” types - so before assignment, initialisation, or emplacement the type is transformed by `std::decay`.
+* when a different type is assigned, then the active type is destroyed.
+* you can access the value by using `std::any_cast<T>`. It will throw `bad_any_cast` if the active type is not `T`.
+* you can discover the active type by using `.type()` that returns `std::type_info` of the type.
+
+### When to Use
+
+While `void*` might be an extremely unsafe pattern with some limited use cases, `std::any` adds type-safety, and that’s why it has more applications.
+
+### `std::any` Creation
+* a default initialisation - then the object is empty
+* a direct initialisation with a value/object
+* in place `std::in_place_type`
+* via `std::make_any`
+
+### Object Lifetime
+The crucial part of being safe for `std::any` is not to leak any resources. To achieve this behaviour `std::any` will destroy any active object before assigning a new value.
+
+### Accessing The Stored Value
+`template<class ValueType> ValueType std::any_cast`:
+* read access - returns a copy of the value, and throws `std::bad_any_cast` when it fails
+* read/write access - returns a reference, and throws `std::bad_any_cast` when it fails
+* read/write access - returns a pointer to the value (`const` or not) or `nullptr` on failure
+
+### Performance & Memory Considerations
+* `std::any` requires extra dynamic memory allocations.
+* Implementations are encouraged to use SBO - **Small Buffer Optimisation**.
+
+### Wrap Up
+* `std::any` is not a template class
+* `std::any` uses Small Buffer Optimisation, so it will not dynamically allocate memory for simple types like `int`s, `double`s… but for larger types, it will use extra new.
+* `std::any` might be considered ‘heavy’, but offers a lot of flexibility and type-safety.
+* you can access the currently stored value by using `any_cast` that offers a few “modes”: for example it might throw an exception or return `nullptr`.
+* use it when you don’t know the possible types - in other cases consider `std::variant`.
+
+## 9. std::string_view
+### When to Use
+* Optimisation: you can carefully review your code and replace various string operations with `string_view`. In most cases, you should end up with faster code and fewer memory allocations.
+* As a possible replacement for `const std::string&` parameter - especially in functions that don’t need the ownership and don’t store the string.
+* Handling `string`s coming from other API: `QString`, `CString`, `const char*`... everything that is placed in a contiguous memory chunk and has a basic char-type. You can write a function that accepts `string_view` and no conversion from that other implementation will happen.
+
+* **`string_view` is only a non-owning view**, so if the original object is gone, the view becomes rubbish and you might get into trouble.
+* **`string_view` might not contain null terminator**
+
+### Risks Using `string_view`
+#### Taking Care of Not Null-Terminated Strings
+* `string_view` is problematic with all functions that accept traditional C-strings because `string_view` breaks with C-string termination assumptions. If a function accepts only a `const char*` parameter, it’s probably a bad idea to pass `string_view` into it. On the other hand, it might be safe when such a function accepts `const char*` and length parameters.
+* Conversion into `string`s - you need to specify not only the pointer to the contiguous character sequence but also the length.
+
+#### References and Temporary Objects
+##### Reference Lifetime Extension
+**the lifetime of a temporary object bound to a const reference is prolonged to the lifetime of the reference itself.**
+
+```cpp
+std::string func()
+{
+  std::string s;
+  // build s...
+  return s;
+}
+std::string_view sv = func();
+// no temp lifetime extension!
+```
+
+#### Handling Non-Null Terminated Strings
+
+```cpp
+std::string s = "Hello World";
+std::string_view sv = s;
+std::string_view sv2 = sv.substr(0, 5);
+printf("My String %s", sv2.data()); // oops?
+printf("%.*s\n", static_cast<int>(sv2.size()), sv2.data()); // fix
+```
+
+```cpp
+std::string number = "123.456";
+std::string_view svNum { number.data(), 3 };
+auto f = atof(svNum.data()); // should be 123, but is 123.456!
+std::cout << f << '\n';
+
+// Fix: use from_chars (C++17)
+int res = 0;
+std::from_chars(svNum.data(), svNum.data()+svNum.size(), res);
+std::cout << res << '\n';
+
+// Fix (General solution)
+std::string tempStr { svNum.data(), svNum.size() };
+auto f = atof(tempStr.c_str());
+std::cout << f << '\n';
+```
+
+### Performance & Memory Considerations
+* `string_view` is usually implemented as [ptr, len] - one pointer and usually `size_t` to represent the possible size.
+
+> If we consider the `std::string` type, due to common **Small String Optimisations** `std::string` is usually 24 or 32 bytes, so double the size of `string_view`. If a `string` is longer than the SSO buffer then `std::string` allocates memory on the heap. If SSO is not supported (which is rare), then
+`std::string` would consist of a pointer to the allocated memory and the size.
+
+* `substr` is just a copy of two elements in `string_view`, while `string` will perform a copy of a memory range. The complexity is O(1) vs O(n).
+
+### Examples
+#### String Split
+
+```cpp
+std::vector<std::string_view>
+splitSV(std::string_view strv, std::string_view delims = " ")
+{
+  std::vector<std::string_view> output;
+  auto first = strv.begin();
+  while (first != strv.end())
+  {
+    const auto second = std::find_first_of(first, std::cend(strv), std::cbegin(delims), std::cend(delims));
+    if (first != second)
+    {
+      output.emplace_back(strv.substr(std::distance(strv.begin(), first), std::distance(first, second)));
+    }
+    if (second == strv.end()) break;
+    first = std::next(second);
+  }
+  return output;
+}
+
+// Usage example
+const std::string str {
+  "Hello Extra,,, Super, Amazing World"
+};
+for (const auto& word : splitSV(str, " ,"))
+{
+  std::cout << word << '\n';
+}
+```
+
+### Wrap Up
+* It’s a specialisation of `std::basic_string_view<charType, traits<charType>>` - with charType equal to `char`.
+* It’s a non-owning view of a contiguous sequence of characters.
+* It might not include null terminator at the end.
+* It can be used to optimise code and limit the need for temporary copies of strings.
+* It contains most of `std::string` operations that don’t change the underlying characters.
+* Its operations are also marked as constexpr.
+But:
+* Make sure the underlying sequence of characters is still present!
+* While `std::string_view` looks like a constant reference to the string, the language doesn’t extend the lifetime of returned temporary objects that are bound to `std::string_view`.
+* Always remember to use `stringView.size()` when you build a string from `string_view`. The `size()` method properly marks the end of `string_view`.
+* Be careful when you pass `string_view` into functions that accept null-terminated strings unless you’re sure your `string_view` contains a null terminator.
+
+
+
+
+
+
+## 14. Other Changes In The Library
