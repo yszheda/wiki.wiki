@@ -690,3 +690,38 @@ But:
 
 
 ## 14. Other Changes In The Library
+### `std::byte`
+### Improvements for Maps and Sets
+* `try_emplace()` - if the object already exists then it does nothing, otherwise it behaves like `emplace()`.
+  – `emplace()` might move from the input parameter when the key is in the map, that’s why it’s best to use `find()` before such emplacement.
+* `insert_or_assign()` - gives more information than `operator[]` - as it returns if the element was newly inserted or updated and also works with types that have no default constructor.
+
+### Return Type of Emplace Methods
+
+```cpp
+// since C++11 and until C++17 for std::vector
+template< class... Args >
+void emplace_back( Args&&... args );
+
+// since C++17 for std::vector
+template< class... Args >
+reference emplace_back( Args&&... args );
+```
+
+### Sampling Algorithms
+### New Mathematical Functions
+* `std::gcd` (Greatest Common Divisor)
+* `std::lcm` (Least Common Multiple)
+* `std::clamp`
+
+### Shared Pointers and Arrays
+### Non-member `size()`, `data()` and `empty()`
+### `constexpr` Additions to the Standard Library
+### `std::scoped_lock`
+### `std::iterator` Is Deprecated
+### Polymorphic Allocator, pmr
+* `std::pmr::memory_resource` - is an abstract base class for all other implementations. It defines the following pure virtual methods: `do_allocate`, `do_deallocate` and `do_is_equal`.
+* `std::pmr::polymorphic` allocator - is an implementation of a standard allocator that uses `memory_resource` object to perform memory allocations and deallocations.
+* global memory resources accessed by `new_delete_resource()` and `null_memory_resource()`
+* a set of predefined memory pool resource classes: `synchronized_pool_resource`, `unsynchronized_pool_resource`, and `monotonic_buffer_resource`
+* template specialisations of the standard containers with polymorphic allocator, for example `std::pmr::vector`, `std::pmr::string`, `std::pmr::map` and others. Each specialisation is defined in the same header file as the corresponding container.
