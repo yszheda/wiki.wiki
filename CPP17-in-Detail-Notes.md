@@ -684,8 +684,11 @@ But:
 * Always remember to use `stringView.size()` when you build a string from `string_view`. The `size()` method properly marks the end of `string_view`.
 * Be careful when you pass `string_view` into functions that accept null-terminated strings unless you’re sure your `string_view` contains a null terminator.
 
+## 10. String Conversions
 
-
+## 11. Searchers & String Matching
+### Overview of String Matching Algorithms
+* https://en.wikipedia.org/wiki/String-searching_algorithm#Single-pattern_algorithms
 
 
 
