@@ -728,3 +728,5 @@ reference emplace_back( Args&&... args );
 * global memory resources accessed by `new_delete_resource()` and `null_memory_resource()`
 * a set of predefined memory pool resource classes: `synchronized_pool_resource`, `unsynchronized_pool_resource`, and `monotonic_buffer_resource`
 * template specialisations of the standard containers with polymorphic allocator, for example `std::pmr::vector`, `std::pmr::string`, `std::pmr::map` and others. Each specialisation is defined in the same header file as the corresponding container.
+
+* [Allocators: the Good Parts](https://github.com/phalpern/CppCon2017Code)
