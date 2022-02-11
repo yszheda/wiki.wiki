@@ -690,7 +690,34 @@ But:
 ### Overview of String Matching Algorithms
 * https://en.wikipedia.org/wiki/String-searching_algorithm#Single-pattern_algorithms
 
+## 12. Filesystem
 
+## 13. Parallel STL Algorithms
+* [Using C++17 Parallel Algorithms for Better Performance](https://devblogs.microsoft.com/cppblog/using-c17-parallel-algorithms-for-better-performance)
+* [Herb Sutter: The Free Lunch Is Over - A Fundamental Turn Toward Concurrency in Software](http://www.gotw.ca/publications/concurrency-ddj.htm)
+
+* [The Amazing Performance of C++17 Parallel Algorithms, is it Possible?](https://www.cppstories.com/2018/11/parallel-alg-perf/)
+* [How to Boost Performance with Intel Parallel STL and C++17 Parallel Algorithms](https://www.cppstories.com/2018/11/pstl/)
+* [Examples of Parallel Algorithms From C++17](https://www.cppstories.com/2018/06/parstl-tests/)
+* [Parallel STL And Filesystem: Files Word Count Example](https://www.cppstories.com/2018/07/files-word-count/)
+
+### Limitations and Unsafe Instructions
+* When using `par` execution policy try to access the shared resources as little as possible.
+* Don’t use synchronisation and memory allocation when executing with `par_unseq` policy.
+
+### Chapter Summary
+* Parallel STL gives you set of 69 algorithms that have overloads for the execution policy parameter.
+* Execution policy describes how the algorithm might be executed.
+* There are three execution policies in C++17 (`<execution>` header)
+  – `std::execution::seq` - sequential
+  – `std::execution::par` - parallel
+  – `std::execution::par_unseq` - parallel and vectorised
+* In parallel execution policy functors that are passed to algorithms cannot cause deadlocks and data races
+* In parallel unsequenced policy functors cannot call vectorised unsafe instructions like memory allocations or any synchronisation mechanisms
+* To handle new execution patterns there are also new algorithms: like `std::reduce`, `excelusive_scan` - They work out of order so the operations must be associative to generate deterministic results
+* There are “fused” algorithms: `transform_reduce`, `transform_exclusive_scan`, `transform_inclusive_scan` that combine two algorithms together.
+* Assuming there are no synchronisation points in the parallel execution, the parallel algorithms should be faster than the sequential version. Still, they perform more work - especially the setup and divisions into tasks.
+* Implementations might usually use some thread pools to implement a parallel algorithm on CPU.
 
 ## 14. Other Changes In The Library
 ### `std::byte`
