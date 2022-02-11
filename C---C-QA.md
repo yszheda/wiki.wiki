@@ -261,6 +261,7 @@ What are some disciplines for using multiple inheritance?
 * https://www.cprogramming.com/tutorial/cpreprocessor.html
 ## `##`
 * [## macro operator](https://www.cprogramming.com/reference/preprocessor/token-pasting-operator.html)
+* [C/C++ macro parameter containing dot (member access operator)](https://stackoverflow.com/questions/58346036/c-c-macro-parameter-containing-dot-member-access-operator)
 ## compile-time print macro
 * [Conveniently Declaring Compile-Time Strings in C++](https://stackoverflow.com/questions/15858141/conveniently-declaring-compile-time-strings-in-c)
 * [C++ Get name of type in template](https://stackoverflow.com/questions/1055452/c-get-name-of-type-in-template)
