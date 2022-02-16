@@ -32,6 +32,15 @@
 
 # BibTeX
 * https://en.wikibooks.org/wiki/LaTeX/Bibliography_Management
+* [Latex参考文献管理：Bibtex教程](https://zhuanlan.zhihu.com/p/114733612)
+
+* [List all BibTeX Entries without Citation](https://latex.org/forum/viewtopic.php?t=14987)
+
+```
+\nocite{*} 
+```
+
+* [\cite without bibtex](https://tex.stackexchange.com/questions/514635/cite-without-bibtex)
 
 # tlmgr
 ## cannot setup TLPDB
