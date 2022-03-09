@@ -526,3 +526,17 @@ printf("%" PRIu64 "\n", i);
 
 ## error: ‘__closure’ is not a constant expression
 * [Why is this nested lambda not considered constexpr?](https://stackoverflow.com/questions/43665610/why-is-this-nested-lambda-not-considered-constexpr)
+
+## sYSMALLOc: Assertion
+
+```
+malloc.c:3096: sYSMALLOc: Assertion `(old_top == (((mbinptr) (((char *)
+&((av)->bins[((1) - 1) * 2])) - __builtin_offsetof (struct malloc_chunk, fd))))
+&& old_size == 0) || ((unsigned long) (old_size) >= (unsigned long)
+((((__builtin_offsetof (struct malloc_chunk, fd_nextsize))
++((2 * (sizeof(size_t))) - 1)) & ~((2 * (sizeof(size_t))) - 1)))
+&& ((old_top)->size & 0x1) && ((unsigned long)old_end & pagemask) == 0)' failed.
+```
+
+* [C Sysmalloc assertion failure](https://stackoverflow.com/questions/31936229/c-sysmalloc-assertion-failure)
+* [Why do I get a C malloc assertion failure?](https://stackoverflow.com/questions/2987207/why-do-i-get-a-c-malloc-assertion-failure)
