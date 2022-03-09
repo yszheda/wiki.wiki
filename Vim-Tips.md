@@ -19,6 +19,9 @@
 * http://stackoverflow.com/questions/5052079/move-cursor-to-its-last-position
 * http://vim.wikia.com/wiki/Jumping_to_previously_visited_locations
 
+# copy a block
+* [vi/vim editor, copy a block (not usual action)](https://stackoverflow.com/questions/13447066/vi-vim-editor-copy-a-block-not-usual-action)
+
 # lazyredraw
 * [Improve macro replay speed?](https://vi.stackexchange.com/questions/4300/improve-macro-replay-speed)
 
