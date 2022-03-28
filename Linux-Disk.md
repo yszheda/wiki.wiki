@@ -21,6 +21,10 @@ grep ^ /sys/block/*/queue/rotational
 # `dd`
 * [How do I create a 1GB random file in Linux?](https://superuser.com/questions/470949/how-do-i-create-a-1gb-random-file-in-linux)
 
+```
+dd if=/dev/urandom of=sample.txt bs=64M count=16
+```
+
 # Trouble-shooting
 ## read-only file system
 
