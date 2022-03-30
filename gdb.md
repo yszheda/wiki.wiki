@@ -12,6 +12,13 @@
 
 * [GNU GDB Debugger Command Cheat Sheet](http://www.yolinux.com/TUTORIALS/GDB-Commands.html)
 
+# pid
+* [How does one obtain the pid of the currently debugged process in gdb?](https://stackoverflow.com/questions/36704270/how-does-one-obtain-the-pid-of-the-currently-debugged-process-in-gdb)
+
+```
+(gdb) info inferior
+```
+
 # conditional breakpoint
 * [How do I set a conditional breakpoint in gdb, when char* x points to a string whose value equals “hello”?](https://stackoverflow.com/questions/4183871/how-do-i-set-a-conditional-breakpoint-in-gdb-when-char-x-points-to-a-string-wh)
 * [GDB: break if variable equal value](https://stackoverflow.com/questions/14390256/gdb-break-if-variable-equal-value)
