@@ -742,6 +742,14 @@ def round_half_up(x):
 * [In Matplotlib, what does the argument mean in fig.add_subplot(111)?](https://stackoverflow.com/questions/3584805/in-matplotlib-what-does-the-argument-mean-in-fig-add-subplot111)
 * [pylab_examples example code: subplots_demo.py](https://matplotlib.org/examples/pylab_examples/subplots_demo.html)
 
+# `__FILE__` / `__LINE__`
+
+* [How to determine file, function and line number?](https://stackoverflow.com/questions/6810999/how-to-determine-file-function-and-line-number)
+* [filename and line number of Python script](https://stackoverflow.com/questions/3056048/filename-and-line-number-of-python-script/45973480#45973480)
+
+```python
+print(sys._getframe().f_lineno)
+```
 
 # C / C++
 * [Python实例浅谈之三Python与C/C++相互调用](https://www.cnblogs.com/apexchu/p/5015961.html)
