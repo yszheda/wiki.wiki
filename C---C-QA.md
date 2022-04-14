@@ -540,3 +540,7 @@ malloc.c:3096: sYSMALLOc: Assertion `(old_top == (((mbinptr) (((char *)
 
 * [C Sysmalloc assertion failure](https://stackoverflow.com/questions/31936229/c-sysmalloc-assertion-failure)
 * [Why do I get a C malloc assertion failure?](https://stackoverflow.com/questions/2987207/why-do-i-get-a-c-malloc-assertion-failure)
+
+## call to function 'operator<<' that is neither visible in the template definition nor found by argument-dependent lookup
+* https://clang.llvm.org/compatibility.html#dep_lookup
+* [Template definition can't find my function](https://stackoverflow.com/questions/12598991/template-definition-cant-find-my-function)
