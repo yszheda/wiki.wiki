@@ -359,9 +359,36 @@ const T& clamp(const T& x, const T& upper, const T& lower) {
 * [std::remove_cv, std::remove_const, std::remove_volatile](http://en.cppreference.com/w/cpp/types/remove_cv)
 * https://stackoverflow.com/questions/15887144/stdremove-const-with-const-references
 
-# `std::ceil`
+# Math
+
+## `std::ceil`
 * http://www.cplusplus.com/reference/cmath/ceil/
 * [Does casting `std::floor()` and `std::ceil()` to integer type always give the correct result?](https://stackoverflow.com/questions/34996987/does-casting-stdfloor-and-stdceil-to-integer-type-always-give-the-co)
+
+## Finite Num
+* https://en.cppreference.com/w/cpp/numeric/math/isnan
+* https://en.cppreference.com/w/cpp/numeric/math/isinf
+* [Is it possible to read infinity or NaN values using input streams?](https://stackoverflow.com/questions/11420263/is-it-possible-to-read-infinity-or-nan-values-using-input-streams)
+* https://en.cppreference.com/w/cpp/string/basic_string/stof
+
+* [How to deal with NaN's when reading in a csv file in C++](https://stackoverflow.com/questions/3441486/how-to-deal-with-nans-when-reading-in-a-csv-file-in-c)
+* [ifstream: Skip reading lines containing NaN](https://stackoverflow.com/questions/32707655/ifstream-skip-reading-lines-containing-nan)
+
+## round
+* https://en.cppreference.com/w/cpp/numeric/math/nearbyint
+* https://en.cppreference.com/w/c/numeric/fenv/feround
+* [How to round half to even](https://codeyarns.com/tech/2018-08-17-how-to-round-half-to-even.html)
+
+```cpp
+#include <cfenv>
+#include <cmath>
+std::fesetround(FE_TONEAREST); // This is the default rounding mode for std::nearbyint
+std::nearbyint(3.5f); // Result is 4
+std::nearbyint(4.5f); // Result is 4
+```
+
+* [How to perform round to even with floating point numbers](https://stackoverflow.com/questions/8981913/how-to-perform-round-to-even-with-floating-point-numbers)
+* [Rounding to Nearest Even Number in C++](https://stackoverflow.com/questions/31464146/rounding-to-nearest-even-number-in-c)
 
 # `std::wstring`
 * [How to convert wstring into string?](https://stackoverflow.com/questions/4804298/how-to-convert-wstring-into-string)
@@ -555,16 +582,6 @@ void printTime() {
 * https://en.cppreference.com/w/cpp/io/manip/put_time
 * http://www.cplusplus.com/reference/ctime/gmtime/
 * https://en.cppreference.com/w/cpp/chrono/c/gmtime
-
-# Finite Num
-* https://en.cppreference.com/w/cpp/numeric/math/isnan
-* https://en.cppreference.com/w/cpp/numeric/math/isinf
-* [Is it possible to read infinity or NaN values using input streams?](https://stackoverflow.com/questions/11420263/is-it-possible-to-read-infinity-or-nan-values-using-input-streams)
-* https://en.cppreference.com/w/cpp/string/basic_string/stof
-
-* [How to deal with NaN's when reading in a csv file in C++](https://stackoverflow.com/questions/3441486/how-to-deal-with-nans-when-reading-in-a-csv-file-in-c)
-* [ifstream: Skip reading lines containing NaN](https://stackoverflow.com/questions/32707655/ifstream-skip-reading-lines-containing-nan)
-
 
 # Algorithm
 
