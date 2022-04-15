@@ -543,4 +543,6 @@ malloc.c:3096: sYSMALLOc: Assertion `(old_top == (((mbinptr) (((char *)
 
 ## call to function 'operator<<' that is neither visible in the template definition nor found by argument-dependent lookup
 * https://clang.llvm.org/compatibility.html#dep_lookup
+* [Argument-dependent lookup](https://en.cppreference.com/w/cpp/language/adl)
 * [Template definition can't find my function](https://stackoverflow.com/questions/12598991/template-definition-cant-find-my-function)
+* [C++: Function Lookup in Templates](https://alexanderlobov.net/posts/2019-07-08-function-lookup-in-templates/)
