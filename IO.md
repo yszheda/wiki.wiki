@@ -95,6 +95,13 @@
 * [AMBA低功耗接口（一）Q_Channel](http://www.lujun.org.cn/?p=3606)
 * [AMBA低功耗接口（二）P_Channel](http://www.lujun.org.cn/?p=3634)
 
+## Outstanding
+
+* [Transfer behavior and transaction ordering](https://developer.arm.com/documentation/102202/0200/Transfer-behavior-and-transaction-ordering)
+
+* [AXI outstanding理解](https://zhuanlan.zhihu.com/p/376525373)
+* [AXI 总线基本概念1 - 如何理解outstanding传输](https://blog.csdn.net/tbzj_2000/article/details/88042890)
+
 # ring bus
 * [How do Intel CPUs that use the ring bus topology decode and handle port I/O operations](https://stackoverflow.com/questions/55042577/how-do-intel-cpus-that-use-the-ring-bus-topology-decode-and-handle-port-i-o-oper)
 * [破茧化蝶，从Ring Bus到Mesh网络，CPU片内总线的进化之路](https://zhuanlan.zhihu.com/p/32216294)
