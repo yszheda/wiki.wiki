@@ -142,6 +142,10 @@
 
 * [Introduction to Attention Mechanism](https://erdem.pl/2021/05/introduction-to-attention-mechanism)
 
+### swin-transformer
+* https://github.com/microsoft/Swin-Transformer
+
+
 ## Yolo v3
 
 * https://github.com/tanluren/yolov3-channel-and-layer-pruning
