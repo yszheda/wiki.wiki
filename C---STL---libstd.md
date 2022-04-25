@@ -434,6 +434,10 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 // position, nextPosition are the indices of the elements you want to swap
 ```
 
+# `std::fill`
+* https://en.cppreference.com/w/cpp/algorithm/fill
+* [Memset an int (16 bit) array to short's max value](https://stackoverflow.com/questions/15947969/memset-an-int-16-bit-array-to-shorts-max-value)
+
 # `std::min`
 * http://en.cppreference.com/w/cpp/algorithm/min
 * http://en.cppreference.com/w/cpp/algorithm/min_element
