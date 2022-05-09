@@ -325,6 +325,50 @@ $ cpp -dM ./dummy.hxx
 * [How does adding a private member variable break C++ ABI compatibility?](https://stackoverflow.com/questions/7699259/how-does-adding-a-private-member-variable-break-c-abi-compatibility)
 * [How to design a C++ API for binary compatible extensibility](https://stackoverflow.com/questions/1774911/how-to-design-a-c-api-for-binary-compatible-extensibility)
 
+# reflection
+
+* [How can I add reflection to a C++ application?](https://stackoverflow.com/questions/41453/how-can-i-add-reflection-to-a-c-application)
+
+## create object by class name
+
+* [Is there a way to instantiate objects from a string holding their class name?](https://stackoverflow.com/questions/582331/is-there-a-way-to-instantiate-objects-from-a-string-holding-their-class-name)
+
+* [Instantiating classes by name with factory pattern](https://stackoverflow.com/questions/1832003/instantiating-classes-by-name-with-factory-pattern)
+
+```cpp
+template<class Interface, class KeyT=std::string>
+struct Factory {
+    typedef KeyT Key;
+    typedef std::auto_ptr<Interface> Type;
+    typedef Type (*Creator)();
+
+    bool define(Key const& key, Creator v) {
+        // Define key -> v relationship, return whether this is a new key.
+        return _registry.insert(typename Registry::value_type(key, v)).second;
+    }
+    Type create(Key const& key) {
+        typename Registry::const_iterator i = _registry.find(key);
+        if (i == _registry.end()) {
+            throw std::invalid_argument(std::string(__PRETTY_FUNCTION__) +
+                                        ": key not registered");
+        }
+        else return i->second();
+    }
+
+    template<class Base, class Actual>
+    static
+    std::auto_ptr<Base> create_func() {
+        return std::auto_ptr<Base>(new Actual());
+    }
+
+private:
+    typedef std::map<Key, Creator> Registry;
+    Registry _registry;
+};
+```
+
+* [Somehow register my classes in a list](https://stackoverflow.com/questions/1691473/somehow-register-my-classes-in-a-list/1691506#1691506)
+* [Thread: how to convert a string to a class name ?](https://forums.codeguru.com/showthread.php?479589-how-to-convert-a-string-to-a-class-name)
 
 # Problem-shooting
 
