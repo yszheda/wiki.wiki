@@ -449,6 +449,8 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 # `std::function`
 * http://zh.cppreference.com/w/cpp/utility/functional/function
 
+* [Template std::function as class member function C++](https://stackoverflow.com/questions/27680198/template-stdfunction-as-class-member-function-c)
+
 ## Solutions to `std::function` not equality comparable issue
 
 * [Why is std::function not equality comparable?](https://stackoverflow.com/questions/3629835/why-is-stdfunction-not-equality-comparable/13105074#13105074)
