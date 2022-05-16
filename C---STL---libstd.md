@@ -212,6 +212,12 @@ m.str(std::string());
 
 * [C++ Is a std::string a container?](https://stackoverflow.com/questions/17259595/c-is-a-stdstring-a-container)
 
+## `std::string::substr`
+* https://www.cplusplus.com/reference/string/string/substr/
+
+* [Parse (split) a string in C++ using string delimiter (standard C++)](https://stackoverflow.com/questions/14265581/parse-split-a-string-in-c-using-string-delimiter-standard-c)
+* [“c++ split string by delimiter” Code Answer’s](https://www.codegrepper.com/code-examples/cpp/c%2B%2B+split+string+by+delimiter)
+
 # `std::regex`
 * https://en.cppreference.com/w/cpp/regex/syntax_option_type
 ## Performance
