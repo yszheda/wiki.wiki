@@ -6,6 +6,24 @@
 # Environment Setup
 * [GPU深度学习环境搭建之软件篇](https://zhuanlan.zhihu.com/p/26393710)
 
+
+# Frameworks
+
+## Mini-Caffe
+* https://github.com/luoyetx/mini-caffe
+* [【C++版】采用mini-caffe框架实现的人脸对齐源码下载，mini-caffe框架介绍](http://www.thinkface.cn/thread-4567-1-1.html)
+
+## ncnn
+* [Ubuntu16.04---腾讯NCNN框架入门到应用](http://blog.csdn.net/Best_Coder/article/details/76201275)
+
+## Mobile
+* [F-CNN：用FPGA框架训练卷积神经网络](http://www.ssdfans.com/?p=6171)
+
+## SeetaFace
+* https://github.com/seetaface/SeetaFaceEngine
+* [【开源】SEETAFACE开源人脸识别引擎！｜XTECHER要闻](http://www.anyv.net/index.php/article-722650)
+* [Jetson ARM SeetaFace编译](http://www.cnblogs.com/makefile/p/6084784.html)
+
 # Performance Metrics (e.g. FLOPS)
 * [FLOPS与GOPS：各平台及神经网络算力算量调研](https://www.twblogs.net/a/5c2e0023bd9eee35b21c47aa/zh-cn)
 * [玩转 FLOPS – ARM 如何测量 GPU 计算性能](https://community.arm.com/cn/b/blog/posts/flops-arm-gpu)
@@ -26,22 +44,10 @@
 # NMS
 * [NMS——非极大值抑制](http://blog.csdn.net/shuzfan/article/details/52711706)
 
-# Frameworks
+# Normalization
+* [一文弄懂Batch Norm / Layer Norm / Instance Norm / Group Norm 归一化方法](https://blog.csdn.net/qq_36560894/article/details/115017087)
+* [Instance Normalisation vs Batch normalisation](https://stackoverflow.com/questions/45463778/instance-normalisation-vs-batch-normalisation)](https://stackoverflow.com/questions/45463778/instance-normalisation-vs-batch-normalisation)
 
-## Mini-Caffe
-* https://github.com/luoyetx/mini-caffe
-* [【C++版】采用mini-caffe框架实现的人脸对齐源码下载，mini-caffe框架介绍](http://www.thinkface.cn/thread-4567-1-1.html)
-
-## ncnn
-* [Ubuntu16.04---腾讯NCNN框架入门到应用](http://blog.csdn.net/Best_Coder/article/details/76201275)
-
-## Mobile
-* [F-CNN：用FPGA框架训练卷积神经网络](http://www.ssdfans.com/?p=6171)
-
-## SeetaFace
-* https://github.com/seetaface/SeetaFaceEngine
-* [【开源】SEETAFACE开源人脸识别引擎！｜XTECHER要闻](http://www.anyv.net/index.php/article-722650)
-* [Jetson ARM SeetaFace编译](http://www.cnblogs.com/makefile/p/6084784.html)
 
 # OP
 
