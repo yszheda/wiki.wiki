@@ -590,3 +590,6 @@ malloc.c:3096: sYSMALLOc: Assertion `(old_top == (((mbinptr) (((char *)
 * [Argument-dependent lookup](https://en.cppreference.com/w/cpp/language/adl)
 * [Template definition can't find my function](https://stackoverflow.com/questions/12598991/template-definition-cant-find-my-function)
 * [C++: Function Lookup in Templates](https://alexanderlobov.net/posts/2019-07-08-function-lookup-in-templates/)
+
+## inheritance of nested classes
+* [[nested class inherits from nested class](https://stackoverflow.com/questions/12462781/nested-class-inherits-from-nested-class)](https://stackoverflow.com/questions/12462781/nested-class-inherits-from-nested-class)
