@@ -828,6 +828,14 @@ Move the current frame count (default one) levels up in the stack trace (to an o
 # CUDA
 * https://numba.pydata.org/numba-doc/dev/cuda-reference/host.html
 
+# wheel package
+* [Extract python egg and python wheel](https://blog.packagecloud.io/extract-python-egg-and-python-wheel/)
+
+```
+unzip /path/to/file.egg
+unzip /path/to/file.whl
+```
+
 # Trouble shooting
 ## Population must be a sequence or set.
 
