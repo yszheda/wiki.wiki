@@ -115,6 +115,8 @@ IMPORTANT!
 * https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html
 * [g++ compiling C++11 using -Wpedantic option: Is there an option to disable only the warning about unnamed structs?](https://stackoverflow.com/questions/24114740/g-compiling-c11-using-wpedantic-option-is-there-an-option-to-disable-only)
 
+# `-save-temps`
+* https://renenyffenegger.ch/notes/development/languages/C-C-plus-plus/GCC/options/save-temps/index
 
 ## Trouble-shooting: undefined reference
 * https://bugs.gentoo.org/234710
