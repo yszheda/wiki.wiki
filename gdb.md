@@ -175,6 +175,14 @@ max mmap bytes   =          0
 (gdb) thread apply all bt
 ```
 
+# multi process
+* [gdb break when entering child process](https://stackoverflow.com/questions/43882101/gdb-break-when-entering-child-process)
+
+```
+set follow-fork-mode child
+```
+
+* [Gdb调试多进程程序](https://www.cnblogs.com/zhenjing/archive/2011/06/01/gdb_fork.html)
 
 # core
 * [Using gdb to look at core files](https://web.eecs.umich.edu/~sugih/pointers/gdb_core.html)
