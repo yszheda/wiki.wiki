@@ -234,6 +234,13 @@ $ git stash branch <branch-name>
 
 * [How to ignore error on git pull about my local changes would be overwritten by merge?](https://stackoverflow.com/questions/14318234/how-to-ignore-error-on-git-pull-about-my-local-changes-would-be-overwritten-by-m)
 
+```
+$ git stash list --date=local
+```
+
+* [https://stackoverflow.com/questions/31686452/how-to-view-stash-date-timestamp-next-to-stash-id How to view stash date/timestamp next to stash id?]
+* [https://stackoverflow.com/questions/23263781/git-stashed-date GIT stashed date]
+
 == Clean ==
 
 * [http://stackoverflow.com/questions/61212/how-to-remove-local-untracked-files-from-the-current-git-working-tree How to remove local (untracked) files from the current Git working tree?]
