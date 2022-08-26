@@ -146,7 +146,10 @@
 * [Transformer模型详解（图解最完整版）](https://zhuanlan.zhihu.com/p/338817680)
 * [详解Transformer （Attention Is All You Need）](https://zhuanlan.zhihu.com/p/48508221)
 
+* [The Annotated Transformer](http://nlp.seas.harvard.edu/2018/04/03/attention.html)
 * [Introduction to Attention Mechanism](https://erdem.pl/2021/05/introduction-to-attention-mechanism)
+* [The Transformer Attention Mechanism](https://machinelearningmastery.com/the-transformer-attention-mechanism/)
+* [Transformers Explained Visually - Multi-head Attention, deep dive](https://ketanhdoshi.github.io/Transformers-Attention/)
 
 ### swin-transformer
 * https://github.com/microsoft/Swin-Transformer
