@@ -149,6 +149,7 @@
 * [The Annotated Transformer](http://nlp.seas.harvard.edu/2018/04/03/attention.html)
 * [Introduction to Attention Mechanism](https://erdem.pl/2021/05/introduction-to-attention-mechanism)
 * [The Transformer Attention Mechanism](https://machinelearningmastery.com/the-transformer-attention-mechanism/)
+* [Transformers Explained Visually - Overview of Functionality](https://ketanhdoshi.github.io/Transformers-Overview/)
 * [Transformers Explained Visually - How it works, step-by-step](https://ketanhdoshi.github.io/Transformers-Arch/)
 * [Transformers Explained Visually - Multi-head Attention, deep dive](https://ketanhdoshi.github.io/Transformers-Attention/)
 
