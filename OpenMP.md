@@ -30,6 +30,7 @@
 }
 ```
 
+* [Parallel for loop in openmp](https://stackoverflow.com/questions/11773115/parallel-for-loop-in-openmp)
 
 # cancel
 * [How to process return in OpenMP parallel code?](https://stackoverflow.com/questions/41886513/how-to-process-return-in-openmp-parallel-code)
@@ -66,6 +67,15 @@ int main(){
 * [private variables vs reduction in OMP](https://stackoverflow.com/questions/49278188/private-variables-vs-reduction-in-omp)
 * [Iterate over unordered_map in parallel for, without auxiliary container for keys [duplicate]](https://stackoverflow.com/questions/49806358/iterate-over-unordered-map-in-parallel-for-without-auxiliary-container-for-keys?noredirect=1&lq=1)
 * [OpenMP/__gnu_parallel for an unordered_map](https://stackoverflow.com/questions/26034642/openmp-gnu-parallel-for-an-unordered-map)
+
+# CMake
+* https://cliutils.gitlab.io/modern-cmake/chapters/packages/OpenMP.html
+* https://cmake.org/cmake/help/v3.17/module/FindOpenMP.html
+
+* [How to set linker flags for OpenMP in CMake's try_compile function](https://stackoverflow.com/questions/12399422/how-to-set-linker-flags-for-openmp-in-cmakes-try-compile-function)
+* [CMake cannot find OpenMP](https://stackoverflow.com/questions/17633513/cmake-cannot-find-openmp)
+* [Specify OpenMP to GCC](https://stackoverflow.com/questions/6351961/specify-openmp-to-gcc)
+* [Is this explicit linking against OpenMP::OpenMP_CXX still necessary with this CMake linking command?](https://stackoverflow.com/questions/62475273/is-this-explicit-linking-against-openmpopenmp-cxx-still-necessary-with-this-cm)
 
 # `_OPENMP`
 * [Ignore OpenMP on machine that does not have it](https://stackoverflow.com/questions/1300180/ignore-openmp-on-machine-that-does-not-have-it)
