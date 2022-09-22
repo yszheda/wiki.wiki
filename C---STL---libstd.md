@@ -267,6 +267,14 @@ m.str(std::string());
 * [Is shrink_to_fit the proper way of reducing the capacity a `std::vector` to its size?](https://stackoverflow.com/questions/23502291/is-shrink-to-fit-the-proper-way-of-reducing-the-capacity-a-stdvector-to-its)
 ### split
 * [Splitting an STL vector](https://stackoverflow.com/questions/675811/splitting-an-stl-vector)
+### resize for 2D vector
+* [How can I resize a 2D vector of objects given the width and height?](https://stackoverflow.com/questions/15889578/how-can-i-resize-a-2d-vector-of-objects-given-the-width-and-height)
+
+```cpp
+//vector<vector<int>> M;
+//int m = number of rows, n = number of columns;
+M.resize(m, vector<int>(n));
+```
 
 ## `std::map`
 ### merge
