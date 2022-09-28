@@ -68,6 +68,11 @@ int main(){
 * [Iterate over unordered_map in parallel for, without auxiliary container for keys [duplicate]](https://stackoverflow.com/questions/49806358/iterate-over-unordered-map-in-parallel-for-without-auxiliary-container-for-keys?noredirect=1&lq=1)
 * [OpenMP/__gnu_parallel for an unordered_map](https://stackoverflow.com/questions/26034642/openmp-gnu-parallel-for-an-unordered-map)
 
+# nested loop
+* [How does OpenMP handle nested loops?](https://stackoverflow.com/questions/13357065/how-does-openmp-handle-nested-loops)
+* [Programming Parallel Computers - Chapter 3: Multithreading with OpenMP](https://ppc.cs.aalto.fi/ch3/nested/)
+* [OpenMP API User's Guide - Chapter 2: Nested Parallelism](https://docs.oracle.com/cd/E19059-01/stud.10/819-0501/2_nested.html)
+
 # CMake
 * https://cliutils.gitlab.io/modern-cmake/chapters/packages/OpenMP.html
 * https://cmake.org/cmake/help/v3.17/module/FindOpenMP.html
