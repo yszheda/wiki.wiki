@@ -14,6 +14,17 @@ endif
 * [在 makefile 判斷目錄是否存在](http://jyhshin.pixnet.net/blog/post/37303716-%E5%9C%A8-makefile-%E5%88%A4%E6%96%B7%E7%9B%AE%E9%8C%84%E6%98%AF%E5%90%A6%E5%AD%98%E5%9C%A8)
 * [Checking if a directory exists within makefile](https://www.linuxquestions.org/questions/linux-newbie-8/checking-if-a-directory-exists-within-makefile-946504/)
 
+# `override`
+* https://www.gnu.org/software/make/manual/make.html#Override-Directive
+* [Append to GNU make variables via command line](https://stackoverflow.com/questions/2129391/append-to-gnu-make-variables-via-command-line)
+* [Add compiler option without editing Makefile](https://stackoverflow.com/questions/3602927/add-compiler-option-without-editing-makefile)
+* [passing optional arguments to a makefile](https://stackoverflow.com/questions/70643366/passing-optional-arguments-to-a-makefile)
+
+# `.PHONY`
+* https://www.gnu.org/software/make/manual/html_node/Phony-Targets.html
+* [What is the purpose of .PHONY in a Makefile?](https://stackoverflow.com/questions/2145590/what-is-the-purpose-of-phony-in-a-makefile)
+* [Passing Makefile arguments to a command, as they are typed in the command line.](https://pawamoy.github.io/posts/pass-makefile-args-as-typed-in-command-line/)
+
 # print
 * [How to print out a variable in makefile](https://stackoverflow.com/questions/16467718/how-to-print-out-a-variable-in-makefile)
 
