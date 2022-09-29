@@ -592,4 +592,7 @@ malloc.c:3096: sYSMALLOc: Assertion `(old_top == (((mbinptr) (((char *)
 * [C++: Function Lookup in Templates](https://alexanderlobov.net/posts/2019-07-08-function-lookup-in-templates/)
 
 ## inheritance of nested classes
-* [[nested class inherits from nested class](https://stackoverflow.com/questions/12462781/nested-class-inherits-from-nested-class)](https://stackoverflow.com/questions/12462781/nested-class-inherits-from-nested-class)
+* [nested class inherits from nested class](https://stackoverflow.com/questions/12462781/nested-class-inherits-from-nested-class)
+
+## source type is not polymorphic
+* [Getting "source type is not polymorphic" when trying to use dynamic_cast](https://stackoverflow.com/questions/15114093/getting-source-type-is-not-polymorphic-when-trying-to-use-dynamic-cast)
