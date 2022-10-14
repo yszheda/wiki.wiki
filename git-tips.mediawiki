@@ -12,6 +12,12 @@ $ git rev-parse v0.1
 ca82a6dff817ec66f44342007202690a93763949
 ```
 
+* [https://stackoverflow.com/questions/949314/how-do-i-get-the-hash-for-the-current-commit-in-git How do I get the hash for the current commit in Git?]
+
+```
+git rev-parse --short HEAD
+```
+
 * 
 ```
 $ git cat-file -p
