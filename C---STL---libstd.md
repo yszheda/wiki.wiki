@@ -513,6 +513,10 @@ iter_swap(v.begin() + position, v.begin() + nextPosition);
 
 # (Smart) Pointer
 
+## `std::shared_ptr`
+
+* [Why would I std::move an std::shared_ptr?](https://stackoverflow.com/questions/41871115/why-would-i-stdmove-an-stdshared-ptr)
+
 ## `std::weak_ptr`
 * [Using weak_ptr to implement the Observer pattern](https://stackoverflow.com/questions/39516416/using-weak-ptr-to-implement-the-observer-pattern)
 
