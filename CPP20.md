@@ -6,3 +6,10 @@ https://github.com/Cpp-Club/Cxx_HOPL4_zh
 
 # templated lambda
 * [Can lambda functions be templated?](https://stackoverflow.com/questions/3575901/can-lambda-functions-be-templated)
+
+# `std::identity`
+* https://en.cppreference.com/w/cpp/utility/functional/identity
+* https://en.cppreference.com/w/cpp/types/type_identity
+
+* [When to use the "identity" tmp trick?](https://stackoverflow.com/questions/31942048/when-to-use-the-identity-tmp-trick)
+* [C++雾中风景17:模板的非推断语境与std::type_identity](https://www.cnblogs.com/happenlee/p/14721602.html)
