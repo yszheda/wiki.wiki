@@ -63,6 +63,14 @@ map are then fed in from the left edge. During this phase, the partial sums for 
 * This dataflow also enjoys the benefits of lower SRAM bank requirements, as compared to OS.
 * However the cost and runtime compared to WS varies by workload.
 
+# TPU
+
+* [A Domain-Specific Architecture for Deep Neural Networks](https://cacm.acm.org/magazines/2018/9/230571-a-domain-specific-architecture-for-deep-neural-networks/fulltext)
+
+* [Under The Hood Of Google’s TPU2 Machine Learning Clusters](https://www.nextplatform.com/2017/05/22/hood-googles-tpu2-machine-learning-clusters/)
+* [Tearing Apart Google’s TPU 3.0 AI Coprocessor](https://www.nextplatform.com/2018/05/10/tearing-apart-googles-tpu-3-0-ai-coprocessor/)
+* [Deep Dive On Google’s Exascale TPUv4 AI Systems](https://www.nextplatform.com/2022/10/11/deep-dive-on-googles-exascale-tpuv4-ai-systems/)
+
 # EyerissF
 * https://github.com/jneless/EyerissF
 
