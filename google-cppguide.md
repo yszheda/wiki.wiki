@@ -1,3 +1,5 @@
+* [SEI CERT C++ Coding Standard](https://wiki.sei.cmu.edu/confluence/pages/viewpage.action?pageId=88046682)
+
 https://google.github.io/styleguide/cppguide.html
 
 
