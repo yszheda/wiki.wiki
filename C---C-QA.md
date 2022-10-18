@@ -596,3 +596,6 @@ malloc.c:3096: sYSMALLOc: Assertion `(old_top == (((mbinptr) (((char *)
 
 ## source type is not polymorphic
 * [Getting "source type is not polymorphic" when trying to use dynamic_cast](https://stackoverflow.com/questions/15114093/getting-source-type-is-not-polymorphic-when-trying-to-use-dynamic-cast)
+
+## Template std::function as class member function
+* [Template std::function as class member function C++](https://stackoverflow.com/questions/27680198/template-stdfunction-as-class-member-function-c)
