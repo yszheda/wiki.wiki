@@ -101,6 +101,8 @@
 * https://github.com/onnx/onnx/pull/3026
 * https://github.com/onnx/onnx/blob/master/onnx/backend/test/case/node/resize.py
 
+## Softmax
+* [人脸识别中Softmax-based Loss的演化史](https://zhuanlan.zhihu.com/p/76391405)
 
 # Networks
 
