@@ -5,6 +5,8 @@
 
 * [在各互联网公司中，有将 RDMA 技术用于生产环境的实例吗？](https://www.zhihu.com/question/59122163)
 
+* [《RDMA杂谈》专栏索引](https://zhuanlan.zhihu.com/p/164908617)
+
 # SPDK
 * https://github.com/spdk/spdk
 * https://spdk.io/
