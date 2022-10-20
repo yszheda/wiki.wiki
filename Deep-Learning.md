@@ -46,7 +46,7 @@
 
 # Normalization
 * [一文弄懂Batch Norm / Layer Norm / Instance Norm / Group Norm 归一化方法](https://blog.csdn.net/qq_36560894/article/details/115017087)
-* [Instance Normalisation vs Batch normalisation](https://stackoverflow.com/questions/45463778/instance-normalisation-vs-batch-normalisation)](https://stackoverflow.com/questions/45463778/instance-normalisation-vs-batch-normalisation)
+* [Instance Normalisation vs Batch normalisation](https://stackoverflow.com/questions/45463778/instance-normalisation-vs-batch-normalisation)
 
 
 # OP
