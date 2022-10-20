@@ -12,16 +12,27 @@
 (gdb) info inferior
 ```
 
-# conditional breakpoint
+# breakpoint
+
+## conditional breakpoint
 * [How do I set a conditional breakpoint in gdb, when char* x points to a string whose value equals “hello”?](https://stackoverflow.com/questions/4183871/how-do-i-set-a-conditional-breakpoint-in-gdb-when-char-x-points-to-a-string-wh)
 * [GDB: break if variable equal value](https://stackoverflow.com/questions/14390256/gdb-break-if-variable-equal-value)
 
-# type cast
-* [Why gdb casting is not working?](https://stackoverflow.com/questions/4594395/why-gdb-casting-is-not-working)
+## break at assersion
+* [gdb Breakpoint on assert on in multithreaded C program](https://stackoverflow.com/questions/39399227/gdb-breakpoint-on-assert-on-in-multithreaded-c-program)
+```
+(gdb) b __assert_fail@plt
+```
+
+## break at exit
+* [C++ Program quits unexpectedly, how do I debug this with gdb?](https://stackoverflow.com/questions/3830853/c-program-quits-unexpectedly-how-do-i-debug-this-with-gdb)
 
 ```
-(gdb) p ('MyScope::MyClass'*) ptr;
+(gdb) break exit
 ```
+
+* [setting a gdb exit breakpoint not working?](https://stackoverflow.com/questions/1780765/setting-a-gdb-exit-breakpoint-not-working)
+
 
 # watch point
 * [Is it possible to set a gdb watchpoint programmatically?](https://stackoverflow.com/questions/8941711/is-it-possible-to-set-a-gdb-watchpoint-programmatically)
@@ -46,27 +57,22 @@
 b 'std::bad_alloc::bad_alloc()'
 ```
 
-
-# break at assersion
-* [gdb Breakpoint on assert on in multithreaded C program](https://stackoverflow.com/questions/39399227/gdb-breakpoint-on-assert-on-in-multithreaded-c-program)
-```
-(gdb) b __assert_fail@plt
-```
-
-# break at exit
-* [C++ Program quits unexpectedly, how do I debug this with gdb?](https://stackoverflow.com/questions/3830853/c-program-quits-unexpectedly-how-do-i-debug-this-with-gdb)
-```
-(gdb) break exit
-```
-* [setting a gdb exit breakpoint not working?](https://stackoverflow.com/questions/1780765/setting-a-gdb-exit-breakpoint-not-working)
-
-# syscall
+## syscall
 ```
 (gdb) catch syscall mmap
 ```
 
 * [为系统调用设置catchpoint](https://wizardforcel.gitbooks.io/100-gdb-tips/catch-syscall.html)
 * [Examining mmaped addresses using GDB](https://stackoverflow.com/questions/654393/examining-mmaped-addresses-using-gdb)
+
+
+# type cast
+* [Why gdb casting is not working?](https://stackoverflow.com/questions/4594395/why-gdb-casting-is-not-working)
+
+```
+(gdb) p ('MyScope::MyClass'*) ptr;
+```
+
 
 # Memory
 * [Using GNU's GDB Debugger: Memory Layout And The Stack](http://dirac.org/linux/gdb/02a-Memory_Layout_And_The_Stack.php)
