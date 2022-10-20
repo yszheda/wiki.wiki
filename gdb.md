@@ -138,26 +138,6 @@ max mmap bytes   =          0
 # debug shared library
 * [gdb: how to set breakpoints on future shared libraries with a --command flag](https://stackoverflow.com/questions/100444/gdb-how-to-set-breakpoints-on-future-shared-libraries-with-a-command-flag)
 
-# STL pretty-print
-* https://sourceware.org/gdb/onlinedocs/gdb/Pretty_002dPrinter-Commands.html
-* [打印STL容器中的内容](https://wizardforcel.gitbooks.io/100-gdb-tips/print-STL-container.html)
-* https://sourceware.org/gdb/wiki/STLSupport
-* [How to enable pretty printing for STL in GDB](https://codeyarns.com/2014/07/17/how-to-enable-pretty-printing-for-stl-in-gdb/)
-* [GDB printing STL data](https://stackoverflow.com/questions/26567110/gdb-printing-stl-data)
-* [gdb查看stl容器中的内容](http://blog.csdn.net/hitzhang/article/details/5355129)
-* [gdb pretty printer for stl throw a “TypeError”](https://stackoverflow.com/questions/24352541/gdb-pretty-printer-for-stl-throw-a-typeerror)
-
-* [Inspecting standard container (std::map) contents with gdb](https://stackoverflow.com/questions/427589/inspecting-standard-container-stdmap-contents-with-gdb)
-* [How to pretty-print STL containers in GDB?](https://stackoverflow.com/questions/11606048/how-to-pretty-print-stl-containers-in-gdb)
-
-## smart pointer
-* [How to debug C++11 code with unique_ptr in DDD (or gdb)?](https://stackoverflow.com/questions/22798601/how-to-debug-c11-code-with-unique-ptr-in-ddd-or-gdb)
-
-## STL pretty-print config
-
-* http://www.yolinux.com/TUTORIALS/src/dbinit_stl_views-1.03.txt
-* https://gist.github.com/skyscribe/3978082
-
 # deadlock
 * [一个 Linux 上分析死锁的简单方法](https://www.ibm.com/developerworks/cn/linux/l-cn-deadlock/index.html)
 * [嵌入式 GDB调试死锁示例](http://www.cnblogs.com/lidabo/p/5384025.html)
@@ -243,6 +223,31 @@ strip --strip-debug --strip-unneeded "${tostripfile}"
 objcopy --add-gnu-debuglink="${debugdir}/${debugfile}" "${tostripfile}"
 ```
 
+# Tools
+
+## STL pretty-print
+* https://sourceware.org/gdb/onlinedocs/gdb/Pretty_002dPrinter-Commands.html
+* [打印STL容器中的内容](https://wizardforcel.gitbooks.io/100-gdb-tips/print-STL-container.html)
+* https://sourceware.org/gdb/wiki/STLSupport
+* [How to enable pretty printing for STL in GDB](https://codeyarns.com/2014/07/17/how-to-enable-pretty-printing-for-stl-in-gdb/)
+* [GDB printing STL data](https://stackoverflow.com/questions/26567110/gdb-printing-stl-data)
+* [gdb查看stl容器中的内容](http://blog.csdn.net/hitzhang/article/details/5355129)
+* [gdb pretty printer for stl throw a “TypeError”](https://stackoverflow.com/questions/24352541/gdb-pretty-printer-for-stl-throw-a-typeerror)
+
+* [Inspecting standard container (std::map) contents with gdb](https://stackoverflow.com/questions/427589/inspecting-standard-container-stdmap-contents-with-gdb)
+* [How to pretty-print STL containers in GDB?](https://stackoverflow.com/questions/11606048/how-to-pretty-print-stl-containers-in-gdb)
+
+### smart pointer
+* [How to debug C++11 code with unique_ptr in DDD (or gdb)?](https://stackoverflow.com/questions/22798601/how-to-debug-c11-code-with-unique-ptr-in-ddd-or-gdb)
+
+### STL pretty-print config
+
+* http://www.yolinux.com/TUTORIALS/src/dbinit_stl_views-1.03.txt
+* https://gist.github.com/skyscribe/3978082
+
+## GEF
+* https://github.com/hugsy/gef
+* [使用GDB和GEF进行调试](https://www.cnblogs.com/HacTF/p/7773750.html)
 
 
 # Trouble-shooting
