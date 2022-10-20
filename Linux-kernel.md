@@ -27,7 +27,9 @@
 ## Related issues
 * https://github.com/presidento/syslog-ng/commit/f7d378830433387a5346c8abe4fbdcd71cbd1304
 
-
+# zero copy
+* [Zero Copy I: User-Mode Perspective](https://www.linuxjournal.com/article/6345?page=0,1)
+* [浅谈 Linux下的零拷贝机制](https://www.jianshu.com/p/e76e3580e356)
 
 # System call
 ## `exec`
