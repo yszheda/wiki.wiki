@@ -1,14 +1,7 @@
 # References
 * [100个gdb小技巧](https://wizardforcel.gitbooks.io/100-gdb-tips/content/)
+* [Debugging with GDB Introduction](https://azeria-labs.com/debugging-with-gdb-introduction/)
 
-# Left operand of assignment is not an lvalue
-* http://stackoverflow.com/questions/22309028/gdb-left-operand-of-assignment-is-not-an-lvalue
-* http://stackoverflow.com/questions/1345338/gdb-behavior-value-optimized-out
-* http://eli.thegreenplace.net/2011/12/15/understanding-lvalues-and-rvalues-in-c-and-c
-* https://zh.wikipedia.org/wiki/Volatile%E5%8F%98%E9%87%8F
-* https://en.wikipedia.org/wiki/Volatile_(computer_programming)
-* http://ieng9.ucsd.edu/~cs30x/Non-modifiable%20Lvalues.htm
-* http://eli.thegreenplace.net/2011/12/15/understanding-lvalues-and-rvalues-in-c-and-c
 
 * [GNU GDB Debugger Command Cheat Sheet](http://www.yolinux.com/TUTORIALS/GDB-Commands.html)
 
@@ -251,6 +244,17 @@ objcopy --add-gnu-debuglink="${debugdir}/${debugfile}" "${tostripfile}"
 
 
 # Trouble-shooting
+
+## Left operand of assignment is not an lvalue
+* http://stackoverflow.com/questions/22309028/gdb-left-operand-of-assignment-is-not-an-lvalue
+* http://stackoverflow.com/questions/1345338/gdb-behavior-value-optimized-out
+* http://eli.thegreenplace.net/2011/12/15/understanding-lvalues-and-rvalues-in-c-and-c
+* https://zh.wikipedia.org/wiki/Volatile%E5%8F%98%E9%87%8F
+* https://en.wikipedia.org/wiki/Volatile_(computer_programming)
+* http://ieng9.ucsd.edu/~cs30x/Non-modifiable%20Lvalues.htm
+* http://eli.thegreenplace.net/2011/12/15/understanding-lvalues-and-rvalues-in-c-and-c
+
+
 ## Could not attach to process. If your uid matches the uid of the target process, check the setting of /proc/sys/kernel/yama/ptrace_scope, or try again as the root user.
 
 ```
