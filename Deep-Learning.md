@@ -46,8 +46,13 @@
 
 # Normalization
 * [一文弄懂Batch Norm / Layer Norm / Instance Norm / Group Norm 归一化方法](https://blog.csdn.net/qq_36560894/article/details/115017087)
+
+![](https://img-blog.csdnimg.cn/20210319221042880.png)
+
 * [Instance Normalisation vs Batch normalisation](https://stackoverflow.com/questions/45463778/instance-normalisation-vs-batch-normalisation)
 
+* [模型优化之Layer Normalization](https://zhuanlan.zhihu.com/p/54530247)
+* [【基础算法】六问透彻理解BN(Batch Normalization）](https://zhuanlan.zhihu.com/p/93643523)
 
 # OP
 
