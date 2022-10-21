@@ -36,7 +36,7 @@
 
 ---
 
-* [《操作系统与存储：解析Linux内核全新异步IO引擎——io_uring设计与实现》（一）](https://zhuanlan.zhihu.com/p/334658432)
+### [《操作系统与存储：解析Linux内核全新异步IO引擎——io_uring设计与实现》（一）](https://zhuanlan.zhihu.com/p/334658432)
 
 #### 过往同步IO接口
 
@@ -80,6 +80,11 @@ int io_uring_register(unsigned int fd, unsigned int opcode,
 ```
 
 ### [《操作系统与存储：解析Linux内核全新异步IO引擎——io_uring设计与实现》（二）](https://zhuanlan.zhihu.com/p/334763504)
+
+#### 高级特性
+##### Fixed Files模式
+##### Fixed Buffers模式
+##### Polled IO模式
 
 ---
 
