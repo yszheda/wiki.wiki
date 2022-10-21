@@ -31,6 +31,11 @@
 * [Zero Copy I: User-Mode Perspective](https://www.linuxjournal.com/article/6345?page=0,1)
 * [浅谈 Linux下的零拷贝机制](https://www.jianshu.com/p/e76e3580e356)
 
+# IO
+## io_uring
+* [《操作系统与存储：解析Linux内核全新异步IO引擎——io_uring设计与实现》（一）](https://zhuanlan.zhihu.com/p/334658432)
+* [《操作系统与存储：解析Linux内核全新异步IO引擎——io_uring设计与实现》（二）](https://zhuanlan.zhihu.com/p/334763504)
+
 # System call
 ## `exec`
 * [Please explain exec() function and its family](https://stackoverflow.com/questions/4204915/please-explain-exec-function-and-its-family)
