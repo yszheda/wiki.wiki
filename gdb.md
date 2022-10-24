@@ -222,6 +222,10 @@ strip --strip-debug --strip-unneeded "${tostripfile}"
 objcopy --add-gnu-debuglink="${debugdir}/${debugfile}" "${tostripfile}"
 ```
 
+# tui
+* [How can I scroll back in GDB's command window in the TUI mode?](https://stackoverflow.com/questions/9257085/how-can-i-scroll-back-in-gdbs-command-window-in-the-tui-mode)
+* [How to clear console in gdb while in TUI](https://stackoverflow.com/questions/42282955/how-to-clear-console-in-gdb-while-in-tui)
+
 # Tools
 
 ## STL pretty-print
