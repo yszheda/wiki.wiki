@@ -257,6 +257,7 @@ objcopy --add-gnu-debuglink="${debugdir}/${debugfile}" "${tostripfile}"
 ## GEF
 * https://github.com/hugsy/gef
 * [使用GDB和GEF进行调试](https://www.cnblogs.com/HacTF/p/7773750.html)
+* [Debugging with GDB and GEF](https://topic.alibabacloud.com/a/debugging-with-gdb-and-gef_8_8_30024218.html)
 
 
 # Trouble-shooting
