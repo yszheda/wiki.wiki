@@ -233,6 +233,7 @@ objcopy --add-gnu-debuglink="${debugdir}/${debugfile}" "${tostripfile}"
 * [How to clear console in gdb while in TUI](https://stackoverflow.com/questions/42282955/how-to-clear-console-in-gdb-while-in-tui)
 
 # Tools
+* https://github.com/jfoote/exploitable
 
 ## STL pretty-print
 * https://sourceware.org/gdb/onlinedocs/gdb/Pretty_002dPrinter-Commands.html
@@ -259,6 +260,8 @@ objcopy --add-gnu-debuglink="${debugdir}/${debugfile}" "${tostripfile}"
 * [使用GDB和GEF进行调试](https://www.cnblogs.com/HacTF/p/7773750.html)
 * [Debugging with GDB and GEF](https://topic.alibabacloud.com/a/debugging-with-gdb-and-gef_8_8_30024218.html)
 
+## Voltron
+* https://github.com/snare/voltron
 
 # Trouble-shooting
 
