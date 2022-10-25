@@ -234,6 +234,7 @@ objcopy --add-gnu-debuglink="${debugdir}/${debugfile}" "${tostripfile}"
 
 # Tools
 * https://github.com/jfoote/exploitable
+* https://github.com/snare/voltron
 
 ## STL pretty-print
 * https://sourceware.org/gdb/onlinedocs/gdb/Pretty_002dPrinter-Commands.html
@@ -259,9 +260,6 @@ objcopy --add-gnu-debuglink="${debugdir}/${debugfile}" "${tostripfile}"
 * https://github.com/hugsy/gef
 * [使用GDB和GEF进行调试](https://www.cnblogs.com/HacTF/p/7773750.html)
 * [Debugging with GDB and GEF](https://topic.alibabacloud.com/a/debugging-with-gdb-and-gef_8_8_30024218.html)
-
-## Voltron
-* https://github.com/snare/voltron
 
 # Trouble-shooting
 
@@ -326,3 +324,6 @@ break x:20 if strcmp(y, "hello") == 0
 
 * [How to call a C++ function in GDB?](https://stackoverflow.com/questions/47877788/how-to-call-a-c-function-in-gdb)
 * [In gdb, I can call some class functions, but others "cannot be resolved". Why?](https://stackoverflow.com/questions/16734783/in-gdb-i-can-call-some-class-functions-but-others-cannot-be-resolved-why/30002872)
+
+## Failed to find objfile or not a valid file format: [Errno 2] No such file or directory: 'system-supplied DSO at '
+* [What is "system-supplied DSO" that gdb references?](https://stackoverflow.com/questions/10505102/what-is-system-supplied-dso-that-gdb-references)
