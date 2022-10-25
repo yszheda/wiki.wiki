@@ -14,6 +14,12 @@
 
 # breakpoint
 
+* [How to set breakpoints on future shared libraries with a command flag](https://stackoverflow.com/questions/100444/how-to-set-breakpoints-on-future-shared-libraries-with-a-command-flag)
+
+```
+set breakpoint pending on
+```
+
 ## conditional breakpoint
 * [How do I set a conditional breakpoint in gdb, when char* x points to a string whose value equals “hello”?](https://stackoverflow.com/questions/4183871/how-do-i-set-a-conditional-breakpoint-in-gdb-when-char-x-points-to-a-string-wh)
 * [GDB: break if variable equal value](https://stackoverflow.com/questions/14390256/gdb-break-if-variable-equal-value)
