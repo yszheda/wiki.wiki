@@ -262,6 +262,14 @@ objcopy --add-gnu-debuglink="${debugdir}/${debugfile}" "${tostripfile}"
 * [Debugging with GDB and GEF](https://topic.alibabacloud.com/a/debugging-with-gdb-and-gef_8_8_30024218.html)
 * [gdb-gef](https://guyinatuxedo.github.io/02-intro_tooling/gdb-gef/index.html#gdb-gef)
 
+## Python Exception <class 'UnicodeEncodeError'> 'ascii' codec can't encode character
+
+```
+LC_ALL=en_US.UTF-8 gdb 
+```
+
+* [常见问题](https://prowes5.github.io/2019/06/16/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98/)
+
 # Trouble-shooting
 
 ## Left operand of assignment is not an lvalue
