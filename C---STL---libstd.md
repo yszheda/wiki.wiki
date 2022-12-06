@@ -243,6 +243,17 @@ m.str(std::string());
 * https://stackoverflow.com/questions/17156282/passing-a-stdarray-of-unknown-size-to-a-function
 ### initialize
 * [Why can't simple initialize (with braces) 2D std::array? [duplicate]](https://stackoverflow.com/questions/12844475/why-cant-simple-initialize-with-braces-2d-stdarray)
+
+```cpp
+std::array<std::array<int, 3>, 2> a2 { { { {1, 2, 3} }, { { 4, 5, 6} } } };
+//                                   ^ ^ ^ ^            ^ ^
+//                                   | | | |            | |
+//                                   | +-|-+------------|-+
+//                                   +-|-+-|------------+---- C++ class braces
+//                                     |   |
+//                                     +---+--- member C array braces
+```
+
 * [Initializer-list for initializing 2D std::array member](https://stackoverflow.com/questions/19756652/initializer-list-for-initializing-2d-stdarray-member)
 * [Initializer list on two dimensional std::array](https://stackoverflow.com/questions/21944003/initializer-list-on-two-dimensional-stdarray)
 ### `std::array` of class without default ctor
