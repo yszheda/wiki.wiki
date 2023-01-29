@@ -328,6 +328,8 @@ $ cpp -dM ./dummy.hxx
 # reflection
 
 * [How can I add reflection to a C++ application?](https://stackoverflow.com/questions/41453/how-can-i-add-reflection-to-a-c-application)
+* [如何优雅的实现C++编译期静态反射](https://zhuanlan.zhihu.com/p/165993590)
+* [C++ Reflection in under 100 lines of code](https://pfultz2.com/blog/2012/07/31/reflection-in-under-100-lines/)
 
 ## create object by class name
 
