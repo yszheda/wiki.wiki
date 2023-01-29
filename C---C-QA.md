@@ -290,7 +290,7 @@ What are some disciplines for using multiple inheritance?
 
 * [What's the difference between __PRETTY_FUNCTION__, __FUNCTION__, __func__?](https://stackoverflow.com/questions/4384765/whats-the-difference-between-pretty-function-function-func)
 
-# OS-specified macros
+## OS-specified macros
 * [How to check if the current operating system is Windows, Linux, or OSX?](https://stackoverflow.com/questions/3898778/how-to-check-if-the-current-operating-system-is-windows-linux-or-osx)
 * [Which Cross Platform Preprocessor Defines? (__WIN32__ or __WIN32 or WIN32 )?](https://stackoverflow.com/questions/2989810/which-cross-platform-preprocessor-defines-win32-or-win32-or-win32)
 * [用宏区分操作系统和编译器](http://www.itfuns.com/589.html)
@@ -314,6 +314,15 @@ $ cpp -dM ./dummy.hxx
 #define __unix 1
 #define __linux__ 1
 ...
+```
+
+## `__VA_ARGS__`
+
+* [How to count the number of arguments passed to a function that accepts a variable number of arguments?](https://stackoverflow.com/questions/4421681/how-to-count-the-number-of-arguments-passed-to-a-function-that-accepts-a-variabl)
+* [C++ preprocessor __VA_ARGS__ number of arguments](https://stackoverflow.com/questions/2124339/c-preprocessor-va-args-number-of-arguments)
+
+```
+#define VARIADIC_SIZE(...) std::tuple_size<decltype(std::make_tuple(__VA_ARGS__))>::value
 ```
 
 # binary compatible
