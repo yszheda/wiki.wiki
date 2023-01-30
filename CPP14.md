@@ -21,3 +21,5 @@ int main() {
     });
 }
 ```
+
+* [std::index_sequence and its Improvement in C++20](https://www.fluentcpp.com/2021/03/05/stdindex_sequence-and-its-improvement-in-c20/)
