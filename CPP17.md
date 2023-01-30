@@ -213,3 +213,6 @@ auto to_str17(T t)
 # `std::is_invocable`
 * https://en.cppreference.com/w/cpp/types/is_invocable
 * [C++17实现is_invokable](http://purecpp.org/detail?id=2188)
+
+# fold expression
+* [What is a good alternative to this C++17 fold expression in C++14?](https://stackoverflow.com/questions/51005897/what-is-a-good-alternative-to-this-c17-fold-expression-in-c14)
