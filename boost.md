@@ -53,3 +53,6 @@ Ask Question](https://stackoverflow.com/questions/24070400/boostthread-and-stdth
 # `intrusive_ptr`
 * https://www.boost.org/doc/libs/1_60_0/libs/smart_ptr/intrusive_ptr.html
 * [intrusive_ptr in c++11](https://stackoverflow.com/questions/13912286/intrusive-ptr-in-c11)
+
+# preprocessor
+* [Boost Preprocessor (PP库) 中的奇技淫巧](https://zhuanlan.zhihu.com/p/352710851)
