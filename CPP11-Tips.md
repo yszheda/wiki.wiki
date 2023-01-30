@@ -45,6 +45,7 @@ struct is_duration<std::chrono::duration<Rep, Period>> : std::true_type {};
 
 * [How to use std::enable_if with a condition which itself depends on another condition?](https://stackoverflow.com/questions/29111250/how-to-use-stdenable-if-with-a-condition-which-itself-depends-on-another-condi)
 * [Best way to handle multiple conditions for conditional compilation](https://stackoverflow.com/questions/47043769/best-way-to-handle-multiple-conditions-for-conditional-compilation)
+* [std::enable_if with multiple or-conditions](https://stackoverflow.com/questions/68774638/stdenable-if-with-multiple-or-conditions)
 
 # `.template`
 * [Leading typename, “dot template,” and why they are necessary.](https://makecleanandmake.com/2015/07/20/leading-typename-dot-template-and-why-they-are-necessary/)
