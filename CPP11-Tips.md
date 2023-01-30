@@ -144,6 +144,9 @@ td::shared_ptr<int> sp( new int[10], std::default_delete<int[]>() );
 * https://en.cppreference.com/w/cpp/types/decay
 * [What is std::decay and when it should be used?](https://stackoverflow.com/questions/25732386/what-is-stddecay-and-when-it-should-be-used)
 
+## `std::is_class`
+* https://en.cppreference.com/w/cpp/types/is_class
+
 -----
 
 # thread
