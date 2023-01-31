@@ -56,3 +56,6 @@ Ask Question](https://stackoverflow.com/questions/24070400/boostthread-and-stdth
 
 # preprocessor
 * [Boost Preprocessor (PP库) 中的奇技淫巧](https://zhuanlan.zhihu.com/p/352710851)
+
+# `boost::less_than_comparable`
+* [[C++] boost::less_than_comparable](https://glemontree.github.io/2017/06/28/[C++]%20boostless_than_comparable/)
