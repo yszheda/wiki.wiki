@@ -48,6 +48,11 @@ struct is_duration<std::chrono::duration<Rep, Period>> : std::true_type {};
 * [std::enable_if with multiple or-conditions](https://stackoverflow.com/questions/68774638/stdenable-if-with-multiple-or-conditions)
 
 ## check member in class
+
+* https://en.wikibooks.org/wiki/More_C++_Idioms/Member_Detector
+
+* [Substitution failure is not an error, part II](https://cpptalk.wordpress.com/2009/09/12/substitution-failure-is-not-an-error-2/)
+
 * [How to detect whether there is a specific member variable in class?](https://stackoverflow.com/questions/1005476/how-to-detect-whether-there-is-a-specific-member-variable-in-class)
 
 ```c++
@@ -141,10 +146,7 @@ using test_for_member =
 * [How to check if a member name (variable or function) exists in a class, with or without specifying type?](https://stackoverflow.com/questions/36079170/how-to-check-if-a-member-name-variable-or-function-exists-in-a-class-with-or)
 * https://en.cppreference.com/w/cpp/experimental/is_detected
 
-* [[SOLVED]-TYPE TRAITS TO CHECK IF CLASS HAS MEMBER FUNCTION-C++](https://www.appsloveworld.com/cplus/100/72/type-traits-to-check-if-class-has-member-function)
-
-
-
+* [check if member exists using enable_if](https://stackoverflow.com/questions/13786888/check-if-member-exists-using-enable-if)
 
 # `.template`
 * [Leading typename, “dot template,” and why they are necessary.](https://makecleanandmake.com/2015/07/20/leading-typename-dot-template-and-why-they-are-necessary/)
