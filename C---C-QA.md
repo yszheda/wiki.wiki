@@ -606,6 +606,9 @@ malloc.c:3096: sYSMALLOc: Assertion `(old_top == (((mbinptr) (((char *)
 ## inheritance of nested classes
 * [nested class inherits from nested class](https://stackoverflow.com/questions/12462781/nested-class-inherits-from-nested-class)
 
+# template friend class in template class
+* [Class template with template class friend, what's really going on here?](https://stackoverflow.com/questions/8967521/class-template-with-template-class-friend-whats-really-going-on-here)
+
 ## source type is not polymorphic
 * [Getting "source type is not polymorphic" when trying to use dynamic_cast](https://stackoverflow.com/questions/15114093/getting-source-type-is-not-polymorphic-when-trying-to-use-dynamic-cast)
 
