@@ -1,4 +1,4 @@
-# `std::integer_sequence`
+# `std::integer_sequence` `std::make_index_sequence`
 * https://en.cppreference.com/w/cpp/utility/integer_sequence
 
 * [C++雾中风景16:std::make_index_sequence, 来试一试新的黑魔法吧](https://www.cnblogs.com/happenlee/p/14219925.html)
