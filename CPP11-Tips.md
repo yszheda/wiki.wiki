@@ -47,6 +47,105 @@ struct is_duration<std::chrono::duration<Rep, Period>> : std::true_type {};
 * [Best way to handle multiple conditions for conditional compilation](https://stackoverflow.com/questions/47043769/best-way-to-handle-multiple-conditions-for-conditional-compilation)
 * [std::enable_if with multiple or-conditions](https://stackoverflow.com/questions/68774638/stdenable-if-with-multiple-or-conditions)
 
+## check member in class
+* [How to detect whether there is a specific member variable in class?](https://stackoverflow.com/questions/1005476/how-to-detect-whether-there-is-a-specific-member-variable-in-class)
+
+```c++
+#include <type_traits>
+
+template <typename T, typename = int>
+struct HasX : std::false_type { };
+
+template <typename T>
+struct HasX <T, decltype((void) T::x, 0)> : std::true_type { };
+```
+
+```c++
+template<typename T> struct HasX { 
+    struct Fallback { int x; }; // introduce member name "x"
+    struct Derived : T, Fallback { };
+
+    template<typename C, C> struct ChT; 
+
+    template<typename C> static char (&f(ChT<int Fallback::*, &C::x>*))[1]; 
+    template<typename C> static char (&f(...))[2]; 
+
+    static bool const value = sizeof(f<Derived>(0)) == 2;
+}; 
+
+struct A { int x; };
+struct B { int X; };
+
+int main() { 
+    std::cout << HasX<A>::value << std::endl; // 1
+    std::cout << HasX<B>::value << std::endl; // 0
+}
+```
+
+```c++
+// C++20
+bool has_x(const auto &obj) {
+    if constexpr (requires {obj.x;}) {
+      return true;
+    } else
+      return false;
+}
+```
+
+* [How to detect whether there is a specific PRIVATE member variable in class?](https://stackoverflow.com/questions/64139547/how-to-detect-whether-there-is-a-specific-private-member-variable-in-class)
+
+```c++
+class foo
+ { int x; };
+
+struct bar
+ { };
+
+struct check_x_helper
+ { int x; };
+
+template <typename T>
+struct check_x : public T, check_x_helper
+ {
+   template <typename U = check_x, typename = decltype(U::x)>
+   static constexpr std::false_type check (int);
+
+   static constexpr std::true_type check (long);
+
+   using type = decltype(check(0));
+
+   static constexpr auto value = type::value;
+ };
+```
+
+* [Detect existence of private member](https://stackoverflow.com/questions/32566579/detect-existence-of-private-member)
+
+```c++
+namespace detail {
+    struct P {typedef int member;};
+    template <typename U>
+    struct test_for_member : U, P
+    {
+        template <typename T=test_for_member, typename = typename T::member>
+        static std::false_type test(int);
+        static std::true_type test(float);
+    };
+}
+template <typename T>
+using test_for_member =
+  std::integral_constant<bool, decltype(detail::test_for_member<T>::test(0)){}>;
+```
+
+* [Templated check for the existence of a class member function?](https://stackoverflow.com/questions/257288/templated-check-for-the-existence-of-a-class-member-function)
+
+* [How to check if a member name (variable or function) exists in a class, with or without specifying type?](https://stackoverflow.com/questions/36079170/how-to-check-if-a-member-name-variable-or-function-exists-in-a-class-with-or)
+* https://en.cppreference.com/w/cpp/experimental/is_detected
+
+* [[SOLVED]-TYPE TRAITS TO CHECK IF CLASS HAS MEMBER FUNCTION-C++](https://www.appsloveworld.com/cplus/100/72/type-traits-to-check-if-class-has-member-function)
+
+
+
+
 # `.template`
 * [Leading typename, “dot template,” and why they are necessary.](https://makecleanandmake.com/2015/07/20/leading-typename-dot-template-and-why-they-are-necessary/)
 * [When do we need a .template construct](https://stackoverflow.com/questions/3499101/when-do-we-need-a-template-construct)
