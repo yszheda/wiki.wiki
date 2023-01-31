@@ -606,7 +606,7 @@ malloc.c:3096: sYSMALLOc: Assertion `(old_top == (((mbinptr) (((char *)
 ## inheritance of nested classes
 * [nested class inherits from nested class](https://stackoverflow.com/questions/12462781/nested-class-inherits-from-nested-class)
 
-# template friend class in template class
+## template friend class in template class
 * [Class template with template class friend, what's really going on here?](https://stackoverflow.com/questions/8967521/class-template-with-template-class-friend-whats-really-going-on-here)
 
 ## source type is not polymorphic
@@ -614,3 +614,8 @@ malloc.c:3096: sYSMALLOc: Assertion `(old_top == (((mbinptr) (((char *)
 
 ## Template std::function as class member function
 * [Template std::function as class member function C++](https://stackoverflow.com/questions/27680198/template-stdfunction-as-class-member-function-c)
+
+## inspect private member
+* [private-members-access.cpp](https://gist.github.com/10110111/4ad0fd5a092200e454fa06f09963e63d#file-private-members-access-cpp)
+* [Access to private members: Safer nastiness.](http://bloglitb.blogspot.com/2011/12/access-to-private-members-safer.html)
+* [Access to private members. That's easy!](http://bloglitb.blogspot.com/2010/07/access-to-private-members-thats-easy.html)
