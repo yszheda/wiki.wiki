@@ -543,6 +543,7 @@ sprintf(aval,"%d",ival);
 ## Explicit specialization in non-namespace scope
 * [Explicit specialization in non-namespace scope [duplicate]](https://stackoverflow.com/questions/3052579/explicit-specialization-in-non-namespace-scope)
 * [Explicit template specialization cannot have a storage class - member method specialization](https://stackoverflow.com/questions/29041775/explicit-template-specialization-cannot-have-a-storage-class-member-method-spe)
+* [C++ 嵌套类类模板特化 error: explicit specialization？](https://www.zhihu.com/question/54468727)
 
 ## print `int64_t` in C
 * [How to print a int64_t type in C](https://stackoverflow.com/questions/9225567/how-to-print-a-int64-t-type-in-c)
