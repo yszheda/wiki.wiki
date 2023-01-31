@@ -179,6 +179,10 @@ error: use of ‘get_factorial’ before deduction of ‘auto’
 # STL
 * [What's New in the C++11 Standard Template Library?](https://www.quantstart.com/articles/Whats-New-in-the-C11-Standard-Template-Library)
 
+# `std::integral_constant`
+
+* https://en.cppreference.com/w/cpp/types/integral_constant
+
 # `std::tie`
 * https://en.cppreference.com/w/cpp/utility/tuple/tie
 
