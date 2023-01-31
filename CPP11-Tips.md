@@ -246,6 +246,40 @@ td::shared_ptr<int> sp( new int[10], std::default_delete<int[]>() );
 ## `std::is_class`
 * https://en.cppreference.com/w/cpp/types/is_class
 
+```c++
+namespace detail {
+template <class T>
+std::integral_constant<bool, !std::is_union<T>::value> test(int T::*);
+ 
+template <class>
+std::false_type test(...);
+}
+ 
+template <class T>
+struct is_class : decltype(detail::test<T>(nullptr))
+{};
+}
+ 
+template <class T>
+struct is_class : decltype(detail::test<T>(nullptr))
+{};
+```
+
+* https://www.enseignement.polytechnique.fr/informatique/INF478/docs/Cpp/en/cpp/types/is_class.html
+
+```c++
+namespace detail {
+    template <class T> char test(int T::*);
+    struct two { char c[2]; };
+    template <class T> two test(...);
+}
+ 
+template <class T>
+struct is_class : std::integral_constant<bool, sizeof(detail::test<T>(0))==1
+                                            && !std::is_union<T>::value> {};
+```
+
+
 -----
 
 # thread
@@ -296,3 +330,17 @@ constexpr std::string_view sv = "hello, world";
 * [C++ mark as deprecated](https://stackoverflow.com/questions/295120/c-mark-as-deprecated)
 * [Marking as deprecated in C++14](https://josephmansfield.uk/articles/marking-deprecated-c++14.html)
 ## attribute ignored in declaration deprecated
+
+
+
+
+
+
+
+
+
+
+
+
+
+
