@@ -324,7 +324,10 @@ std::unordered_map<MyEnum, int, EnumClassHash> myMap;
 * [How can I create my own comparator for a map?](https://stackoverflow.com/questions/5733254/how-can-i-create-my-own-comparator-for-a-map)
 * [std::maps with user-defined types as key](https://stackoverflow.com/questions/1102392/stdmaps-with-user-defined-types-as-key)
 
-### reference
+### reference `std::reference_wrapper`
+* https://en.cppreference.com/w/cpp/utility/functional/reference_wrapper
+
+* [Why can't I make a vector of references?](https://stackoverflow.com/questions/922360/why-cant-i-make-a-vector-of-references)
 * [Using std::reference_wrapper as the key in a std::map](https://stackoverflow.com/questions/9139748/using-stdreference-wrapper-as-the-key-in-a-stdmap)
 * [Using an object reference as a key in std::unordered_map](https://stackoverflow.com/questions/10703852/using-an-object-reference-as-a-key-in-stdunordered-map)
 * [unordered_map with reference as value](https://stackoverflow.com/questions/24719044/unordered-map-with-reference-as-value)
