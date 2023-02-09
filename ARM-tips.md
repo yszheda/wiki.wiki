@@ -49,6 +49,9 @@ getconf LONG_BIT
 * [Linux 内核中断内幕](https://www.ibm.com/developerworks/cn/linux/l-cn-linuxkernelint/index.html)
 * [Linux中断（interrupt）子系统](http://www.aichengxu.com/linux/8488942.htm)
 
+## Tightly-coupled memory (TCM)
+* [Tightly-coupled memory](https://developer.arm.com/documentation/ddi0338/g/level-one-memory-system/tightly-coupled-memory)
+
 -------
 
 # GPU
