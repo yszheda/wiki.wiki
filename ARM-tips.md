@@ -51,6 +51,7 @@ getconf LONG_BIT
 
 ## Tightly-coupled memory (TCM)
 * [Tightly-coupled memory](https://developer.arm.com/documentation/ddi0338/g/level-one-memory-system/tightly-coupled-memory)
+* [what's ARM TCM memory](https://stackoverflow.com/questions/30797106/whats-arm-tcm-memory)
 
 -------
 
