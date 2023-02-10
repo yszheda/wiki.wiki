@@ -166,6 +166,22 @@ using test_for_member =
 * https://en.cppreference.com/w/cpp/language/copy_elision
 * https://en.wikipedia.org/wiki/Copy_elision
 
+# `auto`
+* https://en.cppreference.com/w/cpp/language/auto
+## `decltype(auto)`
+* [C++14尝鲜：decltype 和 decltype(auto)](https://blog.csdn.net/zwvista/article/details/54571821)
+* [What are some uses of decltype(auto)?](https://stackoverflow.com/questions/24109737/what-are-some-uses-of-decltypeauto)
+
+```cpp
+int i;
+auto x3a = i;                  // decltype(x3a) is int
+decltype(auto) x3d = i;        // decltype(x3d) is int
+auto x4a = (i);                // decltype(x4a) is int
+decltype(auto) x4d = (i);      // decltype(x4d) is int&
+```
+
+* [auto return type not deducing reference](https://stackoverflow.com/questions/56429977/auto-return-type-not-deducing-reference)
+* [DAY 8：Modern C++ 要角，老語言回春的關鍵，談 auto/decltype，卷二](https://ithelp.ithome.com.tw/articles/10214680)
 
 
 # lambda
