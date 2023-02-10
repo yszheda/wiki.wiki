@@ -117,6 +117,7 @@ IMPORTANT!
 
 # `-save-temps`
 * https://renenyffenegger.ch/notes/development/languages/C-C-plus-plus/GCC/options/save-temps/index
+* [gcc with parameters "-S -save-temps" puts intermediate files in current directory](https://stackoverflow.com/questions/2165079/gcc-with-parameters-s-save-temps-puts-intermediate-files-in-current-director)
 
 ## Trouble-shooting: undefined reference
 * https://bugs.gentoo.org/234710
