@@ -619,3 +619,15 @@ malloc.c:3096: sYSMALLOc: Assertion `(old_top == (((mbinptr) (((char *)
 * [private-members-access.cpp](https://gist.github.com/10110111/4ad0fd5a092200e454fa06f09963e63d#file-private-members-access-cpp)
 * [Access to private members: Safer nastiness.](http://bloglitb.blogspot.com/2011/12/access-to-private-members-safer.html)
 * [Access to private members. That's easy!](http://bloglitb.blogspot.com/2010/07/access-to-private-members-thats-easy.html)
+
+## C default arguments
+* [C default arguments](https://stackoverflow.com/questions/1472138/c-default-arguments)
+
+```c
+void f_impl(int a, float b) {
+  printf("%d %g\n", a, b);
+}
+
+#define f_impl(...) f_macro(__VA_ARGS__, 3.7)
+#define f_macro(a, b, ...) f_impl(a, b)
+```
