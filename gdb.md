@@ -169,6 +169,12 @@ set follow-fork-mode child
 
 * [Gdb调试多进程程序](https://www.cnblogs.com/zhenjing/archive/2011/06/01/gdb_fork.html)
 
+# debug fork
+* https://sourceware.org/gdb/onlinedocs/gdb/Forks.html
+* [GDB backtrace on child process](https://stackoverflow.com/questions/9551779/gdb-backtrace-on-child-process)
+* [gdb break when entering child process](https://stackoverflow.com/questions/43882101/gdb-break-when-entering-child-process)
+* [gdb debugging process after exec call](https://stackoverflow.com/questions/28789458/gdb-debugging-process-after-exec-call)
+
 # core
 * [Using gdb to look at core files](https://web.eecs.umich.edu/~sugih/pointers/gdb_core.html)
 * [Core dump file analysis](https://stackoverflow.com/questions/5115613/core-dump-file-analysis)
