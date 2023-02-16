@@ -160,6 +160,10 @@
 * [Transformers Explained Visually - How it works, step-by-step](https://ketanhdoshi.github.io/Transformers-Arch/)
 * [Transformers Explained Visually - Multi-head Attention, deep dive](https://ketanhdoshi.github.io/Transformers-Attention/)
 
+### Position Encoding
+* [Transformer中的position encoding](https://zhuanlan.zhihu.com/p/166244505)
+* [如何理解Transformer论文中的positional encoding，和三角函数有什么关系？](https://www.zhihu.com/question/347678607)
+
 ### swin-transformer
 * https://github.com/microsoft/Swin-Transformer
 
