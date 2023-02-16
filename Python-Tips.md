@@ -726,6 +726,8 @@ def round_half_up(x):
         return round_lambda(x)
 ```
 
+## `argwhere`
+* [How to use np.arwhere with multiple conditions?](https://stackoverflow.com/questions/54838422/how-to-use-np-arwhere-with-multiple-conditions)
 
 
 # Matplot
