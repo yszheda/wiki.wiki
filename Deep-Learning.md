@@ -111,6 +111,11 @@
 
 # Networks
 
+## Feedforward neural network
+* [Feedforward neural network](https://en.wikipedia.org/wiki/Feedforward_neural_network)
+* [What is a Feed Forward Neural Network?](https://deepai.org/machine-learning-glossary-and-terms/feed-forward-neural-network)
+* [Deep Learning (Part 1) - Feedforward neural networks (FNN)](https://training.galaxyproject.org/training-material/topics/statistics/tutorials/FNN/tutorial.html)
+
 ## mtcnn
 * [人脸检测——MTCNN](http://blog.csdn.net/u014696921/article/details/65446250)
 * https://github.com/Seanlinx/mtcnn
