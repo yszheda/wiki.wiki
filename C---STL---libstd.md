@@ -332,6 +332,11 @@ std::unordered_map<MyEnum, int, EnumClassHash> myMap;
 * [Using an object reference as a key in std::unordered_map](https://stackoverflow.com/questions/10703852/using-an-object-reference-as-a-key-in-stdunordered-map)
 * [unordered_map with reference as value](https://stackoverflow.com/questions/24719044/unordered-map-with-reference-as-value)
 
+### change key
+* [How to Modify a Key in a C++ Map or Set](https://www.fluentcpp.com/2020/05/01/how-to-change-a-key-in-a-map-or-set-in-cpp/)
+* [What is the fastest way to change a key of an element inside std::map](https://stackoverflow.com/questions/5743545/what-is-the-fastest-way-to-change-a-key-of-an-element-inside-stdmap)
+* https://en.cppreference.com/w/cpp/container/map/extract
+
 ## `std::multimap`
 * https://en.cppreference.com/w/cpp/container/multimap
 * https://en.cppreference.com/w/cpp/container/multimap/equal_range
