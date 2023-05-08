@@ -171,6 +171,16 @@ animals=( ["moo"]="cow" ["woof"]="dog")
 ## find empty files
 * http://www.cyberciti.biz/faq/unix-linux-find-all-empty-files/
 * http://stackoverflow.com/questions/9964823/how-to-check-if-a-file-is-empty-in-bash-shell
+## find by date
+* [How do you delete files older than specific date in Linux?](https://stackoverflow.com/questions/33091013/how-do-you-delete-files-older-than-specific-date-in-linux)
+
+```
+find /path ! -type f -newermt "YYYY-MM-DD HH:MM:SS" -delete. 
+```
+
+* [Linux Find Files By Date And List Files Modified On a Specific Date](https://www.cyberciti.biz/faq/linux-unix-osxfind-files-by-date/)
+* [Linux: using find to locate files older than <date>](https://serverfault.com/questions/122824/linux-using-find-to-locate-files-older-than-date)
+
 ## skip “permission denied”
 * https://unix.stackexchange.com/questions/42841/how-to-skip-permission-denied-errors-when-running-find-in-linux
 * https://stackoverflow.com/questions/762348/how-can-i-exclude-all-permission-denied-messages-from-find
