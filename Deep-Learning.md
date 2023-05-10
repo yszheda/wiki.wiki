@@ -172,6 +172,10 @@
 ### swin-transformer
 * https://github.com/microsoft/Swin-Transformer
 
+### transformer performance optimization
+* https://github.com/NVIDIA/FasterTransformer
+* [NVIDIA BERT推理解决方案Faster Transformer开源啦](https://mp.weixin.qq.com/s/77mh--Z2dUbz6sTncNZIYA)
+* [英伟达Fastertransformer源码解读](https://zhuanlan.zhihu.com/p/79528308)
 
 ## Yolo v3
 
