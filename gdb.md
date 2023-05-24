@@ -186,6 +186,10 @@ set follow-fork-mode child
 ulimit -c unlimited
 ```
 
+# dump memory to file
+* [10.19 Copy Between Memory and a File](https://sourceware.org/gdb/onlinedocs/gdb/Dump_002fRestore-Files.html)
+* [Gdb dump memory in specific region, save formatted output into a file](https://stackoverflow.com/questions/16095948/gdb-dump-memory-in-specific-region-save-formatted-output-into-a-file)
+
 # log
 ```
 (gdb) set logging on
