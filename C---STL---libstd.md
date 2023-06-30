@@ -327,6 +327,8 @@ std::unordered_map<MyEnum, int, EnumClassHash> myMap;
 ### reference `std::reference_wrapper`
 * https://en.cppreference.com/w/cpp/utility/functional/reference_wrapper
 
+* [Why are references not reseatable in C++](https://stackoverflow.com/questions/728233/why-are-references-not-reseatable-in-c)
+* [How can I change the variable to which a C++ reference refers?](https://stackoverflow.com/questions/7713266/how-can-i-change-the-variable-to-which-a-c-reference-refers)
 * [Why can't I make a vector of references?](https://stackoverflow.com/questions/922360/why-cant-i-make-a-vector-of-references)
 * [Using std::reference_wrapper as the key in a std::map](https://stackoverflow.com/questions/9139748/using-stdreference-wrapper-as-the-key-in-a-stdmap)
 * [Using an object reference as a key in std::unordered_map](https://stackoverflow.com/questions/10703852/using-an-object-reference-as-a-key-in-stdunordered-map)
