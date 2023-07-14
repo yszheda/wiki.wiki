@@ -136,6 +136,10 @@ int io_uring_register(unsigned int fd, unsigned int opcode,
 * https://linux.die.net/man/3/sleep
 * [How does sleep system call works?](https://superuser.com/questions/866029/how-does-sleep-system-call-works)
 
+## memory barrier
+* [Linux内核同步机制之（三）：memory barrier](http://www.wowotech.net/kernel_synchronization/memory-barrier.html)
+
+* [[技术干货]ARM64内核源码解读](https://zhuanlan.zhihu.com/p/527184125)
 
 # module
 * [TQ2440加载Hello world驱动模块](http://www.cnblogs.com/wanyao/archive/2011/11/21/2257628.html)
