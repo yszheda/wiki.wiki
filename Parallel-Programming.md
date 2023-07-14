@@ -468,6 +468,9 @@ Termination at time t, must satisfy:
 # Lock-Free Programming
 * [An Introduction to Lock-Free Programming](https://preshing.com/20120612/an-introduction-to-lock-free-programming)
 
+# Hazard Pointer
+* [C++ Lock-free Hazard Pointer](https://sf-zhou.github.io/programming/hazard_pointer.html)
+
 # Atomics
 * https://channel9.msdn.com/Shows/Going+Deep/Cpp-and-Beyond-2012-Herb-Sutter-atomic-Weapons-1-of-2
 * [簡介 C++11 atomic 和 memory order](https://medium.com/fcamels-notes/%E7%B0%A1%E4%BB%8B-c-11-memory-model-b3f4ed81fea6)
