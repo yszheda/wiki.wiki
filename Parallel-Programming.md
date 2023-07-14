@@ -470,6 +470,8 @@ Termination at time t, must satisfy:
 
 # Hazard Pointer
 * [C++ Lock-free Hazard Pointer](https://sf-zhou.github.io/programming/hazard_pointer.html)
+* [实现无锁的栈与队列(5)：Hazard Pointer](https://www.cnblogs.com/catch/p/5129586.html)
+* [Lock-Free Data Structures with Hazard Pointers](https://www.drdobbs.com/lock-free-data-structures-with-hazard-po/184401890)
 
 # Atomics
 * https://channel9.msdn.com/Shows/Going+Deep/Cpp-and-Beyond-2012-Herb-Sutter-atomic-Weapons-1-of-2
