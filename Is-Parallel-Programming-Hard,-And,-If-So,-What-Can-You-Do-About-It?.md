@@ -198,6 +198,10 @@ Quick Quiz 7.18: Does it ever make sense to have an exclusive lock acquisition i
 
 > Another advantage of restarting hazard pointers traversals is a reduction in minimal memory footprint: Any object not currently referenced by some hazard pointer may be immediately freed.
 
+## 9.4 Sequence Locks
+
+
+
 
 # Chapter 14. Advanced Synchronization
 ## 14.1 Avoiding Locks
