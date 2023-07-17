@@ -200,6 +200,13 @@ Quick Quiz 7.18: Does it ever make sense to have an exclusive lock acquisition i
 
 ## 9.4 Sequence Locks
 
+The limitations of sequence locking are:
+1. Sequence locking restricts updates
+1. Sequence locking does not permit traversal of pointers to objects that might be freed by updaters.
+
+> Sequence locks allow writers to defer readers, but not vice versa. This can result in unfairness and even starvation in writer-heavy workloads
+
+## 9.5 Read-Copy Update (RCU)
 
 
 
