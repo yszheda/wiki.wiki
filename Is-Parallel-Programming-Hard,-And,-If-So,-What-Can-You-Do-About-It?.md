@@ -208,7 +208,17 @@ The limitations of sequence locking are:
 
 ## 9.5 Read-Copy Update (RCU)
 
+| Primitive | Purpose |
+| --- | --- |
+| `rcu_read_lock()` | Start an RCU read-side critical section. |
+| `rcu_read_unlock()` | End an RCU read-side critical section. |
+| `rcu_dereference()` | Safely load an RCU-protected pointer. |
+| `synchronize_rcu()` | Wait for all pre-existing RCU read-side critical sections to complete. |
+| `call_rcu()` | Invoke the specified function after all pre-existing RCU read-side critical sections complete. |
+| `rcu_assign_pointer()` | Safely update an RCU-protected pointer. |
 
+#### 9.5.1.3 Waiting for Readers
+quiescent-state-based reclamation (QSBR)
 
 # Chapter 14. Advanced Synchronization
 ## 14.1 Avoiding Locks
