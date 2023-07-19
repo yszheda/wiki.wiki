@@ -113,6 +113,11 @@ endfunction
 * [Visual selection basics](http://vim.wikia.com/wiki/Search_and_replace_in_a_visual_selection)
 * [Search for visually selected text](http://vim.wikia.com/wiki/Search_for_visually_selected_text)
 * [Search from Visual Select in VIM?](https://stackoverflow.com/questions/16783017/search-from-visual-select-in-vim)
+* [Search for visually selected text](https://vim.fandom.com/wiki/Search_for_visually_selected_text)
+
+# search without escaping
+* [Search without need to escape slash](https://vim.fandom.com/wiki/Search_without_need_to_escape_slash)
+* [Searching for expressions which include slashes](https://vim.fandom.com/wiki/Searching_for_expressions_which_include_slashes)
 
 # newline eof
 * [Why is Vim adding a newline? Is this a convention?](https://superuser.com/questions/745111/why-is-vim-adding-a-newline-is-this-a-convention)
