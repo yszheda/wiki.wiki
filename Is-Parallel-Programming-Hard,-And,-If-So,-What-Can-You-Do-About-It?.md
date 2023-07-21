@@ -220,6 +220,27 @@ The limitations of sequence locking are:
 #### 9.5.1.3 Waiting for Readers
 quiescent-state-based reclamation (QSBR)
 
+#### 9.5.1.5 RCU Properties
+
+A key RCU property is that reads need not wait for updates. This property enables RCU implementations to provide low-cost or even no-cost readers, resulting in low overhead and excellent scalability.
+
+### 9.5.2 RCU Fundamentals
+#### 9.5.2.1 Publish-Subscribe Mechanism
+
+* `rcu_assign_pointer()`: publishing pointers
+* `rcu_dereference()`: subscribing to pointers
+
+`rcu_assign_pointer()` must be atomic in the sense that concurrent readers see either the old value of the pointer or the new value of the
+pointer, but not some mash-up of these two values. These requirements are met by the C11 store-release operation, and in fact in the Linux kernel, `rcu_assign_pointer()` is defined in terms of `smp_store_release()`, which is similar to C11 store-release.
+
+#### 9.5.2.2 Wait For Pre-Existing RCU Readers
+
+RCU’s wait-for-readers guarantee therefore has two parts:
+1. If any part of a given RCU read-side critical section precedes the beginning of a given grace period, then the entirety of that critical section
+precedes the end of that grace period.
+2. If any part of a given RCU read-side critical section follows the end of a given grace period, then the entirety of that critical section follows the beginning of that grace period.
+
+
 # Chapter 14. Advanced Synchronization
 ## 14.1 Avoiding Locks
 ## 14.2 Memory Barriers
