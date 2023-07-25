@@ -240,6 +240,28 @@ RCU’s wait-for-readers guarantee therefore has two parts:
 precedes the end of that grace period.
 2. If any part of a given RCU read-side critical section follows the end of a given grace period, then the entirety of that critical section follows the beginning of that grace period.
 
+#### 9.5.2.3 Maintain Multiple Versions of Recently Updated Objects
+
+Because these synchronization-free readers provide very weak temporal synchronization, RCU users compensate via spatial synchronization.
+
+* One way to resolve this strange situation is via weaker semanitics.
+* If this outcome is problematic, another way to resolve this situation is through use of stronger synchronization mechanisms, such as reader-writer locking, or clever use of timestamps and versioning.
+
+#### 9.5.2.4 Summary of RCU Fundamentals
+
+1. A publish-subscribe mechanism for adding new data featuring `rcu_assign_pointer()` for update-side publication and r`cu_dereference()` for read-side
+subscription.
+2. A way of waiting for pre-existing RCU readers to finish based on readers being delimited by `rcu_read_lock()` and `rcu_read_unlock()` on the one
+hand and updaters waiting via `synchronize_rcu()` or `call_rcu()` on the other.
+3. A discipline of maintaining multiple versions to permit change without harming or unduly delaying concurrent RCU readers.
+
+### 9.5.3 RCU Linux-Kernel API
+
+// TODO
+
+### 9.5.4 RCU Usage
+
+// TODO
 
 # Chapter 14. Advanced Synchronization
 ## 14.1 Avoiding Locks
