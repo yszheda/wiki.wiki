@@ -486,8 +486,42 @@ Termination at time t, must satisfy:
 
 ## memory model
 
+---
+
 * [Memory Reordering Caught in the Act](https://preshing.com/20120515/memory-reordering-caught-in-the-act/)
+
+* x86/64: `mfence` `xchg`
+* Linux kernel: `smp_mb`
+
+---
+
 * [Memory Ordering at Compile Time](https://preshing.com/20120625/memory-ordering-at-compile-time/)
+
+### Explicit Compiler Barriers
+
+compiler barriers are sufficient to prevent memory reordering on a single-processor system.
+
+```cpp
+// full compiler barrier in GCC. In Microsoft Visual C++, [_ReadWriteBarrier](http://msdn.microsoft.com/en-us/library/f20w0x5e.aspx) serves the same purpose.
+#define COMPILER_BARRIER() asm volatile("" ::: "memory")
+```
+
+### Implied Compiler Barriers
+
+* CPU fence instructions
+* C++11 atomic
+* function calls (excludes inline functions, functions declared with the [pure attribute](http://lwn.net/Articles/285332/), and cases where link-time code generation is used.)
+
+`volatile` data types in C are [not usually necessary in correctly-written multithreaded code](http://www.kernel.org/doc/Documentation/volatile-considered-harmful.txt).
+
+### Out-Of-Thin-Air Stores
+
+> C++11 standard
+> 
+> Compiler transformations that introduce assignments to a potentially shared memory location that would not be modified by the abstract machine are generally precluded by this standard.
+
+---
+
 * [Weak vs. Strong Memory Models](https://preshing.com/20120930/weak-vs-strong-memory-models/)
 * [Relaxed-Memory Concurrency](https://www.cl.cam.ac.uk/~pes20/weakmemory/)
 
