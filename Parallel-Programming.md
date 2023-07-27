@@ -486,6 +486,10 @@ Termination at time t, must satisfy:
 
 ## memory model
 
+* https://www.cl.cam.ac.uk/~pes20/weakmemory/
+
+* [Validating Memory Barriers and Atomic Instructions](https://lwn.net/Articles/470681/)
+
 ---
 
 * [Memory Reordering Caught in the Act](https://preshing.com/20120515/memory-reordering-caught-in-the-act/)
@@ -522,18 +526,85 @@ compiler barriers are sufficient to prevent memory reordering on a single-proces
 
 ---
 
-* [Weak vs. Strong Memory Models](https://preshing.com/20120930/weak-vs-strong-memory-models/)
 * [Relaxed-Memory Concurrency](https://www.cl.cam.ac.uk/~pes20/weakmemory/)
 
-* [Acquire and release sound like bass fishing terms, but they also apply to memory models](https://devblogs.microsoft.com/oldnewthing/?p=20663)
+---
+
 * [Acquire and Release Semantics](https://preshing.com/20120913/acquire-and-release-semantics/)
+
+What’s cool is that neither acquire nor release semantics requires the use of a #StoreLoad barrier, which is often a more expensive memory barrier type.
+e.g. on PowerPC:
+* `lwsync` (“lightweight sync”) = #LoadLoad, #LoadStore and #StoreStore
+* `sync` = #StoreLoad (more expensive)
+
+![image](https://github.com/yszheda/wiki/assets/1416342/94ab5d85-6e98-4a1f-a230-876e4c2f9d55)
+
+![image](https://github.com/yszheda/wiki/assets/1416342/829646cd-36d9-4a92-b845-cfd3b7de28dc)
+
+![image](https://github.com/yszheda/wiki/assets/1416342/c1039620-40b3-4199-97de-ebc79ef502e2)
+
+![image](https://github.com/yszheda/wiki/assets/1416342/2fab9f55-d9a4-40aa-b954-c2545ceab915)
+
+---
+
+* [Weak vs. Strong Memory Models](https://preshing.com/20120930/weak-vs-strong-memory-models/)
+
+### Weak Memory Models
+
+![image](https://github.com/yszheda/wiki/assets/1416342/4ab5a648-e4f7-40b7-8fab-48aa7f855fcd)
+
+*weakly-ordered / weak ordering / relaxed memory model processors:
+  * DEC Alpha: doesn't maintain [data dependency ordering](http://www.mjmwired.net/kernel/Documentation/memory-barriers.txt#305)
+  * ARM
+  * PowerPC
+  * Itanium
+
+### Strong Memory Models
+
+![image](https://github.com/yszheda/wiki/assets/1416342/6e4934d3-db4c-4ba0-96e7-6eefd8398a0a)
+
+*TSO* (total store order): there is always a single, global order of writes to shared memory from all cores.
+
+### Sequential Consistency
+
+no memory reordering
+
+sequential consistency only really becomes interesting as a *software* memory model:
+* In Java 5 and higher: `volatile`
+* In C++: `memory_order_seq_cst`
+
+---
+
+* [This Is Why They Call It a Weakly-Ordered CPU](https://preshing.com/20121019/this-is-why-they-call-it-a-weakly-ordered-cpu/)
+
+
+
+---
+
+* [Acquire and release sound like bass fishing terms, but they also apply to memory models](https://devblogs.microsoft.com/oldnewthing/?p=20663)
+
 
 * [Concurrency memory model compiler consequences](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2007/n2338.html)
 
 ## memory fence
 
+* https://www.kernel.org/doc/Documentation/memory-barriers.txt
+
 * https://www.mjmwired.net/kernel/Documentation/memory-barriers.txt#305
+
+---
+
 * [Memory Barriers Are Like Source Control Operations](https://preshing.com/20120710/memory-barriers-are-like-source-control-operations/)
+
+enforce correct memory ordering on the processor by issuing any instruction which acts as a *memory barrier*:
+* Certain inline assembly directives in GCC, such as the PowerPC-specific `asm volatile("lwsync" ::: "memory")`
+* Any [Win32 Interlocked operation](http://msdn.microsoft.com/en-us/library/windows/desktop/ms684122.aspx), except on Xbox 360
+* Many operations on [C++11 atomic types](http://en.cppreference.com/w/cpp/atomic/atomic), such as `load(std::memory_order_acquire)`
+* Operations on POSIX mutexes, such as [`pthread_mutex_lock`](http://linux.die.net/man/3/pthread_mutex_lock)
+
+*LoadStore* instruction reordering might happen on certain processors if, say, there is a cache miss on the load followed by a cache hit on the store.
+
+A *StoreLoad* barrier ensures that all stores performed before the barrier are visible to other processors, and that all loads performed after the barrier receive the latest value that is visible at the time of the barrier.
 
 ---
 
@@ -559,7 +630,6 @@ m_instance.store(tmp, std::memory_order_relaxed);
 
 * [Improved support for bidirectional fences](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2008/n2633.html)
 
-* [Validating Memory Barriers and Atomic Instructions](https://lwn.net/Articles/470681/)
 
 * [從硬體觀點了解 memory barrier 的實作和效果](https://medium.com/fcamels-notes/%E5%BE%9E%E7%A1%AC%E9%AB%94%E8%A7%80%E9%BB%9E%E4%BA%86%E8%A7%A3-memry-barrier-%E7%9A%84%E5%AF%A6%E4%BD%9C%E5%92%8C%E6%95%88%E6%9E%9C-416ff0a64fc1)
 
