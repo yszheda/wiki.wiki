@@ -597,11 +597,14 @@ sequential consistency only really becomes interesting as a *software* memory mo
 
 * https://ridiculousfish.com/blog/posts/barrier.html
 
-## memory fence
+## memory fence / barrier
 
 * :star2: https://www.kernel.org/doc/Documentation/memory-barriers.txt
 
 * :star2: https://www.mjmwired.net/kernel/Documentation/memory-barriers.txt#305
+
+* :star2: https://gee.cs.oswego.edu/dl/jmm/cookbook.html
+* [Doug Lea :<The JSR-133 Cookbook for Compiler Writers> 的简单摘要](https://www.cnblogs.com/gsanye/articles/15938231.html)
 
 ---
 
