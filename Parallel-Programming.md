@@ -477,18 +477,35 @@ Termination at time t, must satisfy:
 * https://channel9.msdn.com/Shows/Going+Deep/Cpp-and-Beyond-2012-Herb-Sutter-atomic-Weapons-1-of-2
 * [簡介 C++11 atomic 和 memory order](https://medium.com/fcamels-notes/%E7%B0%A1%E4%BB%8B-c-11-memory-model-b3f4ed81fea6)
 
+---
 
 * [Atomic vs. Non-Atomic Operations](https://preshing.com/20130618/atomic-vs-non-atomic-operations/)
+
+---
+
+* [You Can Do Any Kind of Atomic Read-Modify-Write Operation](https://preshing.com/20150402/you-can-do-any-kind-of-atomic-read-modify-write-operation/)
+
+### Compare-and-Swap: The Mother of All RMWs
+
+```c
+shared.compare_exchange_weak(T& expected, T desired, ...);
+```
+
+![image](https://github.com/yszheda/wiki/assets/1416342/777b7710-a670-4322-8e61-29c0218118c2)
+
+In general, the C++11 standard does not guarantee that atomic operations will be lock-free. 
+
+---
 
 * http://mintomic.github.io/
 * https://github.com/mintomic/mintomic
 
 
-## memory model
+# memory model
 
-* https://www.cl.cam.ac.uk/~pes20/weakmemory/
+* [Relaxed-Memory Concurrency](https://www.cl.cam.ac.uk/~pes20/weakmemory/)
 
-* [Validating Memory Barriers and Atomic Instructions](https://lwn.net/Articles/470681/)
+* [:star2: Validating Memory Barriers and Atomic Instructions](https://lwn.net/Articles/470681/)
 
 ---
 
@@ -523,10 +540,6 @@ compiler barriers are sufficient to prevent memory reordering on a single-proces
 > C++11 standard
 > 
 > Compiler transformations that introduce assignments to a potentially shared memory location that would not be modified by the abstract machine are generally precluded by this standard.
-
----
-
-* [Relaxed-Memory Concurrency](https://www.cl.cam.ac.uk/~pes20/weakmemory/)
 
 ---
 
@@ -577,20 +590,18 @@ sequential consistency only really becomes interesting as a *software* memory mo
 
 * [This Is Why They Call It a Weakly-Ordered CPU](https://preshing.com/20121019/this-is-why-they-call-it-a-weakly-ordered-cpu/)
 
-
-
----
-
 * [Acquire and release sound like bass fishing terms, but they also apply to memory models](https://devblogs.microsoft.com/oldnewthing/?p=20663)
 
 
 * [Concurrency memory model compiler consequences](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2007/n2338.html)
 
+* https://ridiculousfish.com/blog/posts/barrier.html
+
 ## memory fence
 
-* https://www.kernel.org/doc/Documentation/memory-barriers.txt
+* :star2: https://www.kernel.org/doc/Documentation/memory-barriers.txt
 
-* https://www.mjmwired.net/kernel/Documentation/memory-barriers.txt#305
+* :star2: https://www.mjmwired.net/kernel/Documentation/memory-barriers.txt#305
 
 ---
 
@@ -625,11 +636,32 @@ m_instance.store(tmp, std::memory_order_relaxed);
 
 ---
 
+* [The Happens-Before Relation](https://preshing.com/20130702/the-happens-before-relation/)
+
+Let A and B represent operations performed by a multithreaded process. If A *happens-before* B, then the memory effects of A effectively become visible to the thread performing B before B is performed.
+
+---
+
 * [The Synchronizes-With Relation](https://preshing.com/20130823/the-synchronizes-with-relation/)
+
+*synchronizes-with* implies *happens-before*
+
+* The *payload* is the set of data being propagated between threads
+* the *guard variable* protects access to the payload.
+
+It’s a *Runtime* Relationship
+
+![image](https://github.com/yszheda/wiki/assets/1416342/9fc79928-cddf-4827-a837-87d9734e65be)
+
+Go’s memory model simply sticks with the term *“happens-before”*
+
+---
+
 * [Acquire and Release Fences](https://preshing.com/20130922/acquire-and-release-fences/)
 
-* [Improved support for bidirectional fences](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2008/n2633.html)
+---
 
+* [Improved support for bidirectional fences](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2008/n2633.html)
 
 * [從硬體觀點了解 memory barrier 的實作和效果](https://medium.com/fcamels-notes/%E5%BE%9E%E7%A1%AC%E9%AB%94%E8%A7%80%E9%BB%9E%E4%BA%86%E8%A7%A3-memry-barrier-%E7%9A%84%E5%AF%A6%E4%BD%9C%E5%92%8C%E6%95%88%E6%9E%9C-416ff0a64fc1)
 
