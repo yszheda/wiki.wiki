@@ -44,15 +44,10 @@ The main complication arises when dequeuing from an empty queue, in which case i
 * Complexity
 
 1. The less time a program spends in critical sections, the greater the potential speedup.
-
 2. Contention effects will consume the excess CPU and/or wallclock time should the actual speedup be less than the number of available CPUs.
-
 3. If the available synchronization primitives have high overhead compared to the critical sections that they guard, the best way to improve speedup is to reduce the number of times that the primitives are invoked (perhaps by batching critical sections, using data ownership, using asymmetric primitives, or by moving toward a more coarse-grained design such as code locking).
-
 4. If the critical sections have high overhead compared to the primitives guarding them, the best way to improve speedup is to increase parallelism by moving to reader/writer locking, data locking, asymmetric, or data ownership.
-
 5. If the critical sections have high overhead compared to the primitives guarding them and the data structure being guarded is read much more often than modified, the best way to increase parallelism is to move to reader/writer locking or asymmetric primitives.
-
 6. Many changes that improve SMP performance, for example, reducing lock contention, also improve real-time latencies
 
 ## 6.3 Synchronization Granularity
@@ -62,16 +57,16 @@ The main complication arises when dequeuing from an empty queue, in which case i
 
 ### 6.3.3 Data Locking
 
-> What are some ways of preventing a structure from being freed while its lock is being acquired?
->
-> 1. Provide a statically allocated lock that is held while the per-structure lock is being acquired, which is an example of hierarchical locking.
-> 2. Provide an array of statically allocated locks, hashing the structure’s address to select the lock to be
+What are some ways of preventing a structure from being freed while its lock is being acquired?
+
+1. Provide a statically allocated lock that is held while the per-structure lock is being acquired, which is an example of hierarchical locking.
+2. Provide an array of statically allocated locks, hashing the structure’s address to select the lock to be
 acquired. Given a hash function of sufficiently high quality, this avoids the scalability limitations of the single global lock, but in read-mostly situations, the lock-acquisition overhead can result in unacceptably degraded performance.
-> 3. Use a garbage collector, in software environments providing them, so that a structure cannot be deallocated while being referenced.
-> 4. As a special case of a garbage collector, use a global reference counter, or a global array of reference counters.
-> 5. Use hazard pointers, which can be thought of as an inside-out reference count.
-> 6. Use transactional memory (TM), so that each reference and modification to the data structure in question is performed atomically.
-> 7. Use RCU, which can be thought of as an extremely lightweight approximation to a garbage collector. Updaters are not permitted to free RCU-protected data structures that RCU readers might still be referencing.
+3. Use a garbage collector, in software environments providing them, so that a structure cannot be deallocated while being referenced.
+4. As a special case of a garbage collector, use a global reference counter, or a global array of reference counters.
+5. Use hazard pointers, which can be thought of as an inside-out reference count.
+6. Use transactional memory (TM), so that each reference and modification to the data structure in question is performed atomically.
+7. Use RCU, which can be thought of as an extremely lightweight approximation to a garbage collector. Updaters are not permitted to free RCU-protected data structures that RCU readers might still be referencing.
 
 ### 6.3.4 Data Ownership
 Data ownership partitions a given data structure over the threads or CPUs, so that each thread/CPU accesses its subset of the data structure without any synchronization overhead whatsoever.
