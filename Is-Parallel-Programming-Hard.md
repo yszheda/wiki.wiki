@@ -12,8 +12,23 @@
 
 ### 4.2.6 Atomic Operations (C11)
 
+### 4.2.8 Per-Thread Variables
+* `pthread_key_create()` `pthread_key_delete()` `pthread_setspecific()` `pthread_getspecific()`
 
+## 4.3 Alternatives to POSIX Operations
+### 4.3.4 Accessing Shared Variables
+#### 4.3.4.1 Shared-Variable Shenanigans
+* Load tearing: the compiler uses multiple load instructions for a single access.
+* Store tearing: the compiler uses multiple store instructions for a single access. But for properly aligned machine-sized stores, `WRITE_ONCE()` will prevent store tearing.
+* Load fusing: the compiler uses the result of a prior load from a given variable instead of repeating the load.
+* Store fusing: the compiler notices a pair of successive stores to a given variable with no intervening loads from that variable.
+* Code reordering
+* Invented loads
+* Invented stores
+* Store-to-load transformations: the compiler notices that a plain store might not actually change the value in memory.
+* Dead-code elimination: the compiler notices that the value from a load is never used, or when a variable is stored to, but never loaded from.
 
+#### 4.3.4.2 A Volatile Solution
 
 
 # Chapter 6. Partitioning and Synchronization Design
