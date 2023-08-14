@@ -662,6 +662,14 @@ Go’s memory model simply sticks with the term *“happens-before”*
 
 * [Acquire and Release Fences](https://preshing.com/20130922/acquire-and-release-fences/)
 
+
+---
+
+* [The Purpose of memory_order_consume in C++11](https://preshing.com/20140709/the-purpose-of-memory_order_consume-in-cpp11/)
+
+* Data dependency ordering guarantees that all memory accesses performed along a single chain will be performed in-order.
+* On the other hand, no guarantees are made about independent chains!
+
 ---
 
 * [Improved support for bidirectional fences](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2008/n2633.html)
