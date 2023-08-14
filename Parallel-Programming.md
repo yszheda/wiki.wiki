@@ -468,6 +468,13 @@ Termination at time t, must satisfy:
 # Lock-Free Programming
 * [An Introduction to Lock-Free Programming](https://preshing.com/20120612/an-introduction-to-lock-free-programming)
 
+![image](https://github.com/yszheda/wiki/assets/1416342/2d934761-10b5-475f-b723-73c5078b4323)
+
+* https://en.cppreference.com/w/cpp/atomic/atomic/is_lock_free
+* [Genuinely test std::atomic is lock-free or not](https://stackoverflow.com/questions/49848793/genuinely-test-stdatomic-is-lock-free-or-not)
+* https://en.wikipedia.org/wiki/Load-link/store-conditional
+* https://en.wikipedia.org/wiki/ABA_problem
+
 # Hazard Pointer
 * [C++ Lock-free Hazard Pointer](https://sf-zhou.github.io/programming/hazard_pointer.html)
 * [实现无锁的栈与队列(5)：Hazard Pointer](https://www.cnblogs.com/catch/p/5129586.html)
@@ -493,7 +500,9 @@ shared.compare_exchange_weak(T& expected, T desired, ...);
 
 ![image](https://github.com/yszheda/wiki/assets/1416342/777b7710-a670-4322-8e61-29c0218118c2)
 
-In general, the C++11 standard does not guarantee that atomic operations will be lock-free. 
+In general, the C++11 standard does not guarantee that atomic operations will be lock-free.
+
+In general, any time you have a small amount of data protected by a mutex, and you can pack that data entirely into a 32- or 64-bit integer type, you can always convert your mutex-based operations into lock-free RMW operations
 
 ---
 
@@ -590,6 +599,12 @@ sequential consistency only really becomes interesting as a *software* memory mo
 
 * [This Is Why They Call It a Weakly-Ordered CPU](https://preshing.com/20121019/this-is-why-they-call-it-a-weakly-ordered-cpu/)
 
+---
+
+* [Can Reordering of Release/Acquire Operations Introduce Deadlock?](https://preshing.com/20170612/can-reordering-of-release-acquire-operations-introduce-deadlock/)
+
+---
+
 * [Acquire and release sound like bass fishing terms, but they also apply to memory models](https://devblogs.microsoft.com/oldnewthing/?p=20663)
 
 
@@ -662,6 +677,7 @@ Go’s memory model simply sticks with the term *“happens-before”*
 
 * [Acquire and Release Fences](https://preshing.com/20130922/acquire-and-release-fences/)
 
+![image](https://github.com/yszheda/wiki/assets/1416342/31216973-8705-468a-844c-b784dfcf3938)
 
 ---
 
@@ -669,6 +685,8 @@ Go’s memory model simply sticks with the term *“happens-before”*
 
 * Data dependency ordering guarantees that all memory accesses performed along a single chain will be performed in-order.
 * On the other hand, no guarantees are made about independent chains!
+
+![image](https://github.com/yszheda/wiki/assets/1416342/e4c8e5d4-e398-4e96-9b78-a9794ca9a1b0)
 
 ---
 
