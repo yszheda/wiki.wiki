@@ -63,6 +63,42 @@ __get_thread_var(name)
 init_per_thread(name, v)
 ```
 
+# Chapter 5. Counting
+
+---
+
+Quick Quiz 5.11: But why can’t CPU designers simply ship the addition operation to the data, avoiding the need to circulate the cache line containing the global variable being incremented?
+
+1. If the value of the variable is required, then the thread will be forced to wait for the operation to be shipped to the data, and then for the result to be shipped back.
+2. If the atomic increment must be ordered with respect to prior and/or subsequent operations, then the thread will be forced to wait for the operation to be shipped to the data, and for an indication that the operation completed to be shipped back.
+3. Shipping operations among CPUs will likely require more lines in the system interconnect, which will consume more die area and more electrical power.
+
+---
+
+### 5.2.3 Per-Thread-Variable-Based Implementation
+
+Remember, when a thread exits, its per-thread variables disappear.
+
+---
+
+Quick Quiz 5.18: Doesn’t that explicit `counterp` array in Listing 5.4 reimpose an arbitrary limit on the number of threads? Why doesn’t the C language provide a `per_thread()` interface, similar to the Linux kernel’s `per_cpu()` primitive, to allow threads to more easily access each others’ per-thread variables?
+
+To be fair, user-mode thread-local storage faces some challenges that the Linux kernel gets to ignore.
+* When a user-level thread exits, its per-thread variables all disappear, which complicates the problem of per-thread variable access, particularly before the advent of user-level RCU. In contrast, in the Linux kernel, when a CPU goes offline, that CPU’s per-CPU variables remain mapped and accessible.
+* when a new user-level thread is created, its per-thread variables suddenly come into existence. In contrast, in the Linux kernel, all per-CPU variables are mapped and initialized at boot time, regardless of whether the corresponding CPU exists yet, or indeed, whether the corresponding CPU will ever exist.
+
+---
+
+### 5.2.4 Eventually Consistent Implementation
+
+One way to retain update-side scalability while greatly improving read-side performance is to weaken consistency requirements.
+
+## 5.3 Approximate Limit Counters
+
+
+
+
+
 # Chapter 6. Partitioning and Synchronization Design
 ## 6.1 Partitioning Exercises
 ### 6.1.1 Dining Philosophers Problem
