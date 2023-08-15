@@ -30,6 +30,38 @@
 
 #### 4.3.4.2 A Volatile Solution
 
+1. Implementations are forbidden from tearing an aligned `volatile` access when machine instructions of that access’s size and type are available. -> avoid unnecessary load and store tearing.
+2. Implementations must not assume anything about the semantics of a `volatile` access, nor, for any `volatile` access that returns a value, about the possible set of values that might be returned. -> avoid optimizations that are inapplicable given that other processors might be concurrently accessing the location in question.
+3. Aligned machine-sized non-mixed-size `volatile` accesses interact naturally with `volatile` assembly-code sequences before and after. This is necessary because some devices must be accessed using a combination of `volatile` MMIO accesses and special-purpose assembly-language instructions.
+
+To summarize, the `volatile` keyword:
+* can prevent load tearing and store tearing in cases where the loads and stores are machine-sized and properly aligned.
+* can also prevent load fusing, store fusing, invented loads, and invented stores. 
+* However, although it does prevent the compiler from reordering `volatile` accesses with each other, it does nothing to prevent the CPU from
+reordering these accesses.
+* it does nothing to prevent either compiler or CPU from reordering non`volatile` accesses with each other or with `volatile` accesses.
+
+#### 4.3.4.3 Assembling the Rest of a Solution
+
+|  | compiler reordering | cpu reordering |
+| ---- | ---- | ---- |
+| `barrier()` | (/) | (x) |
+| `smp_mb()` | (/) | (/) |
+
+#### 4.3.4.4 Avoiding Data Races
+
+* access sharedvariables only when holding a particular lock
+* access a given “shared” variable only from a given CPU or thread
+
+### 4.3.6 Per-CPU Variables
+
+```
+DEFINE_PER_THREAD(type, name)
+DECLARE_PER_THREAD(type, name)
+per_thread(name, thread)
+__get_thread_var(name)
+init_per_thread(name, v)
+```
 
 # Chapter 6. Partitioning and Synchronization Design
 ## 6.1 Partitioning Exercises
