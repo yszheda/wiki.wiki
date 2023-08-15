@@ -95,9 +95,30 @@ One way to retain update-side scalability while greatly improving read-side perf
 
 ## 5.3 Approximate Limit Counters
 
+## 5.4 Exact Limit Counters
 
+### 5.4.3 Signal-Theft Limit Counter Design
 
+![WXWorkCapture_16920871484039](https://github.com/yszheda/wiki/assets/1416342/dfd7a849-093c-4939-9443-aa2a4f464972)
 
+## 5.5 Parallel Counting Discussion
+
+---
+
+Quick Quiz 5.65: But if we are going to have to partition everything, why bother with shared-memory multithreading? Why not just partition the problem completely and run as multiple processes, each in its own address space?
+
+advantages to shared-memory parallelism:
+1. Only the most performance-critical portions of the application must be partitioned, and such portions are usually a small fraction of the application.
+2. Although cache misses are quite slow compared to individual register-to-register instructions, they are typically considerably faster than inter-process communication primitives, which in turn are considerably faster than things like TCP/IP networking.
+3. Shared-memory multiprocessors are readily available and quite inexpensive, so, in stark contrast to the 1990s, there is little cost penalty for use of shared memory parallelism.
+
+---
+
+1. partitioning over CPUs or threads
+2. batching so that more work can be done by each expensive synchronization operation
+3. weakening synchronization operations where feasible.
+
+![WXWorkCapture_16920907542326](https://github.com/yszheda/wiki/assets/1416342/c9b75e44-4c17-45cd-a8dd-ee8afdd6f4b7)
 
 # Chapter 6. Partitioning and Synchronization Design
 ## 6.1 Partitioning Exercises
