@@ -263,10 +263,43 @@ Quick Quiz 7.18: Does it ever make sense to have an exclusive lock acquisition i
 ## 7.3 Locking Implementation Issues
 ### 7.3.1 Sample Exclusive-Locking Implementation Based on Atomic Exchange
 
+```cpp
+typedef int xchglock_t;
+#define DEFINE_XCHG_LOCK(n) xchglock_t n = 0
+
+void xchg_lock(xchglock_t *xp)
+{
+    while (xchg(xp, 1) == 1) {
+        while (READ_ONCE(*xp) == 1)
+            continue;
+    }
+}
+
+void xchg_unlock(xchglock_t *xp)
+{
+    (void)xchg(xp, 0);
+}
+
+```
+
+---
+
+Quick Quiz 7.25: Why bother with the inner loop on lines 7–8 of Listing 7.9? Why not simply repeatedly do the atomic exchange operation on line 6?
+
+Suppose that the lock is held and that several threads are attempting to acquire the lock. In this situation, if these threads all loop on the atomic exchange operation, they will ping-pong the cache line containing the lock among themselves, imposing load on the interconnect. In contrast, if these threads are spinning in the inner loop on lines 7–8, they will each spin within their own caches, placing negligible load on the interconnect.
+
+---
+
 ### 7.3.2 Other Exclusive-Locking Implementations
-* ticket lock
-
-
+* based on atomic instructions:
+  * Pros:
+    * works well when contention is low
+    * small memory footprint.
+  * Cons: avoids giving the lock to threads that cannot use it -> unfairness or even starvation at high contention levels
+* ticket lock: avoids unfairness at high contention levels.
+* queued-lock: avoid high cache-invalidation overhead by assigning each thread a queue element.
+  * The key point is that each thread spins on its own queue element, so that the lock holder need only invalidate the first element from the next thread’s CPU’s cache.
+  * preferentially granting locks locally -> avoid starvation
 
 ### 7.4 Lock-Based Existence Guarantees
 
