@@ -300,6 +300,18 @@ Suppose that the lock is held and that several threads are attempting to acquire
 * queued-lock: avoid high cache-invalidation overhead by assigning each thread a queue element.
   * The key point is that each thread spins on its own queue element, so that the lock holder need only invalidate the first element from the next thread’s CPU’s cache.
   * preferentially granting locks locally -> avoid starvation
+  * Cons: increases overhead at low contention
+
+* priority inversion problem:
+  * priority inheritance
+  * prevent preemption while a lock is held
+  * Linux: futexes
+
+* token-based mechanism
+  * Pros: useful in cases where CPUs need periodic access to the critical section, but can tolerate variances in token-circulation rate.
+  * Cons: a given CPU cannot necessarily acquire it immediately, even if no other CPU is using it at the moment.
+
+* Linux kernel now uses queued spinlocks.
 
 ### 7.4 Lock-Based Existence Guarantees
 
