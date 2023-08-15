@@ -118,7 +118,7 @@ advantages to shared-memory parallelism:
 2. batching so that more work can be done by each expensive synchronization operation
 3. weakening synchronization operations where feasible.
 
-![WXWorkCapture_16920907542326](https://github.com/yszheda/wiki/assets/1416342/c9b75e44-4c17-45cd-a8dd-ee8afdd6f4b7)
+![WXWorkCapture_16920907542326](https://github.com/yszheda/wiki/assets/1416342/b9fef060-7aaa-4132-880a-9c084560f32a)
 
 # Chapter 6. Partitioning and Synchronization Design
 ## 6.1 Partitioning Exercises
