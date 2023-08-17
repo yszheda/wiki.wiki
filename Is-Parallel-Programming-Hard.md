@@ -243,8 +243,30 @@ two-phase locking in transactional database systems
 
 > Livelock and starvation are serious issues in software transactional memory implementations, and so the concept of _contention manager_ has been introduced to encapsulate these issues. In the case of locking, simple exponential backoff can often address livelock and starvation. The idea is to introduce exponentially increasing delays before each retry.
 
+---
+
+Quick Quiz 7.16: How can the livelock shown in Listing 7.6 be avoided?
+
+> If a given critical section retries too many times, unconditionally acquire a global lock, then unconditionally acquire all the needed locks. This
+avoids both deadlock and livelock, and scales reasonably assuming that the global lock need not be acquired too often.
+
+---
+
 ### 7.1.3 Unfairness
+
+![WXWorkCapture_16922560174846](https://github.com/yszheda/wiki/assets/1416342/7845d6cc-b9fa-472a-8e8a-a502443c43be)
+
 ### 7.1.4 Inefficiency
+
+Locks are implemented using atomic instructions and memory barriers, and often involve cache misses.
+
+---
+
+Quick Quiz 7.19: How might the lock holder be interfered with?
+
+> If the data protected by the lock is in the same cache line as the lock itself, then attempts by other CPUs to acquire the lock will result in expensive cache misses on the part of the CPU holding the lock. This is a special case of *false sharing*, which can also occur if a pair of variables protected by different locks happen to share a cache line. In contrast, if the lock is in a different cache line than the data that it protects, the CPU holding the lock will usually suffer a cache miss only on first access to a given variable. Of course, the downside of placing the lock and data  into separate cache lines is that the code will incur two cache misses rather than only one in the uncontended case.
+
+---
 
 ## 7.2 Types of Locks
 ### 7.2.1 Exclusive Locks
@@ -259,6 +281,18 @@ Quick Quiz 7.18: Does it ever make sense to have an exclusive lock acquisition i
 
 -----
 
+unconditionally acquiring an exclusive lock has two effects: 
+1. Waiting for all prior holders of that lock to release it
+2. Blocking any other acquisition attempts until the lock is released.
+
+partitioning strategies:
+1. Strict FIFO, with acquisitions starting earlier acquiring the lock earlier.
+2. Approximate FIFO, with acquisitions starting sufficiently earlier acquiring the lock earlier.
+3. FIFO within priority level, with higher-priority threads acquiring the lock earlier than any lower priority threads attempting to acquire the lock at about the same time, but so that some FIFO ordering applies for threads of the same priority.
+4. Random, so that the new lock holder is chosen randomly from all threads attempting acquisition, regardless of timing.
+5. Unfair, so that a given acquisition might never acquire the lock.
+
+
 ### 7.2.2 Reader-Writer Locks
 
 > Reader-writer locks permit any number of readers to hold the lock concurrently on the one hand or a single writer to hold the lock on the other. In theory, then, reader-writer locks should allow excellent scalability for data that is read often and written rarely. In practice, the scalability will depend on the reader-writer lock implementation.
@@ -270,6 +304,8 @@ Quick Quiz 7.18: Does it ever make sense to have an exclusive lock acquisition i
 ### 7.2.4 Scoped Locking
 
 > However, RAII locking also has a dark side. RAII makes it quite difficult to encapsulate lock acquisition and release, for example, in iterators.
+>
+> Strict RAII locking also prohibits overlapping critical sections, due to the fact that scopes must nest.
 
 ## 7.3 Locking Implementation Issues
 ### 7.3.1 Sample Exclusive-Locking Implementation Based on Atomic Exchange
