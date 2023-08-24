@@ -366,11 +366,25 @@ Suppose that the lock is held and that several threads are attempting to acquire
 ### 7.5 Locking: Hero or Villain?
 
 
-
-
-
-
 # Chapter 8. Data Ownership
+## 8.1 Multiple Processes
+## 8.2 Partial Data Ownership and `pthreads`
+## 8.3 Function Shipping
+
+---
+
+Quick Quiz 8.5: What mechanisms other than POSIX signals may be used for function shipping?
+1. System V message queues.
+2. Shared-memory dequeue.
+3. Shared-memory mailboxes.
+4. UNIX-domain sockets.
+5. TCP/IP or UDP, possibly augmented by any number of higher-level protocols, including RPC, HTTP, XML, SOAP, and so on.
+
+---
+
+## 8.4 Designated Thread
+## 8.5 Privatization
+## 8.6 Other Uses of Data Ownership
 
 
 # Chapter 9. Deferred Processing
