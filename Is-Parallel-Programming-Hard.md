@@ -121,6 +121,8 @@ advantages to shared-memory parallelism:
 ![WXWorkCapture_16920907542326](https://github.com/yszheda/wiki/assets/1416342/b9fef060-7aaa-4132-880a-9c084560f32a)
 
 # Chapter 6. Partitioning and Synchronization Design
+partition first, batch second, weaken third, and code fourth.
+
 ## 6.1 Partitioning Exercises
 ### 6.1.1 Dining Philosophers Problem
 > * This is an example of “horizontal parallelism” or “data parallelism”, so named because there is no dependency among the pairs of philosophers. In a horizontally parallel data-processing system, a given item of data would be processed by only one of a replicated set of software components.
@@ -128,7 +130,10 @@ advantages to shared-memory parallelism:
 
 ### 6.1.2 Double-Ended Queue
 #### 6.1.2.1 Left- and Right-Hand Locks
+![WXWorkCapture_16928660149209](https://github.com/yszheda/wiki/assets/1416342/9582af4c-443b-4f11-9b10-721e90d4899d)
 #### 6.1.2.2 Compound Double-Ended Queue
+![WXWorkCapture_16928660418179](https://github.com/yszheda/wiki/assets/1416342/ef1d67e6-3d46-491a-b272-baf04369df14)
+
 The main complication arises when dequeuing from an empty queue, in which case it is necessary to:
 1. If holding the right-hand lock, release it and acquire the left-hand lock.
 2. Acquire the right-hand lock.
@@ -137,6 +142,8 @@ The main complication arises when dequeuing from an empty queue, in which case i
 5. Release both locks.
 
 #### 6.1.2.3 Hashed Double-Ended Queue
+![WXWorkCapture_16928664882676](https://github.com/yszheda/wiki/assets/1416342/b1250636-2dc6-4828-b719-b16fbbf4977f)
+
 #### 6.1.2.4 Compound Double-Ended Queue Revisited
 
 
