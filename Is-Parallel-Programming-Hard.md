@@ -162,6 +162,9 @@ The main complication arises when dequeuing from an empty queue, in which case i
 6. Many changes that improve SMP performance, for example, reducing lock contention, also improve real-time latencies
 
 ## 6.3 Synchronization Granularity
+
+![WXWorkCapture_16929482623545](https://github.com/yszheda/wiki/assets/1416342/8842dd69-eed0-4639-8677-7d22a9a3fbd3)
+
 ### 6.3.1 Sequential Program
 ### 6.3.2 Code Locking
 > code locking is particularly prone to “lock contention”, where multiple CPUs need to acquire the lock concurrently.
@@ -170,9 +173,9 @@ The main complication arises when dequeuing from an empty queue, in which case i
 
 What are some ways of preventing a structure from being freed while its lock is being acquired?
 
-1. Provide a statically allocated lock that is held while the per-structure lock is being acquired, which is an example of hierarchical locking.
-2. Provide an array of statically allocated locks, hashing the structure’s address to select the lock to be
-acquired. Given a hash function of sufficiently high quality, this avoids the scalability limitations of the single global lock, but in read-mostly situations, the lock-acquisition overhead can result in unacceptably degraded performance.
+1. Provide a statically allocated lock that is held while the per-structure lock is being acquired, which is an example of hierarchical locking. Of course, using a single global lock for this purpose can result in unacceptably high levels of lock contention, dramatically reducing performance and 
+scalability.
+2. Provide an array of statically allocated locks, hashing the structure’s address to select the lock to be acquired. Given a hash function of sufficiently high quality, this avoids the scalability limitations of the single global lock, but in read-mostly situations, the lock-acquisition overhead can result in unacceptably degraded performance.
 3. Use a garbage collector, in software environments providing them, so that a structure cannot be deallocated while being referenced.
 4. As a special case of a garbage collector, use a global reference counter, or a global array of reference counters.
 5. Use hazard pointers, which can be thought of as an inside-out reference count.
@@ -188,7 +191,12 @@ Another important instance of data ownership occurs when the data is read-only, 
 
 ### 6.3.5 Locking Granularity and Performance
 
+![WXWorkCapture_16929524736373](https://github.com/yszheda/wiki/assets/1416342/34385959-7d58-44df-8c76-41a05246d4ca)
+
 ## 6.4 Parallel Fastpath
+
+![WXWorkCapture_16929527835332](https://github.com/yszheda/wiki/assets/1416342/8ef03309-8d24-415e-83fd-736eb92c36a9)
+
 ### 6.4.1 Reader/Writer Locking
 Reader/writer locking is a simple instance of asymmetric locking.
 
@@ -196,12 +204,14 @@ Reader/writer locking is a simple instance of asymmetric locking.
 ### 6.4.3 Resource Allocator Caches
 #### 6.4.3.1 Parallel Resource Allocation Problem
 #### 6.4.3.2 Parallel Fastpath for Resource Allocation
+![WXWorkCapture_16929535652264](https://github.com/yszheda/wiki/assets/1416342/23fff664-9349-405f-8f80-95eb905e8fb5)
 
+#### 6.4.3.8 Real-World Design
+![WXWorkCapture_16929541968623](https://github.com/yszheda/wiki/assets/1416342/2d2acf6c-04d5-4d0e-bdea-e1f7db8e521d)
 
+## 6.5 Beyond Partitioning
 
-
-
-
+humiliatingly parallel: Adding threads significantly reduces the overall computational cost, resulting in large algorithmic superlinear speedups.
 
 # Chapter 7. Locking
 
