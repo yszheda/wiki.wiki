@@ -487,6 +487,13 @@ hand and updaters waiting via `synchronize_rcu()` or `call_rcu()` on the other.
 
 # Chapter 10. Data Structures
 
+---
+
+Quick Quiz 10.4: Given the negative scalability of the Schrödinger’s Zoo application across sockets, why not just run multiple copies of the application, with each copy having a subset of the animals and confined to run on a single socket?
+
+"sharding"
+
+---
 
 
 # Chapter 14. Advanced Synchronization
