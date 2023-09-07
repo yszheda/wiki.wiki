@@ -495,6 +495,11 @@ Quick Quiz 10.4: Given the negative scalability of the Schrödinger’s Zoo appl
 
 ---
 
+# 10.4 Non-Partitionable Data Structures
+## 10.4.1 Resizable Hash Table Design
+
+![WXWorkCapture_16940709961072](https://github.com/yszheda/wiki/assets/1416342/9497615c-9cc0-43cd-8fab-02c0f861dfda)
+
 
 # Chapter 14. Advanced Synchronization
 ## 14.1 Avoiding Locks
