@@ -530,8 +530,35 @@ rules of thumb deal with locks:
 ## 14.2 Memory Barriers
 
 
+# Appendix B. “Toy” RCU Implementations
 
-# Appendix B. Why Memory Barriers?
+## B.3 Simple Counter-Based RCU
+
+![WXWorkCapture_169450517481](https://github.com/yszheda/wiki/assets/1416342/4dfdefce-c09e-41ba-b461-d00ba19675db)
+
+## B.4 Starvation-Free Counter-Based RCU
+
+![WXWorkCapture_16945052004525](https://github.com/yszheda/wiki/assets/1416342/e3a4ef86-775e-4229-9f53-ac3aea4be6dd)
+
+![WXWorkCapture_16945052733317](https://github.com/yszheda/wiki/assets/1416342/17ed6cd0-cf5b-42fc-b83d-b810ea847659)
+
+## B.5 Scalable Counter-Based RCU
+
+![WXWorkCapture_16945069254447](https://github.com/yszheda/wiki/assets/1416342/6b2321df-9dd3-4024-9b98-34c1c70b1068)
+
+![WXWorkCapture_16945070365829](https://github.com/yszheda/wiki/assets/1416342/aae5b565-2952-4624-a59e-6a80a1689c40)
+
+## B.6 Scalable Counter-Based RCU With Shared Grace Periods
+
+![WXWorkCapture_16945077697379](https://github.com/yszheda/wiki/assets/1416342/663bd649-7e64-4db5-94de-75139493b399)
+
+![WXWorkCapture_16945077893802](https://github.com/yszheda/wiki/assets/1416342/ffa1fb8b-7c5d-41a3-88be-a7d6ce44b0f6)
+
+![WXWorkCapture_16945078072098](https://github.com/yszheda/wiki/assets/1416342/1607a5d8-d2fb-4532-b54d-1dcb8c6f3cf4)
+
+
+
+# Appendix C. Why Memory Barriers?
 ## B.1 Cache Structure
 
 * capacity miss
