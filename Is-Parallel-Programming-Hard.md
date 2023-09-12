@@ -568,6 +568,13 @@ rules of thumb deal with locks:
 
 ## B.9 RCU Based on Quiescent States
 
+![WXWorkCapture_16945114756704](https://github.com/yszheda/wiki/assets/1416342/2c579a8e-bba4-46c4-98d4-fd502f0f1ce8)
+
+![WXWorkCapture_16945115088192](https://github.com/yszheda/wiki/assets/1416342/9b98f886-ff4d-4642-9899-7c57fea831aa)
+
+![WXWorkCapture_16945115667845](https://github.com/yszheda/wiki/assets/1416342/71b9a997-7bbb-4d1b-82f1-2fb3f8717580)
+
+## B.10 Summary of Toy RCU Implementations
 
 # Appendix C. Why Memory Barriers?
 ## B.1 Cache Structure
