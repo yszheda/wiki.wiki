@@ -556,6 +556,17 @@ rules of thumb deal with locks:
 
 ![WXWorkCapture_16945078072098](https://github.com/yszheda/wiki/assets/1416342/1607a5d8-d2fb-4532-b54d-1dcb8c6f3cf4)
 
+## B.7 RCU Based on Free-Running Counter
+
+![WXWorkCapture_16945086609762](https://github.com/yszheda/wiki/assets/1416342/72137a70-e800-4492-9b18-e8ee0ac8864b)
+
+## B.8 Nestable RCU Based on Free-Running Counter
+
+![WXWorkCapture_16945103937096](https://github.com/yszheda/wiki/assets/1416342/88ffe1ee-5885-4375-81b1-6c5e46080d41)
+
+![WXWorkCapture_16945104145925](https://github.com/yszheda/wiki/assets/1416342/c11c821d-9ce9-4a04-8aa6-0ffe2f9f983b)
+
+## B.9 RCU Based on Quiescent States
 
 
 # Appendix C. Why Memory Barriers?
