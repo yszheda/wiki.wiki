@@ -577,7 +577,7 @@ rules of thumb deal with locks:
 ## B.10 Summary of Toy RCU Implementations
 
 # Appendix C. Why Memory Barriers?
-## B.1 Cache Structure
+## C.1 Cache Structure
 
 * capacity miss
 * associativity miss
@@ -585,8 +585,8 @@ rules of thumb deal with locks:
 * communication miss
 
 
-## B.2 Cache-Coherence Protocols
-### B.2.1 MESI States
+## C.2 Cache-Coherence Protocols
+### C.2.1 MESI States
 * MESI stands for “modified”, “exclusive”, “shared”, and “invalid”
 
 * A line in the “modified” state has been subject to a recent memory store from the corresponding CPU, and the corresponding memory is guaranteed not to appear in any other CPU’s cache.
@@ -594,7 +594,7 @@ rules of thumb deal with locks:
 * A line in the “shared” state might be replicated in at least one other CPU’s cache, so that this CPU is not permitted to store to the line without first consulting with other CPUs.
 * A line in the “invalid” state is empty, in other words, it holds no data.
 
-### B.2.2 MESI Protocol Messages
+### C.2.2 MESI Protocol Messages
 * Read: The “read” message contains the physical address of the cache line to be read.
 * Read Response: The “read response” message contains the data requested by an earlier “read” message. This “read response” message might be supplied either by memory or by one of the other caches.
 * Invalidate: The “invalidate” message contains the physical address of the cache line to be invalidated. All other caches must remove the corresponding data from their caches and respond.
@@ -602,12 +602,12 @@ rules of thumb deal with locks:
 * Read Invalidate: The “read invalidate” message contains the physical address of the cache line to be read, while at the same time directing other caches to remove the data. A “read invalidate” message requires both a “read response” and a set of “invalidate acknowledge” messages in reply.
 * Writeback: The “writeback” message contains both the address and the data to be written back to memory (and perhaps “snooped” into other CPUs’ caches along the way). This message permits caches to eject lines in the “modified” state as needed to make room for other data.
 
-### B.2.3 MESI State Diagram
+### C.2.3 MESI State Diagram
 
-### B.2.4 MESI Protocol Example
+### C.2.4 MESI Protocol Example
 
-## B.3 Stores Result in Unnecessary Stalls
-### B.3.1 Store Buffers
+## C.3 Stores Result in Unnecessary Stalls
+### C.3.1 Store Buffers
 > With the addition of these store buffers, CPU 0 can simply record its write in its store buffer and continue executing. When the cache line does finally make its way from CPU 1 to CPU 0, the data will be moved from the store buffer to the cache line.
 
 -----
@@ -621,24 +621,24 @@ Because memory is much slower than is cache on uniprocessors, store buffers on u
 > These store buffers are local to a given CPU or, on systems with hardware multithreading, local to a given core. Either way, a given CPU is permitted to access only the store buffer assigned to it.
 
 
-### B.3.2 Store Forwarding
+### C.3.2 Store Forwarding
 “store forwarding”: each CPU refers to (or “snoops”) its store buffer as well as its cache when performing loads. In other words, a given CPU’s stores are directly forwarded to its subsequent loads, without having to pass through the cache.
-### B.3.3 Store Buffers and Memory Barriers
+### C.3.3 Store Buffers and Memory Barriers
 > The memory barrier `smp_mb()` will cause the CPU to flush its store buffer before applying each subsequent store to its variable’s cache line. The CPU could either simply stall until the store buffer was empty before proceeding, or it could use the store buffer to hold subsequent stores until all of the prior entries in the store buffer had been applied.
 
-## B.4 Store Sequences Result in Unnecessary Stalls
+## C.4 Store Sequences Result in Unnecessary Stalls
 each store buffer must be relatively small + memory barrier -> the CPU must once again wait for invalidations to complete in order to drain its store buffer before it can continue executing
-### B.4.1 Invalidate Queues
+### C.4.1 Invalidate Queues
 > the CPU need not actually invalidate the cache line before sending the acknowledgement. It could instead queue the invalidate message with the understanding that the message will be processed before the CPU sends any further messages regarding that cache line.
-### B.4.2 Invalidate Queues and Invalidate Acknowledge
+### C.4.2 Invalidate Queues and Invalidate Acknowledge
 > A CPU with an invalidate queue may acknowledge an invalidate message as soon as it is placed in the queue, instead of having to wait until the corresponding line is actually invalidated. Of course, the CPU must refer to its invalidate queue when preparing to transmit invalidation messages—if an entry for the corresponding cache line is in the invalidate queue, the CPU cannot immediately transmit the invalidate message; it must instead wait until the invalidate-queue entry has been processed.
-### B.4.3 Invalidate Queues and Memory Barriers
+### C.4.3 Invalidate Queues and Memory Barriers
 
-## B.5 Read and Write Memory Barriers
+## C.5 Read and Write Memory Barriers
 a “read memory barrier” marks only the invalidate queue and a “write memory barrier” marks only the store buffer, while a full-fledged memory barrier does both.
 
-## B.6 Example Memory-Barrier Sequences
-### B.6.1 Ordering-Hostile Architecture
+## C.6 Example Memory-Barrier Sequences
+### C.6.1 Ordering-Hostile Architecture
 > This hardware must obey the following ordering constraints:
 >
 > 1. Each CPU will always perceive its own memory accesses as occurring in program order.
@@ -649,26 +649,26 @@ a “read memory barrier” marks only the invalidate queue and a “write memor
 
 // TODO: examples
 
-## B.7 Memory-Barrier Instructions For Specific CPUs
-### B.7.3 ARMv7-A/R
+## C.7 Memory-Barrier Instructions For Specific CPUs
+### C.7.3 ARMv7-A/R
 1. DMB (data memory barrier) causes the specified type of operations to appear to have completed before any subsequent operations of the same type. In addition, ARM allows cache coherence to have one of three scopes: single processor, a subset of the processors (“inner”) and global (“outer”).
 2. DSB (data synchronization barrier) causes the specified type of operations to actually complete before any subsequent operations (of any type) are executed.
 3. ISB (instruction synchronization barrier) flushes the CPU pipeline, so that all instructions following the ISB are fetched only after the ISB completes.
 
 >ARM also implements control dependencies, so that if a conditional branch depends on a load, then any store executed after that conditional branch will be ordered after the load. However, loads following the conditional branch will not be guaranteed to be ordered unless there is an ISB instruction between the branch and the load.
 
-### B.7.4 IA64
+### C.7.4 IA64
 > IA64 offers a weak consistency model, so that in absence of explicit memory-barrier instructions, IA64 is within its rights to arbitrarily reorder memory references.
 
 * memory-fence instruction: `mf`
 
-### B.7.9 x86
+### C.7.9 x86
 
 
 
-## B.8 Are Memory Barriers Forever?
+## C.8 Are Memory Barriers Forever?
 
-## B.9 Advice to Hardware Designers
+## C.9 Advice to Hardware Designers
 > problems:
 > 1. I/O devices that ignore cache coherence.
 > 2. External busses that fail to transmit cache-coherence data.
