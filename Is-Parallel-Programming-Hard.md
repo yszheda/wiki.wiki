@@ -495,10 +495,34 @@ Quick Quiz 10.4: Given the negative scalability of the Schrödinger’s Zoo appl
 
 ---
 
-# 10.4 Non-Partitionable Data Structures
-## 10.4.1 Resizable Hash Table Design
+## 10.4 Non-Partitionable Data Structures
+### 10.4.1 Resizable Hash Table Design
 
 ![WXWorkCapture_16940709961072](https://github.com/yszheda/wiki/assets/1416342/9497615c-9cc0-43cd-8fab-02c0f861dfda)
+
+### 10.4.4 Other Resizable Hash Tables
+
+![WXWorkCapture_16945008847821](https://github.com/yszheda/wiki/assets/1416342/fd0f8871-81cf-4b33-bf59-ad12d2f1af74)
+
+![WXWorkCapture_169450135396](https://github.com/yszheda/wiki/assets/1416342/9210578f-bafb-4085-976e-8e1eb7447934)
+
+
+## 10.6 Micro-Optimization
+### 10.6.3 Hardware Considerations
+
+rearranging structures to accommodate cache geometry:
+1. Place read-mostly data far from frequently updated data. For example, place read-mostly data at the beginning of the structure and frequently updated data at the end. Place data that is rarely accessed in between.
+2. If the structure has groups of fields such that each group is updated by an independent code path, separate these groups from each other. Again, it can be helpful to place rarely accessed data between the groups. In some cases, it might also make sense to place each such group into a separate structure referenced by the original structure.
+3. Where possible, associate update-mostly data with a CPU, thread, or task.
+4. Partition your data on a per-CPU, per-thread, or per-task basis
+
+rules of thumb deal with locks:
+1. Given a heavily contended lock protecting data that is frequently modified, take one of the following approaches:
+  (a) Place the lock in a different cacheline than the data that it protects.
+  (b) Use a lock that is adapted for high contention, such as a queued lock.
+  (c) Redesign to reduce lock contention. (This approach is best, but is not always trivial.)
+2. Place uncontended locks into the same cache line as the data that they protect. This approach means that the cache miss that brings the lock to the current CPU also brings its data.
+3. Protect read-mostly data with hazard pointers, RCU, or, for long-duration critical sections, reader-writer locks.
 
 
 # Chapter 14. Advanced Synchronization
