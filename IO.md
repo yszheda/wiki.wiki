@@ -92,6 +92,8 @@
 # AXI
 * [Introduction to AXI Protocol: Understanding the AXI interface](https://community.arm.com/developer/ip-products/system/b/soc-design-blog/posts/introduction-to-axi-protocol-understanding-the-axi-interface)
 
+* [[AXI latency 理解【转】](https://www.cnblogs.com/sky-heaven/p/16280850.html)](https://www.cnblogs.com/sky-heaven/p/16280850.html)
+
 * [AMBA低功耗接口（一）Q_Channel](http://www.lujun.org.cn/?p=3606)
 * [AMBA低功耗接口（二）P_Channel](http://www.lujun.org.cn/?p=3634)
 
