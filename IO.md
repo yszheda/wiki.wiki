@@ -97,6 +97,15 @@
 * [AMBA低功耗接口（一）Q_Channel](http://www.lujun.org.cn/?p=3606)
 * [AMBA低功耗接口（二）P_Channel](http://www.lujun.org.cn/?p=3634)
 
+* [AXI总线学习-------从零开始详细学-------------连载（1）](http://t.csdnimg.cn/jY2kx)
+* [AXI总线学习------从零开始详细学-----------连载（2）axi protocol 通道分类](http://t.csdnimg.cn/Bom3I)
+* [AXI总线学习-------从零开始详细学-------------连载（3）AXI通道信号大全，握手简介](http://t.csdnimg.cn/xZwOs)
+* [AXI总线学习-------从零开始详细学-------------连载（4）握手机制简介，内部握手](http://t.csdnimg.cn/5OGOz)
+* [AXI总线学习-------从零开始详细学-------------连载（5）各通道握手信号，握手机制相互关系](http://t.csdnimg.cn/gYOht)
+* [AXI总线学习-------从零开始详细学-------------连载（6）读写处理架构，burst介绍，burst细节定义（burst size burst length）](http://t.csdnimg.cn/oztAs)
+* [AXI总线学习-------从零开始详细学-------------连载（7）读写处理架构，burst介绍，burst细节定义（burst type burst address）](http://t.csdnimg.cn/pUFPQ)
+
+
 * [【AXI】解读AXI协议中的burst突发传输机制](https://developer.aliyun.com/article/1136407)
 
 ## Outstanding
