@@ -104,7 +104,8 @@
 * [AXI总线学习-------从零开始详细学-------------连载（5）各通道握手信号，握手机制相互关系](http://t.csdnimg.cn/gYOht)
 * [AXI总线学习-------从零开始详细学-------------连载（6）读写处理架构，burst介绍，burst细节定义（burst size burst length）](http://t.csdnimg.cn/oztAs)
 * [AXI总线学习-------从零开始详细学-------------连载（7）读写处理架构，burst介绍，burst细节定义（burst type burst address）](http://t.csdnimg.cn/pUFPQ)
-
+* [AXI总线学习-------从零开始详细学-------------连载（9）读数据通中字节不变性](http://t.csdnimg.cn/7Y0Cz)
+* [AXI总线学习-------从零开始详细学-------------连载（10）读写响应](http://t.csdnimg.cn/x5AMT)
 
 * [【AXI】解读AXI协议中的burst突发传输机制](https://developer.aliyun.com/article/1136407)
 
