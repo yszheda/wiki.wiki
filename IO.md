@@ -95,6 +95,8 @@
 * [AMBA低功耗接口（一）Q_Channel](http://www.lujun.org.cn/?p=3606)
 * [AMBA低功耗接口（二）P_Channel](http://www.lujun.org.cn/?p=3634)
 
+* [【AXI】解读AXI协议中的burst突发传输机制](https://developer.aliyun.com/article/1136407)
+
 ## Outstanding
 
 * [Transfer behavior and transaction ordering](https://developer.arm.com/documentation/102202/0200/Transfer-behavior-and-transaction-ordering)
