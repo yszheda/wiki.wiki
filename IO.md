@@ -106,8 +106,12 @@
 * [AXI总线学习-------从零开始详细学-------------连载（7）读写处理架构，burst介绍，burst细节定义（burst type burst address）](http://t.csdnimg.cn/pUFPQ)
 * [AXI总线学习-------从零开始详细学-------------连载（9）读数据通中字节不变性](http://t.csdnimg.cn/7Y0Cz)
 * [AXI总线学习-------从零开始详细学-------------连载（10）读写响应](http://t.csdnimg.cn/x5AMT)
+* [AXI总线学习-------进阶过程STEP1----------连载（11）AXCACHE](http://t.csdnimg.cn/o34L0)
 
 * [【AXI】解读AXI协议中的burst突发传输机制](https://developer.aliyun.com/article/1136407)
+
+* [数字芯片设计——握手与反压](https://zhuanlan.zhihu.com/p/359330607)
+* [Axi stream理解与总结](https://zhuanlan.zhihu.com/p/369716791)
 
 ## Outstanding
 
