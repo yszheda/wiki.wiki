@@ -566,3 +566,11 @@ set(CMAKE_C_COMPILER_WORKS 1)
 ```
 set_source_files_properties(${SOURCE} PROPERTIES LANGUAGE CXX)
 ```
+
+## change the file extension name of object files
+* [How to change CMake object file suffix from default ‘.o’](https://techoverflow.net/2019/06/08/how-to-change-cmake-object-file-suffix-from-default-o/)
+
+```
+set(CMAKE_C_OUTPUT_EXTENSION ".rel")
+set(CMAKE_CXX_OUTPUT_EXTENSION ".rel")
+```
