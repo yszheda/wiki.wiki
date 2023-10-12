@@ -101,6 +101,10 @@ scanelf -l -s _ZN6Kopete6Global10PropertiesC2Ev | grep _ZN6Kopete6Global10Proper
 * [Compiling without libc](https://stackoverflow.com/questions/2548486/compiling-without-libc)
 * [A Whirlwind Tutorial on Creating Really Teensy ELF Executables for Linux](http://www.muppetlabs.com/~breadbox/software/tiny/teensy.html)
 
+# `ar` / `ranlib`
+
+* [ar, ranlib, ld issue](http://hungmingwu-blog.logdown.com/posts/14285-ar-ranlib-ld-issue)
+
 # Trouble shooting
 ## failed to map segment from shared object: Operation not permitted
 
