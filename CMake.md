@@ -64,6 +64,15 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 * [How to get CMake to pass either std=c++14/c++1y or c++17/c++1z based on GCC version?](https://stackoverflow.com/questions/42834844/how-to-get-cmake-to-pass-either-std-c14-c1y-or-c17-c1z-based-on-gcc-vers/42842447)
 
+# archieve
+
+* [How do I set the options for CMAKE_AR?](https://stackoverflow.com/questions/5659225/how-do-i-set-the-options-for-cmake-ar)
+
+```
+SET(CMAKE_CXX_ARCHIVE_CREATE "<CMAKE_AR> -X -r5 -o <TARGET> <LINK_FLAGS> <OBJECTS>")
+SET(CMAKE_C_ARCHIVE_CREATE "<CMAKE_AR> -X -r5 -o <TARGET> <LINK_FLAGS> <OBJECTS>")
+```
+
 
 # CFLAGS
 * [CMake 入门/加入编译选项](https://zh.wikibooks.org/zh-cn/CMake_%E5%85%A5%E9%96%80/%E5%8A%A0%E5%85%A5%E7%B7%A8%E8%AD%AF%E9%81%B8%E9%A0%85)
