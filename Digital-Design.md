@@ -48,3 +48,9 @@ The circuit is eventually guaranteed to converge to the right value regardless o
 
 ![WXWorkCapture_16977917567916](https://github.com/yszheda/wiki/assets/1416342/8254e63c-584e-41a9-9574-0e010a886d97)
 
+### Clock Skew
+
+![WXWorkCapture_16977935131755](https://github.com/yszheda/wiki/assets/1416342/64825d94-a9bb-42f0-9ec2-7f7ad827aade)
+
+![WXWorkCapture_1697793557948](https://github.com/yszheda/wiki/assets/1416342/2df736cd-19ef-4c7f-ab81-896240ab68ef)
+
