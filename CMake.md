@@ -574,3 +574,8 @@ set_source_files_properties(${SOURCE} PROPERTIES LANGUAGE CXX)
 set(CMAKE_C_OUTPUT_EXTENSION ".rel")
 set(CMAKE_CXX_OUTPUT_EXTENSION ".rel")
 ```
+
+## add compiler macro through CMake argument
+* [Passing an argument to CMAKE via command prompt](https://stackoverflow.com/questions/12896988/passing-an-argument-to-cmake-via-command-prompt)
+* [How to overwrite macro definition in CMake](https://stackoverflow.com/questions/41866614/how-to-overwrite-macro-definition-in-cmake)
+* [How to define a C++ preprocessor macro through the command line with CMake?](https://stackoverflow.com/questions/8564337/how-to-define-a-c-preprocessor-macro-through-the-command-line-with-cmake)
