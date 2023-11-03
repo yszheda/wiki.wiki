@@ -31,6 +31,9 @@
 * [找到了救命的东西 NVIDIA MPS (multi-process service)](https://www.cnblogs.com/xingzifei/p/6135472.html)
 * [基于Volta MPS执行资源配置下的多容器共享GPU性能测试](https://blog.csdn.net/beckham999221/article/details/86644970)
 
+# Render
+* [万字长文，GPU Render Engine 详细介绍](https://zhuanlan.zhihu.com/p/630331896)
+
 # Architecture
 * [移动设备GPU架构知识汇总](https://zhuanlan.zhihu.com/p/112120206)
 * [Intel核显的一些解析](https://zhuanlan.zhihu.com/p/102049728)
