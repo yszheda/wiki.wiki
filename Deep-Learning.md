@@ -109,6 +109,10 @@
 ## Softmax
 * [人脸识别中Softmax-based Loss的演化史](https://zhuanlan.zhihu.com/p/76391405)
 
+## ScatterND
+* http://www.xavierdupre.fr/app/mlprodict/helpsphinx/onnxops/onnx__ScatterND.html
+* [[TOPI][CUDA] “scatter_nd”’ has a very poor performance on CUDA backend (>1000x slower than hand-written cuda code)](https://discuss.tvm.apache.org/t/topi-cuda-scatter-nd-has-a-very-poor-performance-on-cuda-backend-1000x-slower-than-hand-written-cuda-code/10426)
+
 # Networks
 
 ## Feedforward neural network
