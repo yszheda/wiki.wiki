@@ -146,4 +146,4 @@
 
 ---
 
-* [现在还有必要学习用纯Verilog写一个SDRAM控制器吗？ - 黑客与摄影师的回答 - 知乎](https://www.zhihu.com/question/270695310/answer/2800292733)
+* [深入内存/主存：解剖DRAM存储器](https://zhuanlan.zhihu.com/p/561501585)
