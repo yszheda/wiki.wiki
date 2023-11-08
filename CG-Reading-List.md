@@ -2,6 +2,8 @@
 * http://www.cnblogs.com/Joetao/articles/6104844.html
 * [RTR Resources](http://www.realtimerendering.com/)
 
+* https://www.realtimerendering.com/blog/
+
 # Courses
 
 * [GAMES101: 现代计算机图形学入门](https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html)
