@@ -125,6 +125,9 @@
 * [破茧化蝶，从Ring Bus到Mesh网络，CPU片内总线的进化之路](https://zhuanlan.zhihu.com/p/32216294)
 
 # DDR
+
+---
+
 * [What are the data transfer rates for DDR, DDR2, DDR3 and DDR4?](https://www.transcend-info.com/Support/FAQ-292)
 
 ## DDR SDRAM
@@ -140,3 +143,7 @@
 > Burst read operations are initiated with a _Read_ command. The starting column and bank addresses are provided with this command. The _Auto Precharge_ operation is either enabled or disabled for that burst access. If _Auto Precharge_ is enabled, the row that is accessed will start precharge at the completion of the burst operation.
 
 ![Consecutive burst Read operations for the DDR SDRAM memory](https://user-images.githubusercontent.com/1416342/149086144-f507111f-56e8-45b5-ab1d-0314987056f5.PNG)
+
+---
+
+* [现在还有必要学习用纯Verilog写一个SDRAM控制器吗？ - 黑客与摄影师的回答 - 知乎](https://www.zhihu.com/question/270695310/answer/2800292733)
