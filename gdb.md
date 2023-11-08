@@ -346,3 +346,6 @@ break x:20 if strcmp(y, "hello") == 0
 
 ## Failed to find objfile or not a valid file format: [Errno 2] No such file or directory: 'system-supplied DSO at '
 * [What is "system-supplied DSO" that gdb references?](https://stackoverflow.com/questions/10505102/what-is-system-supplied-dso-that-gdb-references)
+
+## coroutine debug
+* [如何使用 GDB 分析 C/C++ Coroutine](https://zhuanlan.zhihu.com/p/489753875)
