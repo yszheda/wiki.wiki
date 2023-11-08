@@ -60,3 +60,6 @@ jump:
 * `POP` is a synonym for `LDMIA sp!`
   1. The value at the current `SP` address is loaded into a certain register,
   2. Address in `SP` gets INCREASED by 4.
+
+# miscellaneous
+* [Adding 64-bit values using 32-bit registers](http://blog.flingos.co.uk/posts/217)
