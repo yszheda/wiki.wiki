@@ -118,6 +118,8 @@ int __syncthreads_count( int p );
 
 # Chap. 13 Scan
 
+* [高效CUDA Scan算法浅析](https://zhuanlan.zhihu.com/p/499963645)
+
 **Scan / prefix scan / prefix sum / parallel prefix sum** is used as a building block for:
 * • Radix sort
 * • Quick sort
