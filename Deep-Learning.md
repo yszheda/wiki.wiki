@@ -114,6 +114,9 @@
 * [[TOPI][CUDA] “scatter_nd”’ has a very poor performance on CUDA backend (>1000x slower than hand-written cuda code)](https://discuss.tvm.apache.org/t/topi-cuda-scatter-nd-has-a-very-poor-performance-on-cuda-backend-1000x-slower-than-hand-written-cuda-code/10426)
 * [[技术干货] 【昇腾众智】RetinaFace_ResNet50模型的910训练+310推理](https://bbs.huaweicloud.com/forum/thread-154070-1-1.html)
 
+## OP Fusion
+* [关于fusion（算子合并）的一些总结](https://zhuanlan.zhihu.com/p/561627225)
+
 # Networks
 
 ## Feedforward neural network
