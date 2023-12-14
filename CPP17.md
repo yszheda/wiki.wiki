@@ -21,6 +21,8 @@
 # `std::any`
 * https://en.cppreference.com/w/cpp/utility/any
 
+* [How std::any Works](https://www.fluentcpp.com/2021/02/05/how-stdany-works/)
+
 # `std::optional`
 * https://en.cppreference.com/w/cpp/utility/optional
 * [C++17 新特性之 std::optional（1）](https://zhuanlan.zhihu.com/p/64985296)
