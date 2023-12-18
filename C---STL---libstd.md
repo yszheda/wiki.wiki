@@ -354,6 +354,7 @@ std::unordered_map<MyEnum, int, EnumClassHash> myMap;
 -----
 
 # iterator
+* [How the STL inserter iterator really works](https://www.fluentcpp.com/2017/10/06/stl-inserter-iterators-work/)
 * [Lower and Upper Bound Insert Iterators](https://www.fluentcpp.com/2019/12/27/lower-and-upper-bound-insert-iterators/)
 * [A smart iterator for inserting into a sorted container in C++](https://www.fluentcpp.com/2017/03/17/smart-iterators-for-inserting-into-sorted-container/)
 * [A smart iterator for aggregating new elements with existing ones in a map or a set](https://www.fluentcpp.com/2017/03/21/smart-iterator-aggregating-new-elements-existing-ones-map-set/)
