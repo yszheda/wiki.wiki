@@ -354,6 +354,7 @@ std::unordered_map<MyEnum, int, EnumClassHash> myMap;
 -----
 
 # iterator
+* [std::iterator is deprecated: Why, What It Was, and What to Use Instead](https://www.fluentcpp.com/2018/05/08/std-iterator-deprecated/)
 * [How the STL inserter iterator really works](https://www.fluentcpp.com/2017/10/06/stl-inserter-iterators-work/)
 * [Lower and Upper Bound Insert Iterators](https://www.fluentcpp.com/2019/12/27/lower-and-upper-bound-insert-iterators/)
 * [A smart iterator for inserting into a sorted container in C++](https://www.fluentcpp.com/2017/03/17/smart-iterators-for-inserting-into-sorted-container/)
