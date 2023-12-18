@@ -353,6 +353,11 @@ std::unordered_map<MyEnum, int, EnumClassHash> myMap;
 
 -----
 
+# iterator
+* [Lower and Upper Bound Insert Iterators](https://www.fluentcpp.com/2019/12/27/lower-and-upper-bound-insert-iterators/)
+* [A smart iterator for inserting into a sorted container in C++](https://www.fluentcpp.com/2017/03/17/smart-iterators-for-inserting-into-sorted-container/)
+* [A smart iterator for aggregating new elements with existing ones in a map or a set](https://www.fluentcpp.com/2017/03/21/smart-iterator-aggregating-new-elements-existing-ones-map-set/)
+
 # `std::iota`
 * http://en.cppreference.com/w/cpp/algorithm/iota
 * https://stackoverflow.com/questions/39923968/in-c-how-to-initialize-a-vector-with-values-1-2-n-without-a-loop?noredirect=1&lq=1
