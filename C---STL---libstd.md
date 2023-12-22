@@ -639,6 +639,8 @@ void printTime() {
 
 # Algorithm
 
+* [The searching <algorithm>s the STL holds secret](https://www.fluentcpp.com/2017/02/02/searching-algorithms-stl-holds-secret/)
+
 ## `std::any_of`
 * https://en.cppreference.com/w/cpp/algorithm/all_any_none_of
 * [Search for value in multi map](https://stackoverflow.com/questions/37758235/search-for-value-in-multi-map)
