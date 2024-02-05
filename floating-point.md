@@ -1,3 +1,4 @@
+* https://evanw.github.io/float-toy/
 * [在线IEEE浮点二进制计算器工具](https://tooltt.com/ieee/)
 
 * [What Every Computer Scientist Should Know About Floating-Point Arithmetic](http://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)
