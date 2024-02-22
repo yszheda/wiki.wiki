@@ -1,4 +1,32 @@
 # Models
+
+## Transformer
+* [Transformer: A Novel Neural Network Architecture for Language Understanding](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html)
+* [The Illustrated Transformer](http://jalammar.github.io/illustrated-transformer/)
+* [Transformer模型详解（图解最完整版）](https://zhuanlan.zhihu.com/p/338817680)
+* [详解Transformer （Attention Is All You Need）](https://zhuanlan.zhihu.com/p/48508221)
+
+* [The Annotated Transformer](http://nlp.seas.harvard.edu/2018/04/03/attention.html)
+* [Introduction to Attention Mechanism](https://erdem.pl/2021/05/introduction-to-attention-mechanism)
+* [The Transformer Attention Mechanism](https://machinelearningmastery.com/the-transformer-attention-mechanism/)
+* [Transformers Explained Visually - Overview of Functionality](https://ketanhdoshi.github.io/Transformers-Overview/)
+* [Transformers Explained Visually - How it works, step-by-step](https://ketanhdoshi.github.io/Transformers-Arch/)
+* [Transformers Explained Visually - Multi-head Attention, deep dive](https://ketanhdoshi.github.io/Transformers-Attention/)
+
+### Position Encoding
+* [Transformer中的position encoding](https://zhuanlan.zhihu.com/p/166244505)
+* [如何理解Transformer论文中的positional encoding，和三角函数有什么关系？](https://www.zhihu.com/question/347678607)
+
+### swin-transformer
+* https://github.com/microsoft/Swin-Transformer
+
+### transformer performance optimization
+* https://github.com/NVIDIA/FasterTransformer
+* [NVIDIA BERT推理解决方案Faster Transformer开源啦](https://mp.weixin.qq.com/s/77mh--Z2dUbz6sTncNZIYA)
+* [英伟达Fastertransformer源码解读](https://zhuanlan.zhihu.com/p/79528308)
+
+* https://github.com/Dao-AILab/flash-attention
+
 ## llama
 * [Llama 2详解](https://zhuanlan.zhihu.com/p/649756898)
 
