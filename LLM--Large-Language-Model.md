@@ -1,5 +1,7 @@
 # Models
 
+https://kipp.ly/transformer-taxonomy/
+
 ## Transformer
 * [Transformer: A Novel Neural Network Architecture for Language Understanding](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html)
 * [The Illustrated Transformer](http://jalammar.github.io/illustrated-transformer/)
