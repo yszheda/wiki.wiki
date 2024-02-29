@@ -1,6 +1,7 @@
 # Models
 
 https://kipp.ly/transformer-taxonomy/
+https://kipp.ly/transformer-inference-arithmetic/
 
 ## Transformer
 * [Transformer: A Novel Neural Network Architecture for Language Understanding](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html)
