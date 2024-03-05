@@ -32,6 +32,9 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 * https://github.com/Dao-AILab/flash-attention
 
+## KV cache
+* [大模型推理加速：看图学KV Cache](https://zhuanlan.zhihu.com/p/662498827)
+
 ## llama
 * [Llama 2详解](https://zhuanlan.zhihu.com/p/649756898)
 
