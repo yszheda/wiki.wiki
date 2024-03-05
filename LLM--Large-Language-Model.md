@@ -35,6 +35,9 @@ https://kipp.ly/transformer-inference-arithmetic/
 ## KV cache
 * [大模型推理加速：看图学KV Cache](https://zhuanlan.zhihu.com/p/662498827)
 
+## Flash Decoding
+* [大模型推理加速之Flash Decoding：更小子任务提升并行度](https://zhuanlan.zhihu.com/p/664264445)
+
 ## llama
 * [Llama 2详解](https://zhuanlan.zhihu.com/p/649756898)
 
