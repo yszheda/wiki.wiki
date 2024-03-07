@@ -53,3 +53,6 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 ## llama2.c
 * https://github.com/karpathy/llama2.c
+
+# Optimization
+* [Mastering LLM Techniques: Inference Optimization](https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/)
