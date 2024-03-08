@@ -30,6 +30,26 @@ set breakpoint pending on
 (gdb) b __assert_fail@plt
 ```
 
+* [Assertions should be more debugger-oriented](https://nullprogram.com/blog/2022/06/26/)
+
+```cpp
+#ifdef DEBUG
+#  if __GNUC__
+#    define assert(c) if (!(c)) __builtin_trap()
+#  elif _MSC_VER
+#    define assert(c) if (!(c)) __debugbreak()
+#  else
+#    define assert(c) if (!(c)) *(volatile int *)0 = 0
+#  endif
+#else
+#  define assert(c)
+#endif
+```
+
+* [__builtin_trap: when to use it?](https://stackoverflow.com/questions/35734759/builtin-trap-when-to-use-it)
+
+* [C/C++调试技巧-debugbreak](http://aicdg.com/debugbreak/)
+
 ## break at exit
 * [C++ Program quits unexpectedly, how do I debug this with gdb?](https://stackoverflow.com/questions/3830853/c-program-quits-unexpectedly-how-do-i-debug-this-with-gdb)
 
