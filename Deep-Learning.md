@@ -54,6 +54,12 @@
 * [模型优化之Layer Normalization](https://zhuanlan.zhihu.com/p/54530247)
 * [【基础算法】六问透彻理解BN(Batch Normalization）](https://zhuanlan.zhihu.com/p/93643523)
 
+* [从几何视角来理解模型参数的初始化策略](https://kexue.fm/archives/7180)
+* [BN究竟起了什么作用？一个闭门造车的分析](https://kexue.fm/archives/6992)
+* [浅谈Transformer的初始化、参数化与标准化](https://kexue.fm/archives/8620)
+
+* [[细读经典]DeepNet - 1000 layer Transformers](https://zhuanlan.zhihu.com/p/476571784)
+
 # OP
 
 ## RNN
