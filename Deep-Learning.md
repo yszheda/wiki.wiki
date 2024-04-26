@@ -122,6 +122,7 @@
 
 ## OP Fusion
 * [关于fusion（算子合并）的一些总结](https://zhuanlan.zhihu.com/p/561627225)
+* [Deep Dive into Kernel Fusion: Accelerating Inference in Llama V2](https://ai.lefebvre-sarrut.eu/2023/07/20/deep-dive-into-kernel-fusion-accelerating-inference-in-llama-v2/)
 
 # Networks
 
