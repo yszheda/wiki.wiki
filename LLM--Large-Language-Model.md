@@ -18,6 +18,9 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 * [分析transformer模型的参数量、计算量、中间激活、KV cache](https://zhuanlan.zhihu.com/p/624740065)
 
+* [为什么现在的LLM都是Decoder-only的架构？](https://kexue.fm/archives/9529)
+* [《为什么现在的LLM都是Decoder-only的架构？》FAQ](https://kexue.fm/archives/9547)
+
 ### Position Encoding
 * [Transformer中的position encoding](https://zhuanlan.zhihu.com/p/166244505)
 * [如何理解Transformer论文中的positional encoding，和三角函数有什么关系？](https://www.zhihu.com/question/347678607)
