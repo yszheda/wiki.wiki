@@ -59,6 +59,7 @@
 * [浅谈Transformer的初始化、参数化与标准化](https://kexue.fm/archives/8620)
 
 ## LayerNorm
+* [为什么Pre Norm的效果不如Post Norm？](https://kexue.fm/archives/9009)
 
 ## DeepNorm
 
