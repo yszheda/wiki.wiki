@@ -58,6 +58,8 @@
 * [BN究竟起了什么作用？一个闭门造车的分析](https://kexue.fm/archives/6992)
 * [浅谈Transformer的初始化、参数化与标准化](https://kexue.fm/archives/8620)
 
+## LayerNorm
+
 * [[细读经典]DeepNet - 1000 layer Transformers](https://zhuanlan.zhihu.com/p/476571784)
 
 # OP
