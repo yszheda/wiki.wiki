@@ -60,6 +60,8 @@
 
 ## LayerNorm
 
+## DeepNorm
+
 * [[细读经典]DeepNet - 1000 layer Transformers](https://zhuanlan.zhihu.com/p/476571784)
 
 # OP
