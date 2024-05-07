@@ -84,6 +84,9 @@ map are then fed in from the left edge. During this phase, the partial sums for 
 # XiangShan
 * https://github.com/OpenXiangShan/XiangShan
 
+# ascend
+* https://gitee.com/ascend/ModelLink
+
 # Paper
 ## Communication Lower Bound in Convolution Accelerators
 * [论文笔记 -- Communication Lower Bound in Convolution Accelerators 卷积加速器中的通信下界](https://www.cnblogs.com/lyc-seu/p/12928997.html)
