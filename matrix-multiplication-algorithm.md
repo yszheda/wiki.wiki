@@ -19,6 +19,8 @@
 
 * [通用矩阵乘（GEMM）优化算法](https://jackwish.net/2019/gemm-optimization.html)
 
+* [斯坦福CS217(三)GEMM计算加速](https://zhuanlan.zhihu.com/p/280771849)
+
 # CUDA
 * [Cuda矩阵乘法GeMM性能优化](https://zhuanlan.zhihu.com/p/593462636)
 * [一步步优化 GEMM by Tensorcore](https://zhuanlan.zhihu.com/p/638522893)
