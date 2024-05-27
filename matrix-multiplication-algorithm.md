@@ -21,6 +21,10 @@
 
 * [斯坦福CS217(三)GEMM计算加速](https://zhuanlan.zhihu.com/p/280771849)
 
+## TVM
+* [a hgemm tvm schedule](https://leiblog.wang/a-hgemm-tvm-schedule/)
+* [tir effcient gemm](https://leiblog.wang/tir-effcient-gemm/)
+
 # CUDA
 * [Cuda矩阵乘法GeMM性能优化](https://zhuanlan.zhihu.com/p/593462636)
 * [一步步优化 GEMM by Tensorcore](https://zhuanlan.zhihu.com/p/638522893)
