@@ -36,8 +36,3 @@ While the use of calling conventions ensures a certain level of safety, they als
 
 * https://docs.microsoft.com/en-us/cpp/build/reference/ltcg-link-time-code-generation?view=vs-2017
 * [What are the pros + cons of Link-Time Code Generation? (VS 2005)](https://stackoverflow.com/questions/288691/what-are-the-pros-cons-of-link-time-code-generation-vs-2005)
-
-
-## Polyhedral Compilation
-* [Polyhedral Compilation及ISL学习资料](https://zhuanlan.zhihu.com/p/385722777)
-* [编译器领域的多面体模型（Polyhderal Model）](https://zhuanlan.zhihu.com/p/310142893)
