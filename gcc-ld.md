@@ -119,6 +119,12 @@ IMPORTANT!
 * https://renenyffenegger.ch/notes/development/languages/C-C-plus-plus/GCC/options/save-temps/index
 * [gcc with parameters "-S -save-temps" puts intermediate files in current directory](https://stackoverflow.com/questions/2165079/gcc-with-parameters-s-save-temps-puts-intermediate-files-in-current-director)
 
+# `-Winconsistent-missing-override` / `-Wsuggest-override`
+* [xcode 7 how to suppress warning "overrides a member function but is not marked 'override'"](https://stackoverflow.com/questions/32626171/xcode-7-how-to-suppress-warning-overrides-a-member-function-but-is-not-marked)
+* [[Bug 84695](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=84695) - Missed opportunity to issue warning about override [-Winconsistent-missing-override]](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=84695)
+* [Requiring virtual function overrides to use override keyword](https://stackoverflow.com/questions/29145476/requiring-virtual-function-overrides-to-use-override-keyword)
+* https://clang.llvm.org/extra/clang-tidy/checks/modernize/use-override.html
+
 ## Trouble-shooting: undefined reference
 * https://bugs.gentoo.org/234710
 * https://github.com/dealii/dealii/issues/1889
