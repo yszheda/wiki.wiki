@@ -17,6 +17,7 @@
 * [Unsupervised Feature Learning and Deep Learning by Andrew Ng](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=ufldl)
 * [CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.github.io/)
 
+* [ML for ML Systems Spring 2023](https://courses.cs.washington.edu/courses/cse599m/23sp/)
 
 * https://adeshpande3.github.io/adeshpande3.github.io/A-Beginner's-Guide-To-Understanding-Convolutional-Neural-Networks/
 
