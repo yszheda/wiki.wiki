@@ -286,7 +286,8 @@ coalesced_group active = coalesced_threads();
 ## `__cudaRegisterFatBinary`
 * [what are the parameters for __cudaRegisterFatBinary and __cudaRegisterFunction functions?](https://stackoverflow.com/questions/6392407/what-are-the-parameters-for-cudaregisterfatbinary-and-cudaregisterfunction-f)
 
-
+# Tensor Core
+* [Nvidia Tensor Core-CUDA HGEMM Advanced Optimization](https://bruce-lee-ly.medium.com/nvidia-tensor-core-cuda-hgemm-advanced-optimization-5a17eb77dd85)
 
 
 # Trouble-shooting
