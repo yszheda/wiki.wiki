@@ -1,3 +1,6 @@
+* https://chenzomi12.github.io/index.html
+* https://github.com/chenzomi12/AISystem/
+
 # Systolic Array
 * [Understanding Matrix Multiplication on a Weight-Stationary Systolic Architecture](https://www.telesens.co/2018/07/30/systolic-architectures/)
 
