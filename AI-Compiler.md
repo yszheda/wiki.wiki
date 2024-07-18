@@ -1,3 +1,6 @@
+* [Dive into Deep Learning Compiler](https://tvm.d2l.ai/index.html)
+* https://github.com/shrutisaxena51/Artificial-Intelligence-in-Compiler-Optimization
+
 # Polyhedral Compilation
 * [Polyhedral Compilation及ISL学习资料](https://zhuanlan.zhihu.com/p/385722777)
 * [编译器领域的多面体模型（Polyhderal Model）](https://zhuanlan.zhihu.com/p/310142893)
