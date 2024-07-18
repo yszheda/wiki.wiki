@@ -34,12 +34,14 @@
 # Render
 * [万字长文，GPU Render Engine 详细介绍](https://zhuanlan.zhihu.com/p/630331896)
 
-# Architecture
+# NV GPU Architecture
 * [移动设备GPU架构知识汇总](https://zhuanlan.zhihu.com/p/112120206)
 * [Intel核显的一些解析](https://zhuanlan.zhihu.com/p/102049728)
 * [NVIDIA GPU的一些解析（一）](https://zhuanlan.zhihu.com/p/258196004)
 
 * [Hardware scheduler](https://devtalk.nvidia.com/default/topic/1025994/cuda-programming-and-performance/hardware-scheduler/)
+
+
 ## Volta
 * https://images.nvidia.com/content/volta-architecture/pdf/volta-architecture-whitepaper.pdf
 
