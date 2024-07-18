@@ -6,3 +6,5 @@
 * [[特性分析] 【转载】MindSpore大V博文之架构系列（七）--为什么MindSpore这样设计图算融合架构](https://bbs.huaweicloud.com/forum/thread-147412-1-1.html)
 
 * [Polyhedral Model—AI芯片软硬件优化利器（一）](https://posts.careerengine.us/p/612b1c78cb839a66488b7a55)
+
+* [多面体模型在深度学习编译器的应用](http://giantpandacv.com/project/%E9%83%A8%E7%BD%B2%E4%BC%98%E5%8C%96/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%BC%96%E8%AF%91%E5%99%A8/%E5%A4%9A%E9%9D%A2%E4%BD%93%E6%A8%A1%E5%9E%8B%E5%9C%A8%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%BC%96%E8%AF%91%E5%99%A8%E7%9A%84%E5%BA%94%E7%94%A8/)
