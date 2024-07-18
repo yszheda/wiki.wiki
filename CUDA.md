@@ -288,6 +288,7 @@ coalesced_group active = coalesced_threads();
 
 # Tensor Core
 * [Nvidia Tensor Core-CUDA HGEMM Advanced Optimization](https://bruce-lee-ly.medium.com/nvidia-tensor-core-cuda-hgemm-advanced-optimization-5a17eb77dd85)
+* [NVIDIA Tensor Core Programming](https://leimao.github.io/blog/NVIDIA-Tensor-Core-Programming/)
 
 
 # Trouble-shooting
