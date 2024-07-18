@@ -292,6 +292,10 @@ coalesced_group active = coalesced_threads();
 
 * https://docs.nvidia.com/cuda/parallel-thread-execution/index.html#warp-level-matrix-instructions-mma
 
+* [Nvidia Tensor Core-Preliminary Exploration](https://bruce-lee-ly.medium.com/nvidia-tensor-core-preliminary-exploration-10618787615a)
+* [Nvidia Tensor Core-Getting Started with WMMA API Programming](https://bruce-lee-ly.medium.com/nvidia-tensor-core-introduction-to-wmma-api-programming-21bcfee4ec45)
+* [Nvidia Tensor Core-Getting Started with MMA PTX Programming](https://bruce-lee-ly.medium.com/nvidia-tensor-core-getting-started-with-mma-ptx-programming-508e44a6cb7d)
+
 
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
