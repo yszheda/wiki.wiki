@@ -74,6 +74,9 @@ map are then fed in from the left edge. During this phase, the partial sums for 
 * [Tearing Apart Google’s TPU 3.0 AI Coprocessor](https://www.nextplatform.com/2018/05/10/tearing-apart-googles-tpu-3-0-ai-coprocessor/)
 * [Deep Dive On Google’s Exascale TPUv4 AI Systems](https://www.nextplatform.com/2022/10/11/deep-dive-on-googles-exascale-tpuv4-ai-systems/)
 
+# AMD Versal
+* https://docs.amd.com/r/en-US/ug1076-ai-engine-environment/Overview
+
 # EyerissF
 * https://github.com/jneless/EyerissF
 
