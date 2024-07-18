@@ -31,6 +31,9 @@
 * [如何高效实现矩阵乘？万文长字带你从CUDA初学者的角度入门](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650862207&idx=3&sn=fbdec1c1c1a7464bb925c742b8623d1d&chksm=84e53601b392bf1728b3e223a23bd5fa9d88a902680385100bb34be8501261bc34e16690127a&mpshare=1&scene=1&srcid=1127ozxBfhiPwVfp9zy8MQJr&sharer_sharetime=1669527496684&sharer_shareid=f55b1e9881f2ffebea346aa5431335af&version=3.1.20.6008&platform=win#rd)
 * [[施工中] CUDA GEMM 理论性能分析与 kernel 优化](https://zhuanlan.zhihu.com/p/441146275)
 
+* [Nvidia CUDA Core-CUDA HGEMV Optimization : How to extremely optimize CUDA HGEMV with CUDA Core?](https://bruce-lee-ly.medium.com/nvidia-cuda-core-cuda-hgemv-optimization-51c25927ad43)
+* [Nvidia Tensor Core-CUDA HGEMM Advanced Optimization : How to extremely optimize CUDA HGEMM with Tensor Core?](https://bruce-lee-ly.medium.com/nvidia-tensor-core-cuda-hgemm-advanced-optimization-5a17eb77dd85)
+
 # BLAS
 * https://stackoverflow.com/questions/1303182/how-does-blas-get-such-extreme-performance
 * https://www.quora.com/What-algorithm-does-BLAS-use-for-matrix-multiplication-Of-all-the-considerations-e-g-cache-popular-instruction-sets-Big-O-etc-which-one-turned-out-to-be-the-primary-bottleneck
