@@ -18,6 +18,8 @@
 * https://github.com/crafts-dev/software-development-ebooks-1
 * https://github.com/AlexGalhardo/ICMC-USP
 
+* [statistic - collecting books, papers and docs.](https://github.com/Kensuke-Hinata/statistic/)
+
 ---
 
 * https://cyc2018.github.io/CS-Notes/
