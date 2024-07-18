@@ -62,3 +62,5 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 # Optimization
 * [Mastering LLM Techniques: Inference Optimization](https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/)
+
+* [How continuous batching enables 23x throughput in LLM inference while reducing p50 latency](https://www.anyscale.com/blog/continuous-batching-llm-inference)
