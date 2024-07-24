@@ -29,6 +29,8 @@ b = np.genfromtxt(io.BytesIO(data.encode()), names = names, delimiter = ",", con
 
 # print numpy array
 
+* https://numpy.org/doc/stable/reference/generated/numpy.set_printoptions.html
+
 * [How to print the full NumPy array, without truncation?](https://stackoverflow.com/questions/1987694/how-to-print-the-full-numpy-array-without-truncation)
 
 ```python
@@ -49,6 +51,12 @@ np.set_printoptions(formatter={'int':hex})
 ```python
 import numpy as np
 np.set_printoptions(edgeitems=3)
+```
+
+* [Suppress Scientific Notation in Numpy When Creating Array From Nested List](https://stackoverflow.com/questions/9777783/suppress-scientific-notation-in-numpy-when-creating-array-from-nested-list)
+
+```python
+np.set_printoptions(suppress=True)
 ```
 
 # save / load
