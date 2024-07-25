@@ -758,5 +758,6 @@ unzip /path/to/file.whl
 * [python: use relative imports in generated modules #1491](https://github.com/protocolbuffers/protobuf/issues/1491)
 
 ## pytest fixture not found
+* [pytest not able to find fixture](https://stackoverflow.com/questions/73557472/pytest-not-able-to-find-fixture)
 * [pytest fixture of fixture, not found](https://stackoverflow.com/questions/47402435/pytest-fixture-of-fixture-not-found)
 * [Getting fixture not found in pytest](https://stackoverflow.com/questions/54925020/getting-fixture-not-found-in-pytest)
