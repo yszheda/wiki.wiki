@@ -1,3 +1,6 @@
+# Fixture
+* [11、Pytest之@pytest.mark.parametrize使用详解](https://blog.csdn.net/totorobig/article/details/112235358)
+
 # Debug
 * [Pytest 101: Lesson 5 - Debugging and Troubleshooting](https://medium.com/@barudwale20/pytest-101-lesson-5-debugging-and-troubleshooting-2e951369e417)
 
