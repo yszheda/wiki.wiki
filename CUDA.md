@@ -301,6 +301,8 @@ coalesced_group active = coalesced_threads();
 * [NVIDIA Hopper架构TensorCore分析(3)](https://zhuanlan.zhihu.com/p/605279737)
 * [NVIDIA Hopper架构TensorCore分析(4)](https://zhuanlan.zhihu.com/p/654067822)
 
+* [CUDA Tensor Layouts for Convolution](https://leimao.github.io/blog/CUDA-Convolution-Tensor-Layouts/)
+
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
 * https://stackoverflow.com/questions/6153035/cuda-fails-when-freeing-memory-after-kernel-execution-error
