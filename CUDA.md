@@ -301,7 +301,12 @@ coalesced_group active = coalesced_threads();
 * [NVIDIA Hopper架构TensorCore分析(3)](https://zhuanlan.zhihu.com/p/605279737)
 * [NVIDIA Hopper架构TensorCore分析(4)](https://zhuanlan.zhihu.com/p/654067822)
 
+## Layout
+
 * [CUDA Tensor Layouts for Convolution](https://leimao.github.io/blog/CUDA-Convolution-Tensor-Layouts/)
+* [NHWC vs NCHW : A memory access perspective on GPUs](https://medium.com/@deepika_writes/nhwc-vs-nchw-a-memory-access-perspective-on-gpus-4e79bd3b1b54)
+* [How much faster is NCHW compared to NHWC in TensorFlow/cuDNN?](https://stackoverflow.com/questions/44280335/how-much-faster-is-nchw-compared-to-nhwc-in-tensorflow-cudnn)
+* [tensorflow layout optimizer && conv autotune](https://www.cnblogs.com/deepllz/p/11350964.html)
 
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
