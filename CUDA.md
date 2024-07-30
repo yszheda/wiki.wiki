@@ -296,6 +296,8 @@ coalesced_group active = coalesced_threads();
 * [Nvidia Tensor Core-Getting Started with WMMA API Programming](https://bruce-lee-ly.medium.com/nvidia-tensor-core-introduction-to-wmma-api-programming-21bcfee4ec45)
 * [Nvidia Tensor Core-Getting Started with MMA PTX Programming](https://bruce-lee-ly.medium.com/nvidia-tensor-core-getting-started-with-mma-ptx-programming-508e44a6cb7d)
 
+* [Tips for Optimizing GPU Performance Using Tensor Cores](https://developer.nvidia.com/blog/optimizing-gpu-performance-tensor-cores/)
+
 * [NVIDIA Hopper架构TensorCore分析(1)](https://zhuanlan.zhihu.com/p/601288749)
 * [NVIDIA Hopper架构TensorCore分析(2)](https://zhuanlan.zhihu.com/p/601521031)
 * [NVIDIA Hopper架构TensorCore分析(3)](https://zhuanlan.zhihu.com/p/605279737)
