@@ -310,6 +310,11 @@ coalesced_group active = coalesced_threads();
 * [How much faster is NCHW compared to NHWC in TensorFlow/cuDNN?](https://stackoverflow.com/questions/44280335/how-much-faster-is-nchw-compared-to-nhwc-in-tensorflow-cudnn)
 * [tensorflow layout optimizer && conv autotune](https://www.cnblogs.com/deepllz/p/11350964.html)
 
+## MindSpore AKG (Auto Kernel Generator)
+* [How to Optimize GEMM By Using Tensor Cores](https://gitee.com/mindspore/akg/wikis/Documentation/Optimize%20Tensor%20Operators/How%20to%20optimize%20Gemm%20By%20using%20TensorCore)
+* [How to Program Tensor Cores with Polyhedral Model for GEMM](https://gitee.com/mindspore/akg/wikis/Documentation/Optimize%20Tensor%20Operators/How%20to%20Program%20Tensor%20Cores%20with%20Polyhedral%20Model%20for%20GEMM)
+* [How to optimize Convolution using Tensor Cores](https://gitee.com/mindspore/akg/wikis/Documentation/Optimize%20Tensor%20Operators/How%20to%20optimize%20Convolution%20using%20Tensor%20Cores)
+
 # Trouble-shooting
 ## code=4(cudaErrorLaunchFailure) "cudaFreeHost"
 * https://stackoverflow.com/questions/6153035/cuda-fails-when-freeing-memory-after-kernel-execution-error
