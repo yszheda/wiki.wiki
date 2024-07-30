@@ -36,7 +36,11 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [NVIDIA BERT推理解决方案Faster Transformer开源啦](https://mp.weixin.qq.com/s/77mh--Z2dUbz6sTncNZIYA)
 * [英伟达Fastertransformer源码解读](https://zhuanlan.zhihu.com/p/79528308)
 
+## Flash Attention
+
 * https://github.com/Dao-AILab/flash-attention
+
+* [Flash Attention论文解读](https://fancyerii.github.io/2023/10/23/flashattention/)
 
 ## KV cache
 * [大模型推理加速：看图学KV Cache](https://zhuanlan.zhihu.com/p/662498827)
