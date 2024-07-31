@@ -200,6 +200,8 @@ static const char *_cudaGetErrorEnum(cufftResult error)
 # CUTLASS
 https://github.com/NVIDIA/cutlass
 
+* [CUTLASS: Fast Linear Algebra in CUDA C++](https://developer.nvidia.com/blog/cutlass-linear-algebra-cuda/)
+
 
 # NVTX
 * [CUDA Pro Tip: Generate Custom Application Profile Timelines with NVTX](https://devblogs.nvidia.com/cuda-pro-tip-generate-custom-application-profile-timelines-nvtx/)
