@@ -21,6 +21,8 @@
 
 * [斯坦福CS217(三)GEMM计算加速](https://zhuanlan.zhihu.com/p/280771849)
 
+* https://github.com/AyakaGEMM/Hands-on-GEMM
+
 ## TVM
 * [a hgemm tvm schedule](https://leiblog.wang/a-hgemm-tvm-schedule/)
 * [tir effcient gemm](https://leiblog.wang/tir-effcient-gemm/)
