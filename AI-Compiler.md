@@ -16,6 +16,8 @@
 
 # TVM
 
+* https://tvm.apache.org/docs/
+* https://tvm.hyper.ai/docs/
 * https://xinetzone.github.io/tvm-book/index.html
 
 ## Relax / Unity
