@@ -17,3 +17,5 @@
 # TVM
 * [Relax: Co-Designing High-Level Abstraction Towards TVM Unity](https://discuss.tvm.apache.org/t/relax-co-designing-high-level-abstraction-towards-tvm-unity/12496)
 * [冯思远：Apache TVM 与机器学习编译发展](https://hyper.ai/news/23331)
+
+* [BYOC：加速器硬件接入深度学习编译器的统一框架](https://aijishu.com/a/1060000000374555)
