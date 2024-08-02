@@ -5,6 +5,7 @@
 * http://neuralnetworksanddeeplearning.com
 * [SEE](https://see.stanford.edu)
 * https://leonardoaraujosantos.gitbook.io/artificial-inteligence/
+* [《机器学习系统：设计和实现》](https://openmlsys.github.io/)
 
 ------
 * [值得收藏的 27 个机器学习的小抄](https://zhuanlan.zhihu.com/p/28467910)
