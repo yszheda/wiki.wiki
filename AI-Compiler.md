@@ -1,4 +1,5 @@
 * [Dive into Deep Learning Compiler](https://tvm.d2l.ai/index.html)
+* [Machine Learning Compilation](https://mlc.ai/)
 * [Deep Learning Systems: Algorithms, Compilers, and Processors for Large-Scale Production](https://deeplearningsystems.ai/)
 * https://github.com/shrutisaxena51/Artificial-Intelligence-in-Compiler-Optimization
 
