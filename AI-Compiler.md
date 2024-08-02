@@ -15,7 +15,14 @@
 * [多面体模型在深度学习编译器的应用](http://giantpandacv.com/project/%E9%83%A8%E7%BD%B2%E4%BC%98%E5%8C%96/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%BC%96%E8%AF%91%E5%99%A8/%E5%A4%9A%E9%9D%A2%E4%BD%93%E6%A8%A1%E5%9E%8B%E5%9C%A8%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%BC%96%E8%AF%91%E5%99%A8%E7%9A%84%E5%BA%94%E7%94%A8/)
 
 # TVM
+
+* https://xinetzone.github.io/tvm-book/index.html
+
+## Relax / Unity
+
 * [Relax: Co-Designing High-Level Abstraction Towards TVM Unity](https://discuss.tvm.apache.org/t/relax-co-designing-high-level-abstraction-towards-tvm-unity/12496)
+* [Relax: TVM 的下一代图层级 IR](https://zhuanlan.zhihu.com/p/523395133)
 * [冯思远：Apache TVM 与机器学习编译发展](https://hyper.ai/news/23331)
 
 * [BYOC：加速器硬件接入深度学习编译器的统一框架](https://aijishu.com/a/1060000000374555)
+
