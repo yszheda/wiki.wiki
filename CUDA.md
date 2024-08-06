@@ -318,6 +318,7 @@ coalesced_group active = coalesced_threads();
 ### MegEngine
 * https://www.megengine.org.cn/doc/stable/zh/user-guide/model-development/tensor/layout.html
 * [全局图优化：提升 MegEngine 模型推理性能的又一神器](https://juejin.cn/post/7085653261679591437)
+* [黑科技：用 cutlass 进行低成本、高性能卷积算子定制开发](https://www.infoq.cn/article/zgtpqgb4lk2skd9chrhd)
 
 ## MindSpore AKG (Auto Kernel Generator)
 * [How to Optimize GEMM By Using Tensor Cores](https://gitee.com/mindspore/akg/wikis/Documentation/Optimize%20Tensor%20Operators/How%20to%20optimize%20Gemm%20By%20using%20TensorCore)
