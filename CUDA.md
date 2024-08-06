@@ -310,6 +310,15 @@ coalesced_group active = coalesced_threads();
 * [How much faster is NCHW compared to NHWC in TensorFlow/cuDNN?](https://stackoverflow.com/questions/44280335/how-much-faster-is-nchw-compared-to-nhwc-in-tensorflow-cudnn)
 * [tensorflow layout optimizer && conv autotune](https://www.cnblogs.com/deepllz/p/11350964.html)
 
+### DP4A
+* [Mixed-Precision Programming with CUDA 8](https://developer.nvidia.com/blog/mixed-precision-programming-cuda-8/)
+
+![image](https://github.com/user-attachments/assets/47d553af-86f0-46c4-a345-6904dae41db1)
+
+### MegEngine
+* https://www.megengine.org.cn/doc/stable/zh/user-guide/model-development/tensor/layout.html
+* [全局图优化：提升 MegEngine 模型推理性能的又一神器](https://juejin.cn/post/7085653261679591437)
+
 ## MindSpore AKG (Auto Kernel Generator)
 * [How to Optimize GEMM By Using Tensor Cores](https://gitee.com/mindspore/akg/wikis/Documentation/Optimize%20Tensor%20Operators/How%20to%20optimize%20Gemm%20By%20using%20TensorCore)
 * [How to Program Tensor Cores with Polyhedral Model for GEMM](https://gitee.com/mindspore/akg/wikis/Documentation/Optimize%20Tensor%20Operators/How%20to%20Program%20Tensor%20Cores%20with%20Polyhedral%20Model%20for%20GEMM)
