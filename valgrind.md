@@ -11,3 +11,5 @@
 * https://www.valgrind.org/docs/manual/faq.html#faq.reports
 * https://gcc.gnu.org/onlinedocs/libstdc++/faq.html#faq.memory_leaks
 * [Valgrind memory leak with std::string in std::map](https://stackoverflow.com/questions/24457098/valgrind-memory-leak-with-stdstring-in-stdmap)
+
+Use `GLIBCXX_FORCE_NEW`
