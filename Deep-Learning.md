@@ -125,6 +125,14 @@
 * [[TOPI][CUDA] “scatter_nd”’ has a very poor performance on CUDA backend (>1000x slower than hand-written cuda code)](https://discuss.tvm.apache.org/t/topi-cuda-scatter-nd-has-a-very-poor-performance-on-cuda-backend-1000x-slower-than-hand-written-cuda-code/10426)
 * [[技术干货] 【昇腾众智】RetinaFace_ResNet50模型的910训练+310推理](https://bbs.huaweicloud.com/forum/thread-154070-1-1.html)
 
+## Einsum
+* https://github.com/onnx/onnx/blob/main/docs/Operators.md#Einsum
+* [矩阵操作万能函数 einsum 详细解析（通法教你如何看懂并写出einsum表达式）](https://blog.csdn.net/zhaohongfei_358/article/details/125273126)
+
+* [Einsum is All you Need - Einstein Summation in Deep Learning](https://rockt.github.io/2018/04/30/einsum)
+* [Understanding NumPy's einsum](https://stackoverflow.com/questions/26089893/understanding-numpys-einsum)
+
+
 ## OP Fusion
 * [关于fusion（算子合并）的一些总结](https://zhuanlan.zhihu.com/p/561627225)
 * [Deep Dive into Kernel Fusion: Accelerating Inference in Llama V2](https://ai.lefebvre-sarrut.eu/2023/07/20/deep-dive-into-kernel-fusion-accelerating-inference-in-llama-v2/)
