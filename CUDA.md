@@ -305,6 +305,9 @@ coalesced_group active = coalesced_threads();
 
 * [Does PTX (8.4) not cover smaller-shape WMMA instructions?](https://stackoverflow.com/questions/78146946/does-ptx-8-4-not-cover-smaller-shape-wmma-instructions)
 
+* [揭秘 Tensor Core 底层：如何让AI计算速度飞跃](https://zhuanlan.zhihu.com/p/697571068)
+* [加速矩阵计算：英伟达TensorCore架构演进与原理最全解析](https://zhuanlan.zhihu.com/p/695336039)
+
 ## Layout
 
 * [CUDA Tensor Layouts for Convolution](https://leimao.github.io/blog/CUDA-Convolution-Tensor-Layouts/)
