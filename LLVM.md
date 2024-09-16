@@ -1,0 +1,5 @@
+https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html
+
+* [ai深度学习编译器工程师需要哪些技术栈？](https://www.zhihu.com/question/532768471)
+* [现在是不是编译器行业的风口时期？](https://zhuanlan.zhihu.com/p/674907063)
+* [NV DLA开源项目学习分享之-2深度学习软件栈/编译器(a)](https://zhuanlan.zhihu.com/p/338817215)
