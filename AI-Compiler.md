@@ -45,3 +45,7 @@
 * [聊一聊TensorFlow编译优化技术XLA的实现](https://zhuanlan.zhihu.com/p/651036523)
 * [Tensorflow 编译加速器 XLA 源码深入解读](https://zhuanlan.zhihu.com/p/427444916)
 
+# MLIR
+https://mlir.llvm.org/
+
+* [MLIR原理与应用技术杂谈](https://www.cnblogs.com/wujianming-110117/p/16516109.html)
