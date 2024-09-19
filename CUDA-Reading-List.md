@@ -155,3 +155,6 @@ _To avoid race conditions, memory which can be read by the child should not be w
 
 # restrict
 * [CUDA Pro Tip: Optimize for Pointer Aliasing](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-optimize-pointer-aliasing/)
+
+# Miscellaneous
+* [[CUDA_101] 基础硬件知识相关整理](https://zhuanlan.zhihu.com/p/719710816)
