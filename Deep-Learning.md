@@ -61,6 +61,8 @@
 ## LayerNorm
 * [为什么Pre Norm的效果不如Post Norm？](https://kexue.fm/archives/9009)
 
+* [ops(1)：LayerNorm 算子的 CUDA 实现与优化](https://zhuanlan.zhihu.com/p/694974164)
+
 ## DeepNorm
 
 * [[细读经典]DeepNet - 1000 layer Transformers](https://zhuanlan.zhihu.com/p/476571784)
