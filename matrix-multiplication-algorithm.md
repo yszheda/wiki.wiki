@@ -36,6 +36,8 @@
 * [Nvidia CUDA Core-CUDA HGEMV Optimization : How to extremely optimize CUDA HGEMV with CUDA Core?](https://bruce-lee-ly.medium.com/nvidia-cuda-core-cuda-hgemv-optimization-51c25927ad43)
 * [Nvidia Tensor Core-CUDA HGEMM Advanced Optimization : How to extremely optimize CUDA HGEMM with Tensor Core?](https://bruce-lee-ly.medium.com/nvidia-tensor-core-cuda-hgemm-advanced-optimization-5a17eb77dd85)
 
+* https://github.com/xgqdut2016/hpc_project/tree/main/cuda/matrix
+
 # BLAS
 * https://stackoverflow.com/questions/1303182/how-does-blas-get-such-extreme-performance
 * https://www.quora.com/What-algorithm-does-BLAS-use-for-matrix-multiplication-Of-all-the-considerations-e-g-cache-popular-instruction-sets-Big-O-etc-which-one-turned-out-to-be-the-primary-bottleneck
