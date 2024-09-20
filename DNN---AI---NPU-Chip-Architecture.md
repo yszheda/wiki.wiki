@@ -99,6 +99,9 @@ map are then fed in from the left edge. During this phase, the partial sums for 
 # Furiosa
 * [Tensor Contraction Processor: The first future-proof AI chip architecture](https://furiosa.ai/blog/tensor-contraction-processor-ai-chip-architecture)
 
+# qualcomm
+* model zoo: https://aihub.qualcomm.com/models
+
 # Paper
 ## Communication Lower Bound in Convolution Accelerators
 * [论文笔记 -- Communication Lower Bound in Convolution Accelerators 卷积加速器中的通信下界](https://www.cnblogs.com/lyc-seu/p/12928997.html)
