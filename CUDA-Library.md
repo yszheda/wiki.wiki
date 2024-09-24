@@ -209,6 +209,8 @@ https://github.com/NVIDIA/cutlass
 
 * [CUTLASS CuTe GEMM细节分析（二）——TiledCopy与cp.async](https://zhuanlan.zhihu.com/p/703560147)
 
+* 专栏 [CUDA高性能编程: 高性能计算中CUDA软硬件体系](https://www.zhihu.com/column/c_1696937812497235968)
+
 # NVTX
 * [CUDA Pro Tip: Generate Custom Application Profile Timelines with NVTX](https://devblogs.nvidia.com/cuda-pro-tip-generate-custom-application-profile-timelines-nvtx/)
 * [CUDA Pro Tip: Profiling MPI Applications](https://devblogs.nvidia.com/cuda-pro-tip-profiling-mpi-applications/)
