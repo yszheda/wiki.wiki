@@ -336,6 +336,9 @@ extern __shared__ float shared[];
 float data = shared[BaseIndex + s * tid];
 ```
 
+## Swizzle
+* [cute Swizzle细谈](https://zhuanlan.zhihu.com/p/684250988)
+
 # smart pointer
 * [Is there a CUDA smart pointer?](https://stackoverflow.com/questions/16509414/is-there-a-cuda-smart-pointer)
 * https://github.com/dzitkowskik/CUDA-smart-pointers
