@@ -338,6 +338,7 @@ float data = shared[BaseIndex + s * tid];
 
 ## Swizzle
 * [cute Swizzle细谈](https://zhuanlan.zhihu.com/p/684250988)
+* [cuda的swizzle是怎么实现bank conflict free的？](https://www.zhihu.com/question/667972067)
 
 # smart pointer
 * [Is there a CUDA smart pointer?](https://stackoverflow.com/questions/16509414/is-there-a-cuda-smart-pointer)
