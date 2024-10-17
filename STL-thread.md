@@ -2,8 +2,6 @@
 * [Why is std::async slow compared to simple detached threads?](https://stackoverflow.com/questions/37362865/why-is-stdasync-slow-compared-to-simple-detached-threads)
 
 
-* [A Thread Pool with C++11](http://progsch.net/wordpress/?p=81)
-
 * [Concurrency note](https://people.cs.pitt.edu/~xianeizhang/notes/Concurrency.html)
 * [MULTI-THREADED PROGRAMMING WITH C++11 - PART A](http://www.bogotobogo.com/cplusplus/multithreaded4_cplusplus11.php)
 
@@ -426,6 +424,11 @@ private:
 * https://en.cppreference.com/w/cpp/algorithm/execution_policy_tag
 * [Difference between execution policies and when to use them](https://stackoverflow.com/questions/39954678/difference-between-execution-policies-and-when-to-use-them)
 * [What's the point of std::execution::par_unseq? [duplicate]](https://stackoverflow.com/questions/43488032/whats-the-point-of-stdexecutionpar-unseq)
+
+# Thread Pool implementation
+
+* [A Thread Pool with C++11](http://progsch.net/wordpress/?p=81)
+* https://github.com/nbsdx/ThreadPool
 
 # Trouble shooting
 ## terminate called without an active exception Program received signal SIGABRT, Aborted.
