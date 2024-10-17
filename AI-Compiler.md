@@ -27,6 +27,9 @@
 * [假如加速卡上能跑python，能解决pytorch动态图转静态图的问题吗？](https://www.zhihu.com/question/657975948)
 * [复杂性的那些事](https://www.zhihu.com/column/c_1389404662173315072)
 
+## Polyhedral compiler
+* https://github.com/Meinersbur/ppcg
+
 # TVM
 
 * https://tvm.apache.org/docs/
