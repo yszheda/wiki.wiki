@@ -2,6 +2,7 @@
 * [Machine Learning Compilation](https://mlc.ai/)
 * [Deep Learning Systems: Algorithms, Compilers, and Processors for Large-Scale Production](https://deeplearningsystems.ai/)
 * https://github.com/shrutisaxena51/Artificial-Intelligence-in-Compiler-Optimization
+* https://github.com/BBuf/tvm_mlir_learn
 
 # Polyhedral Compilation
 * [Polyhedral Compilation及ISL学习资料](https://zhuanlan.zhihu.com/p/385722777)
