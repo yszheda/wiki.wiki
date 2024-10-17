@@ -32,6 +32,9 @@
 * https://tvm.hyper.ai/docs/
 * https://xinetzone.github.io/tvm-book/index.html
 
+## tir transform
+* [TVM 源码阅读PASS — VectorizeLoop](https://www.cnblogs.com/wanger-sjtu/p/17501119.html)
+
 ## Relax / Unity
 
 * [Relax: Co-Designing High-Level Abstraction Towards TVM Unity](https://discuss.tvm.apache.org/t/relax-co-designing-high-level-abstraction-towards-tvm-unity/12496)
