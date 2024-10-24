@@ -125,11 +125,12 @@ IMPORTANT!
 * [Requiring virtual function overrides to use override keyword](https://stackoverflow.com/questions/29145476/requiring-virtual-function-overrides-to-use-override-keyword)
 * https://clang.llvm.org/extra/clang-tidy/checks/modernize/use-override.html
 
-# [clang] `-Wrange-loop-analysis`
+# [clang] `-Wrange-loop-analysis` `-Wrange-loop-construct` `-Wrange-loop-bind-reference`
+* https://clang.llvm.org/docs/DiagnosticsReference.html#wrange-loop-analysis
 * [-Wrange-loop-analysis](https://huixie90.github.io/wrange-loop-analysis/)
 * [Why does Clang’s -Wrange-loop-analysis warn at a for loop with a std::string_view variable? Isn’t std::string_view a reference?](https://stackoverflow.com/questions/71665376/why-does-clang-s-wrange-loop-analysis-warn-at-a-for-loop-with-a-stdstring-vie)
 * [What is clang's 'range-loop-analysis' diagnostic about?](https://stackoverflow.com/questions/50066139/what-is-clangs-range-loop-analysis-diagnostic-about)
-
+* [-Wrange-loop-bind-reference and auto&&](https://quuxplusone.github.io/blog/2020/08/26/wrange-loop-analysis/)
 
 ## Trouble-shooting: undefined reference
 * https://bugs.gentoo.org/234710
