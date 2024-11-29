@@ -262,6 +262,18 @@ What are some disciplines for using multiple inheritance?
 ## `##`
 * [## macro operator](https://www.cprogramming.com/reference/preprocessor/token-pasting-operator.html)
 * [C/C++ macro parameter containing dot (member access operator)](https://stackoverflow.com/questions/58346036/c-c-macro-parameter-containing-dot-member-access-operator)
+
+* [How do I concatenate two macros with a dot between them without inserting spaces?](https://stackoverflow.com/questions/14396139/how-do-i-concatenate-two-macros-with-a-dot-between-them-without-inserting-spaces)
+
+```c++
+#define FUNC func
+#define IN _i8
+#define OUT _u8
+#define CONCAT(A, B) CONCAT_(A, B)
+#define CONCAT_(A, B) A##B
+#define FUNC_NAME CONCAT(CONCAT(FUNC, IN), OUT)
+```
+
 ## compile-time print macro
 * [Conveniently Declaring Compile-Time Strings in C++](https://stackoverflow.com/questions/15858141/conveniently-declaring-compile-time-strings-in-c)
 * [C++ Get name of type in template](https://stackoverflow.com/questions/1055452/c-get-name-of-type-in-template)
