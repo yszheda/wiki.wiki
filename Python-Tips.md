@@ -53,6 +53,17 @@
 # closure #
 * http://stackoverflow.com/questions/4831680/function-inside-function
 
+# function signature
+* [Get types of arguments in python](https://stackoverflow.com/questions/2227141/get-types-of-arguments-in-python)
+
+```python
+from inspect import signature
+sig = signature(foo)
+str(sig)
+```
+
+* [How to print the type annotations of a function in Python?](https://stackoverflow.com/questions/57109996/how-to-print-the-type-annotations-of-a-function-in-python)
+
 # context #
 * http://stackoverflow.com/questions/20793283/python-with-statement-should-i-use-contextlib-closing
 * http://stackoverflow.com/questions/8067690/context-manager-for-pythons-mysqldb
