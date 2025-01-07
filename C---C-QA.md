@@ -643,3 +643,6 @@ void f_impl(int a, float b) {
 #define f_impl(...) f_macro(__VA_ARGS__, 3.7)
 #define f_macro(a, b, ...) f_impl(a, b)
 ```
+
+## right shift by large constant
+* [Is right shift undefined behavior if the count is larger than the width of the type?](https://stackoverflow.com/questions/18918256/is-right-shift-undefined-behavior-if-the-count-is-larger-than-the-width-of-the-t)
