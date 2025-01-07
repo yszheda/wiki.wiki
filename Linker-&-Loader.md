@@ -115,3 +115,7 @@ scanelf -l -s _ZN6Kopete6Global10PropertiesC2Ev | grep _ZN6Kopete6Global10Proper
 
 ## `-l:`
 * https://github.com/ros/catkin/issues/694
+
+# unrecognized relocation 0x2a in section text
+* [unable to compile: unrecognized relocation 0x2a in section text](https://stackoverflow.com/questions/52737698/unable-to-compile-unrecognized-relocation-0x2a-in-section-text)
+* [Unable to compile: unrecognized relocation](https://stackoverflow.com/questions/46058050/unable-to-compile-unrecognized-relocation)
