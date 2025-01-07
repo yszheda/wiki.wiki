@@ -43,6 +43,10 @@ find_program(CMAKE_AR NAMES ${GNU_MACHINE}-ar)
 
 * [CMake: use a custom linker](https://stackoverflow.com/questions/1867745/cmake-use-a-custom-linker)
 
+```
+cmake -DCMAKE_CXX_FLAGS="-fuse-ld=lld"
+```
+
 ## `add_link_options`
 * [How to add linker flag for libraries with CMake?](https://stackoverflow.com/questions/24532853/how-to-add-linker-flag-for-libraries-with-cmake)
 
