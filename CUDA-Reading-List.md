@@ -9,6 +9,8 @@
 
 * https://github.com/bryancatanzaro/trove
 
+* https://github.com/gpu-mode/lectures
+
 
 # nvidia devblogs reading list
 * https://devblogs.nvidia.com/parallelforall/tag/linear-algebra/
