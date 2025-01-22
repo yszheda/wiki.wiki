@@ -153,6 +153,9 @@ static const char *_cudaGetErrorEnum(cufftResult error)
 * https://stackoverflow.com/questions/16267149/cufft-error-handling
 * [CUFFT error handling](https://devtalk.nvidia.com/default/topic/542160/cufft-error-handling/)
 
+# `cuBLAS` / `cuBLASLt`
+* [cuBLASLt notes](https://www.corsix.org/content/cublaslt-notes)
+
 # `cuDPP`
 * http://cudpp.github.io/
 
