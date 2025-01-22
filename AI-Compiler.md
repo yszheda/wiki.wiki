@@ -55,6 +55,8 @@
 # MLIR
 https://mlir.llvm.org/
 
+* [Hands-On Practical MLIR Tutorial](https://github.com/KEKE046/mlir-tutorial)
+
 * [MLIR原理与应用技术杂谈](https://www.cnblogs.com/wujianming-110117/p/16516109.html)
 
 * [编译器与中间表示: LLVM IR, SPIR-V, 以及 MLIR](https://www.lei.chat/zh/posts/compilers-and-irs-llvm-ir-spirv-and-mlir/)
