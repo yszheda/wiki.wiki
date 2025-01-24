@@ -729,6 +729,12 @@ python -m pdb myscript.py
 import pdb; pdb.pm()
 ```
 
+* [pdb repeat next command N times](https://stackoverflow.com/questions/47104381/pdb-repeat-next-command-n-times)
+
+```
+ignore <breakpoint id> <skip times>
+```
+
 ### frame
 
 ```
