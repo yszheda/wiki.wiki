@@ -71,9 +71,9 @@ Unlike `brk()`, `mmap()` calls don't necessarily mean growth, as they may be fre
 
 
 
-
 # SRAM DRAM
 
+* [深入内存/主存：解剖DRAM存储器](https://zhuanlan.zhihu.com/p/561501585)
 * [SRAM与SDRAM的区别](http://www.cnblogs.com/spartan/archive/2011/05/06/2038747.html)
 * [DRAM核心设计的新旧存取技术差异](http://www.eepw.com.cn/article/201711/371352.htm)
 
