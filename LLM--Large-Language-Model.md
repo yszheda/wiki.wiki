@@ -53,9 +53,15 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 ## Deepseek
 
+* [DeepSpeed ZeRO3 的内部实现](https://zhuanlan.zhihu.com/p/693589686)
+
+* [探索一个关于deepspeed zero3的认知误区](https://zhuanlan.zhihu.com/p/20115278338)
+
+
 * [【解读】DeepSeek-R1：RL前真的不需要SFT了吗???](https://zhuanlan.zhihu.com/p/19623772462)
 * [再深挖DeepSeek-R1: Reward is Enough](https://zhuanlan.zhihu.com/p/20053834500)
 
+* [Deepseek v3 技术报告万字硬核解读](https://zhuanlan.zhihu.com/p/16323685381)
 * [[Deepseek v3技术报告学习] 1.MLA](https://zhuanlan.zhihu.com/p/15761955155)
 * [[Deepseek v3技术报告学习] 2.MoE结构及MoE的负载均衡](https://zhuanlan.zhihu.com/p/15797610465)
 * [[Deepseek v3技术报告学习] 3. Multi-Token Prediction](https://zhuanlan.zhihu.com/p/15823898951)
