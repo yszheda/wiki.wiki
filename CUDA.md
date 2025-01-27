@@ -305,6 +305,7 @@ coalesced_group active = coalesced_threads();
 * [NVIDIA Hopper架构TensorCore分析(2)](https://zhuanlan.zhihu.com/p/601521031)
 * [NVIDIA Hopper架构TensorCore分析(3)](https://zhuanlan.zhihu.com/p/605279737)
 * [NVIDIA Hopper架构TensorCore分析(4)](https://zhuanlan.zhihu.com/p/654067822)
+* [NVIDIA Blackwell架构TensorCore分析(1)](https://zhuanlan.zhihu.com/p/20334340942)
 
 * [Does PTX (8.4) not cover smaller-shape WMMA instructions?](https://stackoverflow.com/questions/78146946/does-ptx-8-4-not-cover-smaller-shape-wmma-instructions)
 
