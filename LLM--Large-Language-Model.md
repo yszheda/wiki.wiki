@@ -51,6 +51,16 @@ https://kipp.ly/transformer-inference-arithmetic/
 ## llama
 * [Llama 2详解](https://zhuanlan.zhihu.com/p/649756898)
 
+## Deepseek
+
+* [【解读】DeepSeek-R1：RL前真的不需要SFT了吗???](https://zhuanlan.zhihu.com/p/19623772462)
+* [再深挖DeepSeek-R1: Reward is Enough](https://zhuanlan.zhihu.com/p/20053834500)
+
+* [[Deepseek v3技术报告学习] 1.MLA](https://zhuanlan.zhihu.com/p/15761955155)
+* [[Deepseek v3技术报告学习] 2.MoE结构及MoE的负载均衡](https://zhuanlan.zhihu.com/p/15797610465)
+* [[Deepseek v3技术报告学习] 3. Multi-Token Prediction](https://zhuanlan.zhihu.com/p/15823898951)
+* [[Deepseek v3技术报告学习] 4.GRPO](https://zhuanlan.zhihu.com/p/15922703850)
+
 # Frameworks
 
 ## llama.cpp
