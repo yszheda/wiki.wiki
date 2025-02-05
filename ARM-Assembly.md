@@ -61,5 +61,11 @@ jump:
   1. The value at the current `SP` address is loaded into a certain register,
   2. Address in `SP` gets INCREASED by 4.
 
+# Memory Barrier
+* [Data Memory Barrier](https://developer.arm.com/documentation/102336/0100/Data-Memory-Barrier)
+
+# SVE 
+* https://developer.arm.com/documentation/109246/0100/SME-Overview/Streaming-SVE-mode
+
 # miscellaneous
 * [Adding 64-bit values using 32-bit registers](http://blog.flingos.co.uk/posts/217)
