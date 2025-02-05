@@ -38,6 +38,10 @@
 # function #
 * http://stackoverflow.com/questions/431866/ignore-python-multiple-return-value
 
+# decorator
+* [Python Decorators](https://www.programiz.com/python-programming/decorator)
+* [Python @property decorator](https://www.programiz.com/python-programming/property)
+
 # db #
 * http://stackoverflow.com/questions/10195139/how-to-retrieve-sql-result-column-value-using-column-name-in-python
 
