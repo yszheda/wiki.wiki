@@ -63,6 +63,7 @@ jump:
 
 # Memory Barrier
 * [Data Memory Barrier](https://developer.arm.com/documentation/102336/0100/Data-Memory-Barrier)
+* [Real-life use cases of barriers (DSB, DMB, ISB) in ARM](https://stackoverflow.com/questions/15491751/real-life-use-cases-of-barriers-dsb-dmb-isb-in-arm)
 
 # SVE 
 * https://developer.arm.com/documentation/109246/0100/SME-Overview/Streaming-SVE-mode
