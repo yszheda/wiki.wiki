@@ -235,3 +235,11 @@ Fermi and the PTX 2.0 ISA implement a unified address space that unifies the thr
 * https://en.wikipedia.org/wiki/Tesla_(microarchitecture)
 
 * [NVIDIA GT200 GPU and Architecture Analysis - Page 8](https://www.beyond3d.com/content/reviews/51/8)
+
+## Hopper
+* [[Hopper 架构特性学习笔记 Part1] Distributed Shared Memory](https://zhuanlan.zhihu.com/p/708645371)
+* [[Hopper 架构特性学习笔记 Part2] Tensor Memory Access（TMA）](https://zhuanlan.zhihu.com/p/709750258)
+
+* [NVIDIA Hopper Features "SM-to-SM" Comms Within GPC That Minimize Cache Roundtrips and Boost Multi-Instance Performance](https://www.techpowerup.com/298096/nvidia-hopper-features-sm-to-sm-comms-within-gpc-that-minimize-cache-roundtrips-and-boost-multi-instance-performance)
+
+* [跟着NV Hopper学异构：从GPGPU到DSA](https://zhuanlan.zhihu.com/p/487076260)
