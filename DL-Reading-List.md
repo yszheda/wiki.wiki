@@ -9,6 +9,8 @@
 * [AI SYS](https://chenzomi12.github.io/index.html)
 * [UvA Deep Learning Tutorials](https://uvadlc-notebooks.readthedocs.io/en/latest/index.html)
 
+* https://github.com/LuckyZXL2016/Machine-Learning-Papers
+
 ------
 * [值得收藏的 27 个机器学习的小抄](https://zhuanlan.zhihu.com/p/28467910)
 
