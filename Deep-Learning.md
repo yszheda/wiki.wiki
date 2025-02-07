@@ -63,6 +63,8 @@
 
 * [ops(1)：LayerNorm 算子的 CUDA 实现与优化](https://zhuanlan.zhihu.com/p/694974164)
 
+* [CUDA优化之LayerNorm性能优化实践](https://zhuanlan.zhihu.com/p/443026261)
+
 ## DeepNorm
 
 * [[细读经典]DeepNet - 1000 layer Transformers](https://zhuanlan.zhihu.com/p/476571784)
@@ -124,6 +126,16 @@
 
 ### Online Softmax
 * https://github.com/NVIDIA/online-softmax
+
+### Softmax Optimization
+* [如何实现一个高效的Softmax CUDA kernel？——OneFlow 性能优化分享](https://zhuanlan.zhihu.com/p/341059988)
+* [【CUDA编程】OneFlow Softmax 算子源码解读之WarpSoftmax](https://zhuanlan.zhihu.com/p/646994689)
+* [【CUDA编程】OneFlow Softmax算子源码解读之BlockSoftmax](https://zhuanlan.zhihu.com/p/646998408)
+
+* [CUDA 学习笔记 - 优化 Softmax](https://zhuanlan.zhihu.com/p/704789263)
+* [CUDA--softmax算子实现及优化](https://zhuanlan.zhihu.com/p/11209931475)
+
+* https://github.com/Tongkaio/CUDA_Kernel_Samples
 
 ## ScatterND
 * http://www.xavierdupre.fr/app/mlprodict/helpsphinx/onnxops/onnx__ScatterND.html
