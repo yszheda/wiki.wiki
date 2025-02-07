@@ -64,6 +64,8 @@ https://kipp.ly/transformer-inference-arithmetic/
 ## KV cache
 * [大模型推理加速：看图学KV Cache](https://zhuanlan.zhihu.com/p/662498827)
 
+* [LLM Inference Series: 4. KV caching, a deeper look](https://medium.com/@plienhar/llm-inference-series-4-kv-caching-a-deeper-look-4ba9a77746c8)
+
 ## Continuous Batching
 * [How continuous batching enables 23x throughput in LLM inference while reducing p50 latency](https://www.anyscale.com/blog/continuous-batching-llm-inference)
 
