@@ -67,7 +67,7 @@
 
 * [[细读经典]DeepNet - 1000 layer Transformers](https://zhuanlan.zhihu.com/p/476571784)
 
-# OP
+# Operators (OP)
 
 ## RNN
 * https://en.wikipedia.org/wiki/Recurrent_neural_network
@@ -121,6 +121,9 @@
 
 ## Softmax
 * [人脸识别中Softmax-based Loss的演化史](https://zhuanlan.zhihu.com/p/76391405)
+
+### Online Softmax
+* https://github.com/NVIDIA/online-softmax
 
 ## ScatterND
 * http://www.xavierdupre.fr/app/mlprodict/helpsphinx/onnxops/onnx__ScatterND.html
