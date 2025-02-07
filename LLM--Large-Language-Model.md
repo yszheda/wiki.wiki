@@ -64,6 +64,7 @@ https://kipp.ly/transformer-inference-arithmetic/
 ## KV cache
 * [大模型推理加速：看图学KV Cache](https://zhuanlan.zhihu.com/p/662498827)
 
+* [LLM Inference Series: 3. KV caching explained](https://medium.com/@plienhar/llm-inference-series-3-kv-caching-unveiled-048152e461c8)
 * [LLM Inference Series: 4. KV caching, a deeper look](https://medium.com/@plienhar/llm-inference-series-4-kv-caching-a-deeper-look-4ba9a77746c8)
 
 ## Continuous Batching
