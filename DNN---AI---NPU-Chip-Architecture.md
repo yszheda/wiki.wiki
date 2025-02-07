@@ -102,6 +102,10 @@ map are then fed in from the left edge. During this phase, the partial sums for 
 # qualcomm
 * model zoo: https://aihub.qualcomm.com/models
 
+# Xuantie
+* [Alibaba/T-HEAD's Xuantie C910](https://chipsandcheese.com/p/alibabat-heads-xuantie-c910)
+* [XuanTie Matrix Multiply Extension Instructions](https://riscv.org/blog/2023/02/xuantie-matrix-multiply-extension-instructions/)
+
 # Paper
 ## Communication Lower Bound in Convolution Accelerators
 * [论文笔记 -- Communication Lower Bound in Convolution Accelerators 卷积加速器中的通信下界](https://www.cnblogs.com/lyc-seu/p/12928997.html)
