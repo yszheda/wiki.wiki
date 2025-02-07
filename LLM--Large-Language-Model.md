@@ -1,3 +1,7 @@
+# Courses
+* https://github.com/peremartra/Large-Language-Model-Notebooks-Course
+* https://github.com/Lordog/dive-into-llms
+
 # Models
 
 https://kipp.ly/transformer-taxonomy/
