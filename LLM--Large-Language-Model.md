@@ -32,25 +32,8 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [BERT 可解释性-从"头"说起](https://zhuanlan.zhihu.com/p/148729018)
 * [为什么Transformer 需要进行 Multi-head Attention？](https://www.zhihu.com/question/341222779)
 
-### swin-transformer
+## swin-transformer
 * https://github.com/microsoft/Swin-Transformer
-
-### transformer performance optimization
-* https://github.com/NVIDIA/FasterTransformer
-* [NVIDIA BERT推理解决方案Faster Transformer开源啦](https://mp.weixin.qq.com/s/77mh--Z2dUbz6sTncNZIYA)
-* [英伟达Fastertransformer源码解读](https://zhuanlan.zhihu.com/p/79528308)
-
-## Flash Attention
-
-* https://github.com/Dao-AILab/flash-attention
-
-* [Flash Attention论文解读](https://fancyerii.github.io/2023/10/23/flashattention/)
-
-## KV cache
-* [大模型推理加速：看图学KV Cache](https://zhuanlan.zhihu.com/p/662498827)
-
-## Flash Decoding
-* [大模型推理加速之Flash Decoding：更小子任务提升并行度](https://zhuanlan.zhihu.com/p/664264445)
 
 ## llama
 * [Llama 2详解](https://zhuanlan.zhihu.com/p/649756898)
@@ -71,6 +54,33 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [[Deepseek v3技术报告学习] 3. Multi-Token Prediction](https://zhuanlan.zhihu.com/p/15823898951)
 * [[Deepseek v3技术报告学习] 4.GRPO](https://zhuanlan.zhihu.com/p/15922703850)
 
+* [HAI-LLM：高效且轻量的大模型训练工具](https://www.high-flyer.cn/en/blog/hai-llm/)
+
+# transformer performance optimization
+
+* [Mastering LLM Techniques: Inference Optimization](https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/)
+
+* [How continuous batching enables 23x throughput in LLM inference while reducing p50 latency](https://www.anyscale.com/blog/continuous-batching-llm-inference)
+
+## FasterTransformer
+
+* https://github.com/NVIDIA/FasterTransformer
+* [NVIDIA BERT推理解决方案Faster Transformer开源啦](https://mp.weixin.qq.com/s/77mh--Z2dUbz6sTncNZIYA)
+* [英伟达Fastertransformer源码解读](https://zhuanlan.zhihu.com/p/79528308)
+
+## Flash Attention
+
+* https://github.com/Dao-AILab/flash-attention
+
+* [Flash Attention论文解读](https://fancyerii.github.io/2023/10/23/flashattention/)
+
+## KV cache
+* [大模型推理加速：看图学KV Cache](https://zhuanlan.zhihu.com/p/662498827)
+
+## Flash Decoding
+* [大模型推理加速之Flash Decoding：更小子任务提升并行度](https://zhuanlan.zhihu.com/p/664264445)
+
+
 # Frameworks
 
 ## llama.cpp
@@ -83,8 +93,3 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 ## llama2.c
 * https://github.com/karpathy/llama2.c
-
-# Optimization
-* [Mastering LLM Techniques: Inference Optimization](https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/)
-
-* [How continuous batching enables 23x throughput in LLM inference while reducing p50 latency](https://www.anyscale.com/blog/continuous-batching-llm-inference)
