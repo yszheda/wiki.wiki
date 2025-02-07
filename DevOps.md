@@ -7,9 +7,21 @@
 * [冬大少爷的程序世界](https://pure-earth-7284.herokuapp.com/)
 
 
+# Tools
 
+## Remote Control
 
-
-# VNC
+### VNC
 * [How to Install and Configure VNC on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-16-04)
 
+## Automation
+### n8n
+* https://github.com/n8n-io/n8n
+
+* [使用自动化工作流聚合信息摄入和输出](https://reorx.com/blog/sharing-my-footprints-automation/)
+* [使用 Railway 和 Supabase 零成本搭建 n8n 自动化平台](https://reorx.com/blog/0-cost-self-hosted-n8n-with-railway-and-supabase/)
+
+* [n8n自动化工具部署与使用](https://developer.aliyun.com/article/1367295)
+* [基于 n8n 的开源自动化：以滴答清单同步 Notion 为例](https://sspai.com/prime/story/automation-n8n)
+
+* [N8N 自动化可编排流程，解放你的双手](https://blog.zhangyingwei.com/posts/2024m8d8h10m40s35/)
