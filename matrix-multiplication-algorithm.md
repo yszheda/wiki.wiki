@@ -49,3 +49,5 @@
 
 # Systolic Array
 * [Experiment 3: Systolic-Array Implementation of Matrix-By-Matrix Multiplication](http://ecelabs.njit.edu/ece459/lab3.php)
+
+* [无废话说AI算子——Basic Matmul在NPU中的时间局部性和多播优化](https://zhuanlan.zhihu.com/p/20965994920)
