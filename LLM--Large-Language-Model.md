@@ -60,10 +60,12 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 * [Mastering LLM Techniques: Inference Optimization](https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/)
 
-* [How continuous batching enables 23x throughput in LLM inference while reducing p50 latency](https://www.anyscale.com/blog/continuous-batching-llm-inference)
 
 ## KV cache
 * [大模型推理加速：看图学KV Cache](https://zhuanlan.zhihu.com/p/662498827)
+
+## Continuous Batching
+* [How continuous batching enables 23x throughput in LLM inference while reducing p50 latency](https://www.anyscale.com/blog/continuous-batching-llm-inference)
 
 ## FasterTransformer
 
@@ -71,11 +73,16 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [NVIDIA BERT推理解决方案Faster Transformer开源啦](https://mp.weixin.qq.com/s/77mh--Z2dUbz6sTncNZIYA)
 * [英伟达Fastertransformer源码解读](https://zhuanlan.zhihu.com/p/79528308)
 
+* https://github.com/bytedance/effective_transformer
+
 ## Flash Attention
 
 * https://github.com/Dao-AILab/flash-attention
 
 * [Flash Attention论文解读](https://fancyerii.github.io/2023/10/23/flashattention/)
+
+* [FlashAttention算法之美：极简推导版](https://zhuanlan.zhihu.com/p/4264163756)
+* [The Log-Sum-Exp Trick](https://gregorygundersen.com/blog/2020/02/09/log-sum-exp/)
 
 ## Flash Decoding
 * [大模型推理加速之Flash Decoding：更小子任务提升并行度](https://zhuanlan.zhihu.com/p/664264445)
