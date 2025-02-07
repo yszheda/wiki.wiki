@@ -62,6 +62,9 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 * [How continuous batching enables 23x throughput in LLM inference while reducing p50 latency](https://www.anyscale.com/blog/continuous-batching-llm-inference)
 
+## KV cache
+* [大模型推理加速：看图学KV Cache](https://zhuanlan.zhihu.com/p/662498827)
+
 ## FasterTransformer
 
 * https://github.com/NVIDIA/FasterTransformer
@@ -74,12 +77,18 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 * [Flash Attention论文解读](https://fancyerii.github.io/2023/10/23/flashattention/)
 
-## KV cache
-* [大模型推理加速：看图学KV Cache](https://zhuanlan.zhihu.com/p/662498827)
-
 ## Flash Decoding
 * [大模型推理加速之Flash Decoding：更小子任务提升并行度](https://zhuanlan.zhihu.com/p/664264445)
+* [大模型推理加速之FlashDecoding++：野生Flash抵达战场](https://zhuanlan.zhihu.com/p/665361668)
 
+## PagedAttention
+* [zzk again：PageAttention代码走读](https://zhuanlan.zhihu.com/p/668736097)
+* [SiriusNEO：LLM 高速推理框架 vLLM 源代码分析 / vLLM Source Code Analysis](https://zhuanlan.zhihu.com/p/641999400)
+* [vLLM皇冠上的明珠：深入浅出理解PagedAttention CUDA实现](https://zhuanlan.zhihu.com/p/673284781)
+
+## NanoFlow
+* https://arxiv.org/abs/2408.12757
+* [NanoFlow：当 LLM推理框架优化进入深水区](https://zhuanlan.zhihu.com/p/19187838229)
 
 # Frameworks
 
