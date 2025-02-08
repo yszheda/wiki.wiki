@@ -694,3 +694,5 @@ Go’s memory model simply sticks with the term *“happens-before”*
 
 * [從硬體觀點了解 memory barrier 的實作和效果](https://medium.com/fcamels-notes/%E5%BE%9E%E7%A1%AC%E9%AB%94%E8%A7%80%E9%BB%9E%E4%BA%86%E8%A7%A3-memry-barrier-%E7%9A%84%E5%AF%A6%E4%BD%9C%E5%92%8C%E6%95%88%E6%9E%9C-416ff0a64fc1)
 
+# Double Buffering
+* [Double Buffering 每次该搬运多少数据？](https://zhuanlan.zhihu.com/p/569285046)
