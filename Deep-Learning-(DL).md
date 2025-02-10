@@ -149,6 +149,8 @@
 * [Einsum is All you Need - Einstein Summation in Deep Learning](https://rockt.github.io/2018/04/30/einsum)
 * [Understanding NumPy's einsum](https://stackoverflow.com/questions/26089893/understanding-numpys-einsum)
 
+## Activation
+* [LLM activate function激活函数的进化之路，从 ReLU，GELU 到 swishGLU](https://bruceyuan.com/llms-zero-to-hero/activate-function-from-relu-gelu-to-swishglu.html)
 
 ## OP Fusion
 * [关于fusion（算子合并）的一些总结](https://zhuanlan.zhihu.com/p/561627225)
