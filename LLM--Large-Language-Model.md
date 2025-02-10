@@ -61,6 +61,12 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [[huggingface] 混合专家模型 (MoE) 详解](https://huggingface.co/blog/zh/moe)
 * [混合专家模型 (MoE) 到底是什么？看完这篇，你也能讲明白！](https://mp.weixin.qq.com/s?__biz=MjM5Njc0MjIwMA==&mid=2649830322&idx=1&sn=e6aefca006f2b581750d4f7207dfda22)
 
+* [从代码角度学习和彻底理解 DeepSeek MLA 算法](https://bruceyuan.com/post/hands-on-deepseek-mla.html)
+* [LLM MOE的进化之路，从普通简化 MOE，到 sparse moe，再到 deepseek 使用的 share_expert sparse moe](https://bruceyuan.com/llms-zero-to-hero/the-way-of-moe-model-evolution.html)
+
+## MOE Math
+* [MoE环游记：1、从几何意义出发](https://kexue.fm/archives/10699)
+
 # transformer performance optimization
 
 * [Mastering LLM Techniques: Inference Optimization](https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/)
