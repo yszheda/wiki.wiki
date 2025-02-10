@@ -64,6 +64,9 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [从代码角度学习和彻底理解 DeepSeek MLA 算法](https://bruceyuan.com/post/hands-on-deepseek-mla.html)
 * [LLM MOE的进化之路，从普通简化 MOE，到 sparse moe，再到 deepseek 使用的 share_expert sparse moe](https://bruceyuan.com/llms-zero-to-hero/the-way-of-moe-model-evolution.html)
 
+* [大模型工程师面经 | MoE混合专家模型核心要点总结](https://geeknb.com/27809.html)
+* [一本读懂大模型MoE混合专家模型原理](https://geeknb.com/27815.html)
+
 ## MOE Math
 * [MoE环游记：1、从几何意义出发](https://kexue.fm/archives/10699)
 
