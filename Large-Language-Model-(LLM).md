@@ -28,9 +28,11 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [Transformer中的position encoding](https://zhuanlan.zhihu.com/p/166244505)
 * [如何理解Transformer论文中的positional encoding，和三角函数有什么关系？](https://www.zhihu.com/question/347678607)
 
-### multi-head
+### multi-head (MHA / MQA / GQA / MLA)
 * [BERT 可解释性-从"头"说起](https://zhuanlan.zhihu.com/p/148729018)
 * [为什么Transformer 需要进行 Multi-head Attention？](https://www.zhihu.com/question/341222779)
+
+* [MHA vs MQA vs GQA vs MLA](https://medium.com/@zaiinn440/mha-vs-mqa-vs-gqa-vs-mla-c6cf8285bbec)
 
 ## swin-transformer
 * https://github.com/microsoft/Swin-Transformer
@@ -56,6 +58,7 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [图解DeepSeek-R1大模型—推理型大语言模型（LLM）的训练秘密](https://mp.weixin.qq.com/s?__biz=MzkxMDQxMjM4MQ==&mid=2247491024&idx=1&sn=efd02a9fecc1a10d60a924a2e0864118&chksm=c0fa94f72a7edac51c6257b0d4af83803ff9c3c89b482c294453697dacbd19a918c88cab641c&mpshare=1&scene=1&srcid=0207bLaU1LEjOahqgI1rnSX6&sharer_shareinfo=848280be615c22150b968e3f52c66b5d)
 
 * [HAI-LLM：高效且轻量的大模型训练工具](https://www.high-flyer.cn/en/blog/hai-llm/)
+
 
 # Mixture of Experts (MOE)
 * [[huggingface] 混合专家模型 (MoE) 详解](https://huggingface.co/blog/zh/moe)
