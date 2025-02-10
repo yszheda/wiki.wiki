@@ -57,6 +57,9 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 * [HAI-LLM：高效且轻量的大模型训练工具](https://www.high-flyer.cn/en/blog/hai-llm/)
 
+# Mixture of Experts (MOE)
+* [[huggingface] 混合专家模型 (MoE) 详解](https://huggingface.co/blog/zh/moe)
+
 # transformer performance optimization
 
 * [Mastering LLM Techniques: Inference Optimization](https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/)
