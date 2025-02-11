@@ -56,6 +56,8 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [[Deepseek v3技术报告学习] 4.GRPO](https://zhuanlan.zhihu.com/p/15922703850)
 * [DeepSeek-V3 关键点解读-架构篇](https://zhuanlan.zhihu.com/p/15057106396)
 
+* [Understanding Reasoning LLMs —— Methods and Strategies for Building and Refining Reasoning Models](https://magazine.sebastianraschka.com/p/understanding-reasoning-llms)
+
 * [图解DeepSeek-R1大模型—推理型大语言模型（LLM）的训练秘密](https://mp.weixin.qq.com/s?__biz=MzkxMDQxMjM4MQ==&mid=2247491024&idx=1&sn=efd02a9fecc1a10d60a924a2e0864118&chksm=c0fa94f72a7edac51c6257b0d4af83803ff9c3c89b482c294453697dacbd19a918c88cab641c&mpshare=1&scene=1&srcid=0207bLaU1LEjOahqgI1rnSX6&sharer_shareinfo=848280be615c22150b968e3f52c66b5d)
 
 * [HAI-LLM：高效且轻量的大模型训练工具](https://www.high-flyer.cn/en/blog/hai-llm/)
