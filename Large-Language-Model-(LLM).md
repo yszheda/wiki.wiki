@@ -55,6 +55,7 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [[Deepseek v3技术报告学习] 3. Multi-Token Prediction](https://zhuanlan.zhihu.com/p/15823898951)
 * [[Deepseek v3技术报告学习] 4.GRPO](https://zhuanlan.zhihu.com/p/15922703850)
 * [DeepSeek-V3 关键点解读-架构篇](https://zhuanlan.zhihu.com/p/15057106396)
+* [DeepSeek-V3 高效训练关键技术分析](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247545593&idx=1&sn=e4d7c64e78101641689739d80d08f836)
 
 * [Understanding Reasoning LLMs —— Methods and Strategies for Building and Refining Reasoning Models](https://magazine.sebastianraschka.com/p/understanding-reasoning-llms)
 
