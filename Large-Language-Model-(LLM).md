@@ -65,6 +65,7 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 ### Group Relative Policy Optimization (GRPO)
 * [详解DeepSeek-R1核心强化学习算法：GRPO](https://zhuanlan.zhihu.com/p/21046265072)
+* [DeepSeek背后的数学：深入解析GRPO](https://mp.weixin.qq.com/s/1dYT5BjgIXyjUmTm8SNtZw)
 
 # Mixture of Experts (MOE)
 * [[huggingface] 混合专家模型 (MoE) 详解](https://huggingface.co/blog/zh/moe)
