@@ -236,6 +236,11 @@ Fermi and the PTX 2.0 ISA implement a unified address space that unifies the thr
 
 * [NVIDIA GT200 GPU and Architecture Analysis - Page 8](https://www.beyond3d.com/content/reviews/51/8)
 
+## Volta
+* [Independent Thread Scheduling since Volta](https://stackoverflow.com/questions/70987051/independent-thread-scheduling-since-volta)
+* [Hacker News: Gentle introduction to GPUs inner workings](https://news.ycombinator.com/item?id=28728138)
+* [Hacker News: SIMD < SIMT < SMT: Parallelism in Nvidia GPUs (2011)](https://news.ycombinator.com/item?id=40630676)
+
 ## Hopper
 * [[Hopper 架构特性学习笔记 Part1] Distributed Shared Memory](https://zhuanlan.zhihu.com/p/708645371)
 * [[Hopper 架构特性学习笔记 Part2] Tensor Memory Access（TMA）](https://zhuanlan.zhihu.com/p/709750258)
