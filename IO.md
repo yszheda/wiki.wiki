@@ -153,6 +153,19 @@
 * [DMA and Cache using at the same time](https://stackoverflow.com/questions/27854287/dma-and-cache-using-at-the-same-time)
 * [STMicroelectronics Community > STM32 MCUs > STM32 MCUs Products > Hint: DMA and cache coherency](https://community.st.com/t5/stm32-mcus-products/hint-dma-and-cache-coherency/td-p/439559)
 
+![WXWorkCapture_17398663162905](https://github.com/user-attachments/assets/5e2992a6-9075-4197-a9e3-a10abce3936c)
+
+> * Solution 1: to perform a cache maintenance operation after writing data to a cacheable memory region, by forcing a D-cache clean operation by software through CMSIS function `SCB_CleanDCache()` (all the dirty lines are write-back to SRAM1).
+> * Solution 2: in order to ensure the cache coherency, the user must modify the MPU attribute of the SRAM1 from write-back (default) to write-through policy.
+> * Solution 3: to modify the MPU attribute of the SRAM1 by using a shared attribute. This prevents by default the SRAM1 from being cached in D-cache.
+> * Solution 4: to perform a cache maintenance operation, by forcing write-through policy for all the writes. This can be enabled by setting force write-through in the D-Cache bit in the CACR control register.
+>
+> The data coherency between the core and the DMA is ensured by:
+> 1. Either making the SRAM1 buffers not cacheable.
+> 2. Or making the SRAM1 buffers cache enabled with write-back policy, with the coherency ensured by software (clean or invalidate D-Cache).
+> 3. Or modifying the SRAM1 region in the MPU attribute to a shared region.
+> 4. Or making the SRAM1 buffer cache enabled with write-through policy.
+
 * https://developer.arm.com/documentation/den0042/a/Memory-Ordering/Cache-coherency-implications
 
 > A system containing an external DMA device and a core provides a simple example of possible problems. There are two situations in which a breakdown of coherency can occur. If the DMA reads data from main memory while newer data is held in the core cache, the DMA will read the old data. Similarly, if a DMA writes data to main memory and stale data is present in the core cache, the core can continue to use the old data.
