@@ -166,6 +166,8 @@
 > 3. Or modifying the SRAM1 region in the MPU attribute to a shared region.
 > 4. Or making the SRAM1 buffer cache enabled with write-through policy.
 
+> Another case is when the DMA is writing to the SRAM1 and the CPU is going to read data from the SRAM1. To ensure the data coherency between the cache and the SRAM1, the software must perform a cache invalidate before reading the updated data from the SRAM1.
+
 * https://developer.arm.com/documentation/den0042/a/Memory-Ordering/Cache-coherency-implications
 
 > A system containing an external DMA device and a core provides a simple example of possible problems. There are two situations in which a breakdown of coherency can occur. If the DMA reads data from main memory while newer data is held in the core cache, the DMA will read the old data. Similarly, if a DMA writes data to main memory and stale data is present in the core cache, the core can continue to use the old data.
