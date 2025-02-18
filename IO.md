@@ -150,6 +150,50 @@
 
 # DMA
 
+---
+
+* [A guide to using Direct Memory Access in Embedded Systems – Part One](https://pebblebay.com/direct-memory-access-embedded-systems/)
+* [A guide to using Direct Memory Access in Embedded Systems – Part Two](https://pebblebay.com/a-guide-to-using-direct-memory-access-in-embedded-systems-part-two/)
+
+## Reasons for using DMA
+* the processor can be doing something else while the transfer is in progress
+* Data transformations
+* Lower power
+* Higher data throughput
+
+## Types of DMA transfer
+* single-cycle DMA transfer: produce or consume data a word at a time
+* burst transaction
+
+## Cache Coherency
+1. systems with bus snooping or cache snooping
+2. When the hardware doesn’t have snooping, DMA-based device drivers usually use one of two techniques to avoid cache coherency problems:
+  1. ensure that the data buffers are allocated from a non-cacheable region of memory or are marked as non-cacheable by the processor’s memory management unit.
+  2. the device driver software explicitly flush or invalidate the data cache (depending on the transfer direction) before initiating a transfer or making data buffers available to bus mastering peripherals.
+
+* As well as ensuring that the data buffers themselves are coherent with the cache, the driver may also have to ensure that control structures and DMA descriptor lists are also cache-coherent.
+
+## Address Translation
+To set up a DMA transfer to or from that buffer a device driver would have to:
+* build a scatter gather table that links together the non-contiguous physical pages that make up the data buffer
+* translate the address of the individual pages into physical addresses
+* (for a PCI device) translate the physical addresses into PCI bus addresses the device can process
+* create a DMA descriptor list using the physical or bus-specific address, as appropriate
+* program the DMA controller or device with the DMA descriptor list
+
+## Buffer Alignment
+
+If the application is providing the buffer it may not be correctly aligned for the device:
+* force the application to using strictly aligned buffers
+* copy the data from the misaligned user buffer into a temporary buffer that is accessed during the DMA operation. -> add significant extra processing effort and reduce any performance gains from using DMA
+* transfer the misaligned part of the buffer using programmed I/O
+
+> Problems with cache coherency were discussed above but there is also a cache problem caused by incorrect buffer alignment. This occurs when the data buffer used for a DMA transfer shares a cache line with other program data. Consider the situation where a variable used by the program is in the same cache line as part of a buffer that is the destination of a DMA transfer. The application requests a DMA transfer and then updates the variable, which would normally update the value in cache but not immediately in main memory.  At the end of the transfer the DMA controller driver invalidates the cache line, to avoid the cache being stale with respect to the data just DMA’d into main memory.   At this point, main memory contains the correct value of the data from the DMA transfer along with the stale value of the variable used by the program.  Because the cache line is now invalid, when the program next accesses the variable the stale value from the main memory will be loaded into the cache which means that the previous update has been lost.
+>
+> The simple solution to this problem is to ensure that buffers used for DMA are multiples of the cache line size (typically 32 or 64 bytes) and are aligned to a cache-line size boundary.
+
+---
+
 * [DMA and Cache using at the same time](https://stackoverflow.com/questions/27854287/dma-and-cache-using-at-the-same-time)
 * [STMicroelectronics Community > STM32 MCUs > STM32 MCUs Products > Hint: DMA and cache coherency](https://community.st.com/t5/stm32-mcus-products/hint-dma-and-cache-coherency/td-p/439559)
 
@@ -184,7 +228,7 @@
 
 > A system containing an external DMA device and a core provides a simple example of possible problems. There are two situations in which a breakdown of coherency can occur. If the DMA reads data from main memory while newer data is held in the core cache, the DMA will read the old data. Similarly, if a DMA writes data to main memory and stale data is present in the core cache, the core can continue to use the old data.
 
-
+* [Cache coherency- Risks and Resolution in case of Direct Memory Access (DMA)](https://www.einfochips.com/blog/cache-coherency-risks-and-resolution-in-case-of-direct-memory-access-dma/)
 
 
 
