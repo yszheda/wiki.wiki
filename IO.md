@@ -230,8 +230,8 @@ If the application is providing the buffer it may not be correctly aligned for t
 
 * [Cache coherency- Risks and Resolution in case of Direct Memory Access (DMA)](https://www.einfochips.com/blog/cache-coherency-risks-and-resolution-in-case-of-direct-memory-access-dma/)
 
-
-
+* [DMA cache coherence management](https://stackoverflow.com/questions/7132284/dma-cache-coherence-management)
+* [What is coherent memory on GPU?](https://stackoverflow.com/questions/36241009/what-is-coherent-memory-on-gpu)
 
 
 
