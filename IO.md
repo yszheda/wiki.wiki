@@ -147,3 +147,24 @@
 ---
 
 * [深入内存/主存：解剖DRAM存储器](https://zhuanlan.zhihu.com/p/561501585)
+
+# DMA
+
+* [DMA and Cache using at the same time](https://stackoverflow.com/questions/27854287/dma-and-cache-using-at-the-same-time)
+* [STMicroelectronics Community > STM32 MCUs > STM32 MCUs Products > Hint: DMA and cache coherency](https://community.st.com/t5/stm32-mcus-products/hint-dma-and-cache-coherency/td-p/439559)
+
+* https://developer.arm.com/documentation/den0042/a/Memory-Ordering/Cache-coherency-implications
+
+> A system containing an external DMA device and a core provides a simple example of possible problems. There are two situations in which a breakdown of coherency can occur. If the DMA reads data from main memory while newer data is held in the core cache, the DMA will read the old data. Similarly, if a DMA writes data to main memory and stale data is present in the core cache, the core can continue to use the old data.
+
+
+
+
+
+
+
+
+
+
+
+
