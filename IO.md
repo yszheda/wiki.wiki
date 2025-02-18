@@ -168,6 +168,18 @@
 
 > Another case is when the DMA is writing to the SRAM1 and the CPU is going to read data from the SRAM1. To ensure the data coherency between the cache and the SRAM1, the software must perform a cache invalidate before reading the updated data from the SRAM1.
 
+> ## Mistakes to avoid and tips
+> * After reset, the user must invalidate each cache before enabling it, otherwise an UNPREDICTIBLE behavior can occur.
+> * When disabling the data cache, the user must clean the entire cache to ensure that any dirty data is flushed to the external memory.
+> * Before enabling the data cache, the user must invalidate the entire data cache if the external memory might have changed since the cache was disabled.
+> * Before enabling the instruction cache, the user must invalidate the entire instruction cache if the external memory might have changed since the cache was disabled.
+> * If the software is using cacheable memory regions for the DMA source/or destination buffers. The software must trigger a cache clean before starting a DMA operation to ensure that all the data are committed to the subsystem memory. After the DMA transfer complete, when reading the data from the peripheral, the software must perform a cache invalidate before reading the DMA updated memory region.
+> * Always better to use non-cacheable regions for DMA buffers. The software can use the MPU to set up a non-cacheable memory block to use as a shared memory between the CPU and DMA.
+> * Do not enable cache for the memory that is being used extensively for a DMA operation.
+> * When using the ART accelerator, the CPU can read an instruction in just 1 clock from the internal Flash memory (like 0-wait state). So I-cache cannot be used for the internal Flash memory.
+> * When using NOR Flash, the write-back causes problems because the erase and write commands are not sent to this external Flash memory.
+> * If the connected device is a normal memory, a D-cache read is useful. However, If the external device is an ASIC and/or a FIFO, the user must disable the D-cache for reading.
+
 * https://developer.arm.com/documentation/den0042/a/Memory-Ordering/Cache-coherency-implications
 
 > A system containing an external DMA device and a core provides a simple example of possible problems. There are two situations in which a breakdown of coherency can occur. If the DMA reads data from main memory while newer data is held in the core cache, the DMA will read the old data. Similarly, if a DMA writes data to main memory and stale data is present in the core cache, the core can continue to use the old data.
