@@ -34,11 +34,15 @@
 # Render
 * [万字长文，GPU Render Engine 详细介绍](https://zhuanlan.zhihu.com/p/630331896)
 
+
 # NV GPU Architecture
 * [移动设备GPU架构知识汇总](https://zhuanlan.zhihu.com/p/112120206)
 * [Intel核显的一些解析](https://zhuanlan.zhihu.com/p/102049728)
 * [NVIDIA GPU的一些解析（一）](https://zhuanlan.zhihu.com/p/258196004)
 
+## Warp Scheduler
+
+* [关于gpu的warp调度问题？](https://www.zhihu.com/question/59257158)
 * [Hardware scheduler](https://devtalk.nvidia.com/default/topic/1025994/cuda-programming-and-performance/hardware-scheduler/)
 
 
