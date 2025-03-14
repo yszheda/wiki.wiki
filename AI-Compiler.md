@@ -70,3 +70,5 @@ https://mlir.llvm.org/
 * [Deep Dive into Triton Internals (Part 1)](https://www.kapilsharma.dev/posts/deep-dive-into-triton-internals/)
 * [Deep Dive into Triton Internals (Part 2)](https://www.kapilsharma.dev/posts/deep-dive-into-triton-internals-2/)
 * [Deep Dive into Triton Internals (Part 3)](https://www.kapilsharma.dev/posts/deep-dive-into-triton-internals-3/)
+
+* [OpenAI-Triton学习仓库推荐](https://zhuanlan.zhihu.com/p/29006314571)
