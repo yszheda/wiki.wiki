@@ -34,6 +34,8 @@
 # Render
 * [万字长文，GPU Render Engine 详细介绍](https://zhuanlan.zhihu.com/p/630331896)
 
+# Simulator
+* [GPGPU-sim研究](https://www.zhihu.com/column/c_1842139974226567169)
 
 # NV GPU Architecture
 * [移动设备GPU架构知识汇总](https://zhuanlan.zhihu.com/p/112120206)
