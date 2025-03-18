@@ -206,9 +206,15 @@ https://github.com/NVIDIA/cutlass
 * [CUTLASS: Fast Linear Algebra in CUDA C++](https://developer.nvidia.com/blog/cutlass-linear-algebra-cuda/)
 * [CUTLASS 2.x & CUTLASS 3.x Intro 学习笔记](https://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&mid=2247523684&idx=1&sn=2e1aafc7c56bf22b944b6c18d39f038a&chksm=9f8327f2a8f4aee4f2456940f4937d416b3ba5e48d57d408efe9c554caa77a8baae9c1dabd60&mpshare=1&scene=1&srcid=0724UJRTTirefVHFMay1hIN0&sharer_shareinfo=2207a231b7a593578ce0233dcd50d32c&sharer_shareinfo_first=9466fa9ab3f45fe53bd48b71a9c6816a&version=4.1.26.6024&platform=win&nwr_flag=1#wechat_redirect)
 
+---
+
+[reed的专栏：CUDA高性能编程](https://www.zhihu.com/column/c_1696937812497235968)
+
 * [cute 之 Layout](https://zhuanlan.zhihu.com/p/661182311)
 * [cute Layout 的代数和几何解释](https://zhuanlan.zhihu.com/p/662089556)
 * [cute 之 Tensor](https://zhuanlan.zhihu.com/p/663093816)
+
+---
 
 * [CUTLASS CuTe GEMM细节分析（一）——ldmatrix的选择](https://zhuanlan.zhihu.com/p/702818267)
 * [cutlass swizzle机制解析（一）](https://zhuanlan.zhihu.com/p/710337546)
