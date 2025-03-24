@@ -1,3 +1,8 @@
+# LLM Integration 
+
+* https://github.com/getasterisk/deepclaude
+* https://github.com/SuYxh/chatgpt-web-sea
+
 # Manus Agent
 
 * https://github.com/mannaandpoem/OpenManus
