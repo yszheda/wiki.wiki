@@ -54,3 +54,6 @@ The circuit is eventually guaranteed to converge to the right value regardless o
 
 ![WXWorkCapture_1697793557948](https://github.com/yszheda/wiki/assets/1416342/2df736cd-19ef-4c7f-ab81-896240ab68ef)
 
+
+# Design Flow
+* [芯片设计中的ECO是什么？](https://cloud.tencent.com/developer/article/1892478)
