@@ -47,6 +47,11 @@
 * [关于gpu的warp调度问题？](https://www.zhihu.com/question/59257158)
 * [Hardware scheduler](https://devtalk.nvidia.com/default/topic/1025994/cuda-programming-and-performance/hardware-scheduler/)
 
+## PTX Cache Operators
+* https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators
+* [NVIDIA PTX Cache Operators行为探究](https://zhuanlan.zhihu.com/p/683947496)
+* [现代GPU体系结构Cache Operators行为研究](https://zhuanlan.zhihu.com/p/691104610)
+
 
 ## Volta
 * https://images.nvidia.com/content/volta-architecture/pdf/volta-architecture-whitepaper.pdf
