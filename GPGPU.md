@@ -48,10 +48,15 @@
 * [Hardware scheduler](https://devtalk.nvidia.com/default/topic/1025994/cuda-programming-and-performance/hardware-scheduler/)
 
 ## PTX Cache Operators
+
 * https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators
 * [NVIDIA PTX Cache Operators行为探究](https://zhuanlan.zhihu.com/p/683947496)
 * [现代GPU体系结构Cache Operators行为研究](https://zhuanlan.zhihu.com/p/691104610)
 
+## Memory Consistency
+
+* [关于现代GPU体系结构内存一致性（Memory Consistency）模型的一些猜想（一）](https://zhuanlan.zhihu.com/p/6842963374)
+* [关于现代GPU体系结构内存一致性（Memory Consistency）模型的一些猜想（二）——同步性能](https://zhuanlan.zhihu.com/p/26116356638)
 
 ## Volta
 * https://images.nvidia.com/content/volta-architecture/pdf/volta-architecture-whitepaper.pdf
