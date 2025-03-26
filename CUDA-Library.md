@@ -211,6 +211,9 @@ https://github.com/NVIDIA/cutlass
 * [CUTLASS Tutorial: Fast Matrix-Multiplication with WGMMA on NVIDIA® Hopper™ GPUs](https://research.colfax-intl.com/cutlass-tutorial-wgmma-hopper/)
 * [CUTLASS Tutorial: Efficient GEMM kernel designs with Pipelining](https://research.colfax-intl.com/cutlass-tutorial-design-of-a-gemm-kernel/)
 
+
+* [Nvidia Cute 实战-WarpSpecialization Gemm](https://zhuanlan.zhihu.com/p/8488333314)
+
 ---
 
 [reed的专栏：CUDA高性能编程](https://www.zhihu.com/column/c_1696937812497235968)
@@ -226,7 +229,6 @@ https://github.com/NVIDIA/cutlass
 
 * [CUTLASS CuTe GEMM细节分析（二）——TiledCopy与cp.async](https://zhuanlan.zhihu.com/p/703560147)
 
-* [Nvidia Cute 实战-WarpSpecialization Gemm](https://zhuanlan.zhihu.com/p/8488333314)
 
 * [cutlass GEMM 流水线——single-stage、pipelined、multi-stage](https://zhuanlan.zhihu.com/p/712451053)
 
