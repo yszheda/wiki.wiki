@@ -208,6 +208,11 @@ https://github.com/NVIDIA/cutlass
 
 ---
 
+* [CUTLASS Tutorial: Fast Matrix-Multiplication with WGMMA on NVIDIA® Hopper™ GPUs](https://research.colfax-intl.com/cutlass-tutorial-wgmma-hopper/)
+* [CUTLASS Tutorial: Efficient GEMM kernel designs with Pipelining](https://research.colfax-intl.com/cutlass-tutorial-design-of-a-gemm-kernel/)
+
+---
+
 [reed的专栏：CUDA高性能编程](https://www.zhihu.com/column/c_1696937812497235968)
 
 * [cute 之 Layout](https://zhuanlan.zhihu.com/p/661182311)
