@@ -264,3 +264,9 @@ Fermi and the PTX 2.0 ISA implement a unified address space that unifies the thr
 * [NVIDIA Hopper Features "SM-to-SM" Comms Within GPC That Minimize Cache Roundtrips and Boost Multi-Instance Performance](https://www.techpowerup.com/298096/nvidia-hopper-features-sm-to-sm-comms-within-gpc-that-minimize-cache-roundtrips-and-boost-multi-instance-performance)
 
 * [跟着NV Hopper学异构：从GPGPU到DSA](https://zhuanlan.zhihu.com/p/487076260)
+
+* [为什么Hopper架构上warp-specialization比multi-stage要好？](https://www.zhihu.com/question/11261005710)
+
+## Blackwell
+
+* https://images.nvidia.cn/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf
