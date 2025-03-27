@@ -216,7 +216,7 @@ https://github.com/NVIDIA/cutlass
 
 ---
 
-[reed的专栏：CUDA高性能编程](https://www.zhihu.com/column/c_1696937812497235968)
+[reed的专栏 CUDA高性能编程: 高性能计算中CUDA软硬件体系](https://www.zhihu.com/column/c_1696937812497235968)
 
 * [cute 之 Layout](https://zhuanlan.zhihu.com/p/661182311)
 * [cute Layout 的代数和几何解释](https://zhuanlan.zhihu.com/p/662089556)
@@ -232,7 +232,6 @@ https://github.com/NVIDIA/cutlass
 
 * [cutlass GEMM 流水线——single-stage、pipelined、multi-stage](https://zhuanlan.zhihu.com/p/712451053)
 
-* 专栏 [CUDA高性能编程: 高性能计算中CUDA软硬件体系](https://www.zhihu.com/column/c_1696937812497235968)
 
 # NVTX
 * [CUDA Pro Tip: Generate Custom Application Profile Timelines with NVTX](https://devblogs.nvidia.com/cuda-pro-tip-generate-custom-application-profile-timelines-nvtx/)
