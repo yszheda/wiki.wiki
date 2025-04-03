@@ -273,6 +273,22 @@ Fermi and the PTX 2.0 ISA implement a unified address space that unifies the thr
 
 [sc11] CudaDMA - Optimizing GPU Memory Bandwidth via Warp Specialization
 
+#### 2.3 GPU Performance Challenges
+
+##### 2.3.1 Computational Bottlenecks
+
+* **Many long-latency memory accesses**: If enough long latency memory accesses fill up the memory system’s buffers, then a warp’s instruction stream will stall due to the in-order nature of SMs, preventing independent computational instructions from being issued.
+* **Coarse-grained synchronization**: Using coarse grained barriers implies that all threads within a CTA must always wait for the slowest warp to finish executing before execution on all warps can continue, even when independent work could be executed.
+* **Data Access Patterns**: Accessing data different from the CTA size and dimensionality will require conditional branches which can lead to intra-warp divergence and bank conflicts in accessing shared memory.
+
+##### 2.3.2 Memory System Bottlenecks
+
+Memory Level Parallelism (MLP)
+
+* **Instruction Issue**: If a warp’s instruction stream stalls due to computational resources being over-subscribed then independent memory operations could be prevented from issuing.
+* **Data Access Patterns**: Accessing data sufficiently different from the CTA size and dimensionality can prevent memory operations from coalescing, which would result in serialization. This effect severely decreases the MLP achieved by a GPU.
+
+
 #### 4.2 Fine-Grained Synchronization
 
 * We use the PTX instruction `bar.arrive`, which allows a thread to signal its arrival at a named barrier without blocking the thread’s execution.
