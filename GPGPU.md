@@ -265,7 +265,34 @@ Fermi and the PTX 2.0 ISA implement a unified address space that unifies the thr
 
 * [跟着NV Hopper学异构：从GPGPU到DSA](https://zhuanlan.zhihu.com/p/487076260)
 
+### warp specialization
+
 * [为什么Hopper架构上warp-specialization比multi-stage要好？](https://www.zhihu.com/question/11261005710)
+
+---
+
+[sc11] CudaDMA - Optimizing GPU Memory Bandwidth via Warp Specialization
+
+#### 4.2 Fine-Grained Synchronization
+
+* We use the PTX instruction `bar.arrive`, which allows a thread to signal its arrival at a named barrier without blocking the thread’s execution.
+* For blocking operations we use the PTX instruction `bar.sync` to block on a named barrier.
+
+![WXWorkCapture_17436708054783](https://github.com/user-attachments/assets/0ebd9762-e436-4e43-a822-1e50bb9a3d0f)
+
+#### 4.3 Buffering Techniques
+
+* **single buffering**:
+* * Pros: allow the hardware to overlap the compute threads of one CTA with the DMA warps of another.
+* * Cons: at any point in time only the DMA threads or the compute threads are active.
+* **double buffering**:
+* * Pros: The compute threads will always be busy computing on one of the two buffers. Additionally at least one set of DMA warps will be issuing memory operations at all times ensuring better MLP.
+* * Cons: Double buffering does incur a cost by having many DMA warps.If an application is limited by registers, then double buffering will waste these resources as some DMA warps will be inactive at all points in time.
+* **manual double buffering**:
+
+![WXWorkCapture_17436710145890](https://github.com/user-attachments/assets/c735c7ba-1c4f-409f-9056-11e26ec76ebb)
+
+---
 
 ## Blackwell
 
