@@ -136,3 +136,10 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 ## llama2.c
 * https://github.com/karpathy/llama2.c
+
+# Parallelism
+* https://huggingface.co/docs/transformers/main/perf_train_gpu_many
+* [Paradigms of Parallelism](https://colossalai.org/docs/concepts/paradigms_of_parallelism/)
+
+* [模型并行的变种](https://zhuanlan.zhihu.com/p/428117575)
+
