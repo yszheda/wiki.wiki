@@ -9,6 +9,10 @@
 * https://stackoverflow.com/questions/14001910/what-is-this-denormal-data-about-c
 * [CUDA Pro Tip: Flush Denormals with Confidence](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-flush-denormals-confidence/)
 
+# FP16 BF16
+
+* [What is the difference between FP16 and BF16? Here a good explanation for you](https://medium.com/@furkangozukara/what-is-the-difference-between-fp16-and-bf16-here-a-good-explanation-for-you-d75ac7ec30fa)
+
 # shift
 * https://linux.die.net/man/3/ldexpf
 * [Left shift Float type](https://stackoverflow.com/questions/9315539/left-shift-float-type)
