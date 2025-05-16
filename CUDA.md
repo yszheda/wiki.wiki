@@ -76,6 +76,8 @@
 
 ---
 
+* [CUDA微架构与指令集（5）-Independent Thread Scheduling](https://zhuanlan.zhihu.com/p/186192189)
+
 
 ---
 
