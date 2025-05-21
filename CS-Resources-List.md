@@ -20,6 +20,8 @@
 
 * [statistic - collecting books, papers and docs.](https://github.com/Kensuke-Hinata/statistic/)
 
+* [Topics in Computer Science](https://www.sciencedirect.com/topics/computer-science/)
+
 ---
 
 * https://cyc2018.github.io/CS-Notes/
