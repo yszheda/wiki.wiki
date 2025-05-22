@@ -5,6 +5,7 @@
 # Models
 
 https://kipp.ly/transformer-taxonomy/
+
 https://kipp.ly/transformer-inference-arithmetic/
 
 ## Transformer
@@ -41,6 +42,8 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [Llama 2详解](https://zhuanlan.zhihu.com/p/649756898)
 
 ## Deepseek
+
+* [首次披露！DeepSeek V3 发布软硬一体协同训练论文，公开“降成本”秘诀](https://www.leiphone.com/category/academic/BLw59oIzaEoOTEBb.html)
 
 * [DeepSpeed ZeRO3 的内部实现](https://zhuanlan.zhihu.com/p/693589686)
 
