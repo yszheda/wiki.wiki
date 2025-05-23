@@ -106,6 +106,11 @@ FFMA R3, R12, R7, R11 ;                             /* 0x000000070c037223 */
 * [FMAD on CUDA](https://codeyarns.com/2012/05/12/fmad-on-cuda/)
 * https://stackoverflow.com/questions/12011708/fmad-false-gives-good-performance
 
+# PRMT
+
+* https://docs.nvidia.com/cuda/parallel-thread-execution/index.html#data-movement-and-conversion-instructions-prmt
+* [When is the (default-variant) PTX instruction `prmt` useful?](https://stackoverflow.com/questions/60263413/when-is-the-default-variant-ptx-instruction-prmt-useful)
+
 # Compute Cache
 * [CUDA Pro Tip: Understand Fat Binaries and JIT Caching](https://devblogs.nvidia.com/cuda-pro-tip-understand-fat-binaries-jit-caching/)
 * [NVIDIA Cache by NVIDIA](http://shouldicleanit.com/apps/nvidia-cache)
