@@ -118,4 +118,5 @@ FFMA R3, R12, R7, R11 ;                             /* 0x000000070c037223 */
 
 ## LDMATRIX
 
+* [cuda的ldmatrix指令的详细解释](https://zhuanlan.zhihu.com/p/697228676)
 * [tensorcore中ldmatrix指令的优势是什么？](https://www.zhihu.com/question/600927104/answer/3029266372)
