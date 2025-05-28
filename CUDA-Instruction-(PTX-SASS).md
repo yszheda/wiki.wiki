@@ -100,6 +100,136 @@ FFMA R3, R12, R7, R11 ;                             /* 0x000000070c037223 */
 
 ---
 
+---
+
+* [NVidia GPU指令集架构-整数运算](https://zhuanlan.zhihu.com/p/700921948)
+
+> 由于NVidia GPU的寄存器为32bit，以加法为例对于小于等于32bit的计算，都使用同样的指令实现（`IADD3`指令），对于大于32bit的加法，则通过两条指令实现，分别计算低32bit加法结果和高32bit的加法结果，同时在计算低32bit的结果时，使用[Predication寄存器](https://zhuanlan.zhihu.com/p/688616037)保存其进位情况，在计算高32bit时同时附带上低32bit的进位结果。
+
+> 由于指令集方面只有32bit的计算指令，所以在GPU程序中采用低bit的整数计算并没有计算性能优势，反而低bit会引入截断指令，继而降低程序效率。对于大语言模型而言低bit量化可以减少内存使用量和数据IO开销，更多的是利用其存储空间优势，而非计算优势。
+
+## NVidia GPU整数指令集
+
+### 整数加法
+
+```
+// 8bit, 16bit, 32bit
+IADD3 R7, R0, R7, RZ ; // R7 = R0 + R7 + RZ
+
+// substraction
+IADD3 R7, R0, -R7, RZ ;
+
+// 64bit R6-7 = R4-5 + R6-7
+IADD3 R6, P0, R4, R6, RZ ;  // (R6, P0) = R4 + R6 + R0; P0 indicate carry
+IADD3.X R7, R5, R7, RZ, P0, !PT ; // R7 = R5 + R7 + RZ + P0;
+```
+
+### 整数乘法
+
+```
+// d = a * b + c
+IMAD
+IMAD.HI
+IMAD.HI.U32
+// b == 1
+IMAD.IADD
+IMAD.IADD.U32
+// a == 0 && b == 0
+IMAD.MOV 
+IMAD.MOV.U32
+// b == 2 ^ x
+IMAD.SHL
+IMAD.SHL.U32
+IMAD.U32
+IMAD.U32.X
+IMAD.WIDE
+IMAD.WIDE.U32
+IMAD.WIDE.U32.X
+IMAD.X
+```
+
+### 整数位移
+
+### 整数除法和取余
+
+> NVidia GPU指令集架构中并没有提供独立的整数除法指令，而是先将整数转换为浮点数，通过SFU（Special Function Unit提供的倒数指令，[参看浮点计算中的除法](https://zhuanlan.zhihu.com/p/695667044)）完成除法计算，然后再转换为整数进行结果修正。对于除数为编译时常量的，编译器会使用数学变换将该[除法变换成更简单的位移和乘法指令](https://link.zhihu.com/?target=https%3A//gmplib.org/~tege/divcnst-pldi94.pdf)，[cutlass中也有类似实现](https://link.zhihu.com/?target=https%3A//github.com/NVIDIA/cutlass/blob/main/include/cutlass/fast_math.h%23L364)。
+
+### 整数转浮点数
+
+### 整数转Packed整数
+
+```
+I2IP.S8.S32.SAT
+```
+
+### 整数绝对值
+
+```
+IABS
+```
+
+### 整数点积
+
+> 针对低精度整数的点积运算（Integer Dot Product），对于深度学习场景，针对特别小的channel，利用该指令可以实现较好的效果
+
+```
+IDP.2A.LO.U16.U8
+IDP.4A.S8.S8
+```
+
+### 整数最大最小
+
+> 对于32bit及以下数据都可以使用该指令实现，对于64bit数据使用ISETP实现
+
+```
+IMNMX R7, R0, R7, !PT ; // when PT return R7 = min(R0, R7), when !PT R7 = max(R0, R7)
+IMNMX.U32
+```
+
+### 整数比较产生条件
+
+### Tensor Core整数指令
+
+---
+
+---
+
+* [NVidia GPU指令集架构-比特和逻辑操作](https://zhuanlan.zhihu.com/p/712356884)
+
+## 无类型的寄存器表示
+
+## POPC指令（POPulation Count）
+
+## FLO指令（First Leading One）
+
+## BREV指令
+
+## SGXT指令（SiGn eXTend）
+
+## BMSK指令（Bit MaSK）
+
+## PRMT指令（PeRMuTe）
+
+## LOP3指令（ Logical OPeration on 3 inputs）
+
+```
+LOP3.LUT R7, R0, R7, R6, 0xf, !PT ;
+```
+
+
+方法一 | 方法二 | 方法三
+-- | -- | --
+A | B | C
+D = ~A | D = ~B | D = ~C
+~Ta | ~Tb | ~Tc
+0x0F | 0x33 | 0x55
+lop3(x, 0, 0, 0x0F) | lop3(0, x, 0, 0x33) | lop3(0, 0, x, 0x55)
+LOP3.LUT R7, R0, RZ, RZ, 0x0f, !PT ; | LOP3.LUT R7, RZ, R0, RZ, 0x33, !PT ; | LOP3.LUT R7, RZ, RZ, R0, 0x55, !PT ;
+
+
+---
+
+
 
 # Compute Cache
 * [CUDA Pro Tip: Understand Fat Binaries and JIT Caching](https://devblogs.nvidia.com/cuda-pro-tip-understand-fat-binaries-jit-caching/)
