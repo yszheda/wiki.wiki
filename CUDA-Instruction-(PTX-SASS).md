@@ -152,7 +152,7 @@ IMAD.X
 
 ### 整数除法和取余
 
-> NVidia GPU指令集架构中并没有提供独立的整数除法指令，而是先将整数转换为浮点数，通过SFU（Special Function Unit提供的倒数指令，[参看浮点计算中的除法](https://zhuanlan.zhihu.com/p/695667044)）完成除法计算，然后再转换为整数进行结果修正。对于除数为编译时常量的，编译器会使用数学变换将该[除法变换成更简单的位移和乘法指令](https://link.zhihu.com/?target=https%3A//gmplib.org/~tege/divcnst-pldi94.pdf)，[cutlass中也有类似实现](https://link.zhihu.com/?target=https%3A//github.com/NVIDIA/cutlass/blob/main/include/cutlass/fast_math.h%23L364)。
+> NVidia GPU指令集架构中并没有提供独立的整数除法指令，而是先将整数转换为浮点数，通过SFU（Special Function Unit提供的倒数指令，[参看浮点计算中的除法](https://zhuanlan.zhihu.com/p/695667044)）完成除法计算，然后再转换为整数进行结果修正。对于除数为编译时常量的，编译器会使用数学变换将该[除法变换成更简单的位移和乘法指令](https://gmplib.org/~tege/divcnst-pldi94.pdf)，[cutlass中也有类似实现](https://github.com/NVIDIA/cutlass/blob/main/include/cutlass/fast_math.h#L364)。
 
 ### 整数转浮点数
 
@@ -226,10 +226,69 @@ D = ~A | D = ~B | D = ~C
 lop3(x, 0, 0, 0x0F) | lop3(0, x, 0, 0x33) | lop3(0, 0, x, 0x55)
 LOP3.LUT R7, R0, RZ, RZ, 0x0f, !PT ; | LOP3.LUT R7, RZ, R0, RZ, 0x33, !PT ; | LOP3.LUT R7, RZ, RZ, R0, 0x55, !PT ;
 
+---
 
 ---
 
+* [NVidia GPU指令集架构-Warp级和Uniform操作](https://zhuanlan.zhihu.com/p/712357647)
 
+
+---
+
+---
+
+* [NVidia GPU指令集架构-程序控制和原子操作](https://zhuanlan.zhihu.com/p/712357443)
+
+## 指令层的控制流
+### Predicate实现控制流
+
+```
+//  if (c > 0) {
+//    v = __sinf(f);
+//  } else {
+//    v = __cosf(f);
+//  }
+@!P0 MUFU.COS R0, R8 ;
+@P0 MUFU.SIN R0, R8 ;
+```
+
+### 选择指令（SEL）
+
+```
+//  if (c > 0) {
+//    v = 1;
+//  } else {
+//    v = 2;
+//  }
+MOV R7, 0x1 ;
+...
+SEL R7, R7, 0x2, P0 ;
+```
+
+### 分支指令（BRA，BRX，BRXU）
+
+### 函数调用和返回（CALL，RET）
+
+### 线程退出（EXIT）
+
+### 执行逻辑分裂与合并
+
+> 这部分能力由编译器裁决，更详细的信息可以参考[NVidia的专利](http://patents.google.com/patent/US11847508B2)。
+
+```
+// 设置同步点指令
+BSSY B0, 0x150
+// 同步等待指令
+BSYNC B0 ;
+// 打破同步点指令
+@!P0 BREAK B2 ;
+```
+
+### 原子操作
+
+> ATOM指令需要获取读取的值，RED不需要。针对最终的内存而言，RED和ATOM的副作用一致。由于RED不必返回原子操作之前的值，效率也自然的会更高，具体的差异可以参看[NVidia的专利](http://patents.google.com/patent/US7627723B1)。
+
+---
 
 # Compute Cache
 * [CUDA Pro Tip: Understand Fat Binaries and JIT Caching](https://devblogs.nvidia.com/cuda-pro-tip-understand-fat-binaries-jit-caching/)
