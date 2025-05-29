@@ -232,6 +232,18 @@ LOP3.LUT R7, R0, RZ, RZ, 0x0f, !PT ; | LOP3.LUT R7, RZ, R0, RZ, 0x33, !PT ; | LO
 
 * [NVidia GPU指令集架构-Warp级和Uniform操作](https://zhuanlan.zhihu.com/p/712357647)
 
+## Warp Level指令
+### DMMA指令
+### HMMA指令
+### IMMA指令
+### SHFL等
+
+> 从Volta开始lane可以分裂执行，其可以解决竞争情况下锁步造成的死锁问题，但是如果都以独立的形式运行，效率会受很打影响，所以NVidia GPU的指令集架构也提供了`WARPSYNC`来实现warp内线程的同步，即该指令可以等待前面分裂执行的lane，使lane的执行对齐。提高后续指令的效率。
+
+### Uniform指令
+
+> 在AMD体系下该类型的寄存器称为Scalar寄存器，也明确表明了该类型的计算单元为Scalar计算单元，但在NVidia体系下对该部分没有暴露编程能力，而是保留给编译器。当代码执行流分析时，如果路径上有warp一致的公共计算和控制逻辑，编译器会自动决断该部分是否使用Uniform寄存器和Uniform指令控制。
+> 使用Uniform寄存器和Uniform指令可以一定程度上减少通用寄存器的使用，继而提高kernel的Occupancy并发度，最终提高kernel的执行效率。
 
 ---
 
