@@ -214,13 +214,25 @@ https://github.com/NVIDIA/cutlass
 
 * [Nvidia Cute 实战-WarpSpecialization Gemm](https://zhuanlan.zhihu.com/p/8488333314)
 
+## Layout
+
+* [On CuTe layouts](https://hyhieu.github.io/blog/on_cute_layouts)
+
 ---
 
-[reed的专栏 CUDA高性能编程: 高性能计算中CUDA软硬件体系](https://www.zhihu.com/column/c_1696937812497235968)
+## [reed的专栏 CUDA高性能编程: 高性能计算中CUDA软硬件体系](https://www.zhihu.com/column/c_1696937812497235968)
 
 * [cute 之 Layout](https://zhuanlan.zhihu.com/p/661182311)
 * [cute Layout 的代数和几何解释](https://zhuanlan.zhihu.com/p/662089556)
 * [cute 之 Tensor](https://zhuanlan.zhihu.com/p/663093816)
+
+---
+
+* [cute 之 MMA抽象](https://zhuanlan.zhihu.com/p/663092747)
+
+
+
+---
 
 ---
 
