@@ -4,6 +4,39 @@
 
 # SASS
 
+## Control codes
+
+---
+
+* https://github.com/NervanaSystems/maxas/wiki/Control-Codes
+
+### Stall Counts
+
+* Stalling 0 means to dual issue that instruction with the following instruction. This is only legal for instructions using two different chip resources (like a cuda core and a memory unit).
+
+### Yield Hint Flag
+
+### Write Dependency Barriers
+
+Variable latency instructions fall into two categories:
+1. memory operations
+1. shared resource operations like double precision ops, special function unit ops, or other low throughput ops.
+
+Since the latency is variable we can't reliably use a stall count to wait for the results. Instead we set and wait on a barrier.
+
+> Barriers take one additional clock cycle to become active on top of the clock consumed by the instruction doing the setting. So you may need to also use a stall count of 2 if you intend to wait with the subsequent instruction.
+
+### Read Dependency Barriers
+
+> This type of barrier is used for instructions that don't use an operand collector and hence don't buffer their operands (mainly memory ops). These instructions also operate at variable latency and hence to avoid write after read hazards we need to set and wait on a barrier before we can overwrite the operand values.
+
+### Wait Dependency Barrier Flags
+
+### Predicated Execution and Dependency Barriers
+
+
+---
+
 ---
 
 * [CUDA微架构与指令集（3）-SASS指令集分类](https://zhuanlan.zhihu.com/p/163865260)
@@ -55,8 +88,6 @@
 * [CUDA微架构与指令集（4）-指令发射与warp调度](https://zhuanlan.zhihu.com/p/166180054)
 
 ## Control codes
-
-* https://github.com/NervanaSystems/maxas/wiki/Control-Codes
 
 ### Register Reuse Cache
 
