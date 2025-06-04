@@ -1,5 +1,7 @@
 https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html
 
+https://zhuanlan.zhihu.com/p/645857966
+
 # Tutorial
 * https://github.com/liancheng/llvm-tutorial-cn
 * https://github.com/Evian-Zhang/llvm-ir-tutorial
