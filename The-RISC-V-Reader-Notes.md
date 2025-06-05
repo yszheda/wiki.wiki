@@ -98,7 +98,28 @@ keep everything in registers without “spilling” any to memory.
 
 # Chap 4. RV32M: Multiply and Divide
 
+![WXWorkCapture_17491095619562](https://github.com/user-attachments/assets/21acd5a3-2d18-4dfe-ba00-d7d6ae65380f)
+
+
 # Chap 5. RV32F and RV32D: Single- and Double-Precision Floating Point
+
+![WXWorkCapture_17491093938146](https://github.com/user-attachments/assets/180de5b7-64e6-4c8c-afcc-c414b6c83cc2)
+
+## 4.1 Introduction
+### What’s Different?
+
+* ARM-32 long had multiply but no divide instruction.
+* MIPS-32 uses special registers (`HI` and `LO`) as the sole destination registers for multiply and divide instructions. => 
+  * it takes an extra move instruction to use the result of the multiply or divide
+  * The `HI` and `LO` registers also increase the architectural state, making it slightly slower to switch between tasks.
+
+### Elaboration: `mulh` and `mulhu` can check for overflow in multiplication.
+* unsigned multiplication: the result of `mulhu` is 0 => no overflow
+* signed multiplication: all bits in the result of `mulh` match the sign bit of the result of `mul` => no overflow
+### Elaboration: It’s also easy to check for divide by zero. (`beqz` before the divide)
+### Elaboration: `mulhsu` is useful for multi-word signed multiplication.
+
+
 ## 5.2 Floating-Point Registers
 
 Unlike `x0` in RV32I, register `f0` is not hardwired to 0 but is an alterable register like all the other 31 f registers.
