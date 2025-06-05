@@ -100,10 +100,54 @@ keep everything in registers without “spilling” any to memory.
 
 # Chap 5. RV32F and RV32D: Single- and Double-Precision Floating Point
 ## 5.2 Floating-Point Registers
+
+Unlike `x0` in RV32I, register `f0` is not hardwired to 0 but is an alterable register like all the other 31 f registers.
+
+### What’s Different?
+
+* RV32FD: use 32 separate f registers. The single-precision registers occupy the rightmost half of the 32 double-precision registers.
+* ARM-32 / MIPS-32: 32 single-precision floating-point registers but only 16 double-precision registers. They both map two single-precision registers into the left and right 32-bit halves of a double-precision register.
+* x86-32 floating-point arithmetic didn’t have any registers, but used a stack instead (80-bit stack entries).
+* RV32FD and MIPS-32 can move data directly between floating-point and integer registers.
+
 ### Elaboration: RV32FD allows the rounding mode to be set per instruction. (**static rounding**)
 
 ## 5.3 Floating-Point Loads, Stores, and Arithmetic
+
 Instead of floating-point branch instructions, RV32F and RV32D supply comparison instructions that set an integer register to 1 or 0 based on comparison of two floating-point registers: `feq.s`, `feq.d`, `flt.s`, `flt.d`, `fle.s`, `fle.d`.
+
+```
+# Exit if f1 < f2
+flt x5, f1, f2 # x5 = 1 if f1 < f2; otherwise x5 = 0
+bne x5, x0, Exit # if x5 != 0, jump to Exit
+```
+
+## 5.5 Miscellaneous Floating-Point Instructions
+
+### sign-injection instructions
+
+1. Float sign inject (`fsgnj.s`, `fsgnj.d`): the result’s sign bit is rs2’s sign bit.
+2. Float sign inject negative (`fsgnjn.s`, `fsgnjn.d`): the result’s sign bit is the opposite of rs2’s sign bit.
+3. Float sign inject exclusive-or (`fsgnjx.s`, `fsgnjx.d`): the sign bit is the XOR of the sign bits of rs1 and rs2.
+
+sign-injection instructions provide three popular floating-point pseudoinstructions
+
+1. Copy floating-point register:
+
+* `fmv.s rd,rs` is really `fsgnj.s rd,rs,rs`
+* `fmv.d rd,rs` is really `fsgnj.d rd,rs,rs`
+
+2. Negate:
+
+* `fneg.s rd,rs` maps to `fsgnjn.s rd,rs,rs`
+* `fneg.d rd,rs` maps to `fsgnjn.d rd,rs,rs`
+
+3. Absolute value (since 0 XOR 0 = 0 and 1 XOR 1 = 0):
+
+* `fabs.s rd,rs` becomes `fsgnjx.s rd,rs,rs`
+* `fabs.d rd,rs` becomes `fsgnjx.d rd,rs,rs`
+
+### classify (`fclass.s`, `fclass.d`)
 
 # Chap 6. RV32A: Atomic Instructions
 ## 6.1 Introduction
