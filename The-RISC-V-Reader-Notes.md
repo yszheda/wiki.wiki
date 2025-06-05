@@ -171,10 +171,15 @@ sign-injection instructions provide three popular floating-point pseudoinstructi
 ### classify (`fclass.s`, `fclass.d`)
 
 # Chap 6. RV32A: Atomic Instructions
+
+![WXWorkCapture_17491161051900](https://github.com/user-attachments/assets/495f8f50-4483-4fcf-a88c-07fe0b98a913)
+
 ## 6.1 Introduction
 RV32A has two types of atomic operations for synchronization:
 * atomic memory operations (AMO)
 * load reserved / store conditional
+
+> AMOs and LR/SC require naturally aligned memory addresses because it is onerous for hardware to guarantee atomicity across cache-line boundaries.
 
 > The AMO instructions atomically perform an operation on an operand in memory and set the destination register to the original memory value. Atomic means there can be no interrupt between the read and the write of memory, nor could other processors modify the memory value between the memory read and write of the AMO instruction.
 
@@ -193,7 +198,7 @@ c: fe069ae3 bnez a3,0          # Retry if store failed
 80:                            # Unsuccessful CAS.
 ```
 
-> The rationale for also having AMO instructions is that they scale better to large multiprocessor systems than load reserved and store conditional. They can also be used to implement reduction operations efficiently. AMOs are useful as well for communicating with I/O devices, because they perform a read and a write in a single atomic bus transaction. This atomicity can both simplify device drivers and improve I/O performance.
+> The rationale for also having AMO instructions is that they **scale better** to large multiprocessor systems than load reserved and store conditional. They can also be used to **implement reduction operations efficiently**. AMOs are useful as well for **communicating with I/O devices**, because they perform a read and a write in a single atomic bus transaction. This atomicity can both simplify device drivers and improve I/O performance.
 
 ```
 # Critical section guarded by test-and-set spinlock using an AMO.
@@ -205,7 +210,7 @@ c: fe069ae3 bnez a3,0          # Retry if store failed
 ```
 
 ### Elaboration: Memory consistency models
-RISC-V has a relaxed memory consistency model, so other threads may view some memory accesses out of order. An atomic operation with the `aq` bit (acquire bit) set guarantees that other threads`will see the AMO in-order with subsequent memory accesses. If the `rl` bit (release bit) is set, other threads will see the atomic operation in-order with previous memory accesses.
+RISC-V has a **relaxed memory consistency** model, so other threads may view some memory accesses out of order. An atomic operation with the `aq` bit (acquire bit) set guarantees that other threads`will see the AMO in-order with subsequent memory accesses. If the `rl` bit (release bit) is set, other threads will see the atomic operation in-order with previous memory accesses.
 
 
 # Chap 7. RV32C: Compressed Instructions
@@ -213,14 +218,35 @@ RV32C takes a novel approach: every short instruction must map to one single sta
 
 
 # Chap 8. RV32V: Vector
+
+![WXWorkCapture_17491162185828](https://github.com/user-attachments/assets/e4bde99d-1bf9-48b8-b464-aa6c88268012)
+
+## 8.1 Introduction
+
+* The size of the vector registers is determined by the implementation, rather than baked into the opcode, as with SIMD.
+* _separating the vector length and maximum operations per clock cycle from the instruction encoding is the crux of the vector architecture_: the vector microarchitect can flexibly design the data-parallel hardware without affecting the programmer, and the programmer can take advantage of longer vectors without rewriting the code.
+* vector architectures have many fewer instructions than SIMD architectures.
+* vector architectures have well-established compiler technology, unlike SIMD.
+
 ## 8.3 Vector Registers and Dynamic Typing
+
 RV32V takes the novel approach of associating the data type and length with the _vector registers_ rather than with the _instruction opcodes_.
+
+Advantages Dynamic register typing:
+1. slash the number of vector instructions
+1. programs can disable unused vector registers.
+
+### Elaboration: RV32V can switch context quickly.
 
 ## 8.4 Vector Loads and Stores
 * dense arrays
   * single-dimension arrays: `vld`, `vst`
   * multi-dimension arrays (strided data transfers): `vlds`, `vsts`
 * sparse arrays (indexed data transfers / gather and scatter): `vldx`, `vstx`
+
+## 8.6 Conditional Execution of Vector Operations
+
+RV32V provides _8 vector predicate registers_ (`vpi`) to act as vector masks.
 
 ## 8.10 Concluding Remarks
 * SIMD vs. vector:
