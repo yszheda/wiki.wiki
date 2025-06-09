@@ -18,23 +18,46 @@ At the core is a base ISA, called RV32I, which runs a full software stack. RV32I
 * It’s useful for an ISA to support position independent code (PIC), because it supports dynamic linking, since shared library code can reside at different addresses in different programs. PC-relative branches and data addressing are a boon to PIC.
 
 # Chap 2. RV32I: RISC-V Base Integer ISA
+## 2.2 RV32I Instruction formats
+
+![WXWorkCapture_17494599683965](https://github.com/user-attachments/assets/08002df7-3157-4e4e-9b29-4de20ec61dc5)
+
+![WXWorkCapture_1749460015338](https://github.com/user-attachments/assets/907dc40b-a613-4086-88da-4e7091efe452)
+
+1. there are only six formats and all instructions are 32 bits long => simplifies instruction decoding.
+1. RISC-V instructions offer three register operands, rather than having one field shared for source and destination, as with x86-32. When an operation naturally has three distinct operands but the ISA provides only a two-operand instruction, the compiler or assembly language programmer must use an
+extra move instruction to preserve the destination operand.
+1. in RISC-V the specifiers of the registers to be read and written are always in the same location in all instructions, which means the register accesses can begin before decoding the instruction.
+1. the immediate fields in these formats are always sign extended, and the sign bit is always in the most significant bit of the instruction. This decision means sign extension of the immediate, which may also be on a critical timing path, can proceed before decoding the instruction.
+
 ## 2.3 RV32I Registers
+### What’s Different?
+
 * Dedicating a register to zero is a surprisingly large factor in simplifying the RISC-V ISA.
 * The PC is one of ARM-32’s 16 registers, which means that any instruction that changes a register may also as a side effect be a branch instruction. The PC as a register complicates hardware branch prediction, whose accuracy is vital for good pipelined-performance, since every instruction might be a branch instead of 10–20% of instructions executed in programs for typical ISAs. It also means one less general-purpose register.
 
+![WXWorkCapture_17494610778535](https://github.com/user-attachments/assets/8b23f7ec-7a3e-40d6-861b-abd597fff406)
+
 ## 2.4 RV32I Integer Computation
+### What’s Different?
+
 * First, there are no byte or half-word integer computation operations. The operations are always the full register width. Memory accesses take orders of magnitude more energy than arithmetic operations, so narrow data accesses can save significant energy, but narrow operations do not.
 * Nor does RV32I include multiply and divide; they comprise the optional RV32M extension.
 * RV32I also omits rotate instructions and detection of integer arithmetic overflow.
 
 ## 2.5 RV32I Loads and Stores
-* The only addressing mode for loads and stores is adding a sign-extended 12-bit immediate to a register, called displacement addressing mode in x86-32.
-* Unlike x86-32, RISC-V has no special stack instructions. By using one of the 31 registers as the stack pointer, the standard addressing mode gets most of the benefits of push and pop instructions without the added ISA complexity.
-* Unlike MIPS-32, RISC-V rejected delayed load.
+### What’s Different?
+
+* The only addressing mode for loads and stores is adding a **sign-extended** 12-bit immediate to a register, called displacement addressing mode in x86-32.
+* Unlike x86-32, RISC-V has **no special stack instructions**. By using one of the 31 registers as the stack pointer, the standard addressing mode gets most of the benefits of push and pop instructions without the added ISA complexity.
+* Unlike MIPS-32, RISC-V **rejected delayed load**.
 * While ARM-32 and MIPS-32 require data to be aligned naturally to data-sized boundaries in memory, RISC-V does not.
 
 ## 2.6 RV32I Conditional Branch
 the branch addressing mode multiplies the 12-bit immediate by 2, sign-extends it, and then adds it to the PC. PC-relative addressing helps with position independent code and thereby reduces the work of the linker and loader.
+
+### What’s Different?
+
 * RISC-V excluded the infamous delayed branch of MIPS-32, Oracle SPARC, and others.
 * It also avoided the condition codes of ARM-32 and x86-32 for conditional branches. They add extra state that is implicitly set by most instructions,
 which needlessly complicate the dependence calculation for out-of-order execution.
@@ -210,7 +233,7 @@ c: fe069ae3 bnez a3,0          # Retry if store failed
 ```
 
 ### Elaboration: Memory consistency models
-RISC-V has a **relaxed memory consistency** model, so other threads may view some memory accesses out of order. An atomic operation with the `aq` bit (acquire bit) set guarantees that other threads`will see the AMO in-order with subsequent memory accesses. If the `rl` bit (release bit) is set, other threads will see the atomic operation in-order with previous memory accesses.
+RISC-V has a **relaxed memory consistency** model, so other threads may view some memory accesses out of order. An atomic operation with the `aq` bit (acquire bit) set guarantees that other threads will see the AMO in-order with subsequent memory accesses. If the `rl` bit (release bit) is set, other threads will see the atomic operation in-order with previous memory accesses.
 
 
 # Chap 7. RV32C: Compressed Instructions
