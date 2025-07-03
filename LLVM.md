@@ -5,6 +5,7 @@ https://zhuanlan.zhihu.com/p/645857966
 # Tutorial
 * https://github.com/liancheng/llvm-tutorial-cn
 * https://github.com/Evian-Zhang/llvm-ir-tutorial
+* [Getting Started with LLVM Core Libraries（中文版）](https://getting-started-with-llvm-core-libraries-zh-cn.readthedocs.io/zh-cn/latest/)
 
 # 
 
