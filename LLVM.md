@@ -9,7 +9,10 @@ https://zhuanlan.zhihu.com/p/645857966
 * https://github.com/Evian-Zhang/llvm-ir-tutorial
 * [Getting Started with LLVM Core Libraries（中文版）](https://getting-started-with-llvm-core-libraries-zh-cn.readthedocs.io/zh-cn/latest/)
 * [LLVM 后端实践笔记 0：序](https://zhuanlan.zhihu.com/p/351848328)
-* [用LLVM写一个芯片编译器（一）——一文读懂编译器基本概念](https://zhuanlan.zhihu.com/p/474933058)
+
+* [桔里猫：用LLVM写一个芯片编译器（一）——一文读懂编译器基本概念](https://zhuanlan.zhihu.com/p/474933058)
+* [桔里猫：用LLVM写一个芯片编译器（二）——从无到有需要写什么东西](https://zhuanlan.zhihu.com/p/476291741)
+* [桔里猫：用LLVM写一个芯片编译器（三）——芯片的整体架构部分](https://zhuanlan.zhihu.com/p/476744166)
 
 # 
 
