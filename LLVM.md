@@ -8,6 +8,8 @@ https://zhuanlan.zhihu.com/p/645857966
 * https://github.com/liancheng/llvm-tutorial-cn
 * https://github.com/Evian-Zhang/llvm-ir-tutorial
 * [Getting Started with LLVM Core Libraries（中文版）](https://getting-started-with-llvm-core-libraries-zh-cn.readthedocs.io/zh-cn/latest/)
+* [LLVM 后端实践笔记 0：序](https://zhuanlan.zhihu.com/p/351848328)
+* [用LLVM写一个芯片编译器（一）——一文读懂编译器基本概念](https://zhuanlan.zhihu.com/p/474933058)
 
 # 
 
