@@ -2,6 +2,8 @@ https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html
 
 https://zhuanlan.zhihu.com/p/645857966
 
+[LLVM后端开发书籍或文章整理](https://zhuanlan.zhihu.com/p/645857966)
+
 # Tutorial
 * https://github.com/liancheng/llvm-tutorial-cn
 * https://github.com/Evian-Zhang/llvm-ir-tutorial
