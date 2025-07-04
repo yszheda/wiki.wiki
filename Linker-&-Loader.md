@@ -55,6 +55,11 @@
 
 # `ldd`
 * [Hierarchical ldd(1)](https://stackoverflow.com/questions/1488527/hierarchical-ldd1)
+* [How to find out the dynamic libraries executables loads when run?](https://unix.stackexchange.com/questions/120015/how-to-find-out-the-dynamic-libraries-executables-loads-when-run)
+
+# `LD_LIBRARY_PATH`
+* [LD_LIBRARY_PATH considered harmful](https://gms.tf/ld_library_path-considered-harmful.html)
+
 
 # static library
 * [How can I force linking with a static library when a shared library of same name is present](https://stackoverflow.com/questions/4500158/how-can-i-force-linking-with-a-static-library-when-a-shared-library-of-same-name)
