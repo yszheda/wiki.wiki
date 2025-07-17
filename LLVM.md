@@ -27,3 +27,15 @@ https://zhuanlan.zhihu.com/p/645857966
 * [ai深度学习编译器工程师需要哪些技术栈？](https://www.zhihu.com/question/532768471)
 * [现在是不是编译器行业的风口时期？](https://zhuanlan.zhihu.com/p/674907063)
 * [NV DLA开源项目学习分享之-2深度学习软件栈/编译器(a)](https://zhuanlan.zhihu.com/p/338817215)
+
+# Usage
+
+```
+clang test.c -emit-llvm -c -o test.bc
+# output LLVM IR
+clang test.c --target=x86_64 -emit-llvm -S -c -o test.ll
+# .ll -> .bc
+llvm-as test.ll -o test.bc
+# .bc -> .ll
+llvm-dis test.bc -o test.ll
+```
