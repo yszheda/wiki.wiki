@@ -645,3 +645,6 @@ git lfs pull
 // Reinstate smudge
 git lfs install --force
 ```
+
+=== error: Updating the following directories would lose untracked files in them ===
+* [https://stackoverflow.com/questions/42373656/git-pull-yields-error-updating-the-following-directories-would-lose-untracked git pull yields "error: Updating the following directories would lose untracked files in it" on specific repository]
