@@ -55,7 +55,10 @@ setw -g mode-keys vi
 * `/ / ?` to search forward / backward
 * `n / N` to repeat the previous search forward / backward
 
+# swap panes
+`Ctrl b + Ctrl o` / `Ctrl b + Alt o`
 
+* [How does one swap two panes in Tmux?](https://superuser.com/questions/879190/how-does-one-swap-two-panes-in-tmux)
 
 # Trouble shooting
 ## protocol version mismatch
