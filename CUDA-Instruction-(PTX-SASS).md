@@ -1,3 +1,5 @@
+* [GPU指令集技术分析](https://www.cnblogs.com/wujianming-110117/p/15037868.html)
+
 # PTX
 
 * [从PTX到SASS：编译器视角](https://zhuanlan.zhihu.com/p/707409842)
