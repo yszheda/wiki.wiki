@@ -127,6 +127,8 @@
 ### Online Softmax
 * https://github.com/NVIDIA/online-softmax
 
+* [Online Softmax 真的不难理解](https://zhuanlan.zhihu.com/p/11656282335)
+
 ### Softmax Optimization
 * [如何实现一个高效的Softmax CUDA kernel？——OneFlow 性能优化分享](https://zhuanlan.zhihu.com/p/341059988)
 * [【CUDA编程】OneFlow Softmax 算子源码解读之WarpSoftmax](https://zhuanlan.zhihu.com/p/646994689)
@@ -136,6 +138,13 @@
 * [CUDA--softmax算子实现及优化](https://zhuanlan.zhihu.com/p/11209931475)
 
 * https://github.com/Tongkaio/CUDA_Kernel_Samples
+
+* [softmax kernel优化(从naive版本到Online Softmax)](https://zhuanlan.zhihu.com/p/1924161955540767460)
+* https://github.com/SzymonOzog/FastSoftmax
+
+#### approximation by grouping
+* [[1609.04309] Efficient softmax approximation for GPUs](https://arxiv.org/abs/1609.04309)
+* [GPU上的高效Softmax近似](https://zhuanlan.zhihu.com/p/335029049)
 
 ## ScatterND
 * http://www.xavierdupre.fr/app/mlprodict/helpsphinx/onnxops/onnx__ScatterND.html
