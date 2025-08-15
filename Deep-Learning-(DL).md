@@ -223,5 +223,9 @@
 ## DCN
 * [论文阅读：DCNv1：Deformable Convolutional Networks](https://zhuanlan.zhihu.com/p/93336768)
 
-# Darknet
+## Darknet
 * [darknet yolo v2 训练自己的数据](http://blog.csdn.net/q6324266/article/details/54375452)
+
+## language
+### DFCNN-CTC
+* [【ASR】基于DFCNN-CTC模型的语音识别系统（二）](https://mp.weixin.qq.com/s/0zen3ItKmDLt5rTUbF37Mg)
