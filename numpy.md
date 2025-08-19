@@ -91,6 +91,18 @@ def round_half_up(x):
         return round_lambda(x)
 ```
 
+# n-dime to 1-dim
+* [From ND to 1D arrays](https://stackoverflow.com/questions/13730468/from-nd-to-1d-arrays)
+
+1. [np.ravel](http://docs.scipy.org/doc/numpy/reference/generated/numpy.ravel.html#numpy-ravel)
+1. [np.ndarray.flatten](http://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.flatten.html)
+1. [np.ndarray.flat](http://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.flat.html#numpy-ndarray-flat)
+1. `reshape`
+
+```
+b = a.reshape(-1)
+```
+
 # `argwhere`
 * [How to use np.arwhere with multiple conditions?](https://stackoverflow.com/questions/54838422/how-to-use-np-arwhere-with-multiple-conditions)
 
