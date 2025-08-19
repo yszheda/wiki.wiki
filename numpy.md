@@ -97,3 +97,13 @@ def round_half_up(x):
 # float16
 * [Decimal to binary Half-Precision IEEE 754 in Python](https://stackoverflow.com/questions/33451800/decimal-to-binary-half-precision-ieee-754-in-python)
 * [Convert 16 bit hex value to FP16 in Python?](https://stackoverflow.com/questions/73480640/convert-16-bit-hex-value-to-fp16-in-python)
+
+# bfloat16
+
+https://github.com/jax-ml/ml_dtypes 
+
+```python
+from ml_dtypes import bfloat16
+import numpy as np
+input = np.fromfile('input0.bin', dtype=bfloat16)
+```
