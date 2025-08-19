@@ -1,7 +1,7 @@
 
 * [How to identify numpy types in python?](https://stackoverflow.com/questions/12569452/how-to-identify-numpy-types-in-python)
 
-```
+```python
 isinstance(y, (np.ndarray, np.generic) )
 ```
 
@@ -11,7 +11,7 @@ isinstance(y, (np.ndarray, np.generic) )
 
 * [Numpy I/O: convert % percentage to float between 0 and 1](https://stackoverflow.com/questions/38585336/numpy-i-o-convert-percentage-to-float-between-0-and-1)
 
-```
+```python
 convertfunc = lambda x: float(x.strip(b"%"))/100
 b = np.genfromtxt(io.BytesIO(data.encode()), names = names, delimiter = ",", converters = {1:convertfunc})
 ```
@@ -62,7 +62,7 @@ np.set_printoptions(suppress=True)
 # save / load
 * [numpy.fromfile](https://numpy.org/doc/stable/reference/generated/numpy.fromfile.html)
 
-```
+```python
 np.save(fname, x)
 np.load(fname + '.npy')
 ```
@@ -80,7 +80,7 @@ np.load(fname + '.npy')
 * [Error "TypeError: type numpy.ndarray doesn't define __round__ method"](https://stackoverflow.com/questions/41319292/error-typeerror-type-numpy-ndarray-doesnt-define-round-method)
 * [Round number to nearest integer](https://stackoverflow.com/questions/31818050/round-number-to-nearest-integer)
 
-```
+```python
 import numpy as np
 
 def round_half_up(x):
@@ -94,14 +94,10 @@ def round_half_up(x):
 # n-dime to 1-dim
 * [From ND to 1D arrays](https://stackoverflow.com/questions/13730468/from-nd-to-1d-arrays)
 
-1. [np.ravel](http://docs.scipy.org/doc/numpy/reference/generated/numpy.ravel.html#numpy-ravel)
-1. [np.ndarray.flatten](http://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.flatten.html)
-1. [np.ndarray.flat](http://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.flat.html#numpy-ndarray-flat)
-1. `reshape`
-
-```
-b = a.reshape(-1)
-```
+1. [np.ravel](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ravel.html): returns view, if possible
+1. [np.reshape(-1)](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.reshape.html): returns view, if possible
+1. [np.flatten](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.flatten.html): returns copy
+1. [np.flat](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.flat.html): returns [numpy.flatiter](https://docs.scipy.org/doc/numpy/reference/generated/numpy.flatiter.html). similar to [iterable](https://docs.python.org/3/glossary.html#term-iterable)
 
 # `argwhere`
 * [How to use np.arwhere with multiple conditions?](https://stackoverflow.com/questions/54838422/how-to-use-np-arwhere-with-multiple-conditions)
