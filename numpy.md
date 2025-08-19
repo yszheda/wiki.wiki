@@ -115,3 +115,10 @@ from ml_dtypes import bfloat16
 import numpy as np
 input = np.fromfile('input0.bin', dtype=bfloat16)
 ```
+
+# torch tensor to numpy array
+* [Pytorch tensor to numpy array](https://stackoverflow.com/questions/49768306/pytorch-tensor-to-numpy-array)
+
+```python
+np_arr = torch_tensor.detach().cpu().numpy()
+```
