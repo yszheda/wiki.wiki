@@ -39,3 +39,11 @@ llvm-as test.ll -o test.bc
 # .bc -> .ll
 llvm-dis test.bc -o test.ll
 ```
+
+# Testing
+## C-Reduce / C-vise
+* https://github.com/csmith-project/creduce
+* https://github.com/marxin/cvise
+
+* [Friday Q&A 2018-06-29: Debugging with C-Reduce](https://www.mikeash.com/pyblog/friday-qa-2018-06-29-debugging-with-c-reduce.html)
+* [使用 C-Reduce 进行调试](https://juejin.cn/post/6844903684757782542)
