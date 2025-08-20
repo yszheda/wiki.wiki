@@ -24,3 +24,6 @@
 * [Comparing Floating Point Numbers, 2012 Edition](https://randomascii.wordpress.com/2012/02/25/comparing-floating-point-numbers-2012-edition/)
 * [Why can't the floating point types compare by using memcmp() function?](https://stackoverflow.com/questions/25808445/why-cant-the-floating-point-types-compare-by-using-memcmp-function)
 * [Is binary equality comparison of floats correct?](https://stackoverflow.com/questions/54020760/is-binary-equality-comparison-of-floats-correct)
+
+# numerical stability / precision
+* [SGEMM-cube：昇腾910A用FP16 Cube单元模拟 FP32 GEMM 实现 22 位尾数精度恢复，77%理论峰值！](https://mp.weixin.qq.com/s?__biz=MjM5NDczOTA4NQ==&mid=2447890912&idx=1&sn=9bd135756aa33bd195fa42099bd6e840&poc_token=HD-JpWijE1ANBb30R9oPq4-UZIvd8wUzYcwhOpfp)
