@@ -124,29 +124,6 @@
 * [How do Intel CPUs that use the ring bus topology decode and handle port I/O operations](https://stackoverflow.com/questions/55042577/how-do-intel-cpus-that-use-the-ring-bus-topology-decode-and-handle-port-i-o-oper)
 * [破茧化蝶，从Ring Bus到Mesh网络，CPU片内总线的进化之路](https://zhuanlan.zhihu.com/p/32216294)
 
-# DDR
-
----
-
-* [What are the data transfer rates for DDR, DDR2, DDR3 and DDR4?](https://www.transcend-info.com/Support/FAQ-292)
-
-## DDR SDRAM
-
-> DDR SDRAM is essentially a 2n prefetch architecture with an interface designed to transfer two data words per clock cycle at the I/O pins. A single read or write access for the DDR SDRAM consists of a single 2n–bit wide data transfer at the internal DRAM array during one clock cycle, and two corresponding n–bit wide data transfers at the I/O pins, each during one-half of the clock cycle. Therefore, the internal data bus is twice as wide as the external interface would indicate.
-
-> Read and write accesses to the DDR SDRAM are burst oriented. Accesses start at a selected location and continue for a programmed number of locations in a programmed sequence. The burst length can be programmed to 2, 4, or 8 locations. Accesses begin with the registration of an _Active_ command, which is then followed by a _Read_ or _Write_ command. The address bits registered with an _Active_ command are used to select the bank and row to be accessed. The address bits registered with a Read or Write command are used to select the bank and the starting column location for the burst access. An _Auto Precharge_ function may be enabled to provide a row precharge that is initiated at the end of the burst access.
-
-> Because of the high data-transition speeds, on a heavily loaded bus the low voltage TTL interface cannot be used for the I/O buffers. For that reason, DDR SDRAM uses an I/O interface called SSTL_2 (_Stub-Series Terminated Logic_).
-
-### Read Operation
-
-> Burst read operations are initiated with a _Read_ command. The starting column and bank addresses are provided with this command. The _Auto Precharge_ operation is either enabled or disabled for that burst access. If _Auto Precharge_ is enabled, the row that is accessed will start precharge at the completion of the burst operation.
-
-![Consecutive burst Read operations for the DDR SDRAM memory](https://user-images.githubusercontent.com/1416342/149086144-f507111f-56e8-45b5-ab1d-0314987056f5.PNG)
-
----
-
-* [深入内存/主存：解剖DRAM存储器](https://zhuanlan.zhihu.com/p/561501585)
 
 # DMA
 
@@ -233,9 +210,31 @@ If the application is providing the buffer it may not be correctly aligned for t
 * [DMA cache coherence management](https://stackoverflow.com/questions/7132284/dma-cache-coherence-management)
 * [What is coherent memory on GPU?](https://stackoverflow.com/questions/36241009/what-is-coherent-memory-on-gpu)
 
+# DDR
 
+---
 
+* [What are the data transfer rates for DDR, DDR2, DDR3 and DDR4?](https://www.transcend-info.com/Support/FAQ-292)
 
+## DDR SDRAM
 
+> DDR SDRAM is essentially a 2n prefetch architecture with an interface designed to transfer two data words per clock cycle at the I/O pins. A single read or write access for the DDR SDRAM consists of a single 2n–bit wide data transfer at the internal DRAM array during one clock cycle, and two corresponding n–bit wide data transfers at the I/O pins, each during one-half of the clock cycle. Therefore, the internal data bus is twice as wide as the external interface would indicate.
+
+> Read and write accesses to the DDR SDRAM are burst oriented. Accesses start at a selected location and continue for a programmed number of locations in a programmed sequence. The burst length can be programmed to 2, 4, or 8 locations. Accesses begin with the registration of an _Active_ command, which is then followed by a _Read_ or _Write_ command. The address bits registered with an _Active_ command are used to select the bank and row to be accessed. The address bits registered with a Read or Write command are used to select the bank and the starting column location for the burst access. An _Auto Precharge_ function may be enabled to provide a row precharge that is initiated at the end of the burst access.
+
+> Because of the high data-transition speeds, on a heavily loaded bus the low voltage TTL interface cannot be used for the I/O buffers. For that reason, DDR SDRAM uses an I/O interface called SSTL_2 (_Stub-Series Terminated Logic_).
+
+### Read Operation
+
+> Burst read operations are initiated with a _Read_ command. The starting column and bank addresses are provided with this command. The _Auto Precharge_ operation is either enabled or disabled for that burst access. If _Auto Precharge_ is enabled, the row that is accessed will start precharge at the completion of the burst operation.
+
+![Consecutive burst Read operations for the DDR SDRAM memory](https://user-images.githubusercontent.com/1416342/149086144-f507111f-56e8-45b5-ab1d-0314987056f5.PNG)
+
+---
+
+* [深入内存/主存：解剖DRAM存储器](https://zhuanlan.zhihu.com/p/561501585)
+
+# HBM
+* [复盘HBM的崛起](https://mp.weixin.qq.com/s?__biz=Mzg2NDgzNTQ4MA==&mid=2247791872&idx=4&sn=8c2384fad37efcf2b4c2437661e56cd3&poc_token=HNOOpmijMaDPYTsgkCkcziCme1tKSqENNR9qEkz5)
 
 
