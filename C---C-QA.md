@@ -646,3 +646,7 @@ void f_impl(int a, float b) {
 
 ## right shift by large constant
 * [Is right shift undefined behavior if the count is larger than the width of the type?](https://stackoverflow.com/questions/18918256/is-right-shift-undefined-behavior-if-the-count-is-larger-than-the-width-of-the-t)
+
+## `float_t` / `double_t` vs `float` / `double`
+* https://en.cppreference.com/w/c/numeric/math/float_t.html
+* [What's the point of float_t and when should it be used?](https://stackoverflow.com/questions/5390011/whats-the-point-of-float-t-and-when-should-it-be-used)
