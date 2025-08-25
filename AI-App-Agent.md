@@ -11,7 +11,7 @@
 * https://github.com/aliyun/wuying-agentbay-sdk
 
 # Agent
-* [COMPUTERRL: SCALING END-TO-END ONLINE REINFORCEMENT LEARNING FOR COMPUTER USE AGENTS](https://arxiv.org/pdf/2508.14040)
+* [COMPUTERRL: Scaling End-to-End Online Reinforcement Learning for Computer Use Agents](https://arxiv.org/pdf/2508.14040)
 
 ## Manus Agent
 
@@ -21,6 +21,9 @@
 
 ## AutoGLM
 
+* [MOBILERL: Advancing Mobile Use Agents with Adaptive Online Reinforcement Learning](https://github.com/Xiao9905/AutoGLM/blob/main/static/papers/mobilerl_0820.pdf)
+
+* [谈谈AutoGLM 2.0以及背后的Agent Infra](https://mp.weixin.qq.com/s?__biz=MzUxNzQ5MTExNw==&mid=2247494710&idx=1&sn=9c73604a826d27c686c2f3999aa69768&poc_token=HOIRrGijcKC5FAdFwROXWZdfhPZA0BuLQTr2jOFg)
 
 # PKB (Personal Knowledge Base)
 
