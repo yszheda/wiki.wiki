@@ -23,6 +23,9 @@
 
 * [MOBILERL: Advancing Mobile Use Agents with Adaptive Online Reinforcement Learning](https://github.com/Xiao9905/AutoGLM/blob/main/static/papers/mobilerl_0820.pdf)
 
+<img width="786" height="368" alt="WXWorkCapture_17561140596173" src="https://github.com/user-attachments/assets/bd06234d-8a70-448d-8b7b-198916baa136" />
+
+
 * [谈谈AutoGLM 2.0以及背后的Agent Infra](https://mp.weixin.qq.com/s?__biz=MzUxNzQ5MTExNw==&mid=2247494710&idx=1&sn=9c73604a826d27c686c2f3999aa69768&poc_token=HOIRrGijcKC5FAdFwROXWZdfhPZA0BuLQTr2jOFg)
 
 # PKB (Personal Knowledge Base)
