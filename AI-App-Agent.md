@@ -1,0 +1,32 @@
+# LLM Integration 
+
+* https://github.com/getasterisk/deepclaude
+* https://github.com/SuYxh/chatgpt-web-sea
+
+# Agent Infra
+* [谈谈Agentic AI对Infra的需求](https://mp.weixin.qq.com/s?__biz=MzUxNzQ5MTExNw==&mid=2247494507&idx=1&sn=60fee61439b902ffc2caa34ecad19a27&scene=21&poc_token=HFcMrGijpZ_SEOufbM9s9Nku0Bo3XK1oiWEIGW2Y)
+* [WAIC-Day3: 谈谈Agent场景及Agent OS基础设施](https://mp.weixin.qq.com/s?__biz=MzUxNzQ5MTExNw==&mid=2247494569&idx=1&sn=2e83e8b095db3197c467b6ee75470360&scene=21&poc_token=HG8MrGijtNfbUNOlmdc0k8QmIkIY5PL7C1TM1YaR)
+
+## AgentBay
+* https://github.com/aliyun/wuying-agentbay-sdk
+
+# Agent
+* [COMPUTERRL: SCALING END-TO-END ONLINE REINFORCEMENT LEARNING FOR COMPUTER USE AGENTS](https://arxiv.org/pdf/2508.14040)
+
+## Manus Agent
+
+* https://github.com/mannaandpoem/OpenManus
+* https://github.com/camel-ai/owl
+* https://github.com/browser-use/browser-use
+
+## AutoGLM
+
+
+# PKB (Personal Knowledge Base)
+
+* [DeepSeek搭建个人AI知识库（三种方案比较）](https://zhuanlan.zhihu.com/p/23078574757)
+* [5 分钟用满血 DeepSeek R1 搭建个人 AI 知识库（含本地部署）](https://zhuanlan.zhihu.com/p/21151376958)
+
+# IDE
+## Cursor
+* https://github.com/geektao1024/learn-cursors-3.0
