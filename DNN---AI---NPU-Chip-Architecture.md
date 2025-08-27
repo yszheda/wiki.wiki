@@ -96,6 +96,8 @@ map are then fed in from the left edge. During this phase, the partial sums for 
 # Sohu (Transformer)
 * https://www.etched.com/announcing-etched
 
+* [Etched 推出Transformer 专用芯片 Sohu](https://zhuanlan.zhihu.com/p/1922225014603772096)
+
 # Furiosa
 * [Tensor Contraction Processor: The first future-proof AI chip architecture](https://furiosa.ai/blog/tensor-contraction-processor-ai-chip-architecture)
 
