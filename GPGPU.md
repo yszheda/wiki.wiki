@@ -314,6 +314,8 @@ Memory Level Parallelism (MLP)
 
 ---
 
+* [GPGPU Arch(二) —— 漫谈 Hopper WarpSpecialization Pingpong/Cooperative 设计](https://zhuanlan.zhihu.com/p/1929932276499722808)
+
 ## Blackwell
 
 * https://images.nvidia.cn/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf
