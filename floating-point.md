@@ -14,6 +14,10 @@
 * https://en.wikipedia.org/wiki/Bfloat16_floating-point_format
 * [What is the difference between FP16 and BF16? Here a good explanation for you](https://medium.com/@furkangozukara/what-is-the-difference-between-fp16-and-bf16-here-a-good-explanation-for-you-d75ac7ec30fa)
 
+# GPU
+* [Hopper架构FP22累加器探究](https://zhuanlan.zhihu.com/p/1920571577222824057)
+* [从Ampere新特性TF32聊GPU浮点运算](https://zhuanlan.zhihu.com/p/339515688)
+
 # shift
 * https://linux.die.net/man/3/ldexpf
 * [Left shift Float type](https://stackoverflow.com/questions/9315539/left-shift-float-type)
