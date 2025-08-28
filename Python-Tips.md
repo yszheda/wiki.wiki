@@ -684,6 +684,13 @@ tree.write('xmltree.xml')
 print(sys._getframe().f_lineno)
 ```
 
+# Web
+## requests
+* https://requests.readthedocs.io/en/latest/user/quickstart/
+* [Python POST request with Nested Dictionary values/args](https://stackoverflow.com/questions/68288779/python-post-request-with-nested-dictionary-values-args)
+* [How to pass a nested params object for post method of requests library in python3?](https://stackoverflow.com/questions/64857388/how-to-pass-a-nested-params-object-for-post-method-of-requests-library-in-python)
+* [How to create nested parameters for the requests library](https://stackoverflow.com/questions/54928056/how-to-create-nested-parameters-for-the-requests-library)
+
 # C / C++
 * [Python实例浅谈之三Python与C/C++相互调用](https://www.cnblogs.com/apexchu/p/5015961.html)
 * https://docs.python.org/2/extending/extending.html
