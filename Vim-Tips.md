@@ -17,7 +17,13 @@
 
 # cursor
 * [Vim: Move cursor to its last position](https://stackoverflow.com/questions/5052079/vim-move-cursor-to-its-last-position)
+
+
 * [Moving to the end of the last word on a line](https://vi.stackexchange.com/questions/21635/moving-to-the-end-of-the-last-word-on-a-line)
+
+> g_          To the last non-blank character of the line and
+>             [count - 1] lines downward |inclusive|.
+
 * http://vim.wikia.com/wiki/Jumping_to_previously_visited_locations
 
 # copy a block
