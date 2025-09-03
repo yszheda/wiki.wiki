@@ -122,7 +122,9 @@ endfunction
 * [Visual selection basics](http://vim.wikia.com/wiki/Search_and_replace_in_a_visual_selection)
 * [Search for visually selected text](http://vim.wikia.com/wiki/Search_for_visually_selected_text)
 * [Search from Visual Select in VIM?](https://stackoverflow.com/questions/16783017/search-from-visual-select-in-vim)
-* [Search for visually selected text](https://vim.fandom.com/wiki/Search_for_visually_selected_text)
+* [Vim - Find pattern on currently line ONLY](https://stackoverflow.com/questions/16572611/vim-find-pattern-on-currently-line-only)
+
+`<Shift> + <V>` then `/\%Vsearch`
 
 # search without escaping
 * [Search without need to escape slash](https://vim.fandom.com/wiki/Search_without_need_to_escape_slash)
