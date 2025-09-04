@@ -24,3 +24,17 @@ git push gerrit HEAD:refs/for/<BRANCH>
 git commit --amend --no-edit
 git push origin HEAD:refs/for/master%ready ==> replace "master" with your branch name.
 ```
+
+# Search by git commit ID
+
+```
+message:<Change-Id>
+```
+
+* [Is it possible to search for commit by Change-Id in Gerrit?](https://stackoverflow.com/questions/30432830/is-it-possible-to-search-for-commit-by-change-id-in-gerrit)
+
+```
+ssh -p 29418 your.gerrit.com gerrit query --format=JSON 8958202
+ssh -p 29418 your.gerrit.com gerrit query --format=JSON change:'8958202'
+ssh -p 29418 your.gerrit.com gerrit query --format=JSON change:'I3054034b91597e54f84f3fa2c4afbcc9f8b60e63'
+```
