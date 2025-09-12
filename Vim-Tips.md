@@ -139,6 +139,9 @@ endfunction
 ```
 * [Vim show newline at the end of file](https://stackoverflow.com/questions/15639511/vim-show-newline-at-the-end-of-file)
 
+# multiple windows
+# `windo`
+* [Automatically applying change commands in multiple windows in Vim](https://stackoverflow.com/questions/20527562/automatically-applying-change-commands-in-multiple-windows-in-vim)
 
 # Trouble shooting
 ## not highlight in visual mode (tmux)
