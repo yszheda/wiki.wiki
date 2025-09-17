@@ -70,6 +70,11 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [详解DeepSeek-R1核心强化学习算法：GRPO](https://zhuanlan.zhihu.com/p/21046265072)
 * [DeepSeek背后的数学：深入解析GRPO](https://mp.weixin.qq.com/s/1dYT5BjgIXyjUmTm8SNtZw)
 
+## Speech to text (STT) Models
+* [We Tested 10 Speech-to-Text Models — Here's What to Know When Choosing STT for Voice Applications](https://www.willowtreeapps.com/craft/10-speech-to-text-models-tested)
+### whisper
+* https://github.com/openai/whisper
+
 # Mixture of Experts (MOE)
 * [[huggingface] 混合专家模型 (MoE) 详解](https://huggingface.co/blog/zh/moe)
 * [混合专家模型 (MoE) 到底是什么？看完这篇，你也能讲明白！](https://mp.weixin.qq.com/s?__biz=MjM5Njc0MjIwMA==&mid=2649830322&idx=1&sn=e6aefca006f2b581750d4f7207dfda22)
