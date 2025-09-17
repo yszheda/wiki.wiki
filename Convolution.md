@@ -58,16 +58,30 @@
 
 
 # Implementation
+
 ## RenderScript
+
 * https://developer.android.com/reference/android/renderscript/ScriptIntrinsicConvolve3x3.html
 * https://developer.android.com/reference/android/renderscript/ScriptIntrinsicConvolve5x5.html
 * https://github.com/mtmd/Mobile_ConvNet
+
 ## OpenCL
+
 * [Optimizing Mobile Deep Learning on ARM GPU with TVM](http://tvmlang.org/2018/01/16/opt-mali-gpu.html)
+
 ## MXNet
+
 * [Operators in MXNet-Convolution](http://blog.csdn.net/qq_20965753/article/details/71641388)
+
 ## Snapdragon Neural Processing Engine
+
 * https://developer.qualcomm.com/software/snapdragon-neural-processing-engine-ai
 * [安装使用Qualcomm® Snapdragon™ Neural Processing Engine (NPE) SDK](http://blog.csdn.net/cgx090902/article/details/78054756)
+
 ## OpenBLAS
+
 * [OpenBLAS矩阵乘法源码结构分析](http://blog.csdn.net/zzk1995/article/details/70991878)
+
+## OpenPPL
+
+* [OpenPPL 中的卷积优化技巧](https://zhuanlan.zhihu.com/p/450310581)
