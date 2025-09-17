@@ -5,6 +5,7 @@
 
 # Blog
 * [冬大少爷的程序世界](https://pure-earth-7284.herokuapp.com/)
+* https://tonghouse.wordpress.com/
 
 
 # Tools
@@ -25,3 +26,13 @@
 * [基于 n8n 的开源自动化：以滴答清单同步 Notion 为例](https://sspai.com/prime/story/automation-n8n)
 
 * [N8N 自动化可编排流程，解放你的双手](https://blog.zhangyingwei.com/posts/2024m8d8h10m40s35/)
+
+## Package Manager
+### Windows
+
+* https://scoop.sh/
+* https://chocolatey.org/
+
+### Mac
+
+* https://brew.sh/
