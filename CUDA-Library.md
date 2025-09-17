@@ -208,8 +208,32 @@ https://github.com/NVIDIA/cutlass
 
 ---
 
+## [reed的专栏 CUDA高性能编程: 高性能计算中CUDA软硬件体系](https://www.zhihu.com/column/c_1696937812497235968)
+
+* [cute 之 Layout](https://zhuanlan.zhihu.com/p/661182311)
+* [cute Layout 的代数和几何解释](https://zhuanlan.zhihu.com/p/662089556)
+* [cute 之 Tensor](https://zhuanlan.zhihu.com/p/663093816)
+
+---
+
+---
+
+## CUTLASS Tutorial from research.colfax-intl Blog
+
+* [Tutorial: Matrix Transpose in CUTLASS](https://research.colfax-intl.com/tutorial-matrix-transpose-in-cutlass/)
+* [CUTLASS Tutorial: Mastering the NVIDIA® Tensor Memory Accelerator (TMA)](https://research.colfax-intl.com/tutorial-hopper-tma/)
 * [CUTLASS Tutorial: Fast Matrix-Multiplication with WGMMA on NVIDIA® Hopper™ GPUs](https://research.colfax-intl.com/cutlass-tutorial-wgmma-hopper/)
 * [CUTLASS Tutorial: Efficient GEMM kernel designs with Pipelining](https://research.colfax-intl.com/cutlass-tutorial-design-of-a-gemm-kernel/)
+* [Epilogue Fusion in CUTLASS with Epilogue Visitor Trees](https://research.colfax-intl.com/epilogue_visitor_tree/)
+* [CUTLASS Tutorial: Persistent Kernels and Stream-K](https://research.colfax-intl.com/cutlass-tutorial-persistent-kernels-and-stream-k/)
+
+* [CUTLASS Tutorial: Writing GEMM Kernels Using Tensor Memory For NVIDIA® Blackwell GPUs](https://research.colfax-intl.com/cutlass-tutorial-writing-gemm-kernels-using-tensor-memory-for-nvidia-blackwell-gpus/)
+* [CUTLASS Tutorial: GEMM with Thread Block Clusters on NVIDIA® Blackwell GPUs](https://research.colfax-intl.com/cutlass-tutorial-gemm-with-thread-block-clusters-on-nvidia-blackwell-gpus/)
+* [CUTLASS Tutorial: Sub-byte GEMM on NVIDIA® Blackwell GPUs](https://research.colfax-intl.com/cutlass-tutorial-sub-byte-gemm-on-nvidia-blackwell-gpus/)
+
+* [CUTLASS 3.x APIs: Orthogonal, Reusable, and Composable Abstractions for GEMM Kernel Design (External)](https://research.colfax-intl.com/cutlass-3-x-apis-orthogonal-reusable-and-composable-abstractions-for-gemm-kernel-design-external/)
+
+---
 
 
 * [Nvidia Cute 实战-WarpSpecialization Gemm](https://zhuanlan.zhihu.com/p/8488333314)
@@ -226,15 +250,7 @@ https://github.com/NVIDIA/cutlass
 * [CuTe Index To Coordinate](https://leimao.github.io/blog/CuTe-Index-To-Coordinate/)
 * [CuTe Inverse Layout](https://leimao.github.io/blog/CuTe-Inverse-Layout/)
 
----
 
-### [reed的专栏 CUDA高性能编程: 高性能计算中CUDA软硬件体系](https://www.zhihu.com/column/c_1696937812497235968)
-
-* [cute 之 Layout](https://zhuanlan.zhihu.com/p/661182311)
-* [cute Layout 的代数和几何解释](https://zhuanlan.zhihu.com/p/662089556)
-* [cute 之 Tensor](https://zhuanlan.zhihu.com/p/663093816)
-
----
 
 * [cute 之 MMA抽象](https://zhuanlan.zhihu.com/p/663092747)
 
