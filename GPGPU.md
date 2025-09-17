@@ -271,6 +271,9 @@ Fermi and the PTX 2.0 ISA implement a unified address space that unifies the thr
 
 ### warp specialization
 
+* https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#spatial-partitioning-also-known-as-warp-specialization
+* [[cutlass doc] Hopper Warp Specialization](https://github.com/NVIDIA/cutlass/blob/main/media/docs/cpp/efficient_gemm.md#hopper-warp-specialization)
+
 * [为什么Hopper架构上warp-specialization比multi-stage要好？](https://www.zhihu.com/question/11261005710)
 
 ---
