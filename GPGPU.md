@@ -269,56 +269,6 @@ Fermi and the PTX 2.0 ISA implement a unified address space that unifies the thr
 
 * [跟着NV Hopper学异构：从GPGPU到DSA](https://zhuanlan.zhihu.com/p/487076260)
 
-### warp specialization
-
-* https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#spatial-partitioning-also-known-as-warp-specialization
-* [[cutlass doc] Hopper Warp Specialization](https://github.com/NVIDIA/cutlass/blob/main/media/docs/cpp/efficient_gemm.md#hopper-warp-specialization)
-
-* [为什么Hopper架构上warp-specialization比multi-stage要好？](https://www.zhihu.com/question/11261005710)
-
----
-
-[sc11] CudaDMA - Optimizing GPU Memory Bandwidth via Warp Specialization
-
-#### 2.3 GPU Performance Challenges
-
-##### 2.3.1 Computational Bottlenecks
-
-* **Many long-latency memory accesses**: If enough long latency memory accesses fill up the memory system’s buffers, then a warp’s instruction stream will stall due to the in-order nature of SMs, preventing independent computational instructions from being issued.
-* **Coarse-grained synchronization**: Using coarse grained barriers implies that all threads within a CTA must always wait for the slowest warp to finish executing before execution on all warps can continue, even when independent work could be executed.
-* **Data Access Patterns**: Accessing data different from the CTA size and dimensionality will require conditional branches which can lead to intra-warp divergence and bank conflicts in accessing shared memory.
-
-##### 2.3.2 Memory System Bottlenecks
-
-Memory Level Parallelism (MLP)
-
-* **Instruction Issue**: If a warp’s instruction stream stalls due to computational resources being over-subscribed then independent memory operations could be prevented from issuing.
-* **Data Access Patterns**: Accessing data sufficiently different from the CTA size and dimensionality can prevent memory operations from coalescing, which would result in serialization. This effect severely decreases the MLP achieved by a GPU.
-
-
-#### 4.2 Fine-Grained Synchronization
-
-* We use the PTX instruction `bar.arrive`, which allows a thread to signal its arrival at a named barrier without blocking the thread’s execution.
-* For blocking operations we use the PTX instruction `bar.sync` to block on a named barrier.
-
-![WXWorkCapture_17436708054783](https://github.com/user-attachments/assets/0ebd9762-e436-4e43-a822-1e50bb9a3d0f)
-
-#### 4.3 Buffering Techniques
-
-* **single buffering**:
-* * Pros: allow the hardware to overlap the compute threads of one CTA with the DMA warps of another.
-* * Cons: at any point in time only the DMA threads or the compute threads are active.
-* **double buffering**:
-* * Pros: The compute threads will always be busy computing on one of the two buffers. Additionally at least one set of DMA warps will be issuing memory operations at all times ensuring better MLP.
-* * Cons: Double buffering does incur a cost by having many DMA warps.If an application is limited by registers, then double buffering will waste these resources as some DMA warps will be inactive at all points in time.
-* **manual double buffering**:
-
-![WXWorkCapture_17436710145890](https://github.com/user-attachments/assets/c735c7ba-1c4f-409f-9056-11e26ec76ebb)
-
----
-
-* [GPGPU Arch(二) —— 漫谈 Hopper WarpSpecialization Pingpong/Cooperative 设计](https://zhuanlan.zhihu.com/p/1929932276499722808)
-
 ## Blackwell
 
 * https://images.nvidia.cn/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf
