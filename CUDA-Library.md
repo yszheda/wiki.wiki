@@ -220,7 +220,15 @@ https://github.com/NVIDIA/cutlass
 
 ---
 
-## [reed的专栏 CUDA高性能编程: 高性能计算中CUDA软硬件体系](https://www.zhihu.com/column/c_1696937812497235968)
+* [CUDA Tensor Layouts for Convolution](https://leimao.github.io/blog/CUDA-Convolution-Tensor-Layouts/)
+
+* [CuTe Layout Algebra](https://leimao.github.io/article/CuTe-Layout-Algebra/)
+* [CuTe Index To Coordinate](https://leimao.github.io/blog/CuTe-Index-To-Coordinate/)
+* [CuTe Inverse Layout](https://leimao.github.io/blog/CuTe-Inverse-Layout/)
+
+---
+
+### [reed的专栏 CUDA高性能编程: 高性能计算中CUDA软硬件体系](https://www.zhihu.com/column/c_1696937812497235968)
 
 * [cute 之 Layout](https://zhuanlan.zhihu.com/p/661182311)
 * [cute Layout 的代数和几何解释](https://zhuanlan.zhihu.com/p/662089556)
@@ -237,12 +245,18 @@ https://github.com/NVIDIA/cutlass
 ---
 
 * [CUTLASS CuTe GEMM细节分析（一）——ldmatrix的选择](https://zhuanlan.zhihu.com/p/702818267)
-* [cutlass swizzle机制解析（一）](https://zhuanlan.zhihu.com/p/710337546)
+
 
 * [CUTLASS CuTe GEMM细节分析（二）——TiledCopy与cp.async](https://zhuanlan.zhihu.com/p/703560147)
 
 
 * [cutlass GEMM 流水线——single-stage、pipelined、multi-stage](https://zhuanlan.zhihu.com/p/712451053)
+
+## Swizzle
+
+* [cutlass swizzle机制解析（一）](https://zhuanlan.zhihu.com/p/710337546)
+
+* [CUDA Shared Memory Swizzling](https://leimao.github.io/blog/CUDA-Shared-Memory-Swizzling/)
 
 
 # NVTX
