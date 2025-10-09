@@ -1,3 +1,5 @@
+* [Memory access is O(N^[1/3])](https://vitalik.eth.limo/general/2025/10/05/memory13.html)
+
 # Flame Graph
 * [Memory Leak (and Growth) Flame Graphs](http://www.brendangregg.com/FlameGraphs/memoryflamegraphs.html)
 ## `brk()` syscall
