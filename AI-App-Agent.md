@@ -30,6 +30,9 @@
 
 # Code Agents
 
+* [Embracing the parallel coding agent lifestyle](https://simonwillison.net/2025/Oct/5/parallel-coding-agents/)
+* [The 7 Prompting Habits of Highly Effective Engineers](https://sketch.dev/blog/seven-prompting-habits)
+
 * https://github.com/built-by-as/FleetCode
 
 ## Codex
