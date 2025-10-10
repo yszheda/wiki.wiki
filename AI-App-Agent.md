@@ -45,7 +45,7 @@
 * [DeepSeek搭建个人AI知识库（三种方案比较）](https://zhuanlan.zhihu.com/p/23078574757)
 * [5 分钟用满血 DeepSeek R1 搭建个人 AI 知识库（含本地部署）](https://zhuanlan.zhihu.com/p/21151376958)
 
-* https://github.com/Slydite/lore-engine
+* [lore-engine: Multimodal AI pipeline that transforms educational content—PDFs, videos, handwritten notes, and transcripts—into comprehensive, searchable markdown notes. Turn 10 hours of lectures into 2 hours of focused reading.](https://github.com/Slydite/lore-engine)
 
 # IDE
 ## Cursor
