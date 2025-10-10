@@ -42,6 +42,13 @@
 * https://github.com/openai/codex
 * https://developers.openai.com/codex/cli/
 
+## Claude
+
+* [Claude Code: An analysis](https://southbridge-research.notion.site/claude-code-an-agentic-cleanroom-analysis)
+
+## Gemini
+
+
 # PKB (Personal Knowledge Base)
 
 * [DeepSeek搭建个人AI知识库（三种方案比较）](https://zhuanlan.zhihu.com/p/23078574757)
