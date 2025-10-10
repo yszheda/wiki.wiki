@@ -28,6 +28,15 @@
 
 * [谈谈AutoGLM 2.0以及背后的Agent Infra](https://mp.weixin.qq.com/s?__biz=MzUxNzQ5MTExNw==&mid=2247494710&idx=1&sn=9c73604a826d27c686c2f3999aa69768&poc_token=HOIRrGijcKC5FAdFwROXWZdfhPZA0BuLQTr2jOFg)
 
+# Code Agents
+
+* https://github.com/built-by-as/FleetCode
+
+## Codex
+
+* https://github.com/openai/codex
+* https://developers.openai.com/codex/cli/
+
 # PKB (Personal Knowledge Base)
 
 * [DeepSeek搭建个人AI知识库（三种方案比较）](https://zhuanlan.zhihu.com/p/23078574757)
