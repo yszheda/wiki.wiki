@@ -88,6 +88,54 @@ int io_uring_register(unsigned int fd, unsigned int opcode,
 
 ---
 
+---
+
+### [From epoll to io_uring’s Multishot Receives — Why 2025 Is the Year We Finally Kill the Event Loop](https://codemia.io/blog/path/From-epoll-to-iourings-Multishot-Receives--Why-2025-Is-the-Year-We-Finally-Kill-the-Event-Loop)
+
+#### A Brief History of Linux Async I/O: From select() to io_uring
+##### The Era of `select()` and `poll()`: Early Event Loops
+
+O(n) complexity
+
+##### `epoll`: Solving the c10k Problem with O(1) Scalability
+
+* `epoll`’s wait cost depends mainly on the number of **active** events, not the total number of watched descriptors.
+* `epoll` provides flexibility with **edge-triggered** vs **level-triggered** modes and one-shot notifications.
+* `epoll` essentially embodies the classic reactor pattern.
+* `epoll` still involves syscall overhead for each event notification and subsequent I/O operation (you typically get an epoll event, then must call read()/write()), and it doesn’t natively handle disk I/O or other non-socket sources (those often still needed separate threads or Linux AIO).
+
+##### Linux AIO (posix AIO)
+
+It only worked for direct-access file I/O (O_DIRECT) and had no support for regular buffered I/O or sockets.
+
+#### io_uring: A Modern Async I/O Framework
+
+`io_uring` provides a pair of ring buffers – a Submission Queue (SQ) and Completion Queue (CQ) – shared between user-space and kernel.
+
+* By using shared memory rings, it avoids unnecessary copy and kernel-user transitions for each event.
+* `io_uring` improves performance by enabling **fewer syscalls, better batching, zero-copy buffers, and kernel-side polling**.
+
+#### io_uring’s Multishot Receives: How They Work and Why They’re a Game Changer
+
+##### Multishot Accept
+
+`io_uring_prep_multishot_accept()`
+
+##### Multishot Receive
+
+`io_uring_prep_recv_multishot()`
+
+#### Why 2025 Signals the End of the Traditional Event Loop
+
+
+---
+
+---
+
+### [Zero-Copy I/O: From sendfile to io_uring – Evolution and Impact on Latency in Distributed Logs](https://codemia.io/blog/path/Zero-Copy-IO-From-sendfile-to-iouring--Evolution-and-Impact-on-Latency-in-Distributed-Logs)
+
+---
+
 # System call
 ## `exec`
 * [Please explain exec() function and its family](https://stackoverflow.com/questions/4204915/please-explain-exec-function-and-its-family)
@@ -104,6 +152,7 @@ int io_uring_register(unsigned int fd, unsigned int opcode,
 * http://man7.org/linux/man-pages/man2/mmap2.2.html
 * [Linux mmap内存映射](http://blog.csdn.net/kickxxx/article/details/8754738)
 
+* [The Death of the Page Cache? From mmap() to NVMe-ZNS and User-Space File Systems](https://codemia.io/blog/path/The-Death-of-the-Page-Cache-From-mmap-to-NVMe-ZNS-and-User-Space-File-Systems)
 
 ## `madvise`
 * https://linux.die.net/man/2/madvise
