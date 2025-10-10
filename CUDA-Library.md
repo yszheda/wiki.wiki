@@ -329,6 +329,11 @@ Memory Level Parallelism (MLP)
 * [GPGPU Arch(二) —— 漫谈 Hopper WarpSpecialization Pingpong/Cooperative 设计](https://zhuanlan.zhihu.com/p/1929932276499722808)
 
 
+## CuTe DSL
+
+* [如何评价 CUTLASS 4.0 和 Python 版 CuTe DSL？](https://www.zhihu.com/question/1906035334489276939)
+* [模型工程分享-搜广推场景下CuTe DSL Dense部分算子性能优化实践](https://zhuanlan.zhihu.com/p/1958539414352422756)
+
 # NVTX
 * [CUDA Pro Tip: Generate Custom Application Profile Timelines with NVTX](https://devblogs.nvidia.com/cuda-pro-tip-generate-custom-application-profile-timelines-nvtx/)
 * [CUDA Pro Tip: Profiling MPI Applications](https://devblogs.nvidia.com/cuda-pro-tip-profiling-mpi-applications/)
