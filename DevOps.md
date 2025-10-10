@@ -36,3 +36,10 @@
 ### Mac
 
 * https://brew.sh/
+
+## Shell
+### Windows
+#### WSL
+
+* [How to install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
+* [Windows subsystem for Linux2 (WSL2) 入坑指南](https://zhuanlan.zhihu.com/p/635275651)
