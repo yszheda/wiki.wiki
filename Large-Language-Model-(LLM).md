@@ -1,3 +1,5 @@
+* [A History of Large Language Models](https://gregorygundersen.com/blog/2025/10/01/large-language-models/)
+
 # Courses
 * https://github.com/peremartra/Large-Language-Model-Notebooks-Course
 * https://github.com/Lordog/dive-into-llms
