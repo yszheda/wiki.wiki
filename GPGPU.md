@@ -49,7 +49,15 @@
 ## Warp Scheduler
 
 * [关于gpu的warp调度问题？](https://www.zhihu.com/question/59257158)
+* [CUDA 如何调度 kernel 到指定的 SM？](https://www.zhihu.com/question/652642080)
 * [Hardware scheduler](https://devtalk.nvidia.com/default/topic/1025994/cuda-programming-and-performance/hardware-scheduler/)
+
+### Hardware Compute Partitioning on NVIDIA GPUs
+* [libsmctrl: Quick & Easy Hardware Compute Partitioning on NVIDIA GPUs](http://rtsrv.cs.unc.edu/cgit/cgit.cgi/libsmctrl.git/about/#libsmctrl-quick-easy-hardware-compute-partitioning-on-nvidia-gpus)
+
+## Green Context
+* https://docs.nvidia.com/cuda/cuda-driver-api/group__CUDA__GREEN__CONTEXTS.html
+* [简单了解下CUDA Green Context](https://zhuanlan.zhihu.com/p/1928880421606753954)
 
 ## PTX Cache Operators
 
