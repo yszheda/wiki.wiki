@@ -1,3 +1,8 @@
+# Courses
+* https://www.handbook.unsw.edu.au/undergraduate/courses/2024/COMP9319
+* https://github.com/gakkistyle/comp9319
+
+
 # Lossless
 ## Burrows–Wheeler transform (BWT)
 * https://en.wikipedia.org/wiki/Burrows%E2%80%93Wheeler_transform
