@@ -57,6 +57,8 @@
 ### LLM
 
 * https://lilianweng.github.io/posts/
+* https://lmsys.org/blog/
+* https://huggingface.co/blog/zh
 
 ## zh
 * http://nginx.taohui.org.cn
