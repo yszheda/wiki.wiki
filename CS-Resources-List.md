@@ -1,4 +1,4 @@
-* [sciencedirect.com Topics in Computer Science](https://www.sciencedirect.com/topics/computer-science/)
+
 
 ---
 
@@ -35,7 +35,31 @@
 
 * https://alastairreid.github.io/RelatedWork/notes/
 
+# Academy Search
+
+* [sciencedirect.com Topics in Computer Science](https://www.sciencedirect.com/topics/computer-science/)
+* https://www.alphaxiv.org/assistant
+* https://pasa-agent.ai/
+
 # Blogs
+
+## en
+
+* https://www.rfleury.com/
+* https://www.brendangregg.com/blog/index.html
+
+### cpp
+
+* https://cpptalk.wordpress.com/
+* https://www.fluentcpp.com/
+* https://bartoszmilewski.com/category/c/
+
+### LLM
+
+* https://lilianweng.github.io/posts/
+
+## zh
 * http://nginx.taohui.org.cn
 * https://tech.meituan.com/
 * https://blog.codingnow.com/
+* https://www.ruanyifeng.com/blog/archives.html
