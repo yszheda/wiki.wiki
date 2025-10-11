@@ -3,6 +3,9 @@
 * https://www.paulinternet.nl/?page=bicubic
 * http://fourier.eng.hmc.edu/e176/lectures/ch7/node6.html
 
+## Lánczos Interpolation
+
+* [Lánczos interpolation explained](https://mazzo.li/posts/lanczos.html)
 
 ---
 
