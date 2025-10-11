@@ -229,7 +229,7 @@ str(sig)
 * http://www.wklken.me/posts/2012/09/02/python-email-smtplib.html
 * http://stackoverflow.com/questions/6239304/how-do-i-set-up-a-localhost-in-python
 
-# pprint#
+# pprint
 * https://docs.python.org/2/library/pprint.html
 
 # exception #
@@ -487,6 +487,9 @@ tree.write('xmltree.xml')
 * [How to save an etree xml object? saving loading lxml etree objects issue](https://stackoverflow.com/questions/10581444/how-to-save-an-etree-xml-object-saving-loading-lxml-etree-objects-issue)
 
 
+# pandas
+
+* [A pandas cookbook](https://jvns.ca/blog/2013/12/22/cooking-with-pandas/)
 
 
 # pep8 #
