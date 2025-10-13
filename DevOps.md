@@ -41,6 +41,12 @@
 ### Windows
 #### WSL
 
+* https://learn.microsoft.com/en-us/windows/wsl/install
+* https://learn.microsoft.com/en-us/windows/wsl/basic-commands
+
+* [Alpine Linux in WSL](https://dev.to/dendihandian/alpine-linux-in-wsl-1c54)
+* [Install Alpine Linux on WSL and connect it to Docker Desktop](https://gist.github.com/mac641/07a53ba45f0b30af046d6f9ed94a1ace)
+
 ## tiling window manager
 ### Windows
 
@@ -56,3 +62,9 @@
 
 * [How to install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
 * [Windows subsystem for Linux2 (WSL2) 入坑指南](https://zhuanlan.zhihu.com/p/635275651)
+
+## terminal multiplexer
+### Windows
+
+* [Windows 10 - Using Git Bash With TMUX](https://gist.github.com/DeanPDX/acff533cff0cfbda2761d1e62e8cb1a7)
+* [Install Tmux on Git for Windows](https://dev.to/timothydjones/install-tmux-on-git-for-windows-1cf2)
