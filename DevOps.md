@@ -48,6 +48,7 @@
 
 * https://github.com/LGUG2Z/komorebi
 * https://github.com/FancyWM/fancywm
+* https://github.com/glzr-io/glazewm
 
 ### Mac
 
