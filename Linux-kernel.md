@@ -136,6 +136,14 @@ It only worked for direct-access file I/O (O_DIRECT) and had no support for regu
 
 ---
 
+## `epoll`
+
+* [epoll详解](http://blog.chinaunix.net/uid-20937170-id-4206879.html)
+* [Why is epoll faster than select?](https://stackoverflow.com/questions/17355593/why-is-epoll-faster-than-select/17355702#17355702)
+* [What's the difference between epoll, poll, threadpool?](https://stackoverflow.com/questions/4093185/whats-the-difference-between-epoll-poll-threadpool)
+
+* [I/O Multiplexing (select vs. poll vs. epoll/kqueue)](https://nima101.github.io/io_multiplexing)
+
 # System call
 ## `exec`
 * [Please explain exec() function and its family](https://stackoverflow.com/questions/4204915/please-explain-exec-function-and-its-family)
@@ -168,10 +176,6 @@ It only worked for direct-access file I/O (O_DIRECT) and had no support for regu
 * [sem_wait not unblocking with EINTR](https://stackoverflow.com/questions/33853901/sem-wait-not-unblocking-with-eintr)
 * [High system CPU usage when contending futex](https://stackoverflow.com/questions/13293452/high-system-cpu-usage-when-contending-futex)
 
-## `epoll`
-* [epoll详解](http://blog.chinaunix.net/uid-20937170-id-4206879.html)
-* [Why is epoll faster than select?](https://stackoverflow.com/questions/17355593/why-is-epoll-faster-than-select/17355702#17355702)
-* [What's the difference between epoll, poll, threadpool?](https://stackoverflow.com/questions/4093185/whats-the-difference-between-epoll-poll-threadpool)
 
 ## `sched_yield`
 * https://linux.die.net/man/2/sched_yield
