@@ -8,9 +8,18 @@
 
 * [Reverse Engineering keyboard firmware with Ghidra - Part 1](https://blog.usedbytes.com/2020/03/reverse-engineering-keyboard-firmware-with-ghidra-part-1/)
 
+# EdgeAI
+* https://github.com/microsoft/edgeai-for-beginners/
+
 # SBC
 
 * [Using a Laptop as an HDMI Monitor for an SBC](https://danielmangum.com/posts/laptop-hdmi-monitor-sbc/)
 
 # TV
 * [Ask HN: What's the best hackable smart TV?](https://news.ycombinator.com/item?id=45490740)
+
+# Smart Watch
+* https://www.espruino.com/Bangle.js2
+
+# 3D Printer
+* https://www.prusa3d.com/
