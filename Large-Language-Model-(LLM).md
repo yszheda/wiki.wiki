@@ -153,3 +153,6 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 * [模型并行的变种](https://zhuanlan.zhihu.com/p/428117575)
 
+# Representation Engineering
+* [Representation Engineering: A Top-Down Approach to AI Transparency](https://arxiv.org/abs/2310.01405)
+* [Representation Engineering Mistral-7B an Acid Trip](https://vgel.me/posts/representation-engineering/)
