@@ -41,5 +41,17 @@
 ### Windows
 #### WSL
 
+## tiling window manager
+### Windows
+
+* [Windows下的平铺窗口管理器 Tiling Windows Manager 推荐](https://zhuanlan.zhihu.com/p/707075770)
+
+* https://github.com/LGUG2Z/komorebi
+* https://github.com/FancyWM/fancywm
+
+### Mac
+
+* https://github.com/acsandmann/rift
+
 * [How to install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
 * [Windows subsystem for Linux2 (WSL2) 入坑指南](https://zhuanlan.zhihu.com/p/635275651)
