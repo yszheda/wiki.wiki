@@ -25,8 +25,7 @@
 * * ***[[gcc ld]]***
 * * ***[[gdb]]***
 * * ***[[ssh]]***
-* * ***[[git tips]]***
-* * ***[[svn tips]]***
+
 * * ***[[Linux Network Tips]]***
 * * ***[[Linux Network Tools]]***
 * * ***[[Matlab Octave]]***
@@ -34,6 +33,10 @@
 * * ***[[Visual Studio]]***
 * * ***[[SystemTap]]***
 * * ***[[Doxygen]]***
+
+* * ***[[Version Control]]***
+* * * ***[[git tips]]***
+* * * ***[[svn tips]]***
 
 * ***[[DevOps]]***
 * * ***[[Linux DevOps]]***
