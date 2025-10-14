@@ -231,9 +231,9 @@ export PATH=`echo $PATH | sed 's/:/\n/g' | grep -v ros | paste -sd ":" -`
 ```
 
 
-## regex ##
+## regex
 * http://stackoverflow.com/questions/19737675/shell-script-how-to-extract-string-using-regular-expressions
-## substr ##
+### substr
 * http://unix.stackexchange.com/questions/114754/extract-only-the-substring-after-double-quotes-grep
 * http://stackoverflow.com/questions/16675179/how-to-use-sed-to-extract-substring
 * http://stackoverflow.com/questions/15365871/code-for-parsing-a-key-value-in-in-file-from-shell-script
@@ -249,7 +249,7 @@ $ short="${long:0:2}" ; echo "${short}"
 US
 ```
 
-## PCRE
+### PCRE
 * [古代简明魔法：bash](https://mp.weixin.qq.com/s/iveQMgSXJPytyqKo6_FGoQ)
 
 ```bash
@@ -267,6 +267,10 @@ echo 'time="2020-07-24 14:38:16" level=info msg="Networks: map[live:10.142.128.1
 * `(?!pattern)`: negative lookahead
 * `(?<=)`: positive lookbehind
 * `(?!=)`: negative lookbehind
+
+### PCRE2
+
+* https://github.com/PCRE2Project/pcre2
 
 ## occurrences ##
 * http://stackoverflow.com/questions/16679369/count-occurrences-of-char-in-string-using-bash
