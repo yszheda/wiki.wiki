@@ -16,8 +16,13 @@
 # DeepBach
 * [DeepBach: a Steerable Model for Bach Chorales Generation](https://arxiv.org/abs/1612.01010)
 
-# Live Coding Music
+# Live Coding Music / Audio Programming
 
 * https://tidalcycles.org/
 * https://strudel.cc/
 * https://flok.cc/
+* https://supercollider.github.io/
+* https://glicol.org/
+* https://beepbox.co/
+* https://algorave.com/
+* https://github.com/toplap/awesome-livecoding
