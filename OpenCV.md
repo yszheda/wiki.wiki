@@ -172,7 +172,7 @@ typedef struct CVTimer CVTimer;
 
 
 # XML / YAML
-* [File Input and Output using XML and YAML files](http://docs.opencv.org/2.4/doc/tutorials/core/file_input_output_with_xml_yml/file_input_output_with_xml_yml.html)
+
 * https://github.com/opencv/opencv/blob/master/samples/cpp/filestorage.cpp
 * [File Input and Output using XML and YAML files](http://docs.opencv.org/3.0-rc1/dd/d74/tutorial_file_input_output_with_xml_yml.html)
 
