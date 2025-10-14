@@ -39,3 +39,41 @@ While the use of calling conventions ensures a certain level of safety, they als
 
 # JIT
 * https://github.com/herumi/xbyak
+
+---
+
+* [Look ma, I wrote a new JIT compiler for PostgreSQL](https://www.pinaraf.info/2024/03/look-ma-i-wrote-a-new-jit-compiler-for-postgresql/)
+* [JIT: so you want to be faster than an interpreter on modern CPUs…](https://www.pinaraf.info/2025/10/jit-so-you-want-to-be-faster-than-an-interpreter-on-modern-cpus/)
+
+```
+// Most interpreters will operate on an intermediate representation, using opcodes instead of directly executing from an AST or similar.
+step = steps[0]
+while 1:
+  switch step.opcode:
+    case A:
+      // code for opcode A
+    case B:
+      // code for opcode B
+    case C:
+      // code for opcode C
+    ...
+  step++
+```
+
+```
+// “computed gotos” technique
+step = steps[0]
+goto step->label;
+OPCODE_A:
+  // code for opcode A
+  step++; goto step->label;
+OPCODE_B:
+  // code for opcode B
+  step++; goto step->label;
+OPCODE_C:
+  // code for opcode C
+  step++; goto step->label;
+...
+```
+
+---
