@@ -78,8 +78,6 @@ grep -C 3 foo README.txt
 * [recursive grep: exclude specific directories](https://superuser.com/questions/66715/recursive-grep-exclude-specific-directories)
 * [How can I exclude directories from grep -R?](https://stackoverflow.com/questions/6565471/how-can-i-exclude-directories-from-grep-r)
 
-# `ag`
-* [Help installing ag on a machine without sudo access #341](https://github.com/ggreer/the_silver_searcher/issues/341)
 
 # array #
 * http://www.thegeekstuff.com/2010/06/bash-array-tutorial/
