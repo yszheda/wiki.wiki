@@ -1,3 +1,5 @@
+* [Modern Linux Tools](https://ikrima.dev/dev-notes/linux/linux-modern-tools/)
+
 # Hardware
 * [Linux 查看系统硬件信息(实例详解)](http://www.cnblogs.com/ggjucheng/archive/2013/01/14/2859613.html)
 
