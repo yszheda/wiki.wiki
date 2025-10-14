@@ -400,18 +400,76 @@ PROMPT_COMMAND="${PROMPT_COMMAND:+$PROMPT_COMMAND$'\n'}history -a; history -c; h
 ## Remove duplicate
 * [How can I remove duplicates in my .bash_history, preserving order?](https://unix.stackexchange.com/questions/48713/how-can-i-remove-duplicates-in-my-bash-history-preserving-order)
 
+# environment variables
 
-# LANG, LC_CTYPE, LC_ALL
+---
+
+## [Environment variables are a legacy mess: Let's dive deep into them](https://allvpv.org/haotic-journey-through-envvars/)
+
+### Where do they come from?
+ 
+```c
+SYSCALL_DEFINE3(execve,
+		const char __user *, filename,
+		const char __user *const __user *, argv,
+		const char __user *const __user *, envp)
+```
+
+### Where do they go?
+
+After launching the new program, the kernel dumps the variables on the stack as a sequence of null-terminated strings which contain the envvar definitions.
+
+#### Bash
+
+stores the variables in a stack of hashmaps
+
+```bash
+function locallyScoped() {
+    local PATH="$PATH:/opt/secret/bin"
+    export PATH
+    env           # <- sees the PATH with /opt/scecret/bin
+}
+
+
+locallyScoped
+env               # <- sees the PATH without modification
+```
+
+#### The default C library on Linux: `glibc`
+
+glibc exposes a dynamic environ array, managed via `putenv` and `getenv` library functions.
+
+#### Python
+
+> Note that the propagation is one-directional: modifying `os.environ` will call `os.putenv`, but not the other way around. Call `os.putenv`, and `os.environ` won’t be updated.
+
+### Liberal format
+
+
+### Quirks
+
+[Bash keeps invalid entries (e.g. containing whitespaces) in a special hashmap called](https://github.com/bminor/bash/blob/a8a1c2fac029404d3f42cd39f5a20f24b6e4fe4b/variables.c#L126) `invalid_env` and still passes them to child processes.
+
+### The standard format
+
+---
+
+## LANG, LC_CTYPE, LC_ALL
+
 * [Explain the effects of export LANG, LC_CTYPE, LC_ALL](https://stackoverflow.com/questions/30479607/explain-the-effects-of-export-lang-lc-ctype-lc-all)
-## Terminal language
+
+### Terminal language
+
 ```
 export LC_ALL=C
 ```
+
 * [Switch command output language from native language to english](https://askubuntu.com/questions/264283/switch-command-output-language-from-native-language-to-english)
 * [让ubuntu 终端显示英文提示，而桌面环境显示中文的方法](http://blog.sina.com.cn/s/blog_5f66526e0100xzpv.html)
 * [How to change language only for terminal](https://askubuntu.com/questions/673741/how-to-change-language-only-for-terminal)
 
-# `$PATH`
+## `$PATH`
+
 * [Duplicate entries in $PATH a problem?](https://unix.stackexchange.com/questions/14895/duplicate-entries-in-path-a-problem)
 * [$PATH is filled with duplicates](https://superuser.com/questions/449636/path-is-filled-with-duplicates)
 * [Why do I get duplicated entries in my $PATH?](https://superuser.com/questions/135730/why-do-i-get-duplicated-entries-in-my-path)
