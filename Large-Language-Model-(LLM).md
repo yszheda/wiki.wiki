@@ -1,4 +1,13 @@
-* [A History of Large Language Models](https://gregorygundersen.com/blog/2025/10/01/large-language-models/)
+---
+
+# [A History of Large Language Models](https://gregorygundersen.com/blog/2025/10/01/large-language-models/)
+
+## Shallow log-linear models
+
+* hierarchical softmax
+* negative sampling
+
+---
 
 # Courses
 * https://github.com/peremartra/Large-Language-Model-Notebooks-Course
