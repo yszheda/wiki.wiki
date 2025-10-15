@@ -320,11 +320,16 @@ $ git bisect [start | bad | good]
 
 8. `rm -rf path_to_submodule`.
 
-* https://stackoverflow.com/questions/1260748/how-do-i-remove-a-submodule\
+* https://stackoverflow.com/questions/1260748/how-do-i-remove-a-submodule
 
 == filter-branch ==
 
 * https://stackoverflow.com/questions/307828/completely-remove-file-from-all-git-repository-commit-history
+
+== date ==
+
+* [https://stackoverflow.com/questions/11856983/why-is-git-authordate-different-from-commitdate Why is git AuthorDate different from CommitDate?]
+* [https://www.codependentcodr.com/git-tip-of-the-day-committer-vs-author.html Git Tip of the Day - Committer vs Author]
 
 == Useful Tips ==
 
@@ -388,6 +393,12 @@ $ git rm $(git ls-files --deleted)
 $ git commit --amend --date=<new date>
 # e.g.
 $ git commit --amend --date="$(date -R)"
+```
+
+* Use committer date as author date
+
+```
+git rebase --committer-date-is-author-date
 ```
 
 * Fix corrupt git index:
