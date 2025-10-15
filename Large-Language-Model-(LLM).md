@@ -10,6 +10,10 @@ https://kipp.ly/transformer-taxonomy/
 
 https://kipp.ly/transformer-inference-arithmetic/
 
+## Autoregressive Model
+
+* [Autoregressive Model](https://gregorygundersen.com/blog/2022/01/06/autoregressive-model/)
+
 ## Transformer
 * [Transformer: A Novel Neural Network Architecture for Language Understanding](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html)
 * [The Illustrated Transformer](http://jalammar.github.io/illustrated-transformer/)
