@@ -23,3 +23,6 @@
 
 # 3D Printer
 * https://www.prusa3d.com/
+
+# Vacuum Robot
+* https://github.com/codetiger/VacuumRobot
