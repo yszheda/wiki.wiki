@@ -538,6 +538,10 @@ git rev-list --ancestry-path 7b4a07a..ecf5891
 * https://gist.github.com/abravalheri/34aeb7b18d61392251a2
 * https://github.com/kazupon/git-commit-message-convention
 
+=== zdiff3 ===
+
+* [https://stackoverflow.com/questions/27417656/should-diff3-be-default-conflictstyle-on-git Should diff3 be default conflictstyle on git?]
+
 == Signing ==
 * https://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work
 * [https://riseup.net/en/security/message-security/openpgp/gpg-keys Managing OpenPGP Keys]
