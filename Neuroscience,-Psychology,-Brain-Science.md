@@ -1,2 +1,0 @@
-# News
-* [The Brain Navigates New Spaces by ‘Flickering’ Between Reality and Old Mental Maps](https://medicine.yale.edu/news-article/brain-navigates-new-spaces-by-flickering-between-reality-and-old-mental-maps/)
