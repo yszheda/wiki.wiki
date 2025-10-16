@@ -7,6 +7,22 @@
 * hierarchical softmax
 * negative sampling
 
+<img width="8408" height="3018" alt="image" src="https://github.com/user-attachments/assets/1f2fe9d8-5670-4fb6-a9e0-f4ae429e5cb9" />
+
+
+## Emergent linguistic regularities
+
+## Long-range dependencies
+
+* Problem: modeling long-range dependencies without an explicit context window
+* Solution: sequence-to-sequence models / sequence transduction models / transduction models / transducers
+
+* RNNs do not limit the size of the input context window
+
+## Adaptive context
+
+
+
 ---
 
 # Courses
