@@ -217,3 +217,4 @@ else
 
 # Branch Prediction
 * https://danluu.com/branch-prediction/
+* [Beating the L1 cache with value speculation](https://mazzo.li/posts/value-speculation.html)
