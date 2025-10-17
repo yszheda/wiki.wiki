@@ -2,7 +2,8 @@
 
 ---
 
-* [The Brain Navigates New Spaces by ‘Flickering’ Between Reality and Old Mental Maps](https://medicine.yale.edu/news-article/brain-navigates-new-spaces-by-flickering-between-reality-and-old-mental-maps/)
+[The Brain Navigates New Spaces by ‘Flickering’ Between Reality and Old Mental Maps](https://medicine.yale.edu/news-article/brain-navigates-new-spaces-by-flickering-between-reality-and-old-mental-maps/)
+
 * https://news.ycombinator.com/item?id=45512538
 * https://kemendo.com/Deja-Vu-Experiment.html
 * https://kemendo.com/ThreeLoops.html
@@ -14,5 +15,11 @@ Reading List:
 * Donald Hoffman's Interface theory of perception
 * “We refute (based on empirical evidence) claims that humans use linguistic representations to think.” Ev Fedorenko Language Lab MIT 2024
 * Steven Byrne's blog: https://sjbyrnes.com/
+
+---
+
+---
+
+[Lead Limited Brain and Language Development in Neanderthals and Other Hominids?](https://today.ucsd.edu/story/did-lead-limit-brain-and-language-development-in-neanderthals-and-other-extinct-hominids)
 
 ---
