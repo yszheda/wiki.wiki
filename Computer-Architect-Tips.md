@@ -215,4 +215,5 @@ else
 * * * Not outright useful, R6000 is the only used this.
 * * PIPT: Physically-indexed Physically-tagged Cache
 
-
+# Branch Prediction
+* https://danluu.com/branch-prediction/
