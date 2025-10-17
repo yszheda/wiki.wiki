@@ -514,3 +514,54 @@ struct RGB2YCrCb_i<ushort>
     int32x4_t v_c0, v_c1, v_c2, v_c3, v_c4, v_delta, v_delta2;
 };
 ```
+
+## Prefix sum
+* https://github.com/ashtonsix/perf-portfolio/blob/main/delta/delta.c
+
+```c
+void prefix_pipelined_W32(const uint32_t* in, uint32_t* out, size_t n) {
+  const uint32_t* pi = (const uint32_t*)__builtin_assume_aligned(in, 64);
+  uint32_t* po = (uint32_t*)__builtin_assume_aligned(out, 64);
+  __builtin_prefetch(in + 512, 0);
+  __builtin_prefetch(out + 512, 1);
+
+  size_t iters = n / 16;
+  uint32x4_t acc = vdupq_n_u32(0);
+  const uint32x4_t z = vdupq_n_u32(0);
+
+  for (; iters; --iters, pi += 16, po += 16) {
+    uint32x4_t l0 = vld1q_u32(pi);
+    uint32x4_t l1 = vld1q_u32(pi + 4);
+    uint32x4_t l2 = vld1q_u32(pi + 8);
+    uint32x4_t l3 = vld1q_u32(pi + 12);
+
+    // Hillis-Steele scan within each vector of 4 elements
+    uint32x4_t s0 = vaddq_u32(l0, vextq_u32(z, l0, 3));
+    uint32x4_t s1 = vaddq_u32(l1, vextq_u32(z, l1, 3));
+    uint32x4_t s2 = vaddq_u32(l2, vextq_u32(z, l2, 3));
+    uint32x4_t s3 = vaddq_u32(l3, vextq_u32(z, l3, 3));
+    s0 = vaddq_u32(s0, vextq_u32(z, s0, 2));
+    s1 = vaddq_u32(s1, vextq_u32(z, s1, 2));
+    s2 = vaddq_u32(s2, vextq_u32(z, s2, 2));
+    s3 = vaddq_u32(s3, vextq_u32(z, s3, 2));
+
+    // Carry across vectors
+    s1 = vaddq_u32(s1, vdupq_laneq_u32(s0, 3));
+    s3 = vaddq_u32(s3, vdupq_laneq_u32(s2, 3));
+
+    // Late accumulator application
+    uint32x4_t ac2 = vaddq_u32(acc, vdupq_laneq_u32(s1, 3));
+    s0 = vaddq_u32(s0, acc);
+    s1 = vaddq_u32(s1, acc);
+    s2 = vaddq_u32(s2, ac2);
+    s3 = vaddq_u32(s3, ac2);
+
+    acc = vdupq_laneq_u32(s3, 3);
+
+    vst1q_u32(po, s0);
+    vst1q_u32(po + 4, s1);
+    vst1q_u32(po + 8, s2);
+    vst1q_u32(po + 12, s3);
+  }
+}
+```
