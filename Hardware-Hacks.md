@@ -19,6 +19,9 @@
 
 * [Using a Laptop as an HDMI Monitor for an SBC](https://danielmangum.com/posts/laptop-hdmi-monitor-sbc/)
 
+## ESP32
+* https://github.com/espressif/esp-idf
+
 # TV
 * [Ask HN: What's the best hackable smart TV?](https://news.ycombinator.com/item?id=45490740)
 
