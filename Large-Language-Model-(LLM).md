@@ -7,8 +7,7 @@
 * hierarchical softmax
 * negative sampling
 
-<img width="8408" height="3018" alt="image" src="https://github.com/user-attachments/assets/1f2fe9d8-5670-4fb6-a9e0-f4ae429e5cb9" />
-
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1f2fe9d8-5670-4fb6-a9e0-f4ae429e5cb9" />
 
 ## Emergent linguistic regularities
 
@@ -21,11 +20,11 @@
 
 ## Adaptive context
 
-<img width="4843" height="5679" alt="image" src="https://github.com/user-attachments/assets/112381d5-1cc6-4b2e-82ed-275dd580c9f1" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/112381d5-1cc6-4b2e-82ed-275dd580c9f1" />
 
 ## Types of attention
 
-<img width="12041" height="2368" alt="image" src="https://github.com/user-attachments/assets/20a6a3f5-35eb-4ac0-b520-c90a5095df54" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/20a6a3f5-35eb-4ac0-b520-c90a5095df54" />
 
 ### dot-product attention, general attention, and additive attention
 
@@ -33,6 +32,7 @@
 
 in Bahdanau’s RNN encoder–decoder:
 * the decoder’s hidden states $s_i$ are the queries
+* the encoder’s hidden states $h_j$ are the keys
 
 ---
 
