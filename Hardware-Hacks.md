@@ -31,6 +31,8 @@
 
 * https://docs.toit.io/tutorials
 
+* [Show HN: Open-Source Voice AI Badge Powered by ESP32+WebRTC](https://news.ycombinator.com/item?id=45532971)
+
 ## Adafruit
 * https://circuitpython.org/
 
