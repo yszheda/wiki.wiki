@@ -8,6 +8,8 @@
 
 * [Reverse Engineering keyboard firmware with Ghidra - Part 1](https://blog.usedbytes.com/2020/03/reverse-engineering-keyboard-firmware-with-ghidra-part-1/)
 
+* [Introduction to Reverse-Engineering Vintage Synth Firmware](https://ajxs.me/blog/Introduction_to_Reverse-Engineering_Vintage_Synth_Firmware.html)
+
 # EdgeAI
 * https://github.com/microsoft/edgeai-for-beginners/
 
