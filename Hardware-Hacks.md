@@ -51,3 +51,6 @@
 
 # Power Supply
 * https://github.com/BogdanTheGeek/CCCCPPPS
+
+* [J-Link RTT for the Masses](https://bogdanthegeek.github.io/blog/insights/jlink-rtt-for-the-masses/)
+* [World’s Cheapest ARM Debugger is Actually RISC-V](https://bogdanthegeek.github.io/blog/projects/v003-dap/)
