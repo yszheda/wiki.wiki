@@ -13,6 +13,10 @@
 
 # SBC
 
+* https://sbc.compare/
+* http://pcpartpicker.com/
+* https://hackerboards.com/
+
 * [Using a Laptop as an HDMI Monitor for an SBC](https://danielmangum.com/posts/laptop-hdmi-monitor-sbc/)
 
 # TV
