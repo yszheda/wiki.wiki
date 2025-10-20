@@ -81,3 +81,6 @@ valgrind --leak-check=yes --show-reachable=yes --tool=memcheck --num-callers=30 
 * http://blog.codingnow.com/2013/01/memory_leak.html
 * http://blog.codingnow.com/2011/01/memory_snapshot.html
 * http://blog.codingnow.com/2015/08/memory_leak_bug.html
+
+# Package Manager
+* https://github.com/lumen-oss/lux
