@@ -27,6 +27,8 @@
 * https://esphome.io/
 * https://github.com/esphome/esphome
 
+## Adafruit
+* https://circuitpython.org/
 
 # TV
 * [Ask HN: What's the best hackable smart TV?](https://news.ycombinator.com/item?id=45490740)
