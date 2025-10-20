@@ -27,6 +27,8 @@
 * https://esphome.io/
 * https://github.com/esphome/esphome
 
+* https://docs.toit.io/tutorials
+
 ## Adafruit
 * https://circuitpython.org/
 
