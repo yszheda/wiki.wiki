@@ -48,3 +48,6 @@
 # Vacuum Robot
 * https://github.com/codetiger/VacuumRobot
 * [The Day My Smart Vacuum Turned Against Me](https://codetiger.github.io/blog/the-day-my-smart-vacuum-turned-against-me/)
+
+# Power Supply
+* https://github.com/BogdanTheGeek/CCCCPPPS
