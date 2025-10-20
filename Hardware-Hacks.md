@@ -22,6 +22,12 @@
 ## ESP32
 * https://github.com/espressif/esp-idf
 
+* https://m5stack.com/
+
+* https://esphome.io/
+* https://github.com/esphome/esphome
+
+
 # TV
 * [Ask HN: What's the best hackable smart TV?](https://news.ycombinator.com/item?id=45490740)
 
