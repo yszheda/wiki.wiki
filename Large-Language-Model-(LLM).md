@@ -33,6 +33,14 @@
 in Bahdanau’s RNN encoder–decoder:
 * the decoder’s hidden states $s_i$ are the queries
 * the encoder’s hidden states $h_j$ are the keys
+* the encoder’s hidden states are also the values, since the context vector $c_i$ is a weighted combination of these encoder hidden states.
+
+* cross-attention: attention where the queries come from one set and the keys and values come from a different set
+* self-attention: when the queries, keys, and values all come from the same set of variables
+
+## The transformer
+
+
 
 ---
 
