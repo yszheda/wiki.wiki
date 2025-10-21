@@ -1,4 +1,5 @@
 * http://spritesmods.com/?art=hardware
+* https://solar.lowtechmagazine.com/
 
 # Reverse Engineering
 ## Ghidra
