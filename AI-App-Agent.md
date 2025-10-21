@@ -48,6 +48,8 @@
 
 ## Gemini
 
+# RAG
+* https://github.com/agentset-ai/agentset
 
 # PKB (Personal Knowledge Base)
 
