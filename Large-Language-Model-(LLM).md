@@ -169,6 +169,8 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [FlashAttention算法之美：极简推导版](https://zhuanlan.zhihu.com/p/4264163756)
 * [The Log-Sum-Exp Trick](https://gregorygundersen.com/blog/2020/02/09/log-sum-exp/)
 
+* [We reverse-engineered Flash Attention 4](https://modal.com/blog/reverse-engineer-flash-attention-4)
+
 ## Flash Decoding
 * [大模型推理加速之Flash Decoding：更小子任务提升并行度](https://zhuanlan.zhihu.com/p/664264445)
 * [大模型推理加速之FlashDecoding++：野生Flash抵达战场](https://zhuanlan.zhihu.com/p/665361668)
