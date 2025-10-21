@@ -16,13 +16,15 @@
 # EdgeAI
 * https://github.com/microsoft/edgeai-for-beginners/
 
-# SBC
+# magicboard / devboard / SBC
 
 * https://sbc.compare/
 * http://pcpartpicker.com/
 * https://hackerboards.com/
 
 * [Using a Laptop as an HDMI Monitor for an SBC](https://danielmangum.com/posts/laptop-hdmi-monitor-sbc/)
+
+* https://c1oudf1are.eu.org/p/magicboard
 
 ## ESP32
 * https://github.com/espressif/esp-idf
