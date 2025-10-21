@@ -41,6 +41,9 @@
 ## Adafruit
 * https://circuitpython.org/
 
+# LED
+*  [I made a really small LED panel](https://www.stavros.io/posts/really-small-led-panel/)
+
 # TV
 * [Ask HN: What's the best hackable smart TV?](https://news.ycombinator.com/item?id=45490740)
 
