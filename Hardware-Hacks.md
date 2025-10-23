@@ -41,28 +41,33 @@
 ## Adafruit
 * https://circuitpython.org/
 
-# LED
+# Ethernet
+## Power over Ethernet (PoE)
+* [PoE basics and beyond: What every engineer should know](https://www.edn.com/poe-basics-and-beyond-what-every-engineer-should-know/)
+
+# IoT
+## LED
 *  [I made a really small LED panel](https://www.stavros.io/posts/really-small-led-panel/)
 
-# TV
+## TV
 * [Ask HN: What's the best hackable smart TV?](https://news.ycombinator.com/item?id=45490740)
 
-# Smart Watch
+## Smart Watch
 * https://www.espruino.com/Bangle.js2
 
-# 3D Printer
+## 3D Printer
 * https://www.prusa3d.com/
 
-# Vacuum Robot
+## Vacuum Robot
 * https://github.com/codetiger/VacuumRobot
 * [The Day My Smart Vacuum Turned Against Me](https://codetiger.github.io/blog/the-day-my-smart-vacuum-turned-against-me/)
 
-# Power Supply
+## Power Supply
 * https://github.com/BogdanTheGeek/CCCCPPPS
 
 * [J-Link RTT for the Masses](https://bogdanthegeek.github.io/blog/insights/jlink-rtt-for-the-masses/)
 * [World’s Cheapest ARM Debugger is Actually RISC-V](https://bogdanthegeek.github.io/blog/projects/v003-dap/)
 
-# Radio
-## Software Defined Radio (SDR)
+## Radio
+### Software Defined Radio (SDR)
 * [Fifty Things you can do with a Software Defined Radio](https://blinry.org/50-things-with-sdr/)
