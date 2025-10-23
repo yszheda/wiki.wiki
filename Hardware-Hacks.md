@@ -62,3 +62,7 @@
 
 * [J-Link RTT for the Masses](https://bogdanthegeek.github.io/blog/insights/jlink-rtt-for-the-masses/)
 * [World’s Cheapest ARM Debugger is Actually RISC-V](https://bogdanthegeek.github.io/blog/projects/v003-dap/)
+
+# Radio
+## Software Defined Radio (SDR)
+* [Fifty Things you can do with a Software Defined Radio](https://blinry.org/50-things-with-sdr/)
