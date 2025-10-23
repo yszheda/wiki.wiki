@@ -27,5 +27,7 @@
 * https://algorave.com/
 * https://github.com/toplap/awesome-livecoding
 
+* https://www.osar.fr/
+
 # Waveguide Synthesis
 * [Notes on Waveguide Synthesis](https://www.osar.fr/notes/waveguides/)
