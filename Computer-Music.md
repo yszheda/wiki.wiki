@@ -26,3 +26,6 @@
 * https://beepbox.co/
 * https://algorave.com/
 * https://github.com/toplap/awesome-livecoding
+
+# Waveguide Synthesis
+* [Notes on Waveguide Synthesis](https://www.osar.fr/notes/waveguides/)
