@@ -58,6 +58,8 @@
 
 * [lore-engine: Multimodal AI pipeline that transforms educational content—PDFs, videos, handwritten notes, and transcripts—into comprehensive, searchable markdown notes. Turn 10 hours of lectures into 2 hours of focused reading.](https://github.com/Slydite/lore-engine)
 
+* https://github.com/deta/surf
+
 # TTS
 
 * [neutts-air: On-device TTS model by Neuphonic](https://github.com/neuphonic/neutts-air)
