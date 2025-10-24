@@ -53,6 +53,25 @@ ssh-copy-id "-p 8129 user@host"
 * [How can I run a program remotely via SSH but display locally](https://superuser.com/questions/123765/how-can-i-run-a-program-remotely-via-ssh-but-display-locally)
 * [Using SSH to remotely start a process](https://serverfault.com/questions/36419/using-ssh-to-remotely-start-a-process)
 
+## Heredoc
+* [Is it possible to send a HEREDOC over ssh to a remote host from inside a script running locally?](https://unix.stackexchange.com/questions/187960/is-it-possible-to-send-a-heredoc-over-ssh-to-a-remote-host-from-inside-a-script)
+* [SSH heredoc: bash prompt](https://stackoverflow.com/questions/13934280/ssh-heredoc-bash-prompt)
+
+```
+export CLIENT=me 
+
+CMDS=$(cat <<CMD 
+cd downloads/ 
+read -e -p "Enter the path to the file: " FILEPATH 
+echo \$FILEPATH 
+eval FILEPATH="\$FILEPATH" 
+
+echo "Downloading \$FILEPATH to $CLIENT" 
+CMD 
+) 
+
+ssh localhost -t "$CMDS" 
+```
 
 # Trouble-shooting
 ## sshd re-exec requires execution with an absolute path
