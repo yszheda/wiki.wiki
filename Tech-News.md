@@ -1,4 +1,5 @@
 * [雷锋网](https://www.leiphone.com/category/ai)
+* https://deadstack.net/recent
 
 # IC
 * https://www.anandtech.com/
