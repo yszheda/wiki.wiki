@@ -74,3 +74,6 @@ rsync -av --delete `mktemp -d`/ source/
 ## Windows
 * [How to use rsync from Windows PC to remote Linux server?](https://superuser.com/questions/300263/how-to-use-rsync-from-windows-pc-to-remote-linux-server)
 * [Why hasn't rsync caught on in the Windows world? [closed]](https://serverfault.com/questions/35336/why-hasnt-rsync-caught-on-in-the-windows-world)
+
+## protocol version mismatch -- is your shell clean?
+* [protocol version mismatch -- is your shell clean?](https://serverfault.com/questions/267154/protocol-version-mismatch-is-your-shell-clean)
