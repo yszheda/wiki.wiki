@@ -23,3 +23,9 @@ Reading List:
 [Lead Limited Brain and Language Development in Neanderthals and Other Hominids?](https://today.ucsd.edu/story/did-lead-limit-brain-and-language-development-in-neanderthals-and-other-extinct-hominids)
 
 ---
+
+---
+
+[[22 October 2025] Brainwave study sheds light on cause of ‘hearing voices’](https://www.unsw.edu.au/newsroom/news/2025/10/brainwave-eeg-study-sheds-light-hearing-voices-schizophrenia)
+
+---
