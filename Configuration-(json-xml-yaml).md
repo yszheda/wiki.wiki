@@ -2,6 +2,15 @@
 
 * https://github.com/nlohmann/json
 
+## pretty print
+
+* [How can I pretty-print JSON in a shell script?](https://stackoverflow.com/questions/352098/how-can-i-pretty-print-json-in-a-shell-script)
+* [How to prettyprint a JSON file?](https://stackoverflow.com/questions/12943819/how-to-prettyprint-a-json-file)
+
+```
+echo '{"foo": "bar"}' | python -m json.tool | pygmentize -l json
+```
+
 ## Trouble Shooting
 ### error: call of overloaded ‘basic_string(const nlohmann::basic_json<>&)’ is ambiguous
 * https://github.com/nlohmann/json/issues/861
