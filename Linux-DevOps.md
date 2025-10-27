@@ -79,6 +79,27 @@ echo username:new_password | chpasswd
 $ su terdon -   ## start a new login shell
 ```
 
+# Capacity
+
+* [Linux Capabilities Revisited](https://dfir.ch/posts/linux_capabilities/)
+
+```
+# To see how many capabilities our Linux host is aware of
+$ cat /proc/sys/kernel/cap_last_cap
+40
+```
+
+```
+# The `capsh --print` command displays the current capabilities and related settings of the shell or the process invoking the command.
+$ capsh --print
+Current: =ep
+Bounding set =cap_chown,cap_dac_override,cap_dac_read_search,cap_fowner,cap_fsetid,cap_kill,cap_setgid,cap_setuid,cap_setpcap,cap_linux_immutable,cap_net_bind_service,cap_net_broadcast,cap_net_admin,cap_net_raw,cap_ipc_lock,cap_ipc_owner,cap_sys_module,cap_sys_rawio,cap_sys_chroot,cap_sys_ptrace,cap_sys_pacct,cap_sys_admin,cap_sys_boot,cap_sys_nice,cap_sys_resource,cap_sys_time,cap_sys_tty_config,cap_mknod,cap_lease,cap_audit_write,cap_audit_control,cap_setfcap,cap_mac_override,cap_mac_admin,cap_syslog,cap_wake_alarm,cap_block_suspend,cap_audit_read,cap_perfmon,cap_bpf,cap_checkpoint_restore
+```
+
+* `setcap`
+* `getcap -r`
+* [LinPeas](https://github.com/peass-ng/PEASS-ng/tree/master/linPEAS)
+* [Process Capability Set via setcap Utility](https://www.elastic.co/docs/reference/security/prebuilt-rules/rules/linux/persistence_process_capability_set_via_setcap)
 
 # `pkexec`
 * [Linux命令-2：强大的pkexec](http://www.itwendao.com/article/detail/15955.html)
