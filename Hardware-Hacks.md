@@ -74,3 +74,4 @@
 
 ## KVM (Keyboard-Video-Mouse)
 * https://github.com/pikvm/pikvm
+* https://github.com/jetkvm/kvm
