@@ -11,6 +11,10 @@
 echo '{"foo": "bar"}' | python -m json.tool | pygmentize -l json
 ```
 
+## query
+
+* https://jsonquerylang.org/
+
 ## Trouble Shooting
 ### error: call of overloaded ‘basic_string(const nlohmann::basic_json<>&)’ is ambiguous
 * https://github.com/nlohmann/json/issues/861
