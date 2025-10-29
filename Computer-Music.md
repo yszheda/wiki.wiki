@@ -21,7 +21,7 @@
 * https://tidalcycles.org/
 * https://strudel.cc/
 * https://flok.cc/
-* https://supercollider.github.io/
+
 * https://glicol.org/
 * https://beepbox.co/
 * https://algorave.com/
@@ -29,5 +29,9 @@
 
 * https://www.osar.fr/
 
+## SuperCollider
+
+* https://supercollider.github.io/
+* https://sonic-pi.net/supersonic/demo.html
 # Waveguide Synthesis
 * [Notes on Waveguide Synthesis](https://www.osar.fr/notes/waveguides/)
