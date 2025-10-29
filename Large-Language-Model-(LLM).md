@@ -203,6 +203,43 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 * [模型并行的变种](https://zhuanlan.zhihu.com/p/428117575)
 
+# Finetuning
+
+---
+
+[The Continual Learning Problem](https://jessylin.com/2025/10/20/continual-learning/)
+
+## Generalization vs. Integration
+
+* Generalization: given a piece of data (user feedback, a piece of experience, etc.), what update should we do to learn the “important bits” from that data?
+* Forgetting/Integration: given a piece of data, how do we integrate it with what we already know?
+
+## The Design Space
+
+* Targeted updates: touches only the minimal set of parameters needed to learn a particular data point
+* High capacity: scales to large amounts of new information for lifelong learning
+* Adaptive integration: learns how to partition and organize information based on the input—overwriting when needed, transferring skills between tasks when helpful, etc.
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/327b0728-0173-4635-b8af-be97370581c9" />
+
+### In-context learning (ICL)
+
+[context rot](https://research.trychroma.com/context-rot)
+
+### RAG
+
+### Finetuning with replay
+
+* continually replay old data to avoid forgetting
+* Cons: replay isn’t a scalable solution to true lifelong learning
+
+### Parameter-efficient finetuning (PEFT): LoRA, adapters, prefix tuning, Cartridges
+
+### MoEs/modular experts
+
+
+---
+
 # Representation Engineering
 * [Representation Engineering: A Top-Down Approach to AI Transparency](https://arxiv.org/abs/2310.01405)
 * [Representation Engineering Mistral-7B an Acid Trip](https://vgel.me/posts/representation-engineering/)
