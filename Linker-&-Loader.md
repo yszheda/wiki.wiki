@@ -4,7 +4,7 @@
 
 * [Program Library HOWTO](http://tldp.org/HOWTO/Program-Library-HOWTO/shared-libraries.html)
 
-* https://github.com/graphitemaster/detour
+* [Detour: Dynamic linking on Linux without Libc](https://github.com/graphitemaster/detour)
 
 -----
 
