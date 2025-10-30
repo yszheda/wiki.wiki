@@ -49,9 +49,9 @@ to maximizing the log likelihood
 Bengio’s model did not support variable-length inputs $=>$ the input sequence could be only a fixed number of $N$ words, each represented as an $D$-dimensional embedding.
 
 $$
-\begin{cases}
-x_t := \begin{bmatrix} c_{I(w_{t-1})} \\ \vdots \\ c_{I(w_{t-N+1})} \end{bmatrix}.
-\end{cases}
+x_t := \begin{bmatrix} c_{I(w_{t-1})} \\
+\vdots \\
+c_{I(w_{t-N+1})} \end{bmatrix}.
 $$
 
 
@@ -66,13 +66,35 @@ where:
 * Input $x_t=Q_tC$ is $D$-dimension embedding, $C$ is context vector of $N$ words, $Q_t \in \mathbb{R}^{N \times V}$
 * Output $y_t \in \mathbb{R}^{V}$
 * Hidden state vector $z_t \in \mathbb{R}^{H}$
+* $W \in \mathbb{R}^{V \times ND}$
+* $U \in \mathbb{R}^{V \times H}$
+
+Computational complexity:
+
+$$
+\underbrace{Q_C}_{N \times D} + \underbrace{Wx_t}_{V \times ND} + \underbrace{U\tanh(z_t)}_{V \times H} + \underbrace{Hx_t}_{H \times ND} 
+$$
+
+The dominating term is $VH$.
+
+$$
+p(w_t \mid w_{t-N:t-1}) = \frac{\exp(y_t)}{\sum_{i=1}^{V} \exp(y_i)}.
+$$
+
+To reduce computational complexity:
+
+1. hierarchical softmax
+  * negative sampling
+1. remove $U\tanh(z_t)$ $=>$ reducing the model to a simple linear operation: a dot product. $=>$ model is log-linear on the features.
 
 
-* hierarchical softmax
-* negative sampling
+word2vec models:
+* continuous bag-of-words model
+* continuous skip-gram model (skip-gram)
 
 <img width="728" height="365" alt="WXWorkCapture_17618137895412" src="https://github.com/user-attachments/assets/105a5643-190b-4922-b6bd-22eda4f746ec" />
 
+1. negative sampling
 
 ## Emergent linguistic regularities
 
