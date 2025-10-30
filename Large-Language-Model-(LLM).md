@@ -107,11 +107,11 @@ word2vec models:
 
 ## Adaptive context
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/112381d5-1cc6-4b2e-82ed-275dd580c9f1" />
+<img width="726" height="626" alt="WXWorkCapture_17618178525152" src="https://github.com/user-attachments/assets/f32fac22-17d5-495c-9a38-f781c846e294" />
 
 ## Types of attention
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/20a6a3f5-35eb-4ac0-b520-c90a5095df54" />
+<img width="719" height="282" alt="WXWorkCapture_17618178739000" src="https://github.com/user-attachments/assets/52abc354-4b06-4b38-87ab-5c6485e63f6a" />
 
 ### dot-product attention, general attention, and additive attention
 
@@ -134,8 +134,11 @@ in Bahdanau’s RNN encoder–decoder:
 
 ## Generative pre-training
 
+## Alignment
 
+reinforcement learning with human feedback (RLHF)
 
+<img width="707" height="490" alt="WXWorkCapture_17618177952835" src="https://github.com/user-attachments/assets/7878c44f-443b-466a-bfe6-92c26aa2cefe" />
 
 ---
 
