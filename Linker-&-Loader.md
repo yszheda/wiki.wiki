@@ -4,6 +4,8 @@
 
 * [Program Library HOWTO](http://tldp.org/HOWTO/Program-Library-HOWTO/shared-libraries.html)
 
+* https://github.com/graphitemaster/detour
+
 -----
 
 * ***[[Advanced C and CPP Compiling Notes]]***
