@@ -1,3 +1,5 @@
+* [Who needs Graphviz when you can build it yourself?](https://spidermonkey.dev/blog/2025/10/28/iongraph-web.html)
+
 # Graphviz DOT 
 ## cluster point to cluster
 * [Point an edge to a cluster](http://www.graphviz.org/content/point-edge-cluster)
