@@ -127,6 +127,14 @@ in Bahdanau’s RNN encoder–decoder:
 
 ## The transformer
 
+<img width="694" height="422" alt="WXWorkCapture_17618168067067" src="https://github.com/user-attachments/assets/3b869d0c-826a-4d8b-a5cd-fd2d50e2ef54" />
+
+
+* [The annotated transformer](https://nlp.seas.harvard.edu/annotated-transformer/)
+
+## Generative pre-training
+
+
 
 
 ---
