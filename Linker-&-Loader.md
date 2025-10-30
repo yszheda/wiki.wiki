@@ -39,6 +39,18 @@ The kernel only really cares about three types of program header entries:
 
 ### Populating the stack: the auxiliary vector, environment and arguments
 
+<img width="100%" alt="WXWorkCapture_17618095373206" src="https://github.com/user-attachments/assets/2c53b413-6681-48de-8626-c0827491be74" />
+
+the ELF auxiliary vector:
+* `AT_ENTRY`: the entry point for the text segment, i.e. where program execution should start.
+* `AT_EXECFN`: the location of the program filename that was pushed as the very first thing on the stack.
+
+https://aeb.win.tue.nl/linux/hh/stack-layout.html
+
+### Dynamically linked programs
+
+### Compatibility with other architectures
+
 
 ---
 
