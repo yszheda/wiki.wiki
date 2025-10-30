@@ -18,6 +18,30 @@
 
 * [Better understanding Linux secondary dependencies solving with examples](http://www.kaizou.org/2015/01/linux-libraries/)
 
+# ELF
+
+---
+
+## [How programs get run: ELF binaries](https://lwn.net/Articles/631631/)
+
+### The ELF format
+
+An ELF file for an executable program (rather than a shared library or an object file) must always contain a [program header table](http://www.sco.com/developers/gabi/latest/ch5.pheader.html) near the start of the file.
+
+The kernel only really cares about three types of program header entries:
+1. `PT_LOAD`: areas of the new program's running memory (code, data sections and the size of a BSS section).
+1. `PT_INTERP`: run-time linker needed to assemble the complete program.
+1. `PT_GNU_STACK`: whether the program's stack should be made executable or not.
+
+### Processing ELF binaries
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2fca2fe8-eb07-4241-ae8f-2101bbe58d03" />
+
+### Populating the stack: the auxiliary vector, environment and arguments
+
+
+---
+
 # version
 
 * [Linking with multiple versions of a library](https://stackoverflow.com/questions/3232822/linking-with-multiple-versions-of-a-library)
