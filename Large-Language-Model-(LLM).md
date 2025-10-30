@@ -2,12 +2,77 @@
 
 # [A History of Large Language Models](https://gregorygundersen.com/blog/2025/10/01/large-language-models/)
 
+## Distributed representations
+
+### Markov assumption / N-gram model
+
+$$
+p(w_{1:T}) = \prod_{t=1}^{T} p(w_t \mid w_{1:t-1}) \approx \prod_{t=1}^{T} p(w_t \mid w_{t-N+1:t-1})
+$$
+
+<img alt="WXWorkCapture_1761812513863" src="https://github.com/user-attachments/assets/1bdb07b9-eeff-4243-affa-48e9d497609b" />
+
+### A neural probabilistic language model [(Bengio et al., 2003)](https://gregorygundersen.com/blog/2025/10/01/large-language-models/#bengio2003neural)
+
+Goal: learn a good model $f_{\Theta}$ of natural language s.t.
+
+$$
+p(w_t \mid w_{1:t-1}) \approx f_{\Theta}(w_{t-1}, \dots, w_{t-N})
+$$
+
+-->
+
+Learn $\Theta := {C,\Omega}$
+
+$$
+f_{\Theta}(w_{t-1}, \dots, w_{t-N}) = g_{\Omega}(c_{I(w_{t-1})}, \dots, c_{I(w_{t-N})})
+$$
+
+## Autoregressive framework
+
+Find
+
+$$
+\Theta^\star = \arg\max_{\Theta} \{ \sum_{t=1}^{T} \log g_{\Omega}\left( c_{I(w_{t-N})}, \dots, c_{I(w_{t-1})} \right) \}
+$$
+
+to maximizing the log likelihood
+
+* [generative models](https://gregorygundersen.com/blog/2018/06/13/probabilistic-ml/)
+* In statistics, an autoregressive model is any model where a variable is predicted using its own previous values.
+
+## The breakthrough
+
+
 ## Shallow log-linear models
+
+Bengio’s model did not support variable-length inputs $=>$ the input sequence could be only a fixed number of $N$ words, each represented as an $D$-dimensional embedding.
+
+$$
+\begin{cases}
+x_t := \begin{bmatrix} c_{I(w_{t-1})} \\ \vdots \\ c_{I(w_{t-N+1})} \end{bmatrix}.
+\end{cases}
+$$
+
+
+$$
+\begin{cases} 
+g_{\Omega}(x_t) = y_t := b + Wx_t + U\tanh(z_t) \\
+z_t := d + Hx_t 
+\end{cases}
+$$
+
+where:
+* Input $x_t=Q_tC$ is $D$-dimension embedding, $C$ is context vector of $N$ words, $Q_t \in \mathbb{R}^{N \times V}$
+* Output $y_t \in \mathbb{R}^{V}$
+* Hidden state vector $z_t \in \mathbb{R}^{H}$
+
 
 * hierarchical softmax
 * negative sampling
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1f2fe9d8-5670-4fb6-a9e0-f4ae429e5cb9" />
+<img width="728" height="365" alt="WXWorkCapture_17618137895412" src="https://github.com/user-attachments/assets/105a5643-190b-4922-b6bd-22eda4f746ec" />
+
 
 ## Emergent linguistic regularities
 
