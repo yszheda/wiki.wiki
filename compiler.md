@@ -37,6 +37,10 @@ While the use of calling conventions ensures a certain level of safety, they als
 * https://docs.microsoft.com/en-us/cpp/build/reference/ltcg-link-time-code-generation?view=vs-2017
 * [What are the pros + cons of Link-Time Code Generation? (VS 2005)](https://stackoverflow.com/questions/288691/what-are-the-pros-cons-of-link-time-code-generation-vs-2005)
 
+## peephole superoptimizer
+
+https://www.cse.iitm.ac.in/~krishna/courses/2022/odd-cs6013/BansalAikenASPLOS06.pdf
+
 # JIT
 * https://github.com/herumi/xbyak
 
