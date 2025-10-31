@@ -29,3 +29,13 @@ Reading List:
 [[22 October 2025] Brainwave study sheds light on cause of ‘hearing voices’](https://www.unsw.edu.au/newsroom/news/2025/10/brainwave-eeg-study-sheds-light-hearing-voices-schizophrenia)
 
 ---
+
+# Thoughts...
+
+---
+
+[The ear does not do a Fourier transform (2024)](https://www.dissonances.blog/p/the-ear-does-not-do-a-fourier-transform)
+
+https://news.ycombinator.com/item?id=45762259
+
+---
