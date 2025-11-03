@@ -5,6 +5,10 @@
 * [Mocks Aren't Stubs](https://martinfowler.com/articles/mocksArentStubs.html)
 * [CommandQuerySeparation](https://martinfowler.com/bliki/CommandQuerySeparation.html)
 
+## Mock
+
+* https://dhuan.github.io/mock/latest/examples.html
+
 # TDD
 * [Extending the TDD cycle](https://blog.pragmatists.com/extending-the-tdd-cycle-53ea8e10e46f)
 
