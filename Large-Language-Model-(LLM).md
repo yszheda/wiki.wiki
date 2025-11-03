@@ -223,6 +223,10 @@ https://kipp.ly/transformer-inference-arithmetic/
 ### whisper
 * https://github.com/openai/whisper
 
+## Video
+### X3D: Expanding Architectures for Efficient Video Recognition
+* https://arxiv.org/abs/2004.04730
+
 # Mixture of Experts (MOE)
 * [[huggingface] 混合专家模型 (MoE) 详解](https://huggingface.co/blog/zh/moe)
 * [混合专家模型 (MoE) 到底是什么？看完这篇，你也能讲明白！](https://mp.weixin.qq.com/s?__biz=MjM5Njc0MjIwMA==&mid=2649830322&idx=1&sn=e6aefca006f2b581750d4f7207dfda22)
