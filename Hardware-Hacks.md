@@ -38,6 +38,8 @@
 
 * [Show HN: Open-Source Voice AI Badge Powered by ESP32+WebRTC](https://news.ycombinator.com/item?id=45532971)
 
+* [freakwan: A floor-routing WAN implementing a chat over bare-LoRa (no LoRaWAN).](https://github.com/antirez/freakwan)
+
 ## Adafruit
 * https://circuitpython.org/
 
