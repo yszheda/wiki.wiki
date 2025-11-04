@@ -33,6 +33,8 @@
 * https://scoop.sh/
 * https://chocolatey.org/
 
+* https://github.com/Raphire/Win11Debloat
+
 ### Mac
 
 * https://brew.sh/
