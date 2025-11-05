@@ -71,3 +71,6 @@
 # Idempotence
 * https://en.wikipedia.org/wiki/Idempotence#Computer_science_meaning
 * [Tell, Don’t Ask](https://medium.com/fcamels-notes/tell-dont-ask-b49be94502d8)
+
+# Flyweight
+* https://en.wikipedia.org/wiki/Flyweight_pattern
