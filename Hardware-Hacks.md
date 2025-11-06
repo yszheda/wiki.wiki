@@ -48,6 +48,9 @@
 * [PoE basics and beyond: What every engineer should know](https://www.edn.com/poe-basics-and-beyond-what-every-engineer-should-know/)
 
 # IoT
+
+[Inside an Isotemp OCXO107-10 Oven Controlled Crystal Oscillator](https://tomverbeure.github.io/2025/10/26/Inside-an-Isotemp-OCXO107-10.html)
+
 ## LED
 *  [I made a really small LED panel](https://www.stavros.io/posts/really-small-led-panel/)
 
