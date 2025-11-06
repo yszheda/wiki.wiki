@@ -65,3 +65,10 @@
 * https://tech.meituan.com/
 * https://blog.codingnow.com/
 * https://www.ruanyifeng.com/blog/archives.html
+
+# Podcast
+## en
+
+* https://podcast.worksinprogress.co/
+
+* https://cppcast.com/
