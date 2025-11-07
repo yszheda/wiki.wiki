@@ -3,6 +3,39 @@
 # Tool
 * [network definition visualization](http://ethereon.github.io/netscope/)
 
+# Backpropagation
+
+---
+
+[Yes you should understand backprop](https://karpathy.medium.com/yes-you-should-understand-backprop-e2f06eab496b)
+
+## Vanishing gradients on sigmoids
+
+if you’re using `sigmoid`s or `tanh` non-linearities in your network and you understand backpropagation you should always be nervous about making sure that the initialization doesn’t cause them to be fully saturated.
+
+```
+z = 1/(1 + np.exp(-np.dot(W, x))) # forward pass
+dx = np.dot(W.T, z*(1-z)) # backward pass: local gradient for x
+dW = np.outer(z*(1-z), x) # backward pass: local gradient for W
+```
+
+<img width="710" height="282" alt="WXWorkCapture_17625031285135" src="https://github.com/user-attachments/assets/44681105-9422-412a-982f-4e0d3d81266f" />
+
+## Dying ReLUs
+
+```
+z = np.maximum(0, np.dot(W, x)) # forward pass
+dW = np.outer(z > 0, x) # backward pass: local gradient for W
+```
+
+<img width="697" height="291" alt="WXWorkCapture_1762503237564" src="https://github.com/user-attachments/assets/02d2c02d-d9aa-4f0c-94f6-6eb2ebe109cd" />
+
+## Exploding gradients in RNNs / LSTMs
+
+<img width="720" height="263" alt="image" src="https://github.com/user-attachments/assets/5de26852-21ed-4fc7-bb0c-ed3ad6264eb8" />
+
+---
+
 # Performance Metrics (e.g. FLOPS)
 * [FLOPS与GOPS：各平台及神经网络算力算量调研](https://www.twblogs.net/a/5c2e0023bd9eee35b21c47aa/zh-cn)
 * [玩转 FLOPS – ARM 如何测量 GPU 计算性能](https://community.arm.com/cn/b/blog/posts/flops-arm-gpu)
