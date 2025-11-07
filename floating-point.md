@@ -32,6 +32,8 @@
 # numerical stability / precision
 * [SGEMM-cube：昇腾910A用FP16 Cube单元模拟 FP32 GEMM 实现 22 位尾数精度恢复，77%理论峰值！](https://mp.weixin.qq.com/s?__biz=MjM5NDczOTA4NQ==&mid=2447890912&idx=1&sn=9bd135756aa33bd195fa42099bd6e840&poc_token=HD-JpWijE1ANBb30R9oPq4-UZIvd8wUzYcwhOpfp)
 
+* [Defeating Nondeterminism in LLM Inference](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/)
+
 ## Kahan summation algorithm
 * https://en.wikipedia.org/wiki/Kahan_summation_algorithm
 * https://rosettacode.org/wiki/Kahan_summation
