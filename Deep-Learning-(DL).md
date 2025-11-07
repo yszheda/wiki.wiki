@@ -3,27 +3,6 @@
 # Tool
 * [network definition visualization](http://ethereon.github.io/netscope/)
 
-# Environment Setup
-* [GPU深度学习环境搭建之软件篇](https://zhuanlan.zhihu.com/p/26393710)
-
-
-# Frameworks
-
-## Mini-Caffe
-* https://github.com/luoyetx/mini-caffe
-* [【C++版】采用mini-caffe框架实现的人脸对齐源码下载，mini-caffe框架介绍](http://www.thinkface.cn/thread-4567-1-1.html)
-
-## ncnn
-* [Ubuntu16.04---腾讯NCNN框架入门到应用](http://blog.csdn.net/Best_Coder/article/details/76201275)
-
-## Mobile
-* [F-CNN：用FPGA框架训练卷积神经网络](http://www.ssdfans.com/?p=6171)
-
-## SeetaFace
-* https://github.com/seetaface/SeetaFaceEngine
-* [【开源】SEETAFACE开源人脸识别引擎！｜XTECHER要闻](http://www.anyv.net/index.php/article-722650)
-* [Jetson ARM SeetaFace编译](http://www.cnblogs.com/makefile/p/6084784.html)
-
 # Performance Metrics (e.g. FLOPS)
 * [FLOPS与GOPS：各平台及神经网络算力算量调研](https://www.twblogs.net/a/5c2e0023bd9eee35b21c47aa/zh-cn)
 * [玩转 FLOPS – ARM 如何测量 GPU 计算性能](https://community.arm.com/cn/b/blog/posts/flops-arm-gpu)
@@ -165,6 +144,8 @@
 * [关于fusion（算子合并）的一些总结](https://zhuanlan.zhihu.com/p/561627225)
 * [Deep Dive into Kernel Fusion: Accelerating Inference in Llama V2](https://ai.lefebvre-sarrut.eu/2023/07/20/deep-dive-into-kernel-fusion-accelerating-inference-in-llama-v2/)
 
+---
+
 # Networks
 
 ## Feedforward neural network
@@ -188,6 +169,27 @@
 * [Object Detection and Classification using R-CNNs](https://www.telesens.co/2018/03/11/object-detection-and-classification-using-r-cnns/)
 * [一文读懂Faster RCNN](https://zhuanlan.zhihu.com/p/31426458)
 
+### Yolo
+#### Yolo v3
+
+* https://github.com/tanluren/yolov3-channel-and-layer-pruning
+* [How to Implement a YOLO (v3) Object Detector from Scratch in PyTorch: Part 1](https://www.kdnuggets.com/2018/05/implement-yolo-v3-object-detector-pytorch-part-1.html)
+* [How to implement a YOLO (v3) object detector from scratch in PyTorch: Part 2](https://blog.paperspace.com/how-to-implement-a-yolo-v3-object-detector-from-scratch-in-pytorch-part-2/)
+* [How to implement a YOLO (v3) object detector from scratch in PyTorch: Part 3](https://blog.paperspace.com/how-to-implement-a-yolo-v3-object-detector-from-scratch-in-pytorch-part-3/)
+
+* [YOLOV3剪枝源码阅读---模型部署加速](https://www.jianshu.com/p/d2d0d230eb74)
+* [YOLOV3算法详解](https://www.cnblogs.com/ywheunji/p/10809695.html)
+* [万字长文，用代码的思想讲解Yolo3算法实现原理，Visdrone数据集和自己制作数据集两种方式在Pytorch训练Yolo模型](https://cloud.tencent.com/developer/news/679140)
+
+#### YOLOv12
+
+* https://docs.ultralytics.com/models/yolo12/#key-features
+* https://github.com/sunsmarterjie/yolov12
+
+#### YOLOv13
+
+* https://arxiv.org/abs/2506.17733
+
 ## Image Segmentation
 
 ### Mask-RCNN
@@ -209,17 +211,6 @@
 * [PointRend: Image Segmentation as Rendering](https://www.reddit.com/r/MachineLearning/comments/ecrzsk/pointrend_image_segmentation_as_rendering/)
 
 
-## Yolo v3
-
-* https://github.com/tanluren/yolov3-channel-and-layer-pruning
-* [How to Implement a YOLO (v3) Object Detector from Scratch in PyTorch: Part 1](https://www.kdnuggets.com/2018/05/implement-yolo-v3-object-detector-pytorch-part-1.html)
-* [How to implement a YOLO (v3) object detector from scratch in PyTorch: Part 2](https://blog.paperspace.com/how-to-implement-a-yolo-v3-object-detector-from-scratch-in-pytorch-part-2/)
-* [How to implement a YOLO (v3) object detector from scratch in PyTorch: Part 3](https://blog.paperspace.com/how-to-implement-a-yolo-v3-object-detector-from-scratch-in-pytorch-part-3/)
-
-* [YOLOV3剪枝源码阅读---模型部署加速](https://www.jianshu.com/p/d2d0d230eb74)
-* [YOLOV3算法详解](https://www.cnblogs.com/ywheunji/p/10809695.html)
-* [万字长文，用代码的思想讲解Yolo3算法实现原理，Visdrone数据集和自己制作数据集两种方式在Pytorch训练Yolo模型](https://cloud.tencent.com/developer/news/679140)
-
 ## DCN
 * [论文阅读：DCNv1：Deformable Convolutional Networks](https://zhuanlan.zhihu.com/p/93336768)
 
@@ -229,3 +220,28 @@
 ## language
 ### DFCNN-CTC
 * [【ASR】基于DFCNN-CTC模型的语音识别系统（二）](https://mp.weixin.qq.com/s/0zen3ItKmDLt5rTUbF37Mg)
+
+---
+
+
+
+# Environment Setup
+* [GPU深度学习环境搭建之软件篇](https://zhuanlan.zhihu.com/p/26393710)
+
+
+# Frameworks
+
+## Mini-Caffe
+* https://github.com/luoyetx/mini-caffe
+* [【C++版】采用mini-caffe框架实现的人脸对齐源码下载，mini-caffe框架介绍](http://www.thinkface.cn/thread-4567-1-1.html)
+
+## ncnn
+* [Ubuntu16.04---腾讯NCNN框架入门到应用](http://blog.csdn.net/Best_Coder/article/details/76201275)
+
+## Mobile
+* [F-CNN：用FPGA框架训练卷积神经网络](http://www.ssdfans.com/?p=6171)
+
+## SeetaFace
+* https://github.com/seetaface/SeetaFaceEngine
+* [【开源】SEETAFACE开源人脸识别引擎！｜XTECHER要闻](http://www.anyv.net/index.php/article-722650)
+* [Jetson ARM SeetaFace编译](http://www.cnblogs.com/makefile/p/6084784.html)
