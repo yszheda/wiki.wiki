@@ -216,5 +216,22 @@ else
 * * PIPT: Physically-indexed Physically-tagged Cache
 
 # Branch Prediction
-* https://danluu.com/branch-prediction/
+
+---
+
+[Branch prediction | [Patreon](https://patreon.com/danluu)](https://danluu.com/branch-prediction/)
+
+* static
+* * Predict taken
+* * Backwards taken forwards not taken (BTFNT)
+* dynamic
+* * One-bit
+* * [Two-bit](https://courses.cs.washington.edu/courses/cse590g/04sp/Smith-1981-A-Study-of-Branch-Prediction-Strategies.pdf)
+* * [Two-level adaptive, global](http://www.seas.upenn.edu/~cis501/papers/two-level-branch-pred.pdf) (1991)
+* * [Two-level adaptive, local](http://www.cse.iitd.ac.in/~srsarangi/col_718_2017/papers/branchpred/alternative-impl.pdf) [1992]
+* * gshare (xor)
+* * [agree](http://meseec.ce.rit.edu/eecc722-fall2006/papers/branch-prediction/5/agree_isca24.pdf) (1997)
+
+---
+
 * [Beating the L1 cache with value speculation](https://mazzo.li/posts/value-speculation.html)
