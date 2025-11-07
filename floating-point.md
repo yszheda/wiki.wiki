@@ -32,7 +32,37 @@
 # numerical stability / precision
 * [SGEMM-cube：昇腾910A用FP16 Cube单元模拟 FP32 GEMM 实现 22 位尾数精度恢复，77%理论峰值！](https://mp.weixin.qq.com/s?__biz=MjM5NDczOTA4NQ==&mid=2447890912&idx=1&sn=9bd135756aa33bd195fa42099bd6e840&poc_token=HD-JpWijE1ANBb30R9oPq4-UZIvd8wUzYcwhOpfp)
 
+---
+
 * [Defeating Nondeterminism in LLM Inference](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/)
+
+## When are atomic adds needed?
+
+Although concurrent atomic adds do make a kernel nondeterministic, atomic adds are not necessary for the vast majority of kernels. In fact, in the typical forward pass of an LLM, there is usually not a single atomic add present.
+
+## Batch invariance and “determinism”
+
+Matmul implementations are not “batch-invariant”.
+
+## How do we make kernels batch-invariant?
+### Batch-invariant RMSNorm
+
+reduction order for each element must be fixed regardless of the batch-size of the kernel.
+
+### Batch-invariant matrix multiplication
+
+[Split-K Matmul](https://github.com/NVIDIA/cutlass/blob/main/media/docs/cpp/efficient_gemm.md#parallelized-reductions) (most needed when both M and N are small) breaks batch invariance.
+
+### Batch-invariant attention
+
+1. we now reduce over the feature dimension and sequence dimension.
+1. attention must deal with a variety of inference optimizations that affect how sequences get processed (chunked prefill, prefix caching, etc.).
+
+* To achieve determinism in LLM inference our numerics must be invariant to both how many requests are processed at once and how each request gets sliced up in the inference engine.
+* In order to achieve “batch invariance”, it’s necessary that the reduction order for a given token does not depend on how many other tokens from its sequence are being simultaneously processed.
+* To achieve batch invariance, we must adopt a “fixed split-size” strategy. In other words, instead of fixing the # of splits, we fix the size of each split and then end up with a varying number of splits.
+
+---
 
 ## Kahan summation algorithm
 * https://en.wikipedia.org/wiki/Kahan_summation_algorithm
