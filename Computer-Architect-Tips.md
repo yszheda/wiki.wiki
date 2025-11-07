@@ -230,21 +230,21 @@ else
 * * [Two-level adaptive, global](http://www.seas.upenn.edu/~cis501/papers/two-level-branch-pred.pdf) (1991)
 * * [Two-level adaptive, local](http://www.cse.iitd.ac.in/~srsarangi/col_718_2017/papers/branchpred/alternative-impl.pdf) [1992]
 
-<img width="1373" height="513" alt="WXWorkCapture_17625078806567" src="https://github.com/user-attachments/assets/5975ef00-69ba-457b-bea9-fc4ce3a72cb3" />
+<img width="100%" alt="WXWorkCapture_17625078806567" src="https://github.com/user-attachments/assets/5975ef00-69ba-457b-bea9-fc4ce3a72cb3" />
 
 
 * * gshare (xor)
 
-<img width="1381" height="495" alt="WXWorkCapture_17625078519448" src="https://github.com/user-attachments/assets/836d5e05-4cdb-4325-af55-bc67bee80ef5" />
+<img width="100%" alt="WXWorkCapture_17625078519448" src="https://github.com/user-attachments/assets/836d5e05-4cdb-4325-af55-bc67bee80ef5" />
 
 
 * * [agree](http://meseec.ce.rit.edu/eecc722-fall2006/papers/branch-prediction/5/agree_isca24.pdf) (1997)
 
-<img width="1383" height="794" alt="WXWorkCapture_17625073244453" src="https://github.com/user-attachments/assets/13cde08e-47bc-491f-9852-812d752d288e" />
+<img width="100%" alt="WXWorkCapture_17625073244453" src="https://github.com/user-attachments/assets/13cde08e-47bc-491f-9852-812d752d288e" />
 
 * * [Hybrid](http://www.hpl.hp.com/techreports/Compaq-DEC/WRL-TN-36.pdf) (1993)
 
-<img width="1362" height="760" alt="WXWorkCapture_17625078307387" src="https://github.com/user-attachments/assets/43d61603-85be-4ee4-8c1c-6c41048d64ba" />
+<img width="100%" alt="WXWorkCapture_17625078307387" src="https://github.com/user-attachments/assets/43d61603-85be-4ee4-8c1c-6c41048d64ba" />
 
 
 ---
