@@ -214,6 +214,65 @@ m.str(std::string());
 
 * [C++ Is a std::string a container?](https://stackoverflow.com/questions/17259595/c-is-a-stdstring-a-container)
 
+---
+
+[How to split a string in C++](https://www.fluentcpp.com/2017/04/21/how-to-split-a-string-in-c/)
+
+## Solution 1: Iterating on a stream
+### Solution 1.1
+
+```cpp
+std::string text = "Let me split this into words";
+
+std::istringstream iss(text);
+std::vector<std::string> results(std::istream_iterator<std::string>{iss},
+                                 std::istream_iterator<std::string>());
+```
+
+* Pros:
+ * uses standard components only,
+ * works on any stream, not just strings.
+* Cons:
+ * it can’t split on anything else than spaces, which can be an issue, like for parsing a CSV,
+ * it can be improved in terms of performance (but until your profiling hasn’t proved this is your bottleneck, this is not a real issue),
+ * arguably a lot of code for just splitting a string!
+
+### Solution 1.2: Pimp my operator>>
+
+
+
+---
+
+---
+
+[How to Extract Words among Spaces in a C++ String](https://www.fluentcpp.com/2020/04/17/how-to-extract-words-among-spaces-in-a-c-string/)
+
+```cpp
+// NOTE: use `std::string_view` if we make sure not to pass a temporary string object
+template <typename OutputIterator>
+void extractWordViews(std::string const& s, OutputIterator out)
+{
+    static auto const isSpace = [](char letter){ return letter == ' '; };
+    
+    auto lastExaminedPosition = begin(s);
+    while (lastExaminedPosition != end(s))
+    {
+        auto const beginWord = std::find_if_not(lastExaminedPosition, end(s), isSpace);
+        auto const endWord = std::find_if(beginWord, end(s), isSpace);
+        if (beginWord != endWord)
+        {
+//          *out = std::string(beginWord, endWord);
+            *out = std::string_view(&*beginWord, std::distance(beginWord, endWord));
+            ++out;
+        }
+        lastExaminedPosition = endWord;
+    }
+}
+```
+
+---
+
+
 ## `std::string::substr`
 * https://www.cplusplus.com/reference/string/string/substr/
 
