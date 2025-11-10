@@ -35,6 +35,24 @@
 * [Is it possible to use std::string in a constexpr?](https://stackoverflow.com/questions/27123306/is-it-possible-to-use-stdstring-in-a-constexpr)
 * [C++17中的string_view](http://purecpp.org/detail?id=1315)
 
+---
+
+* [A Recap on `string_view`](https://www.fluentcpp.com/2021/02/19/a-recap-on-string_view/)
+
+## Pitfall: memory management
+
+```cpp
+std::string_view getName()
+{
+    auto const name = std::string{"Arthur"};
+    return name;
+}
+```
+
+---
+
+
+
 # `ostream_joiner`
 * https://en.cppreference.com/w/cpp/experimental/ostream_joiner
 
@@ -218,3 +236,33 @@ auto to_str17(T t)
 
 # fold expression
 * [What is a good alternative to this C++17 fold expression in C++14?](https://stackoverflow.com/questions/51005897/what-is-a-good-alternative-to-this-c17-fold-expression-in-c14)
+
+# User defined literals
+
+---
+
+[A Recap on User Defined Literals](https://www.fluentcpp.com/2021/10/08/a-recap-on-user-defined-literals/)
+
+## C++11: Introduction of user defined literals
+
+```cpp
+struct MyType
+{
+    int value_;
+};
+
+MyType operator""_myType(unsigned long long int value)
+{
+    return MyType{value};
+}
+```
+
+## C++14
+* String literals (`std::literals::string_literals`)
+* Chrono literals (`std::literals::chrono_literals`)
+
+## C++17
+
+* String view literals (`std::literals::string_view_literals`)
+
+---
