@@ -16,7 +16,8 @@
 * [Introduction to Reverse-Engineering Vintage Synth Firmware](https://ajxs.me/blog/Introduction_to_Reverse-Engineering_Vintage_Synth_Firmware.html)
 
 # EdgeAI
-* https://github.com/microsoft/edgeai-for-beginners/
+* https://github.com/microsoft/edgeai-for-beginners
+* https://github.com/microsoft/IoT-For-Beginners
 
 # magicboard / devboard / SBC
 
