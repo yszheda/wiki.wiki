@@ -2,6 +2,8 @@
 
 * https://danluu.com/perf-tracing/
 
+* [Software optimization resources](https://www.agner.org/optimize/)
+
 # Roofline Performance Model
 * https://crd.lbl.gov/departments/computer-science/par/research/roofline/introduction/
 * https://github.com/cyanguwa/nersc-roofline
