@@ -42,6 +42,9 @@
 
 * [freakwan: A floor-routing WAN implementing a chat over bare-LoRa (no LoRaWAN).](https://github.com/antirez/freakwan)
 
+* [The Hash Monster: ESP32 Tamagotchi For WiFi Cracking](https://telescope.ac/petazzoni/the-hash-monster-esp32-tamagotchi-for-wifi-cracking)
+* https://github.com/elkentaro/M5_SSID_scanner_collector
+
 ## Adafruit
 * https://circuitpython.org/
 
