@@ -150,6 +150,53 @@ It only worked for direct-access file I/O (O_DIRECT) and had no support for regu
 
 [A Friendly Tour of Process Memory on Linux](https://www.0xkato.xyz/linux-process-memory/)
 
+## `mmap`, without the fog
+
+* ASLR (Address Space Layout Randomization): places mappings at randomized locations to make exploits harder.
+
+* Anonymous memory is not tied to a file and starts as zeros.
+* File mappings mirror file contents.
+
+* `MAP_FIXED` means exactly here and it overwrites anything already mapped at that address.
+* `MAP_FIXED_NOREPLACE`: Ask for an exact address and fail if something is already there. Safer than overwriting.
+
+## The first touch
+
+### stack guard
+
+## Copy on write with `fork()` and `MAP_PRIVATE`
+
+Things you will also run into:
+
+* `for`k then `execve`. The child replaces its whole address space soon after. That avoids most CoW work.
+* `vfork`. The child runs in the parent’s address space until it calls `exec` or `_exit`. The parent waits. Do not touch memory in the child.
+* `clone` with `CLONE_VM`. This makes a thread. One address space. No copy.
+* `MAP_SHARED`. Writes go to the shared page and to the file or shmem. No CoW.
+* `MADV_DONTFORK`. Leave this mapping out of the child.
+* `MADV_WIPEONFORK`. The child sees zeros for this mapping.
+* Transparent huge pages. Breaking CoW on a huge page may split it first. Small extra cost.
+
+## Changing rights, and the little pause you feel
+
+* JITs and loaders flip a region from writable to executable after codegen which is W^X.
+* W^X: Write xor Execute is a policy. A page is never writable and executable at the same time.
+
+there are two layers of permission checks:
+1. Filesystem or mount policy like `noexec`
+2. Page permissions like `PROT_EXEC`
+
+## Seeing what’s really mapped
+
+* `/proc/<pid>/maps` shapes: addresses, rights, file names
+* `/proc/<pid>/smaps` and `smaps_rollup` add per region accounting like how much is resident which is RSS, private vs shared, and whether huge pages were used like `AnonHugePages` and `FilePmdMapped`
+* `/proc/<pid>/pagemap`
+* `/proc/kpagecount`
+* `/proc/kpageflags`
+
+## When your page suddenly gets bigger
+
+* THP (Transparent Huge Pages) automatically try to use larger pages for performance when safe.
+
 ---
 
 
