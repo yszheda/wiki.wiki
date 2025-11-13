@@ -144,6 +144,15 @@ It only worked for direct-access file I/O (O_DIRECT) and had no support for regu
 
 * [I/O Multiplexing (select vs. poll vs. epoll/kqueue)](https://nima101.github.io/io_multiplexing)
 
+# Memory
+
+---
+
+[A Friendly Tour of Process Memory on Linux](https://www.0xkato.xyz/linux-process-memory/)
+
+---
+
+
 # System call
 ## `exec`
 * [Please explain exec() function and its family](https://stackoverflow.com/questions/4204915/please-explain-exec-function-and-its-family)
