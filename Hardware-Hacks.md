@@ -6,6 +6,9 @@
 * https://tomverbeure.github.io/
 
 # Reverse Engineering
+
+* [I didn't reverse-engineer the protocol for my blood pressure monitor in 24 hours](https://james.belchamber.com/articles/blood-pressure-monitor-reverse-engineering/)
+
 ## Ghidra
 
 * https://github.com/NationalSecurityAgency/ghidra
