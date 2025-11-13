@@ -86,3 +86,9 @@
 ## KVM (Keyboard-Video-Mouse)
 * https://github.com/pikvm/pikvm
 * https://github.com/jetkvm/kvm
+
+## LCD Screen
+* [Fixing LCD Screen Corruption of a Tektronix TDS220 Oscilloscope](https://tomverbeure.github.io/2025/11/03/TDS220-LCD-Corruption-Fix.html)
+
+## Doorbell
+* [Custom doorbell app with Home Assistant](https://www.naps62.com/posts/custom-doorbell-app-with-homeassistant)
