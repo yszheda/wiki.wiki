@@ -5,6 +5,11 @@
 
 * https://tomverbeure.github.io/
 
+* https://techtutorialsx.com/
+* https://lang-ship.com/blog/
+* https://qiita.com/
+* https://randomnerdtutorials.com/
+
 # Reverse Engineering
 
 * [I didn't reverse-engineer the protocol for my blood pressure monitor in 24 hours](https://james.belchamber.com/articles/blood-pressure-monitor-reverse-engineering/)
@@ -35,7 +40,6 @@
 ## ESP32
 * https://github.com/espressif/esp-idf
 
-* https://m5stack.com/
 
 * https://esphome.io/
 * https://github.com/esphome/esphome
@@ -46,6 +50,15 @@
 
 * [freakwan: A floor-routing WAN implementing a chat over bare-LoRa (no LoRaWAN).](https://github.com/antirez/freakwan)
 
+### M5Stack
+
+* https://m5stack.com/
+* [一份新手M5Stack入坑指南](https://zhuanlan.zhihu.com/p/189978365)
+
+* https://github.com/tobozo/M5Stack-SD-Updater
+
+* https://www.thingiverse.com/search?q=M5Stack&type=things&sort=relevant
+
 * [The Hash Monster: ESP32 Tamagotchi For WiFi Cracking](https://telescope.ac/petazzoni/the-hash-monster-esp32-tamagotchi-for-wifi-cracking)
 * https://github.com/elkentaro/M5_SSID_scanner_collector
 
@@ -54,7 +67,18 @@
 
 # Ethernet
 ## Power over Ethernet (PoE)
+
 * [PoE basics and beyond: What every engineer should know](https://www.edn.com/poe-basics-and-beyond-what-every-engineer-should-know/)
+
+## Meshtastic
+
+* [通过 M5Stack 产品使用 Meshtastic](https://docs.m5stack.com/zh_CN/guide/lora/meshtastic/start)
+
+# AI Chat
+## Xiaozhi
+* [小智 AI 聊天机器人百科全书](https://ccnphfhqs21z.feishu.cn/wiki/F5krwD16viZoF0kKkvDcrZNYnhb)
+
+* [【开源硬件新玩法】打造属于你的 AI 聊天伴侣](https://zhuanlan.zhihu.com/p/1889076543977919785)
 
 # IoT
 
