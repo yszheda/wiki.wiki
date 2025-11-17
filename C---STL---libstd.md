@@ -239,7 +239,81 @@ std::vector<std::string> results(std::istream_iterator<std::string>{iss},
 
 ### Solution 1.2: Pimp my operator>>
 
+```cpp
+template<char delimiter>
+class WordDelimitedBy : public std::string
+{};
 
+template<char delimiter>
+std::istream& operator>>(std::istream& is, WordDelimitedBy<delimiter>& output)
+{
+   std::getline(is, output, delimiter);
+   return is;
+}
+
+std::string text = "Let;me;split;this;into;words";
+
+std::istringstream iss(text);
+std::vector<std::string> results((std::istream_iterator<WordDelimitedBy<';'>>(iss)),
+                                 std::istream_iterator<WordDelimitedBy<';'>>());
+```
+
+* Pros:
+ * allows any delimiter specified at compile time
+ * works on any stream, not just strings.
+* Cons:
+ * delimiter at compile-time
+ * not standard, though easy to re-use,
+ * still a lot of code for just splitting a string!
+
+### 1.3: stepping away from the iterators
+
+```cpp
+std::vector<std::string> split(const std::string& s, char delimiter)
+{
+   std::vector<std::string> tokens;
+   std::string token;
+   std::istringstream tokenStream(s);
+   while (std::getline(tokenStream, token, delimiter))
+   {
+      tokens.push_back(token);
+   }
+   return tokens;
+}
+```
+
+* Pros:
+ * very clear interface
+ * works on any delimiter
+ * the delimiter can be specified at runtime
+* Cons:
+ * not standard, though easy to re-use
+
+## Solution 2: Using boost::split
+
+```cpp
+#include <boost/algorithm/string.hpp>
+
+std::string text = "Let me split this into words";
+std::vector<std::string> results;
+
+// Note that contrary to the previous solution, boost::split will provide an empty string as a last element of results if the input string ends with a delimiter.
+boost::split(results, text, [](char c){return c == ' ';});
+```
+
+* Pros:
+ * straightforward interface,
+ * allows any delimiter, even several different ones
+* Cons:
+ * needs access to boost
+ * the interface does not output its results via its return type
+
+## Solution 3: Using `ranges`
+
+```cpp
+std::string text = "Let me split this into words";
+auto splitText = text | view::split(' ') | ranges::to<std::vector<std::string>>();
+```
 
 ---
 
