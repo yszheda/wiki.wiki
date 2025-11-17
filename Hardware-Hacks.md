@@ -60,6 +60,7 @@
 * https://www.thingiverse.com/search?q=M5Stack&type=things&sort=relevant
 
 * [The Hash Monster: ESP32 Tamagotchi For WiFi Cracking](https://telescope.ac/petazzoni/the-hash-monster-esp32-tamagotchi-for-wifi-cracking)
+  * https://github.com/G4lile0/ESP32-WiFi-Hash-Monster
 * https://github.com/elkentaro/M5_SSID_scanner_collector
 
 ## Adafruit
