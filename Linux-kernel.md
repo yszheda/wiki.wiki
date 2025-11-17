@@ -197,6 +197,42 @@ there are two layers of permission checks:
 
 * THP (Transparent Huge Pages) automatically try to use larger pages for performance when safe.
 
+## Dirty‑tracking in userspace, without racing the kernel
+
+* avoids walking every PTE and avoids the classic race where a page is dirtied while you were looking.
+* `PAGEMAP_SCAN`: An ioctl that scans a virtual range for pages with properties like written since last protect and can also apply write protect in the same step.
+
+## The TLB, and why `mprotect` costs a little
+
+* `PCID`: Process Context Identifiers tag TLB entries so switching page tables does not flush everything.
+* `INVPCID`: Allows targeted invalidation of TLB entries for a given tag without switching to it.
+* `INVLPG`: A privileged instruction that invalidates TLB entries for the page containing a given address in the current address space tag.
+
+## Meltdown, and why the kernel sometimes switches maps on entry
+
+Page Table Isolation - PTI: keeps a reduced userspace view without normal kernel data mapped and a full kernel view used while in the kernel.
+* Cost: More page table switches, different TLB sharing behavior, and a small memory bump for extra top level tables and the per CPU entry area.
+
+## When things go sideways (and what that usually means)
+
+* `mmap` → `EINVAL` often a misaligned file offset which must be page aligned or an impossible flag combo
+* `mmap` → `ENOMEM` you may be out of virtual space or VMA count or you hit strict overcommit
+* Store to a file mapping → `SIGBUS` you walked past EOF. The VMA existed, the data did not
+* `mprotect(PROT_EXEC)` → `EACCES` could be a noexec mount or a W^X policy
+* Big `malloc` creates a new line in maps your allocator used `mmap` for that size
+* RSS balloons after `fork()` copy on write did its job and you wrote to lots of shared pages
+* Accidentally clobbered a mapping you probably used `MAP_FIXED`. Prefer `MAP_FIXED_NOREPLACE` to fail instead of overwrite
+
+## A small checklist to keep nearby
+
+* Need memory now. `mmap` anonymous with `PROT_READ|PROT_WRITE` and `MAP_PRIVATE|MAP_ANONYMOUS`
+* Generating code. Keep W^X. Write bytes then `mprotect(PROT_READ|PROT_EXEC)`
+* Mapping a file. offset must be page aligned. Touching beyond real `EOF` is `SIGBUS`
+* Lots of major faults. Nudge the kernel with `MADV_WILLNEED` or touch earlier. Watch page cache and storage
+* Where did memory go. Start with `/proc/<pid>/smaps_rollup` then `/proc/<pid>/maps`
+* Forking big processes. Expect CoW. RSS grows as you write. Consider `exec` in the child for heavy work
+* Latency sensitive. Consider THP or mTHP where it helps. `mlock` hot sets. Watch your TLB behavior
+
 ---
 
 
