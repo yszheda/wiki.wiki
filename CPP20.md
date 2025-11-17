@@ -7,6 +7,9 @@ https://github.com/Cpp-Club/Cxx_HOPL4_zh
 # templated lambda
 * [Can lambda functions be templated?](https://stackoverflow.com/questions/3575901/can-lambda-functions-be-templated)
 
+# Concept
+* [Replacing CRTP Static Polymorphism With Concepts](https://www.fluentcpp.com/2020/09/11/replacing-crtp-static-polymorphism-with-concepts/)
+
 # `std::identity`
 * https://en.cppreference.com/w/cpp/utility/functional/identity
 * https://en.cppreference.com/w/cpp/types/type_identity
