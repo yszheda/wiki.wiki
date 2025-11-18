@@ -50,6 +50,8 @@
 
 * [freakwan: A floor-routing WAN implementing a chat over bare-LoRa (no LoRaWAN).](https://github.com/antirez/freakwan)
 
+* [ESPectre 👻 - Motion detection system based on Wi-Fi spectre analysis (CSI), with Home Assistant integration.](https://github.com/francescopace/espectre)
+
 ### M5Stack
 
 * https://m5stack.com/
@@ -86,7 +88,8 @@
 [Inside an Isotemp OCXO107-10 Oven Controlled Crystal Oscillator](https://tomverbeure.github.io/2025/10/26/Inside-an-Isotemp-OCXO107-10.html)
 
 ## LED
-*  [I made a really small LED panel](https://www.stavros.io/posts/really-small-led-panel/)
+* [I made a really small LED panel](https://www.stavros.io/posts/really-small-led-panel/)
+* [Temporal dithering of NeoPixels on an ATtiny412](https://sarah.alroe.dk/2025/NeoInf/)
 
 ## TV
 * [Ask HN: What's the best hackable smart TV?](https://news.ycombinator.com/item?id=45490740)
@@ -117,3 +120,6 @@
 
 ## Doorbell
 * [Custom doorbell app with Home Assistant](https://www.naps62.com/posts/custom-doorbell-app-with-homeassistant)
+
+## Cinema Camera
+* [Reversing a Cinema Camera’s Peripherals Port](https://3nt3.de/blog/reversing-fs7-comms)
