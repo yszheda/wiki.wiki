@@ -68,6 +68,9 @@
 ## Adafruit
 * https://circuitpython.org/
 
+## Raspberry Pi
+* [Building the Ultimate Cyberdeck: My Custom Hackberry PI](https://eclypsium.com/blog/build-the-ultimate-cyberdeck-hackberry-pi/)
+
 # Ethernet
 ## Power over Ethernet (PoE)
 
