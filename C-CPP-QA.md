@@ -1,4 +1,4 @@
-# C++/C QA #
+# C/C++ QA #
 
 ## C
 ### Pointer
@@ -41,6 +41,83 @@ In C, the type of a character constant like 'a' is actually an int, with size of
 
 ### References
 http://david.tribble.com/text/cdiffs.htm
+
+### C23
+
+* [C23 is Finished: Here is What is on the Menu](https://thephd.dev/c23-is-coming-here-is-what-is-on-the-menu)
+* [C23 Unpacked: 10 Modern Features Every C Programmer Needs in 2025](https://medium.com/@muruganantham52524/c23-unpacked-10-modern-features-every-c-programmer-needs-in-2025-4d61f7a2aa9f)
+
+---
+
+* [Giving C a superpower: custom header file (safe_c.h)](https://hwisnu.bearblog.dev/giving-c-a-superpower-custom-header-file-safe_ch/) 
+
+#### The Memory Management Beast: Slain with Smart Pointers (C++ feature)
+
+```cpp
+// The magic behind CLEANUP: zero overhead, maximum safety
+#if defined(__STDC_VERSION__) && __STDC_VERSION__ >= 202311L
+#define CLEANUP(func) [[cleanup(func)]]
+#else
+#define CLEANUP(func) __attribute__((cleanup(func)))
+#endif
+
+// The UniquePtr machinery: a struct + automatic cleanup
+typedef struct {
+    void* ptr;
+    void (*deleter)(void*);
+} UniquePtr;
+
+#define AUTO_UNIQUE_PTR(name, ptr, deleter) \
+    UniquePtr name CLEANUP(unique_ptr_cleanup) = UNIQUE_PTR_INIT(ptr, deleter)
+
+static inline void unique_ptr_cleanup(UniquePtr* uptr) {
+    if (uptr && uptr->ptr && uptr->deleter) {
+        uptr->deleter(uptr->ptr);
+        uptr->ptr = NULL;
+    }
+}
+
+// The SharedPtr machinery: reference counting without the boilerplate
+typedef struct {
+    void* ptr;
+    void (*deleter)(void*);
+    size_t* ref_count;
+} SharedPtr;
+
+#define AUTO_SHARED_PTR(name) \
+    SharedPtr name CLEANUP(shared_ptr_cleanup) = {.ptr = NULL, .deleter = NULL, .ref_count = NULL}
+
+static inline void shared_ptr_cleanup(SharedPtr* sptr) {
+    shared_ptr_delete(sptr); // Decrement and free if last reference
+}
+```
+
+#### The Buffer Overflow Beast: Contained with Vectors and Views (C++ feature)
+#### Views: Look, Don't Touch (or `malloc`) - C++ feature
+#### The Error-Handling `goto` Beast: Replaced with Results (Rust feature) and RAII (C++ feature)
+
+```cpp
+// The Result type machinery: tagged unions for success/failure
+typedef enum { RESULT_OK, RESULT_ERROR } ResultStatus;
+
+#define DEFINE_RESULT_TYPE(name, value_type, error_type) \
+    typedef struct { \
+        ResultStatus status; \
+        union { \
+            value_type value; \
+            error_type error; \
+        }; \
+    } Result##name;
+```
+
+#### The Assumption Beast: Challenged with Contracts and Safe Strings
+#### Concurrency: Mutexes That Unlock Themselves (Rust feature)
+
+---
+
+#### `[[cleanup]]`
+
+* [Cleanup Attribute in C](https://omeranson.github.io/blog/2022/06/12/cleanup-attribute-in-C)
 
 ## `extern "C"`
 * [Where is the best place to put the #ifdef __cplusplus extern “C” { #endif](https://stackoverflow.com/questions/16087451/where-is-the-best-place-to-put-the-ifdef-cplusplus-extern-c-endif/)
