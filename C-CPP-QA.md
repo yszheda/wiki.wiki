@@ -118,6 +118,7 @@ typedef enum { RESULT_OK, RESULT_ERROR } ResultStatus;
 #### `[[cleanup]]`
 
 * [Cleanup Attribute in C](https://omeranson.github.io/blog/2022/06/12/cleanup-attribute-in-C)
+* [A good and idiomatic way to use GCC and clang __attribute__((cleanup)) and pointer declarations](https://stackoverflow.com/questions/34574933/a-good-and-idiomatic-way-to-use-gcc-and-clang-attribute-cleanup-and-point)
 
 ## `extern "C"`
 * [Where is the best place to put the #ifdef __cplusplus extern “C” { #endif](https://stackoverflow.com/questions/16087451/where-is-the-best-place-to-put-the-ifdef-cplusplus-extern-c-endif/)
