@@ -86,6 +86,8 @@
 
 * [【开源硬件新玩法】打造属于你的 AI 聊天伴侣](https://zhuanlan.zhihu.com/p/1889076543977919785)
 
+* [小智AI如何接入你搭建的MCP Server？](https://zhuanlan.zhihu.com/p/1916061081077539780)
+
 # IoT
 
 [Inside an Isotemp OCXO107-10 Oven Controlled Crystal Oscillator](https://tomverbeure.github.io/2025/10/26/Inside-an-Isotemp-OCXO107-10.html)
