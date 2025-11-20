@@ -1,5 +1,14 @@
 * [The Rust Programming Language](https://doc.rust-lang.org/book/index.html)
 
+# CTFE (compile time function evaluation)
+* const fn
+* const generic
+* const fn != const propagation (compilation optimization)
+
+# Never type
+* https://doc.rust-lang.org/std/primitive.never.html
+
+
 # Crate
 * https://doc.rust-lang.org/book/ch07-01-packages-and-crates.html
 
