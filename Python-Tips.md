@@ -724,6 +724,17 @@ unzip /path/to/file.egg
 unzip /path/to/file.whl
 ```
 
+# Performance
+
+---
+
+* [10 Smart Performance Hacks For Faster Python Code](https://blog.jetbrains.com/pycharm/2025/11/10-smart-performance-hacks-for-faster-python-code/)
+
+** Hack 3: Use `__slots__` for memory efficiency
+** Hack 8: Use `itertools` for combinatorial operations
+
+---
+
 # Trouble shooting
 ## Population must be a sequence or set.
 
