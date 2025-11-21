@@ -67,3 +67,7 @@
 # IDE
 ## Cursor
 * https://github.com/geektao1024/learn-cursors-3.0
+
+# Model Context Protocol (MCP)
+* https://mcp.so/zh
+* https://imcp.pro/
