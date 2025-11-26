@@ -19,3 +19,6 @@
 ## Thread-Per-Core vs. Work-Stealing
 * [Thread-per-core](https://without.boats/blog/thread-per-core/)
 * [The Death of Thread Per Core](https://buttondown.com/jaffray/archive/the-death-of-thread-per-core/)
+
+# Mutex
+* [Inside Rust's std and parking_lot mutexes - who wins?](https://blog.cuongle.dev/p/inside-rusts-std-and-parking-lot-mutexes-who-win)
