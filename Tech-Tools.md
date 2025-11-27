@@ -13,3 +13,8 @@
 
 ## ripgrep (rg)
 * https://github.com/BurntSushi/ripgrep
+
+## fzf
+* https://github.com/junegunn/fzf
+* https://github.com/chinanf-boy/fzf-zh
+* [fzf终端模糊搜索神器](https://www.liuvv.com/p/a0700771.html)
