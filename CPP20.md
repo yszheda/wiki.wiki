@@ -16,3 +16,8 @@ https://github.com/Cpp-Club/Cxx_HOPL4_zh
 
 * [When to use the "identity" tmp trick?](https://stackoverflow.com/questions/31942048/when-to-use-the-identity-tmp-trick)
 * [C++雾中风景17:模板的非推断语境与std::type_identity](https://www.cnblogs.com/happenlee/p/14721602.html)
+
+# `[[likely]]` and `[[unlikely]]`
+* https://en.cppreference.com/w/cpp/language/attributes/likely
+
+* [Bypassing the branch predictor](https://nicula.xyz/2025/03/10/bypassing-the-branch-predictor.html)
