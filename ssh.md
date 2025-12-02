@@ -73,6 +73,10 @@ CMD
 ssh localhost -t "$CMDS" 
 ```
 
+# `ProxyJump`
+
+* [Bad owner or permissions on ssh config file](https://superuser.com/questions/1212402/bad-owner-or-permissions-on-ssh-config-file)
+
 # Trouble-shooting
 ## sshd re-exec requires execution with an absolute path
 ```
