@@ -60,6 +60,12 @@
 
 * https://github.com/deta/surf
 
+## Notebook LM
+
+## Open Notebook
+* https://www.open-notebook.ai/
+* https://github.com/lfnovo/open-notebook
+
 # TTS
 
 * [neutts-air: On-device TTS model by Neuphonic](https://github.com/neuphonic/neutts-air)
