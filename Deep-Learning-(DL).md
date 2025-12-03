@@ -56,7 +56,9 @@ dW = np.outer(z > 0, x) # backward pass: local gradient for W
 # NMS
 * [NMS——非极大值抑制](http://blog.csdn.net/shuzfan/article/details/52711706)
 
-# Normalization
+# Operators (OP)
+
+## Normalization
 * [一文弄懂Batch Norm / Layer Norm / Instance Norm / Group Norm 归一化方法](https://blog.csdn.net/qq_36560894/article/details/115017087)
 
 ![](https://img-blog.csdnimg.cn/20210319221042880.png)
@@ -70,18 +72,20 @@ dW = np.outer(z > 0, x) # backward pass: local gradient for W
 * [BN究竟起了什么作用？一个闭门造车的分析](https://kexue.fm/archives/6992)
 * [浅谈Transformer的初始化、参数化与标准化](https://kexue.fm/archives/8620)
 
-## LayerNorm
+### LayerNorm
 * [为什么Pre Norm的效果不如Post Norm？](https://kexue.fm/archives/9009)
 
 * [ops(1)：LayerNorm 算子的 CUDA 实现与优化](https://zhuanlan.zhihu.com/p/694974164)
 
 * [CUDA优化之LayerNorm性能优化实践](https://zhuanlan.zhihu.com/p/443026261)
 
-## DeepNorm
+### DeepNorm
 
 * [[细读经典]DeepNet - 1000 layer Transformers](https://zhuanlan.zhihu.com/p/476571784)
 
-# Operators (OP)
+### RMSNorm
+
+* [Making RMSNorm really fast](https://veitner.bearblog.dev/making-rmsnorm-really-fast/)
 
 ## RNN
 * https://en.wikipedia.org/wiki/Recurrent_neural_network
