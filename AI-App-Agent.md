@@ -1,5 +1,9 @@
 * https://developers.llamaindex.ai/
 
+# Model Context Protocol (MCP)
+* https://mcp.so/zh
+* https://imcp.pro/
+
 # LLM Integration 
 
 * https://github.com/getasterisk/deepclaude
@@ -74,6 +78,7 @@
 ## Cursor
 * https://github.com/geektao1024/learn-cursors-3.0
 
-# Model Context Protocol (MCP)
-* https://mcp.so/zh
-* https://imcp.pro/
+# Design
+https://www.lovart.ai/home
+
+https://www.muset.ai/
