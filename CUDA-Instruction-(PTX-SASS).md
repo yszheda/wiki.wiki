@@ -4,6 +4,10 @@
 
 * [从PTX到SASS：编译器视角](https://zhuanlan.zhihu.com/p/707409842)
 
+## PTX 9.x
+* [PTX ISA 9.0-10 特殊寄存器](https://zhuanlan.zhihu.com/p/1952761872228005176)
+* [PTX ISA 9.0-5 状态空间、类型和变量](https://zhuanlan.zhihu.com/p/1952761464889775209)
+
 # SASS
 
 ## Control codes
