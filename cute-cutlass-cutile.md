@@ -72,6 +72,9 @@ https://github.com/NVIDIA/cutlass
 
 * [CUDA Shared Memory Swizzling](https://leimao.github.io/blog/CUDA-Shared-Memory-Swizzling/)
 
+* [实用 Swizzle 教程（一）](https://zhuanlan.zhihu.com/p/20579515046)
+* [实用 Swizzle 教程（二）](https://zhuanlan.zhihu.com/p/21142007017)
+
 ## persistent kernel
 
 * [What's the differences between the kernel fusion and persistent thread?](https://stackoverflow.com/questions/58402802/whats-the-differences-between-the-kernel-fusion-and-persistent-thread)
