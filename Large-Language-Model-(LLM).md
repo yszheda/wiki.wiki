@@ -185,6 +185,8 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 ###  (MHA / MQA / GQA / MLA)
 
+* [理解Attention:从起源到MHA,MQA和GQA](https://zhuanlan.zhihu.com/p/686149289)
+
 ---
 
 * [Learn and Code MHA, MQA, and GQA: A Guide to Efficient Attention Mechanisms in Transformers](https://medium.com/@r9644360/learn-and-code-mha-mqa-and-gqa-a-guide-to-efficient-attention-mechanisms-in-transformers-ff621fe76680)
@@ -208,6 +210,7 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [MHA vs MQA vs GQA vs MLA](https://medium.com/@zaiinn440/mha-vs-mqa-vs-gqa-vs-mla-c6cf8285bbec)
 
 * [缓存与效果的极限拉扯：从MHA、MQA、GQA到MLA](https://kexue.fm/archives/10091)
+* https://github.com/preacher-1/MLA_tutorial/blob/main/mla.ipynb
 
 
 ## swin-transformer
