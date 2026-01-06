@@ -181,6 +181,24 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [BERT 可解释性-从"头"说起](https://zhuanlan.zhihu.com/p/148729018)
 * [为什么Transformer 需要进行 Multi-head Attention？](https://www.zhihu.com/question/341222779)
 
+---
+
+* [Learn and Code MHA, MQA, and GQA: A Guide to Efficient Attention Mechanisms in Transformers](https://medium.com/@r9644360/learn-and-code-mha-mqa-and-gqa-a-guide-to-efficient-attention-mechanisms-in-transformers-ff621fe76680)
+
+#### Multi-Head Attention (MHA)
+* Query & Key & Value: `[batch_size, num_heads, seq_len, head_dim]`
+
+#### Multi-Query Attention (MQA)
+* Query: `[batch_size, num_heads, seq_len, head_dim]`
+* Key & Value: `[batch_size, 1, seq_len, head_dim]`
+
+#### Grouped Query Attention (GQA)
+* Query: `[batch_size, num_heads, seq_len, head_dim]`
+* Key & Value: `[batch_size, 1, seq_len, group_num * head_dim]`
+
+---
+
+
 * [MHA vs MQA vs GQA vs MLA](https://medium.com/@zaiinn440/mha-vs-mqa-vs-gqa-vs-mla-c6cf8285bbec)
 
 ## swin-transformer
