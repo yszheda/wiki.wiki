@@ -177,11 +177,13 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [Transformer中的position encoding](https://zhuanlan.zhihu.com/p/166244505)
 * [如何理解Transformer论文中的positional encoding，和三角函数有什么关系？](https://www.zhihu.com/question/347678607)
 
-### multi-head attention
+### Multi-head Attention
 
 * [BERT 可解释性-从"头"说起](https://zhuanlan.zhihu.com/p/148729018)
 
 * [为什么Transformer 需要进行 Multi-head Attention？](https://www.zhihu.com/question/341222779)
+
+* [Multi-Head-Attention的作用到底是什么](https://zhuanlan.zhihu.com/p/626820422)
 
 ###  (MHA / MQA / GQA / MLA)
 
