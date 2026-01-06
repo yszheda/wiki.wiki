@@ -177,9 +177,13 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [Transformer中的position encoding](https://zhuanlan.zhihu.com/p/166244505)
 * [如何理解Transformer论文中的positional encoding，和三角函数有什么关系？](https://www.zhihu.com/question/347678607)
 
-### multi-head (MHA / MQA / GQA / MLA)
+### multi-head attention
+
 * [BERT 可解释性-从"头"说起](https://zhuanlan.zhihu.com/p/148729018)
+
 * [为什么Transformer 需要进行 Multi-head Attention？](https://www.zhihu.com/question/341222779)
+
+###  (MHA / MQA / GQA / MLA)
 
 ---
 
@@ -200,6 +204,7 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 
 * [MHA vs MQA vs GQA vs MLA](https://medium.com/@zaiinn440/mha-vs-mqa-vs-gqa-vs-mla-c6cf8285bbec)
+
 
 ## swin-transformer
 * https://github.com/microsoft/Swin-Transformer
@@ -262,6 +267,9 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 * [Mastering LLM Techniques: Inference Optimization](https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/)
 
+* [A guide to LLM inference and performance](https://www.baseten.co/blog/llm-transformer-inference-guide/)
+
+* [LLM inference speed of light](https://zeux.io/2024/03/15/llm-inference-sol/)
 
 ## KV cache
 * [大模型推理加速：看图学KV Cache](https://zhuanlan.zhihu.com/p/662498827)
