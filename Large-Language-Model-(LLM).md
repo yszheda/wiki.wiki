@@ -203,9 +203,9 @@ https://kipp.ly/transformer-inference-arithmetic/
 ---
 
 
-* [MHA vs MQA vs GQA vs MLA](https://medium.com/@zaiinn440/mha-vs-mqa-vs-gqa-vs-mla-c6cf8285bbec)
+#### Multi-head Latent Attention (MLA)
 
-#### MLA
+* [MHA vs MQA vs GQA vs MLA](https://medium.com/@zaiinn440/mha-vs-mqa-vs-gqa-vs-mla-c6cf8285bbec)
 
 * [缓存与效果的极限拉扯：从MHA、MQA、GQA到MLA](https://kexue.fm/archives/10091)
 
