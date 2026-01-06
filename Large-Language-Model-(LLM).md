@@ -157,6 +157,12 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [Autoregressive Model](https://gregorygundersen.com/blog/2022/01/06/autoregressive-model/)
 
 ## Transformer
+
+* [(modern pytorch) The Annotated Transformer](https://nlp.seas.harvard.edu/annotated-transformer/)
+* [The Annotated Transformer](https://nlp.seas.harvard.edu/2018/04/03/attention.html)
+
+* https://github.com/huggingface/transformers
+
 * [Transformer: A Novel Neural Network Architecture for Language Understanding](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html)
 * [The Illustrated Transformer](http://jalammar.github.io/illustrated-transformer/)
 * [Transformer模型详解（图解最完整版）](https://zhuanlan.zhihu.com/p/338817680)
