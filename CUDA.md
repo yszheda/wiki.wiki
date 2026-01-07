@@ -306,6 +306,10 @@ coalesced_group active = coalesced_threads();
 * [How much faster is NCHW compared to NHWC in TensorFlow/cuDNN?](https://stackoverflow.com/questions/44280335/how-much-faster-is-nchw-compared-to-nhwc-in-tensorflow-cudnn)
 * [tensorflow layout optimizer && conv autotune](https://www.cnblogs.com/deepllz/p/11350964.html)
 
+### NC/32HW32 Memory Layout
+
+* https://docs.nvidia.com/deeplearning/cudnn/frontend/latest/developer/core-concepts.html#nc-32hw32-memory-layout
+
 ### DP4A
 * [Mixed-Precision Programming with CUDA 8](https://developer.nvidia.com/blog/mixed-precision-programming-cuda-8/)
 
