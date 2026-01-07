@@ -70,3 +70,16 @@
 
 * [Windows 10 - Using Git Bash With TMUX](https://gist.github.com/DeanPDX/acff533cff0cfbda2761d1e62e8cb1a7)
 * [Install Tmux on Git for Windows](https://dev.to/timothydjones/install-tmux-on-git-for-windows-1cf2)
+
+## X11 forward
+
+* [Built-in SSH X11 forwarding in PowerShell or Windows Command Prompt](https://x410.dev/cookbook/built-in-ssh-x11-forwarding-in-powershell-or-windows-command-prompt/)
+
+### Xming
+
+* [How to configure Putty & Xming (on your laptop)](https://laptops.eng.uci.edu/engineering-software/using-linux/how-to-configure-putty-xming-on-your-laptop)
+* [How do I get X11 Forwarding to work on Windows with PuTTY and Xming?](https://superuser.com/questions/592185/how-do-i-get-x11-forwarding-to-work-on-windows-with-putty-and-xming)
+
+## VcXsrv
+
+* [X-Forwarding on Windows](https://docs.cse.lehigh.edu/xforwarding/xforwarding-win/)
