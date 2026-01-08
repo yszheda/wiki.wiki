@@ -21,7 +21,7 @@ match $list {
 ### Nushell has nice errors
 ### Nushell has a SQL-like style
 
-<img width="1984" height="556" alt="image" src="https://github.com/user-attachments/assets/3a43dbfd-60de-4814-9754-16e8bdc677e8" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3a43dbfd-60de-4814-9754-16e8bdc677e8" />
 
 ### Nushell is, and has always been, crossplatform
 
