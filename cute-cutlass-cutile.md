@@ -38,21 +38,31 @@ https://github.com/NVIDIA/cutlass
 
 ## Layout
 
+* [CuTe Layout Algebra](https://leimao.github.io/article/CuTe-Layout-Algebra/)
+* [CuTe Index To Coordinate](https://leimao.github.io/blog/CuTe-Index-To-Coordinate/)
+* [CuTe Inverse Layout](https://leimao.github.io/blog/CuTe-Inverse-Layout/)
+
+
+* [cute 之 MMA抽象](https://zhuanlan.zhihu.com/p/663092747)
+
+---
+
 * [On CuTe layouts](https://hyhieu.github.io/blog/on_cute_layouts)
 
 ---
 
 * [CUDA Tensor Layouts for Convolution](https://leimao.github.io/blog/CUDA-Convolution-Tensor-Layouts/)
 
-* [CuTe Layout Algebra](https://leimao.github.io/article/CuTe-Layout-Algebra/)
-* [CuTe Index To Coordinate](https://leimao.github.io/blog/CuTe-Index-To-Coordinate/)
-* [CuTe Inverse Layout](https://leimao.github.io/blog/CuTe-Inverse-Layout/)
+---
 
+---
 
+* [NVIDIA Tensor Core TN Layout MMA Instruction](https://leimao.github.io/blog/NVIDIA-Tensor-Core-MMA-Instruction-TN-Layout/)
 
-* [cute 之 MMA抽象](https://zhuanlan.zhihu.com/p/663092747)
+### Implementing Non-TN Layout GEMM Using NVIDIA Tensor Core TN Layout MMA Instructions
 
-
+1. [GM -> SM] Physically transpose the input matrix $A$ from column-major to row-major layout in shared memory before loading it into registers for the MMA instruction.
+2. [LM -> Reg] Logically transpose the input matrix $A$ by swapping the thread mapping and the value mapping when loading data from shared memory to registers for the MMA instruction.
 
 ---
 
