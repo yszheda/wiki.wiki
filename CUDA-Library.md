@@ -156,6 +156,15 @@ static const char *_cudaGetErrorEnum(cufftResult error)
 # `cuBLAS` / `cuBLASLt`
 * [cuBLASLt notes](https://www.corsix.org/content/cublaslt-notes)
 
+## GEMM
+
+* https://docs.nvidia.com/cuda/archive/12.6.2/cublas/#cublas-t-gemm
+
+* [cuBLAS GEMM API Usages for Column-Major and Row-Major Matrices](https://leimao.github.io/blog/cuBLAS-Transpose-Column-Major-Relationship/)
+
+<img width="901" height="359" alt="WXWorkCapture_17678603854863" src="https://github.com/user-attachments/assets/550b37e8-9c77-4d3d-ae87-a6ef60f7a109" />
+
+
 # `cuDPP`
 * http://cudpp.github.io/
 
