@@ -330,6 +330,9 @@ use_data(data, N);
 
 
 # Shared Memory Bank Conflict
+
+* [从一个反直觉的 Case 说起——A Deep Dive into CUDA Shared Memory Bank Conflict](https://zhuanlan.zhihu.com/p/1990531281377833323)
+
 ## 32-Bit Strided Access
 ```c
 extern __shared__ float shared[];
