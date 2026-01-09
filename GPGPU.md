@@ -41,6 +41,31 @@
 # Simulator
 * [GPGPU-sim研究](https://www.zhihu.com/column/c_1842139974226567169)
 
+# Warp Diverge
+
+---
+
+* [GPU microarchitecture: Revisiting the SIMT execution model](https://files.inria.fr/pacap/collange/cours/hpca2021_gpu_3.pdf)
+
+## Stack-based control flow tracking
+
+<img width="100%" alt="WXWorkCapture_1767956411266" src="https://github.com/user-attachments/assets/c345b7c5-fa75-421e-af76-be8ce0d73635" />
+
+## Path-based control flow tracking
+
+<img width="100%" alt="WXWorkCapture_17679564552331" src="https://github.com/user-attachments/assets/981acb36-e6e8-413c-ad23-cc775f603d3c" />
+
+### Convergence is path fusion
+### Path scheduling is graph traversal
+* DFS (stack)
+* BFS: guarantee forward progress to avoid SIMT-induced livelocks
+
+<img width="100%" alt="WXWorkCapture_17679565731869" src="https://github.com/user-attachments/assets/b7196811-a78f-48ba-a532-f9b9c6fd3b66" />
+
+
+---
+
+
 # NV GPU Architecture
 * [移动设备GPU架构知识汇总](https://zhuanlan.zhihu.com/p/112120206)
 * [Intel核显的一些解析](https://zhuanlan.zhihu.com/p/102049728)
