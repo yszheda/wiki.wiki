@@ -260,6 +260,9 @@ dW = np.outer(z > 0, x) # backward pass: local gradient for W
 
 ---
 
+## Point cloud segmentation
+### dgcnn (Dynamic Graph CNN for Learning on Point Clouds)
+* https://github.com/WangYueFt/dgcnn
 
 
 # Environment Setup
