@@ -76,3 +76,9 @@ https://mlir.llvm.org/
 * [Deep Dive into Triton Internals (Part 3)](https://www.kapilsharma.dev/posts/deep-dive-into-triton-internals-3/)
 
 * [OpenAI-Triton学习仓库推荐](https://zhuanlan.zhihu.com/p/29006314571)
+
+# MPK (Mirage Persistent Kernel): Compiling LLMs into a MegaKernel
+* https://github.com/mirage-project/mirage/tree/mpk
+
+# Hidet
+* [Introducing Hidet: A Deep Learning Compiler for Efficient Model Serving](https://pytorch.org/blog/introducing-hidet/)
