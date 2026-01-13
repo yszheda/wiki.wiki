@@ -181,6 +181,16 @@ _To avoid race conditions, memory which can be read by the child should not be w
 
 ---
 
+* [Look Ma, No Bubbles! Designing a Low-Latency Megakernel for Llama-1B](https://hazyresearch.stanford.edu/blog/2025-05-27-no-bubbles)
+
+---
+
+* [Megakernel 学习：把 LLM 推理塞进一个 Kernel](https://mp.weixin.qq.com/s/aCw-zislLjG7Yl6OgNNY8Q)
+
+
+
+---
+
 # CUDA and OpenGL #
 * http://blog.csdn.net/ruby97/article/details/8851403
 * http://stackoverflow.com/questions/6481123/cuda-and-opengl-interop
