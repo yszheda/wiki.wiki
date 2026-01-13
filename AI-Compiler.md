@@ -52,6 +52,10 @@
 * [聊一聊TensorFlow编译优化技术XLA的实现](https://zhuanlan.zhihu.com/p/651036523)
 * [Tensorflow 编译加速器 XLA 源码深入解读](https://zhuanlan.zhihu.com/p/427444916)
 
+# JAX
+
+* [Advanced JAX: Performance, Optimization, and Scale](https://apxml.com/courses/advanced-jax)
+
 # MLIR
 https://mlir.llvm.org/
 
