@@ -144,6 +144,43 @@ _To avoid race conditions, memory which can be read by the child should not be w
 * http://stackoverflow.com/questions/9244747/cuda-matrix-multiplication-write-to-wrong-memory-location
 * http://stackoverflow.com/questions/9250897/dynamic-matrix-multiplication-with-cuda
 
+# Mega Kernel
+
+* https://github.com/mirage-project/mirage
+
+---
+
+* [CMU 15-779 Lecture 7: Advanced CUDA Programming: Mega-Kernel](https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/07-mega-kernel.pdf)
+
+## Limitations of Existing Kernel-Per-Operator Approach
+
+* No Inter-Layer Pipelining: Kernel barriers prevent interlayer pipelining
+* No Overlapping: Coarse-grained dependency prevents comp. & comm. overlap
+* Limited Dynamism: Rely on CUDA graphs to reduce kernel launch overhead
+
+## Advantages of Mega-Kernel
+
+* Inter-Layer Pipelining: All layers are fused in the same mega-kernel
+* Overlapping Comp/Comm: Fine-grained dependency + operator reordering
+* Dynamic Workloads: No need for CUDA graphs + load balancing
+
+<img width="924" height="504" alt="WXWorkCapture_17682883681937" src="https://github.com/user-attachments/assets/11b2639b-3152-4767-9a41-cdc8c5e21e19" />
+
+---
+
+* [Compiling LLMs into a MegaKernel: A Path to Low-Latency Inference](https://zhihaojia.medium.com/compiling-llms-into-a-megakernel-a-path-to-low-latency-inference-cf7840913c17)
+
+---
+
+* [Tutorial: Superoptimizing RMSNorm and Linear](https://mirage-project.readthedocs.io/en/latest/tutorials/rms-norm-linear.html)
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e95e4934-9e4c-42be-993d-b9fffe5637bc" />
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/476cd84b-af6c-4017-a990-6243ef5a546c" />
+
+
+---
+
 # CUDA and OpenGL #
 * http://blog.csdn.net/ruby97/article/details/8851403
 * http://stackoverflow.com/questions/6481123/cuda-and-opengl-interop
