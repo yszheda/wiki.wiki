@@ -77,6 +77,8 @@ https://mlir.llvm.org/
 
 * [OpenAI-Triton学习仓库推荐](https://zhuanlan.zhihu.com/p/29006314571)
 
+* [Open Source LLM Software Stack — Triton](https://ranko-mosic.medium.com/open-source-llm-software-stack-f052a402ff51)
+
 # MPK (Mirage Persistent Kernel): Compiling LLMs into a MegaKernel
 * https://github.com/mirage-project/mirage/tree/mpk
 
