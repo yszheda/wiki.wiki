@@ -60,3 +60,6 @@ Pros:
 ## NanoFlow
 * https://arxiv.org/abs/2408.12757
 * [NanoFlow：当 LLM推理框架优化进入深水区](https://zhuanlan.zhihu.com/p/19187838229)
+
+
+# Speculative Decoding
