@@ -10,6 +10,9 @@ https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/13-ML-parallelization-part2.pdf
 
 <img width="100%" alt="WXWorkCapture_17683771475806" src="https://github.com/user-attachments/assets/6762ae7f-a3dd-4ac5-b6d6-633d6a3e703c" />
 
+<img width="100%" alt="WXWorkCapture_1768377839999" src="https://github.com/user-attachments/assets/e6570d87-28d9-4eca-b8b8-42c7d9abf042" />
+
+
 ---
 
 ## Data parallelism
@@ -28,8 +31,6 @@ https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/13-ML-parallelization-part2.pdf
 
 ##### GPipe
 
----
-
 <img width="100%" alt="WXWorkCapture_17683773556526" src="https://github.com/user-attachments/assets/962d65b3-aa95-41fb-adaf-42403fb241c0" />
 <img width="876" height="548" alt="WXWorkCapture_17683774214441" src="https://github.com/user-attachments/assets/bb12d0ae-0fb5-4ad4-854f-b6c614e50f8a" />
 
@@ -43,10 +44,6 @@ https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/13-ML-parallelization-part2.pdf
 * `𝑝`: number of pipeline stages
 * * Decrease pipeline depth
 * * Caveat: increase stage size
-
----
-
----
 
 <img width="864" height="450" alt="WXWorkCapture_17637130546338" src="https://github.com/user-attachments/assets/293d4e4c-d5b0-46f4-84eb-7aba356014d1" />
 <img width="894" height="471" alt="WXWorkCapture_17637130856385" src="https://github.com/user-attachments/assets/6afc9cf0-b6ba-47f5-9446-3f6adefa04b9" />
@@ -63,7 +60,9 @@ https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/13-ML-parallelization-part2.pdf
 * Pro: Higher pipeline efficiency with fewer pipeline bubbles.
 * Con: More communication overhead between stages.
 
----
+<img width="920" height="565" alt="WXWorkCapture_17683777312981" src="https://github.com/user-attachments/assets/78f9e690-1693-4293-a018-08cc92803408" />
+<img width="100%" alt="WXWorkCapture_17683777925510" src="https://github.com/user-attachments/assets/149b936a-85f1-4f54-baf8-686f06d7841e" />
+
 
 ##### TeraPipe
 
