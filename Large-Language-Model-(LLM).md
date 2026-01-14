@@ -266,6 +266,13 @@ https://kipp.ly/transformer-inference-arithmetic/
 * https://arxiv.org/abs/2004.04730
 
 # Mixture of Experts (MOE)
+
+Cons of MOE:
+* More parameters without increasing compute.
+* Higher model throughput and lower latency (for a given quality target).
+* More efficient for distributed training.
+
+
 * [[huggingface] 混合专家模型 (MoE) 详解](https://huggingface.co/blog/zh/moe)
 * [混合专家模型 (MoE) 到底是什么？看完这篇，你也能讲明白！](https://mp.weixin.qq.com/s?__biz=MjM5Njc0MjIwMA==&mid=2649830322&idx=1&sn=e6aefca006f2b581750d4f7207dfda22)
 
@@ -277,6 +284,15 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 ## MOE Math
 * [MoE环游记：1、从几何意义出发](https://kexue.fm/archives/10699)
+
+## MOE Optimization
+### Batched Linear Layer = Block-Sparse MatMul
+
+<img width="100%" alt="WXWorkCapture_17683808152349" src="https://github.com/user-attachments/assets/b7905bb4-8e7f-4b40-a24a-c8b260d94709" />
+<img width="990" height="545" alt="WXWorkCapture_17683808327343" src="https://github.com/user-attachments/assets/86e379b3-2dec-4ca1-ad3d-2a86c5de5733" />
+
+
+
 
 # Frameworks
 
