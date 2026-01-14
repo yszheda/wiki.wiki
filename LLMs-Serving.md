@@ -63,3 +63,7 @@ Pros:
 
 
 # Speculative Decoding
+## Model-based speculative decoding
+### SpecInfer: Tree-based Speculative Inference & Verification
+## Model-free speculative decoding
+### SuffixDecoding: Two-Tier Suffix Tree Speculation
