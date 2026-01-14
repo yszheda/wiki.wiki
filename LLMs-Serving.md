@@ -14,6 +14,7 @@
 * [LLM Inference Series: 4. KV caching, a deeper look](https://medium.com/@plienhar/llm-inference-series-4-kv-caching-a-deeper-look-4ba9a77746c8)
 
 ## Continuous Batching
+* [Orca: A Distributed Serving System for Transformer-Based Generative Models. OSDI’22](https://www.usenix.org/system/files/osdi22-yu.pdf)
 * [How continuous batching enables 23x throughput in LLM inference while reducing p50 latency](https://www.anyscale.com/blog/continuous-batching-llm-inference)
 
 ## FasterTransformer
