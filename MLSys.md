@@ -1,4 +1,16 @@
 # Parallelization
+
+---
+
+https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/13-ML-parallelization-part2.pdf
+
+<img width="100%" alt="WXWorkCapture_17683769567193" src="https://github.com/user-attachments/assets/b1709762-a952-41ef-b78b-b19495307eb0" />
+<img width="100%" alt="WXWorkCapture_17683769689459" src="https://github.com/user-attachments/assets/2fec450e-caa3-40b2-a17f-5b18e0fc6539" />
+<img width="100%" alt="WXWorkCapture_17683769793176" src="https://github.com/user-attachments/assets/1211d41a-fd3d-4988-9882-3db359d3bd2f" />
+
+
+---
+
 ## Data parallelism
 ## Model parallelism
 ### Inter-Operator Parallelism
