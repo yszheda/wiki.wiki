@@ -14,6 +14,11 @@
 * [LLM Inference Series: 4. KV caching, a deeper look](https://medium.com/@plienhar/llm-inference-series-4-kv-caching-a-deeper-look-4ba9a77746c8)
 
 ## Continuous Batching
+
+Pros:
+* Handle early-finished and late-arrived requests more efficiently
+* Higher GPU utilization
+
 * [Orca: A Distributed Serving System for Transformer-Based Generative Models. OSDI’22](https://www.usenix.org/system/files/osdi22-yu.pdf)
 * [How continuous batching enables 23x throughput in LLM inference while reducing p50 latency](https://www.anyscale.com/blog/continuous-batching-llm-inference)
 
@@ -41,6 +46,9 @@
 * [大模型推理加速之FlashDecoding++：野生Flash抵达战场](https://zhuanlan.zhihu.com/p/665361668)
 
 ## PagedAttention
+
+* [Efficient Memory Management for Large Language Model Serving with PagedAttention](https://arxiv.org/abs/2309.06180)
+
 * [zzk again：PageAttention代码走读](https://zhuanlan.zhihu.com/p/668736097)
 * [SiriusNEO：LLM 高速推理框架 vLLM 源代码分析 / vLLM Source Code Analysis](https://zhuanlan.zhihu.com/p/641999400)
 * [vLLM皇冠上的明珠：深入浅出理解PagedAttention CUDA实现](https://zhuanlan.zhihu.com/p/673284781)
