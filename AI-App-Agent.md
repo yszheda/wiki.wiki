@@ -52,6 +52,8 @@
 
 ## Gemini
 
+# Agent Skills
+
 # RAG
 * https://github.com/agentset-ai/agentset
 
