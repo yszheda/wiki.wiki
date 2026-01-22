@@ -10,6 +10,8 @@
 
 # Tools
 
+* [Can you slim macOS down?](https://eclecticlight.co/2026/01/21/can-you-slim-macos-down/)
+
 ## Remote Control
 
 ### VNC
