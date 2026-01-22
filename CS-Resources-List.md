@@ -47,6 +47,7 @@
 
 * https://www.rfleury.com/
 * https://www.brendangregg.com/blog/index.html
+* https://teadrinker.net/
 
 ### cpp
 
