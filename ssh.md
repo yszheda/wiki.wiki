@@ -73,9 +73,11 @@ CMD
 ssh localhost -t "$CMDS" 
 ```
 
-# `ProxyJump`
+# `ProxyJump` `ProxyCommand`
 
 * [Bad owner or permissions on ssh config file](https://superuser.com/questions/1212402/bad-owner-or-permissions-on-ssh-config-file)
+
+* [SSH ProxyCommand example: Going through one host to reach another server](https://www.cyberciti.biz/faq/linux-unix-ssh-proxycommand-passing-through-one-host-gateway-server/)
 
 # [keystroke timing obfuscation](https://undeadly.org/cgi?action=article;sid=20230829051257)
 
