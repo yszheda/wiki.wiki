@@ -19,6 +19,8 @@
 # Agent
 * [COMPUTERRL: Scaling End-to-End Online Reinforcement Learning for Computer Use Agents](https://arxiv.org/pdf/2508.14040)
 
+* [The Agentic AI Handbook: Production-Ready Patterns](https://www.nibzard.com/agentic-handbook)
+
 ## Manus Agent
 
 * https://github.com/mannaandpoem/OpenManus
