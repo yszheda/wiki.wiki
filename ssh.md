@@ -77,6 +77,10 @@ ssh localhost -t "$CMDS"
 
 * [Bad owner or permissions on ssh config file](https://superuser.com/questions/1212402/bad-owner-or-permissions-on-ssh-config-file)
 
+# [keystroke timing obfuscation](https://undeadly.org/cgi?action=article;sid=20230829051257)
+
+* [Why does SSH send 100 packets per keystroke?](https://eieio.games/blog/ssh-sends-100-packets-per-keystroke/)
+
 # Trouble-shooting
 ## sshd re-exec requires execution with an absolute path
 ```
