@@ -9,6 +9,8 @@
 * https://stackoverflow.com/questions/14001910/what-is-this-denormal-data-about-c
 * [CUDA Pro Tip: Flush Denormals with Confidence](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-flush-denormals-confidence/)
 
+* [Bitwise conversion of doubles using only floating-point multiplication and addition](https://dougallj.wordpress.com/2020/05/10/bitwise-conversion-of-doubles-using-only-floating-point-multiplication-and-addition/)
+
 # FP16 BF16
 
 * https://en.wikipedia.org/wiki/Bfloat16_floating-point_format
