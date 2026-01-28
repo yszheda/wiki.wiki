@@ -388,3 +388,7 @@ use_data(data, N);
 * https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#memory-fence-functions
 * [CUDA __threadfence()](https://stackoverflow.com/questions/5232689/cuda-threadfence/5233737#5233737)
 * [cuda threadfence](https://stackoverflow.com/questions/11570789/cuda-threadfence)
+
+# Address Space Conversion
+* https://docs.nvidia.com/cuda/cuda-c-programming-guide/#address-space-conversion-functions
+* [Confusion about __cvta_generic_to_shared](https://stackoverflow.com/questions/76992939/confusion-about-cvta-generic-to-shared)
