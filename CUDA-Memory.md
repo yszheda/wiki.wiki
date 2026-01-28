@@ -15,6 +15,26 @@
 
 * [How is CUDA memory managed?](https://stackoverflow.com/questions/8684770/how-is-cuda-memory-managed)
 
+## Register
+### Register Bank Conflict
+
+## Shared Memory
+
+### Shared Memory Bank Conflict
+
+* [从一个反直觉的 Case 说起——A Deep Dive into CUDA Shared Memory Bank Conflict](https://zhuanlan.zhihu.com/p/1990531281377833323)
+
+#### 32-Bit Strided Access
+```c
+extern __shared__ float shared[];
+float data = shared[BaseIndex + s * tid];
+```
+
+#### Swizzle
+* [cute Swizzle细谈](https://zhuanlan.zhihu.com/p/684250988)
+* [cuda的swizzle是怎么实现bank conflict free的？](https://www.zhihu.com/question/667972067)
+
+
 ## Texture Memory
 
 * [Texture Memory in CUDA | What is Texture Memory in CUDA programming](https://cuda-programming.blogspot.jp/2013/02/texture-memory-in-cuda-what-is-texture.html)
@@ -327,21 +347,6 @@ use_data(data, N);
 ## cudaMemcpyDefault
 * [Caffe中的底层数学计算函数](https://xmfbit.github.io/2017/03/08/mathfunctions-in-caffe/)
 * [CUDA学习（九十九）](https://yq.aliyun.com/articles/494858)
-
-
-# Shared Memory Bank Conflict
-
-* [从一个反直觉的 Case 说起——A Deep Dive into CUDA Shared Memory Bank Conflict](https://zhuanlan.zhihu.com/p/1990531281377833323)
-
-## 32-Bit Strided Access
-```c
-extern __shared__ float shared[];
-float data = shared[BaseIndex + s * tid];
-```
-
-## Swizzle
-* [cute Swizzle细谈](https://zhuanlan.zhihu.com/p/684250988)
-* [cuda的swizzle是怎么实现bank conflict free的？](https://www.zhihu.com/question/667972067)
 
 # smart pointer
 * [Is there a CUDA smart pointer?](https://stackoverflow.com/questions/16509414/is-there-a-cuda-smart-pointer)
