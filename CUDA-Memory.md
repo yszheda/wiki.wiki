@@ -37,9 +37,15 @@
 
 ---
 
+#### Maxwell
+
+* [NV GPU（SM50）的Register Bank Conflict和Reuse Cache的一些测试](https://zhuanlan.zhihu.com/p/373063821)
+
 ## Shared Memory
 
 ### Shared Memory Bank Conflict
+
+* [CUDA : How to detect shared memory bank conflict on device with compute capabiliy >= 7.2?](https://stackoverflow.com/questions/55297281/cuda-how-to-detect-shared-memory-bank-conflict-on-device-with-compute-capabili)
 
 * [从一个反直觉的 Case 说起——A Deep Dive into CUDA Shared Memory Bank Conflict](https://zhuanlan.zhihu.com/p/1990531281377833323)
 
@@ -48,6 +54,8 @@
 extern __shared__ float shared[];
 float data = shared[BaseIndex + s * tid];
 ```
+
+* [CUDA 知识点：bank 冲突 | CUDA](http://www.zh0ngtian.tech/posts/96744e8c.html)
 
 #### Swizzle
 * [cute Swizzle细谈](https://zhuanlan.zhihu.com/p/684250988)
