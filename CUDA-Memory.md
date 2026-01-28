@@ -18,6 +18,25 @@
 ## Register
 ### Register Bank Conflict
 
+* [cuda现在不关心register bank conflict了吗？](https://www.zhihu.com/question/608936006)
+* [About “register bank-conflict”](https://forums.developer.nvidia.com/t/about-register-bank-conflict/47853)
+
+#### Fermi & Kepler
+
+---
+
+##### [Performance Upper Bound Analysis and Optimization of SGEMM on Fermi and Kepler GPUs](https://inria.hal.science/file/index/docid/789958/filename/112_Lai.pdf)
+
+###### 3.3 Math Instruction Throughput on Kepler GPU
+
+> According to some other experiments, we speculate that the registers reside on four banks. Take the instruction `FFMA RA, RB, RC, RD` for instance, if there are two different source registers on the same bank, the throughput drops by 50%, and if all three source registers `RB`, `RC`, `RD` are different registers on the same bank, the throughput is around 33.3% of the best case. We name the four banks as even 0 (`R_index % 8 < 4` && `R_index % 2 == 0`), even 1 (`R_index % 8 >= 4 && `R_index % 2 == 0`), odd 0 (`R_index % 8 < 4` && `R_index % 2 == 1`), and odd 1 (`R_index % 8 >= 4` && `R_index % 2 == 1`).
+
+###### 5.4 Register Allocation for Kepler GPU
+
+<img width="966" height="397" alt="WXWorkCapture_17695816583296" src="https://github.com/user-attachments/assets/3516fbc1-9b31-440d-82ef-07f3f13601e2" />
+
+---
+
 ## Shared Memory
 
 ### Shared Memory Bank Conflict
