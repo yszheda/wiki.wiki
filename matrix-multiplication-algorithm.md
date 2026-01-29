@@ -48,8 +48,6 @@
 * [OpenBLAS矩阵乘法源码结构分析](http://blog.csdn.net/zzk1995/article/details/70991878)
 * [OpenBLAS项目与矩阵乘法优化 | AI 研习社](https://www.leiphone.com/news/201704/Puevv3ZWxn0heoEv.html)
 
-# Performance Upper Bound Analysis and Optimization of SGEMM on Fermi and Kepler GPUs
-
 # Systolic Array
 * [Experiment 3: Systolic-Array Implementation of Matrix-By-Matrix Multiplication](http://ecelabs.njit.edu/ece459/lab3.php)
 
