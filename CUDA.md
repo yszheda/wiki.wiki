@@ -276,41 +276,7 @@ coalesced_group active = coalesced_threads();
 ## `__cudaRegisterFatBinary`
 * [what are the parameters for __cudaRegisterFatBinary and __cudaRegisterFunction functions?](https://stackoverflow.com/questions/6392407/what-are-the-parameters-for-cudaregisterfatbinary-and-cudaregisterfunction-f)
 
-# Tensor Core
-* [Nvidia Tensor Core-CUDA HGEMM Advanced Optimization](https://bruce-lee-ly.medium.com/nvidia-tensor-core-cuda-hgemm-advanced-optimization-5a17eb77dd85)
-* [NVIDIA Tensor Core Programming](https://leimao.github.io/blog/NVIDIA-Tensor-Core-Programming/)
-
-* https://docs.nvidia.com/cuda/parallel-thread-execution/index.html#warp-level-matrix-instructions-mma
-
-* [Nvidia Tensor Core-Preliminary Exploration](https://bruce-lee-ly.medium.com/nvidia-tensor-core-preliminary-exploration-10618787615a)
-* [Nvidia Tensor Core-Getting Started with WMMA API Programming](https://bruce-lee-ly.medium.com/nvidia-tensor-core-introduction-to-wmma-api-programming-21bcfee4ec45)
-* [Nvidia Tensor Core-Getting Started with MMA PTX Programming](https://bruce-lee-ly.medium.com/nvidia-tensor-core-getting-started-with-mma-ptx-programming-508e44a6cb7d)
-
-* [Tips for Optimizing GPU Performance Using Tensor Cores](https://developer.nvidia.com/blog/optimizing-gpu-performance-tensor-cores/)
-
-* [NVIDIA Hopper架构TensorCore分析(1)](https://zhuanlan.zhihu.com/p/601288749)
-* [NVIDIA Hopper架构TensorCore分析(2)](https://zhuanlan.zhihu.com/p/601521031)
-* [NVIDIA Hopper架构TensorCore分析(3)](https://zhuanlan.zhihu.com/p/605279737)
-* [NVIDIA Hopper架构TensorCore分析(4)](https://zhuanlan.zhihu.com/p/654067822)
-* [NVIDIA Blackwell架构TensorCore分析(1)](https://zhuanlan.zhihu.com/p/20334340942)
-
-* [Does PTX (8.4) not cover smaller-shape WMMA instructions?](https://stackoverflow.com/questions/78146946/does-ptx-8-4-not-cover-smaller-shape-wmma-instructions)
-
-* [揭秘 Tensor Core 底层：如何让AI计算速度飞跃](https://zhuanlan.zhihu.com/p/697571068)
-* [加速矩阵计算：英伟达TensorCore架构演进与原理最全解析](https://zhuanlan.zhihu.com/p/695336039)
-
-## Layout
-
-* [CUDA Tensor Layouts for Convolution](https://leimao.github.io/blog/CUDA-Convolution-Tensor-Layouts/)
-* [NHWC vs NCHW : A memory access perspective on GPUs](https://medium.com/@deepika_writes/nhwc-vs-nchw-a-memory-access-perspective-on-gpus-4e79bd3b1b54)
-* [How much faster is NCHW compared to NHWC in TensorFlow/cuDNN?](https://stackoverflow.com/questions/44280335/how-much-faster-is-nchw-compared-to-nhwc-in-tensorflow-cudnn)
-* [tensorflow layout optimizer && conv autotune](https://www.cnblogs.com/deepllz/p/11350964.html)
-
-### NC/32HW32 Memory Layout
-
-* https://docs.nvidia.com/deeplearning/cudnn/frontend/latest/developer/core-concepts.html#nc-32hw32-memory-layout
-
-### DP4A
+# DP4A
 * [Mixed-Precision Programming with CUDA 8](https://developer.nvidia.com/blog/mixed-precision-programming-cuda-8/)
 
 ![image](https://github.com/user-attachments/assets/47d553af-86f0-46c4-a345-6904dae41db1)
