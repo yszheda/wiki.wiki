@@ -1,21 +1,41 @@
+# Official Documents
 * http://docs.nvidia.com/cuda/cuda-c-best-practices-guide
-* http://www.gpucomputers.com/
+* https://docs.nvidia.com/cuda/parallel-thread-execution/index.html
+
+# Official devblogs reading list
+
+* https://devblogs.nvidia.com/parallelforall/tag/linear-algebra/
+* https://devblogs.nvidia.com/parallelforall/tag/parallel-programming/
+* https://github.com/parallel-forall/code-samples
+
+# Papers
+
+* [Fung et al., “Dynamic Warp Formation and Scheduling for Efficient GPU Control Flow”, MICRO 2007.](https://safari.ethz.ch/architecture/fall2020/lib/exe/fetch.php?media=30470407.pdf)
+* [Narasiman et al., “Improving GPU Performance via Large Warps and Two-Level Warp Scheduling”, MICRO 2011]()
+
+* [Performance Upper Bound Analysis and Optimization of SGEMM on Fermi and Kepler GPUs](https://inria.hal.science/file/index/docid/789958/filename/112_Lai.pdf)
+
+# Courses
+
+* [[Oxford] Course on CUDA Programming on NVIDIA GPUs, July 21-25, 2025](https://people.maths.ox.ac.uk/gilesm/cuda/)
+
+# Learning Notes
+
+* https://github.com/gpu-mode/lectures
+* https://github.com/xlite-dev/LeetCUDA
+
+* [[CUDA_101] 基础硬件知识相关整理](https://zhuanlan.zhihu.com/p/719710816)
+
 * http://www.icl.utk.edu/~mgates3/docs/cuda.html
-* https://people.maths.ox.ac.uk/gilesm/cuda/
-* https://github.com/LitLeo/OpenCUDA
 * https://github.com/eyalroz/cuda-api-wrappers/
 
 * https://devblogs.nvidia.com/tag/cudacasts/
 
-* https://github.com/bryancatanzaro/trove
+# review
+* http://stackoverflow.com/tags/cuda/info
+* http://stackoverflow.com/questions/1958320/interview-questions-on-cuda-programming
 
-* https://github.com/gpu-mode/lectures
-
-
-# nvidia devblogs reading list
-* https://devblogs.nvidia.com/parallelforall/tag/linear-algebra/
-* https://devblogs.nvidia.com/parallelforall/tag/parallel-programming/
-* https://github.com/parallel-forall/code-samples
+---
 
 # Performance Measure
 * [How to Implement Performance Metrics in CUDA C/C++](https://devblogs.nvidia.com/parallelforall/how-implement-performance-metrics-cuda-cc/)
@@ -85,13 +105,6 @@ _To avoid race conditions, memory which can be read by the child should not be w
 * [A CUDA Dynamic Parallelism Case Study: PANDA](https://devblogs.nvidia.com/a-cuda-dynamic-parallelism-case-study-panda/)
 
 # Warp
-* [Fung et al., “Dynamic Warp Formation and Scheduling for Efficient GPU Control Flow”, MICRO 2007.](https://safari.ethz.ch/architecture/fall2020/lib/exe/fetch.php?media=30470407.pdf)
-
-
-
-
-* [Narasiman et al., “Improving GPU Performance via Large Warps and Two-Level Warp Scheduling”, MICRO 2011]()
-
 
 * [零基础入门SIMT Stack](https://zhuanlan.zhihu.com/p/593248814)
 * [零基础入门Dynamic Warp Formation](https://zhuanlan.zhihu.com/p/595278239)
@@ -105,12 +118,7 @@ _To avoid race conditions, memory which can be read by the child should not be w
 * https://devblogs.nvidia.com/parallelforall/tag/c11/
 * https://github.com/klmr/cpp11-range/
 
-# thrust
-* https://github.com/thrust/thrust
 
-# review #
-* http://stackoverflow.com/tags/cuda/info
-* http://stackoverflow.com/questions/1958320/interview-questions-on-cuda-programming
 
 # warp #
 * http://stackoverflow.com/questions/10460742/how-do-cuda-blocks-warps-threads-map-onto-cuda-cores
@@ -208,7 +216,3 @@ _To avoid race conditions, memory which can be read by the child should not be w
 
 # restrict
 * [CUDA Pro Tip: Optimize for Pointer Aliasing](https://devblogs.nvidia.com/parallelforall/cuda-pro-tip-optimize-pointer-aliasing/)
-
-# Miscellaneous
-* [[CUDA_101] 基础硬件知识相关整理](https://zhuanlan.zhihu.com/p/719710816)
-* https://github.com/DefTruth/CUDA-Learn-Notes
