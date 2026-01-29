@@ -273,3 +273,16 @@ target_link_libraries(${OUTPUT_LIBRARY_NAME}
 * `-ldl`
 * [How do I deal with “undefined reference to dlopen” errors while compiling and using OpenFST on Ubuntu?](https://askubuntu.com/questions/454443/how-do-i-deal-with-undefined-reference-to-dlopen-errors-while-compiling-and-us)
 * [Linux c++ error: undefined reference to 'dlopen'](https://stackoverflow.com/questions/956640/linux-c-error-undefined-reference-to-dlopen)
+
+---
+
+# Open source libraries
+
+* [Trove is a CUDA library that provides efficient vector loads and stores.](https://github.com/bryancatanzaro/trove)
+* [Thin C++-flavored wrappers for the CUDA APIs: Runtime, Driver, NVRTC and more](https://github.com/eyalroz/cuda-api-wrappers/)
+
+Might be deprecated...
+
+* https://github.com/LitLeo/OpenCUDA
+
+---
