@@ -1,3 +1,6 @@
+* https://infrasys-ai.github.io/
+* https://mlsys-learner-resources.github.io/Awesome-MLSys-Blogger/
+
 # Parallelization
 
 ---
