@@ -36,7 +36,7 @@
   * https://developer.nvidia.com/blog/cooperative-groups/
 * + distributed shared memory (DSMEM)
 
-<img width="1456" height="721" alt="image" src="https://github.com/user-attachments/assets/d1f95e64-822b-4888-b37a-84c6029c7b37" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/d1f95e64-822b-4888-b37a-84c6029c7b37" />
 
 ##### Tensor Memory Accelerator
 
@@ -52,7 +52,7 @@
 * TMA supports a mode of loading data called multicast => reduces L2 cache traffic and subsequently reduces HBM traffic
   * [Jay Shah’s TMA tutorial](https://research.colfax-intl.com/tutorial-hopper-tma/)
 
-<img width="1456" height="1445" alt="image" src="https://github.com/user-attachments/assets/579fcac2-3446-4d0f-92aa-3bb180ad80ef" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/579fcac2-3446-4d0f-92aa-3bb180ad80ef" />
 
 ##### 4th Generation Tensor Core - Warpgroup-level Asynchronous MMA
 
@@ -60,7 +60,7 @@
 
 * [CUDA documentation wgmma section](https://docs.nvidia.com/cuda/parallel-thread-execution/index.html?highlight=tcgen05%2520cp#asynchronous-warpgroup-level-matrix-instructions)
 
-<img width="1456" height="1143" alt="image" src="https://github.com/user-attachments/assets/1427b124-106a-422b-a459-6e838f05f654" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1427b124-106a-422b-a459-6e838f05f654" />
 
 * + FP8 (E4M3 and E5M2)
   *  [the accumulation path was implemented as a 22-bit fixed-point format (13-bit mantissa plus sign and exponent bits)](https://arxiv.org/abs/2412.19437)
@@ -95,11 +95,11 @@ A CTA pair maps to a Texture Processing Cluster (TPC), which consists of two SMs
 * + `tcgen05.mma`: single thread semantics
 * Operands now reside in shared memory and Tensor Memory.
 
-<img width="1456" height="1623" alt="image" src="https://github.com/user-attachments/assets/8a63073c-5679-4bf8-be15-883fc9782275" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8a63073c-5679-4bf8-be15-883fc9782275" />
 
 * + `MMA.2SM`
 
-<img width="1456" height="1862" alt="image" src="https://github.com/user-attachments/assets/b707f177-6b57-4a7f-a524-a2c550d06b13" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b707f177-6b57-4a7f-a524-a2c550d06b13" />
 
 * + convolutions: [weight stationary MMA instruction](https://docs.nvidia.com/cuda/parallel-thread-execution/index.html#tcgen05-mma-instructions-mma-ws)
 * + microscaling floating-point format (MXFP), including MXFP8, MXFP6, and MXFP4.
@@ -113,7 +113,7 @@ A CTA pair maps to a Texture Processing Cluster (TPC), which consists of two SMs
 
 ### Tensor Core Size Increases
 
-<img width="1456" height="588" alt="image" src="https://github.com/user-attachments/assets/b3a55650-3a0a-4d69-90b2-fb40ea13d208" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b3a55650-3a0a-4d69-90b2-fb40ea13d208" />
 
 <img width="882" height="350" alt="image" src="https://github.com/user-attachments/assets/e55d7e7c-16e6-4791-8bcb-7de4d260de6d" />
 
@@ -127,11 +127,11 @@ A CTA pair maps to a Texture Processing Cluster (TPC), which consists of two SMs
 
 ### Memory Size Increase
 
-<img width="1456" height="430" alt="image" src="https://github.com/user-attachments/assets/508b3fa7-0359-4576-b6b1-6b75592ef420" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/508b3fa7-0359-4576-b6b1-6b75592ef420" />
 
 > Tensor Core throughput doubled every generation, but global memory load latency didn’t decrease and in fact increased. As a result, we need to increase the staging memory size for buffering more data.
 
-<img width="1456" height="468" alt="image" src="https://github.com/user-attachments/assets/df048be0-8c86-4427-8679-05d4b6cdbad9" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/df048be0-8c86-4427-8679-05d4b6cdbad9" />
 
 ### Asynchrony of MMA Instruction
 
@@ -139,11 +139,11 @@ A CTA pair maps to a Texture Processing Cluster (TPC), which consists of two SMs
 
 * `MMA` from synchronous to asynchronous => overlap `LDSM` instructions.
 
-<img width="1456" height="963" alt="image" src="https://github.com/user-attachments/assets/1ecbf9ce-bcce-47a5-82b1-aec6fde8dbb0" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1ecbf9ce-bcce-47a5-82b1-aec6fde8dbb0" />
 
 ### Data Type Precision Reduction
 
-<img width="1456" height="715" alt="image" src="https://github.com/user-attachments/assets/710a0839-0844-4af3-937f-cb61854bdfa2" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/710a0839-0844-4af3-937f-cb61854bdfa2" />
 
 
 ---
