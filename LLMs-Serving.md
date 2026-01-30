@@ -39,6 +39,21 @@ Pros:
 * [FlashAttention算法之美：极简推导版](https://zhuanlan.zhihu.com/p/4264163756)
 * [The Log-Sum-Exp Trick](https://gregorygundersen.com/blog/2020/02/09/log-sum-exp/)
 
+### FA2 (FlashAttention-2)
+
+#### [TODO!] [A Case Study in CUDA Kernel Fusion: Implementing FlashAttention-2 on NVIDIA Hopper Architecture using the CUTLASS Library](https://research.colfax-intl.com/wp-content/uploads/2023/12/colfax-flashattention.pdf)
+
+##### 2. Standard Attention and Flash (Memory-aware) Attention
+
+<img width="943" height="475" alt="WXWorkCapture_17697617027619" src="https://github.com/user-attachments/assets/9d11f69a-efcb-454a-9034-bc0cf607778e" />
+
+<img width="916" height="458" alt="WXWorkCapture_17697617742194" src="https://github.com/user-attachments/assets/69e94713-add8-4539-a7f4-aa59d3bdd58e" />
+
+##### 4. Layout Transformations
+
+
+### FA4 (FlashAttention-4)
+
 * [We reverse-engineered Flash Attention 4](https://modal.com/blog/reverse-engineer-flash-attention-4)
 
 ## Flash Decoding
