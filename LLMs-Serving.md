@@ -51,6 +51,7 @@ Pros:
 
 ##### 4. Layout Transformations
 
+#### [Delivering 1 PFLOP/s of Performance with FP8 FlashAttention-2](https://research.colfax-intl.com/adding-fp8-to-flashattention/)
 
 ### FA4 (FlashAttention-4)
 
