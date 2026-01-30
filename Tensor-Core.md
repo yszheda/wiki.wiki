@@ -19,7 +19,7 @@
 
 > Pre-Ampere: MMA instructions have high register usage and must share the register file with data-loading operations, causing high register pressure and wasting memory bandwidth for copying data in and out of RF.
 
-<img width="1456" height="308" alt="image" src="https://github.com/user-attachments/assets/09ea9e09-3ffe-4ba2-b4c0-5936a51378a0" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/09ea9e09-3ffe-4ba2-b4c0-5936a51378a0" />
 
 ##### 3rd Generation Tensor Core - Warp-level Synchronous MMA
 
