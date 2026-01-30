@@ -21,3 +21,7 @@ https://github.com/Cpp-Club/Cxx_HOPL4_zh
 * https://en.cppreference.com/w/cpp/language/attributes/likely
 
 * [Bypassing the branch predictor](https://nicula.xyz/2025/03/10/bypassing-the-branch-predictor.html)
+
+# Module
+
+* [C++ Modules are here to stay](https://faresbakhit.github.io/e/cpp-modules/)
