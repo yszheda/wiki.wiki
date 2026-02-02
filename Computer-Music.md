@@ -26,6 +26,7 @@
 * https://beepbox.co/
 * https://algorave.com/
 * https://github.com/toplap/awesome-livecoding
+* https://github.com/TanmayCzax/AETHRA
 
 * https://www.osar.fr/
 
