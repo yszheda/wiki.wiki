@@ -62,7 +62,7 @@
 
 * * ***[[nagios]]***
 
-* * ***[[Graphviz DOT]]***
+* * ***[[Diagram Scripting Language]]***
 
 * * ***[[synchronization copy tools]]***
 
