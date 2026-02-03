@@ -41,7 +41,13 @@ llvm-dis test.bc -o test.ll
 ```
 
 # GPU
-## NVPTX Backend
+## NVIDIA
+### NVVM
+
+* https://docs.nvidia.com/cuda/nvvm-ir-spec/index.html
+* https://mlir.llvm.org/docs/Dialects/NVVMDialect/
+
+### NVPTX Backend
 
 * [NVPTX 后端用户指南](https://llvm.gnu.ac.cn/docs/NVPTXUsage.html)
 
