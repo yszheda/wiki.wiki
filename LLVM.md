@@ -40,6 +40,11 @@ llvm-as test.ll -o test.bc
 llvm-dis test.bc -o test.ll
 ```
 
+# GPU
+## NVPTX Backend
+
+* [NVPTX 后端用户指南](https://llvm.gnu.ac.cn/docs/NVPTXUsage.html)
+
 # Testing
 ## C-Reduce / C-vise
 * https://github.com/csmith-project/creduce
