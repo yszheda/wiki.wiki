@@ -91,6 +91,7 @@
 * * ***[[ [Lua]debug ]]***
 
 * ***[[Python Tips]]***
+* * ***[[Pytorch]]***
 * * ***[[Scrapy Tips]]***
 * * ***[[pip]]***
 * * ***[[Anaconda]]***
