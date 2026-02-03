@@ -147,7 +147,13 @@ Memory Level Parallelism (MLP)
 
 # cutile
 
+* https://github.com/NVIDIA/cutile-python
+* https://github.com/NVIDIA/cuda-tile
+* https://docs.nvidia.com/cuda/tile-ir/
+
 * [cuTile Python 学习笔记](https://mp.weixin.qq.com/s?__biz=MzYyNTg1OTA5MQ==&mid=2247486725&idx=1&sn=88cd006c2c49ec862ce136247144af72&poc_token=HIOSNmmjGcH7avqqLrEmD0_3rtIWvoF4-XWQMfnD)
+
+* [NVIDIA TileIR Internals: from CuTile to MLIR/LLVM to SASS](https://maknee.github.io/blog/2026/NVIDIA-TileIR-Internals-from-CuTile-to-MLIR-LLVM-to-SASS/)
 
 # GEMM / Matmul
 
