@@ -43,6 +43,9 @@ rsync -av --delete `mktemp -d`/ source/
 # `--files-from`
 * [How to rsync only a specific list of files?](https://stackoverflow.com/questions/16647476/how-to-rsync-only-a-specific-list-of-files)
 
+# `--link-dest`
+
+* [Time Machine-style Backups with rsync](https://samuelhewitt.com/blog/2018-06-05-time-machine-style-backups-with-rsync)
 
 # Optimize
 * [rsync的几种优化应用方案](http://blog.csdn.net/onlyforcloud/article/details/46971101)
