@@ -18,7 +18,7 @@
 
 ## [Hardware Trends Impacting Floating-Point Computations In Scientific Applications](https://arxiv.org/abs/2411.12090)
 
-## [Recovering single precision accuracy from Tensor Cores while surpassing the FP32 theoretical peak performance](https://arxiv.org/pdf/2203.03341-)
+## [Recovering single precision accuracy from Tensor Cores while surpassing the FP32 theoretical peak performance](https://arxiv.org/pdf/2203.03341)
 
 # Optimization
 * https://github.com/flame/how-to-optimize-gemm/wiki
