@@ -163,7 +163,17 @@ Memory Level Parallelism (MLP)
 
 # nv developer blog
 
-## [CUTLASS: Principled Abstractions for Handling Multidimensional Data Through Tensors and Spatial Microkernels](https://developer.nvidia.com/blog/cutlass-principled-abstractions-for-handling-multidimensional-data-through-tensors-and-spatial-microkernels)
+## [(CUTLASS 1.x) CUTLASS: Fast Linear Algebra in CUDA C++](https://developer.nvidia.com/blog/cutlass-linear-algebra-cuda/)
+### Software Pipelining
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a7e4e6cf-0c83-407d-9708-b6f375209316" />
+
+* We use double buffering at each level of the GEMM hierarchy to enable the upstream pipeline stage to write data to shared memory or registers while the dependent pipeline stage loads from its storage elements.
+* Refer to: [`block_task::consume_tile()`](https://github.com/NVIDIA/cutlass/blob/v0.1.1/cutlass/gemm/block_task.h)
+
+## [(CUTLASS 2.x) Implementing High Performance Matrix Multiplication Using CUTLASS v2.8](https://developer.nvidia.com/blog/implementing-high-performance-matrix-multiplication-using-cutlass-v2-8/)
+
+## [(CUTLASS 3.x) CUTLASS: Principled Abstractions for Handling Multidimensional Data Through Tensors and Spatial Microkernels](https://developer.nvidia.com/blog/cutlass-principled-abstractions-for-handling-multidimensional-data-through-tensors-and-spatial-microkernels)
 ### CuTe layouts to transform and partition
 
 TV layout: `(thread_idx,value_idx)`
