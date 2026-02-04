@@ -163,4 +163,7 @@ Memory Level Parallelism (MLP)
 
 # nv developer blog
 
-* [CUTLASS: Principled Abstractions for Handling Multidimensional Data Through Tensors and Spatial Microkernels](https://developer.nvidia.com/blog/cutlass-principled-abstractions-for-handling-multidimensional-data-through-tensors-and-spatial-microkernels)
+## [CUTLASS: Principled Abstractions for Handling Multidimensional Data Through Tensors and Spatial Microkernels](https://developer.nvidia.com/blog/cutlass-principled-abstractions-for-handling-multidimensional-data-through-tensors-and-spatial-microkernels)
+### CuTe layouts to transform and partition
+
+TV layout: `(thread_idx,value_idx)`
