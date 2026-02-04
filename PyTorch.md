@@ -15,3 +15,7 @@
 ### 5.2 Optimizing Dynamic Shapes Reasoning
 
 ### 5.3 Hint-Free (Unbacked) Symbolic Integers
+
+# Aten
+
+* [PyTorch ATen Tensor库：架构、运算与调度机制深度解析](https://mp.weixin.qq.com/s/JpjZtzTCTBF2r65KZTLjkQ)
