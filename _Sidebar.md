@@ -167,7 +167,7 @@
 * * * * ***[[Real Time Collision Detection Notes]]***
 * * ***[[industrial robot driver]]***
 
-* ***[[Deep Learning]]***
+* ***[[Deep Learning (DL)]]***
 * * ***[[Caffe]]***
 * * ***[[TensorFlow]]***
 
