@@ -79,6 +79,11 @@ dW = np.outer(z > 0, x) # backward pass: local gradient for W
 
 * [CUDA优化之LayerNorm性能优化实践](https://zhuanlan.zhihu.com/p/443026261)
 
+#### welford algorithm
+
+* https://en.wikipedia.org/wiki/Algorithms_for_calculating_variance
+* [Calculating Variance: Welford's Algorithm vs NumPy](https://natural-blogarithm.com/post/variance-welford-vs-numpy/)
+
 ### DeepNorm
 
 * [[细读经典]DeepNet - 1000 layer Transformers](https://zhuanlan.zhihu.com/p/476571784)
