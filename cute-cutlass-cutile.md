@@ -158,3 +158,9 @@ Memory Level Parallelism (MLP)
 # GEMM / Matmul
 
 * [CuTe ldmatrix](https://leimao.github.io/blog/CuTe-ldmatrix/)
+
+---
+
+# nv developer blog
+
+* [CUTLASS: Principled Abstractions for Handling Multidimensional Data Through Tensors and Spatial Microkernels](https://developer.nvidia.com/blog/cutlass-principled-abstractions-for-handling-multidimensional-data-through-tensors-and-spatial-microkernels)
