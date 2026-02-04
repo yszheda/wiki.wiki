@@ -11,6 +11,15 @@
 * [BLAS-level CPU Performance in 100 Lines of C](https://cs.stanford.edu/people/shadjis/blas.html)
 * https://github.com/HazyResearch/blocking-tutorial
 
+# Emulation of FP32 and FP64 matmuls
+## [DGEMM on Integer Matrix Multiplication Unit](https://arxiv.org/abs/2306.11975)
+
+## [Performance Enhancement of the Ozaki Scheme on Integer Matrix Multiplication Unit](https://arxiv.org/abs/2409.13313)
+
+## [Hardware Trends Impacting Floating-Point Computations In Scientific Applications](https://arxiv.org/abs/2411.12090)
+
+## [Recovering single precision accuracy from Tensor Cores while surpassing the FP32 theoretical peak performance](https://arxiv.org/pdf/2203.03341-)
+
 # Optimization
 * https://github.com/flame/how-to-optimize-gemm/wiki
 * [QNNPACK: Open source library for optimized mobile deep learning](https://engineering.fb.com/2018/10/29/ml-applications/qnnpack/)
