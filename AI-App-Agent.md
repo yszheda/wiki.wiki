@@ -161,11 +161,21 @@ audio_reconstructed = decoder(z_quantized)  # [B, T]
 
 #### Semantic tokens
 
+### [LFM2-Audio: An End-to-End Audio Foundation Model](https://www.liquid.ai/blog/lfm2-audio-an-end-to-end-audio-foundation-model)
+
 ## Projects
 
 ### [FunAudioLLM/CosyVoice: Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability.](https://github.com/FunAudioLLM/CosyVoice)
 
 * [CosyVoice 3: Towards In-the-wild Speech Generation via Scaling-up and Post-training](https://funaudiollm.github.io/cosyvoice3/)
+
+### [XiaomiMiMo/MiMo-Audio: Audio Language Models are Few-Shot Learners](https://github.com/XiaomiMiMo/MiMo-Audio)
+
+* https://xiaomimimo.github.io/MiMo-Audio-Demo/
+
+### [liquid-audio: Liquid Audio - Speech-to-Speech audio models by Liquid AI](https://github.com/Liquid4All/liquid-audio)
+
+* http://www.liquid.ai/
 
 ### [neutts-air: On-device TTS model by Neuphonic](https://github.com/neuphonic/neutts-air)
 
