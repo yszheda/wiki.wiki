@@ -161,17 +161,19 @@ audio_reconstructed = decoder(z_quantized)  # [B, T]
 
 ## Projects
 
-### [CosyVoice: Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability.](https://github.com/FunAudioLLM/CosyVoice)
+### [FunAudioLLM/CosyVoice: Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability.](https://github.com/FunAudioLLM/CosyVoice)
 
 * [CosyVoice 3: Towards In-the-wild Speech Generation via Scaling-up and Post-training](https://funaudiollm.github.io/cosyvoice3/)
 
 ### [neutts-air: On-device TTS model by Neuphonic](https://github.com/neuphonic/neutts-air)
 
-### [Handy: A free, open source, and extensible speech-to-text application that works completely offline.](https://github.com/cjpais/Handy)
+### [cjpais/Handy: A free, open source, and extensible speech-to-text application that works completely offline.](https://github.com/cjpais/Handy)
 * https://handy.computer/
 
-### [sopro: A lightweight text-to-speech model with zero-shot voice cloning](https://github.com/samuel-vitorino/sopro)
+### [samuel-vitorino/sopro: A lightweight text-to-speech model with zero-shot voice cloning](https://github.com/samuel-vitorino/sopro)
 * https://huggingface.co/samuel-vitorino/sopro
+
+### [kyutai-labs/pocket-tts: A TTS that fits in your CPU (and pocket)](https://github.com/kyutai-labs/pocket-tts)
 
 # IDE
 ## Cursor
