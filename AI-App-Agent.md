@@ -92,6 +92,8 @@
 ### Peng et al., 2025. [VibeVoice Technical Report](https://arxiv.org/abs/2508.19205)
 ### Rouard et al., 2025. [Continuous Audio Language Models](https://arxiv.org/abs/2509.06926)
 
+### [Qwen3-Omni: Natively Omni-Modal Foundation Models!](https://qwen.ai/blog?id=fdfbaf2907a36b7659a470c77fb135e381302028)
+
 ### [Neural audio codecs: how to get audio into LLMs](https://kyutai.org/codec-explainer)
 #### Sample by sample
 
