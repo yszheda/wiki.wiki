@@ -286,6 +286,10 @@ Page Table Isolation - PTI: keeps a reduced userspace view without normal kernel
 
 * [[技术干货]ARM64内核源码解读](https://zhuanlan.zhihu.com/p/527184125)
 
+# swap
+
+* [Modernizing swapping: introducing the swap table](https://lwn.net/SubscriberLink/1056405/e728d95dd16f5e1b/)
+
 # module
 * [TQ2440加载Hello world驱动模块](http://www.cnblogs.com/wanyao/archive/2011/11/21/2257628.html)
 * [ubuntu/debian 模块加载方式](http://blog.csdn.net/hunanchenxingyu/article/details/38867931)
