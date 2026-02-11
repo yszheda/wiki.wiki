@@ -81,7 +81,7 @@
 * * ***[[EC++ Notes]]***
 * * ***[[ESTL Notes]]***
 * * ***[[CPP11 Tips]]***
-* * ***[[C++ STL]]***
+* * ***[[CPP STL]]***
 * * ***[[C++ C QA]]***
 * * ***[[C++ Code Snippets]]***
 * * ***[[C GotW]]***
