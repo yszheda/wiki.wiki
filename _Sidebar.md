@@ -82,7 +82,7 @@
 * * ***[[ESTL Notes]]***
 * * ***[[CPP11 Tips]]***
 * * ***[[CPP STL]]***
-* * ***[[CPP C QA]]***
+* * ***[[CPP QA]]***
 * * ***[[CPP Code Snippets]]***
 * * ***[[C GotW]]***
 * * ***[[google cppguide]]***
