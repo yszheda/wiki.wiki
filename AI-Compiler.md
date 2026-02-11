@@ -47,6 +47,9 @@
 
 * [BYOC：加速器硬件接入深度学习编译器的统一框架](https://aijishu.com/a/1060000000374555)
 
+## [FFI](https://tvm.apache.org/ffi/)
+* https://github.com/apache/tvm-ffi
+
 # TensorFlow XLA
 
 * [聊一聊TensorFlow编译优化技术XLA的实现](https://zhuanlan.zhihu.com/p/651036523)
