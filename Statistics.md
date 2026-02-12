@@ -11,3 +11,17 @@
 ---
 
 * [Introduction to the Concept of Likelihood and Its Applications](https://journals.sagepub.com/doi/10.1177/2515245917744314)
+
+---
+
+# [Re-Identification vs Anonymization Strength](https://www.testingbranch.com/re_identification/)
+
+## Attacker Context: Partial Knowledge Threat Model
+
+* record linkage attack
+
+## Attacker’s Re-identification Strategy (Global Matching)
+
+* bipartite assignment solver (Google OR-Tools’ linear sum assignment solver)
+
+---
