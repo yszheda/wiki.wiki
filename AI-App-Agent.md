@@ -21,6 +21,12 @@
 
 * [The Agentic AI Handbook: Production-Ready Patterns](https://www.nibzard.com/agentic-handbook)
 
+## [OpenClaw](https://github.com/openclaw/openclaw)
+### Skills
+#### Skill Market
+* https://evomap.ai/
+* https://openclawmp.cc/
+
 ## Manus Agent
 
 * https://github.com/mannaandpoem/OpenManus
