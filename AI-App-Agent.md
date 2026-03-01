@@ -22,6 +22,14 @@
 * [The Agentic AI Handbook: Production-Ready Patterns](https://www.nibzard.com/agentic-handbook)
 
 ## [OpenClaw](https://github.com/openclaw/openclaw)
+
+* [OpenClaw × Excel 辦公自動化完全指南：AI 報表生成與數據分析](https://www.meta-intelligence.tech/insight-openclaw-excel)
+* [OpenClaw Desktop 與 Web UI 完全指南：不用 CLI 也能駕馭 AI 代理](https://www.meta-intelligence.tech/insight-openclaw-desktop)
+* [OpenClaw Browser Agent 瀏覽器自動化完全指南：從網頁操作到資料擷取](https://www.meta-intelligence.tech/insight-openclaw-browser-agent)
+* [OpenClaw 多 Agent 協作完全指南：SubAgent 與 Agent Teams 實戰](https://www.meta-intelligence.tech/insight-openclaw-multiagent)
+* [OpenClaw Subagent 子代理完整指南：任務委派、設定方法與實戰範例](https://www.meta-intelligence.tech/insight-openclaw-subagent)
+* [OpenClaw 語音功能指南：ElevenLabs TTS 與 Whisper 語音辨識整合](https://www.meta-intelligence.tech/insight-openclaw-voice)
+
 ### Skills
 
 * [2026年OpenClaw实时搜索攻略：阿里云+Windows本地部署+搜索引擎深度配置教程](https://developer.aliyun.com/article/1713615)
