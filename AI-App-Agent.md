@@ -41,6 +41,10 @@
 
 * [又一个神级Agent系统爆火，10分钟登顶ClawHub榜一！](https://javabetter.cn/sidebar/itwanger/ai/evomap-review.html)
 
+### embedded
+* https://github.com/memovai/mimiclaw
+* https://github.com/HKUDS/nanobot
+
 ## Manus Agent
 
 * https://github.com/mannaandpoem/OpenManus
