@@ -41,9 +41,12 @@
 
 * [又一个神级Agent系统爆火，10分钟登顶ClawHub榜一！](https://javabetter.cn/sidebar/itwanger/ai/evomap-review.html)
 
-### embedded
-* https://github.com/memovai/mimiclaw
-* https://github.com/HKUDS/nanobot
+### other claws...
+
+* [MimiClaw: Run OpenClaw on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VPS. Hardware agents OS.](https://github.com/memovai/mimiclaw)
+* [zeroclaw: Fast, small, and fully autonomous AI assistant infrastructure — deploy anywhere, swap anything 🦀](https://github.com/zeroclaw-labs/zeroclaw)
+* ["🐈 nanobot: The Ultra-Lightweight OpenClaw"](https://github.com/HKUDS/nanobot)
+* [CoPaw by alibaba](https://github.com/agentscope-ai/CoPaw)
 
 ## Manus Agent
 
