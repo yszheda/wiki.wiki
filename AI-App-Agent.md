@@ -30,6 +30,13 @@
 * [OpenClaw Subagent 子代理完整指南：任務委派、設定方法與實戰範例](https://www.meta-intelligence.tech/insight-openclaw-subagent)
 * [OpenClaw 語音功能指南：ElevenLabs TTS 與 Whisper 語音辨識整合](https://www.meta-intelligence.tech/insight-openclaw-voice)
 
+### channels
+#### Feishu
+* https://github.com/m1heng/clawdbot-feishu
+
+#### wechat-mini-program
+* [微信也能用 OpenClaw！腾讯云 IM 手把手教你如何实现](https://mp.weixin.qq.com/s/6iq-w023LGuYr6N9SR_kvw)
+
 ### Skills
 
 * [2026年OpenClaw实时搜索攻略：阿里云+Windows本地部署+搜索引擎深度配置教程](https://developer.aliyun.com/article/1713615)
