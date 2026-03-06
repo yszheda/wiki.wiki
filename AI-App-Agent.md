@@ -31,8 +31,10 @@
 * [OpenClaw 語音功能指南：ElevenLabs TTS 與 Whisper 語音辨識整合](https://www.meta-intelligence.tech/insight-openclaw-voice)
 
 ### channels
-#### Feishu
+#### [feishu](https://open.feishu.cn/app)
 * https://github.com/m1heng/clawdbot-feishu
+
+#### [wecom](https://work.weixin.qq.com/)
 
 #### wechat-mini-program
 * [微信也能用 OpenClaw！腾讯云 IM 手把手教你如何实现](https://mp.weixin.qq.com/s/6iq-w023LGuYr6N9SR_kvw)
