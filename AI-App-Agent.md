@@ -48,6 +48,10 @@
 
 * [又一个神级Agent系统爆火，10分钟登顶ClawHub榜一！](https://javabetter.cn/sidebar/itwanger/ai/evomap-review.html)
 
+### Cloud claw
+* https://cloud.tencent.com/developer/article/2624973
+* https://help.aliyun.com/zh/simple-application-server/use-cases/quickly-deploy-and-use-openclaw?spm=a2c4g.11186623.0.i5
+
 ### other claws...
 
 * [MimiClaw: Run OpenClaw on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VPS. Hardware agents OS.](https://github.com/memovai/mimiclaw)
