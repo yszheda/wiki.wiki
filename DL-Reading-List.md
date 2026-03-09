@@ -15,6 +15,7 @@
 * [值得收藏的 27 个机器学习的小抄](https://zhuanlan.zhihu.com/p/28467910)
 
 # Courses
+
 * [Machine Learning course by Andrew Ng](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=MachineLearning)
 * [Machine Learning course - recorded at a live broadcast from Caltech](https://work.caltech.edu/telecourse.html)
 * [Unsupervised Feature Learning and Deep Learning Tutorial](http://ufldl.stanford.edu/wiki/index.php/UFLDL_Tutorial)
@@ -25,6 +26,8 @@
 * [ML for ML Systems Spring 2023](https://courses.cs.washington.edu/courses/cse599m/23sp/)
 
 * https://adeshpande3.github.io/adeshpande3.github.io/A-Beginner's-Guide-To-Understanding-Convolutional-Neural-Networks/
+
+* [10-202: Introduction to Modern AI](https://modernaicourse.org/)
 
 # Paper
 * [Modeling Temporal Dependencies in High-Dimensional Sequences: Application to Polyphonic Music Generation and Transcription](http://www-etud.iro.umontreal.ca/~boulanni/icml2012)
