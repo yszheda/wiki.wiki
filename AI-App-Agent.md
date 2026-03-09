@@ -35,6 +35,8 @@
 * https://github.com/m1heng/clawdbot-feishu
 
 #### [wecom](https://work.weixin.qq.com/)
+* https://github.com/sunnoy/openclaw-plugin-wecom
+* [https://zhuanlan.zhihu.com/p/2007918983064613920](openclaw-wechat：给 OpenClaw 加一个企业微信通道)
 
 #### wechat-mini-program
 * [微信也能用 OpenClaw！腾讯云 IM 手把手教你如何实现](https://mp.weixin.qq.com/s/6iq-w023LGuYr6N9SR_kvw)
@@ -49,6 +51,9 @@
 * https://openclawmp.cc/
 
 * [又一个神级Agent系统爆火，10分钟登顶ClawHub榜一！](https://javabetter.cn/sidebar/itwanger/ai/evomap-review.html)
+
+### multiple agents
+* [如何在一个OpenClaw中同时养多只龙虾🦞，并打通多个飞书Bot](https://mp.weixin.qq.com/s/3VYLC1Gc2GUfb3MxZ7EZIA)
 
 ### Cloud claw
 * https://cloud.tencent.com/developer/article/2624973
