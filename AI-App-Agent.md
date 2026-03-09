@@ -63,6 +63,7 @@
 
 ### openclaw with AI hardware
 * https://clawglasses.com/
+* [Rokid Glasses 接入 OpenClaw 攻略](https://forum.rokid.com/post/detail/2831)
 
 ## Manus Agent
 
