@@ -61,6 +61,9 @@
 * ["🐈 nanobot: The Ultra-Lightweight OpenClaw"](https://github.com/HKUDS/nanobot)
 * [CoPaw by alibaba](https://github.com/agentscope-ai/CoPaw)
 
+### openclaw with AI hardware
+* https://clawglasses.com/
+
 ## Manus Agent
 
 * https://github.com/mannaandpoem/OpenManus
