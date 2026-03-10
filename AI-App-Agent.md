@@ -126,6 +126,14 @@
 * https://www.open-notebook.ai/
 * https://github.com/lfnovo/open-notebook
 
+# ASR
+## Research
+### [Flavors of Moonshine: Tiny Specialized ASR Models for Edge Devices](https://arxiv.org/abs/2509.02523)
+
+## Projects
+### [moonshine-ai/moonshine: Fast and accurate automatic speech recognition (ASR) for edge devices](https://github.com/moonshine-ai/moonshine)
+
+
 # TTS
 
 ## Research
@@ -220,6 +228,8 @@ audio_reconstructed = decoder(z_quantized)  # [B, T]
 ### [FunAudioLLM/CosyVoice: Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability.](https://github.com/FunAudioLLM/CosyVoice)
 
 * [CosyVoice 3: Towards In-the-wild Speech Generation via Scaling-up and Post-training](https://funaudiollm.github.io/cosyvoice3/)
+
+### [stepfun-ai/Step-Audio2: Step-Audio 2 is an end-to-end multi-modal large language model designed for industry-strength audio understanding and speech conversation.](https://github.com/stepfun-ai/Step-Audio2)
 
 ### [XiaomiMiMo/MiMo-Audio: Audio Language Models are Few-Shot Learners](https://github.com/XiaomiMiMo/MiMo-Audio)
 
