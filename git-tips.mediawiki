@@ -326,6 +326,11 @@ $ git bisect [start | bad | good]
 
 * https://stackoverflow.com/questions/307828/completely-remove-file-from-all-git-repository-commit-history
 
+```bash
+# Remove <dir>
+git filter-branch --force --index-filter 'git rm -rf --cached --ignore-unmatch <dir>' --prune-empty --tag-name-filter cat -- --all
+```
+
 == date ==
 
 * [https://stackoverflow.com/questions/11856983/why-is-git-authordate-different-from-commitdate Why is git AuthorDate different from CommitDate?]
