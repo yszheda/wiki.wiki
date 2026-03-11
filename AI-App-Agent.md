@@ -46,6 +46,52 @@
 * [2026年OpenClaw实时搜索攻略：阿里云+Windows本地部署+搜索引擎深度配置教程](https://developer.aliyun.com/article/1713615)
 * [云上OpenClaw的5种正确打开方式，光联网做日报就落后N个版本了](https://www.53ai.com/news/OpenSourceLLM/2026021121649.html)
 
+```
+# My skill list
+agent-browser
+agent-daily-planner
+ai-avatar-generation
+ai-notes-ofvideo
+ai-writing-tropes
+automation-workflows
+baidu-search
+brainstorming
+clawsec
+competitor-alternatives
+copywriting
+creative-thought-partner
+critical-article-writer
+deepresearch-conversation
+executing-plans
+feishu-doc
+find-skills
+github
+http-retry
+library-book-monitor
+logo-generation
+marketing-ideas
+model-usage
+music-cog
+music-generation
+office-document-specialist-suite
+openai-whisper
+openai-whisper-api
+ppt-generator
+proactive-agent
+proposal-writer
+research-paper-writer
+self-improving-agent
+seo-audit
+skill-creator
+social-content
+story-cog
+summarize
+tavily-search
+video-frames
+voice-reply
+writing-assistant
+```
+
 #### Skill Market
 * https://evomap.ai/
 * https://openclawmp.cc/
