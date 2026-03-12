@@ -114,7 +114,15 @@ openclaw gateway restart
 
 # other claws...
 
+## Open source
+* [nullclaw: Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig](https://github.com/nullclaw/nullclaw)
 * [MimiClaw: Run OpenClaw on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VPS. Hardware agents OS.](https://github.com/memovai/mimiclaw)
 * [zeroclaw: Fast, small, and fully autonomous AI assistant infrastructure — deploy anywhere, swap anything 🦀](https://github.com/zeroclaw-labs/zeroclaw)
 * ["🐈 nanobot: The Ultra-Lightweight OpenClaw"](https://github.com/HKUDS/nanobot)
+* [OpenFang: Open-source Agent OS built in Rust.](https://github.com/RightNow-AI/openfang)
+* [maxclaw: OpenClaw-Style Local-First AI Agent in Go - Low-Memory, Private, UI-Ready, Out-of-the-Box](https://github.com/Lichas/maxclaw)
+
+## Commensal 
 * [CoPaw by alibaba](https://github.com/agentscope-ai/CoPaw)
+* [Kimi Claw](https://kimi-claw.com/)
+* [MaxClaw](https://maxclaw.ai/zh/)
