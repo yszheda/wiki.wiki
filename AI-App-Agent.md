@@ -1,5 +1,9 @@
 * https://developers.llamaindex.ai/
 
+# Prompt Engineering
+
+* [tropes-md: A single file containing all cataloged AI writing tropes.](https://tropes.fyi/tropes-md)
+
 # Model Context Protocol (MCP)
 * https://mcp.so/zh
 * https://imcp.pro/
