@@ -76,7 +76,28 @@ writing-assistant
 
 * [又一个神级Agent系统爆火，10分钟登顶ClawHub榜一！](https://javabetter.cn/sidebar/itwanger/ai/evomap-review.html)
 
-# 
+# ACP Agents
+* https://docs.openclaw.ai/tools/acp-agents
+
+## ACP with Claude Code
+
+```
+openclaw plugins install @openclaw/acpx
+
+openclaw config set plugins.entries.acpx.enabled true
+openclaw config set plugins.entries.acpx.config.permissionMode approve-all
+openclaw config set acp.enabled true
+openclaw config set acp.dispatch.enabled true
+openclaw config set acp.backend acpx
+openclaw config set acp.defaultAgent claude
+
+openclaw gateway restart
+```
+
+```
+/acp doctor
+/acp spawn claude --mode persistent --thread auto
+```
 
 # multiple agents
 * [如何在一个OpenClaw中同时养多只龙虾🦞，并打通多个飞书Bot](https://mp.weixin.qq.com/s/3VYLC1Gc2GUfb3MxZ7EZIA)
