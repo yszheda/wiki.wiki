@@ -99,6 +99,8 @@ openclaw gateway restart
 /acp spawn claude --mode persistent --thread auto
 ```
 
+* [Best way to give OpenClaw agents access to Claude Code / verified skills?](https://www.answeroverflow.com/m/1479945435568406668)
+
 # multiple agents
 * [如何在一个OpenClaw中同时养多只龙虾🦞，并打通多个飞书Bot](https://mp.weixin.qq.com/s/3VYLC1Gc2GUfb3MxZ7EZIA)
 
