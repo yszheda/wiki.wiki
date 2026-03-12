@@ -49,7 +49,9 @@ content-strategy
 copywriting
 creative-thought-partner
 critical-article-writer
+ddgr
 debug-pro
+deep-research-pro
 deepresearch-conversation
 executing-plans
 feishu-chat-history
@@ -71,6 +73,7 @@ logo-generation
 market-research
 marketing-ideas
 model-usage
+multi-search-engine
 music-cog
 music-generation
 office-document-specialist-suite
