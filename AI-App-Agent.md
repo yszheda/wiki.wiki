@@ -49,8 +49,11 @@
 
 * [The 7 Prompting Habits of Highly Effective Engineers](https://sketch.dev/blog/seven-prompting-habits)
 
+* [I Improved 15 LLMs at Coding in One Afternoon. Only the Harness Changed.](https://blog.can.ac/2026/02/12/the-harness-problem/)
+
 * https://github.com/built-by-as/FleetCode
 
+* https://github.com/can1357/oh-my-pi
 
 ## Codex
 
