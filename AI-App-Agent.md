@@ -53,9 +53,13 @@
 * https://github.com/openai/codex
 * https://developers.openai.com/codex/cli/
 
-## Claude
+## Claude Code
 
 * [Claude Code: An analysis](https://southbridge-research.notion.site/claude-code-an-agentic-cleanroom-analysis)
+
+### Plugins
+* https://github.com/theredsix/agent-browser-protocol
+* https://github.com/tanweai/pua
 
 ## Gemini
 
