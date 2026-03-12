@@ -76,6 +76,9 @@ writing-assistant
 
 * [又一个神级Agent系统爆火，10分钟登顶ClawHub榜一！](https://javabetter.cn/sidebar/itwanger/ai/evomap-review.html)
 
+# Plugins
+* [clawmate](https://github.com/BytePioneer-AI/clawmate)
+
 # ACP Agents
 * https://docs.openclaw.ai/tools/acp-agents
 
