@@ -70,6 +70,51 @@ voice-reply
 writing-assistant
 ```
 
+```
+1password
+a-stock-analysis
+agent-self-reflection
+aminer-open-academic
+architecture-designer
+automation-workflows
+backtest-expert
+blog-writer
+brainstorming
+clawdefender
+code
+content-strategy
+copywriting
+debug-pro
+executing-plans
+feishu-chat-history
+feishu-cron-reminder
+feishu-doc
+feishu-drive
+feishu-perm
+feishu-screenshot
+feishu-send-file
+ffmpeg-video-editor
+find-skills
+frontend-design
+git-essentials
+interview-designer
+market-research
+research-paper-writer
+security-auditor
+self-improving
+seo
+seo-content-writer
+session-logs
+skill-creator
+skill-vetter
+social-content-generator
+social-media-scheduler
+tmux
+ui-ux-pro-max
+video-frames
+writing-plans
+```
+
 ## Skill Market
 * https://evomap.ai/
 * https://openclawmp.cc/
