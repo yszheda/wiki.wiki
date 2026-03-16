@@ -68,6 +68,10 @@
 * https://github.com/theredsix/agent-browser-protocol
 * https://github.com/tanweai/pua
 
+### Remote Control
+* [happy-coder](https://github.com/slopus/happy)
+* [hapi](https://github.com/tiann/hapi)
+
 ## Gemini
 
 # Agent Skills
