@@ -67,6 +67,8 @@
 ### Plugins
 * https://github.com/theredsix/agent-browser-protocol
 * https://github.com/tanweai/pua
+* https://github.com/obra/superpowers
+* https://github.com/ChromeDevTools/chrome-devtools-mcp
 
 ### Remote Control
 * [happy-coder](https://github.com/slopus/happy)
