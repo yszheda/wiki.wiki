@@ -153,6 +153,8 @@ openclaw gateway restart
 
 # other claws...
 
+* https://happyclaw.cc/
+
 ## Open source
 * [nullclaw: Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig](https://github.com/nullclaw/nullclaw)
 * [MimiClaw: Run OpenClaw on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VPS. Hardware agents OS.](https://github.com/memovai/mimiclaw)
@@ -165,3 +167,4 @@ openclaw gateway restart
 * [CoPaw by alibaba](https://github.com/agentscope-ai/CoPaw)
 * [Kimi Claw](https://kimi-claw.com/)
 * [MaxClaw](https://maxclaw.ai/zh/)
+* [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw)
