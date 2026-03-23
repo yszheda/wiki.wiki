@@ -1,8 +1,11 @@
 * https://rocm.docs.amd.com/en/latest/index.html
 
+* https://rocm.docs.amd.com/projects/composable_kernel/en/latest/
+
 * https://github.com/ROCm/rocm-libraries
 * https://github.com/ROCm/aiter
 * https://github.com/ROCm/FlyDSL
+* https://github.com/ROCm/iris
 
 # Paiton
 
@@ -10,7 +13,9 @@
 * [Why “CUDA” Translation Won’t Unlock AMD’s Real Potential](https://eliovp.com/why-cuda-translation-wont-unlock-amds-real-potential/)
 * [Introduction to Paiton by ElioVP](https://www.amd.com/en/blogs/2025/introduction-to-paiton-by-eliovp.html)
 
-# GEMM
+# AMD matrix cores
+
+* https://gpuopen.com/learn/amd-lab-notes/amd-lab-notes-matrix-cores-readme/
 
 * https://github.com/ROCm/amd_matrix_instruction_calculator
 
