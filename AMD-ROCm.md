@@ -1,5 +1,9 @@
 * https://rocm.docs.amd.com/en/latest/index.html
 
+* https://github.com/ROCm/rocm-libraries
+* https://github.com/ROCm/aiter
+* https://github.com/ROCm/FlyDSL
+
 # Paiton
 
 * https://ai.eliovp.com/paiton
