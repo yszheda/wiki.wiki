@@ -21,3 +21,6 @@
 
 ## RDNA3 WMMA
 * [How to accelerate AI applications on RDNA 3 using WMMA](https://gpuopen.com/learn/wmma_on_rdna3/)
+
+## RDNA4
+* [【技术精讲】AMD RDNA 4 架构 GPU 的矩阵核心使用](https://zhuanlan.zhihu.com/p/81759458678)
