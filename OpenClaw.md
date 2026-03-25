@@ -22,6 +22,7 @@
 # Skills
 
 * https://github.com/VoltAgent/awesome-openclaw-skills
+* https://github.com/heilcheng/awesome-agent-skills
 
 * [2026年OpenClaw实时搜索攻略：阿里云+Windows本地部署+搜索引擎深度配置教程](https://developer.aliyun.com/article/1713615)
 * [云上OpenClaw的5种正确打开方式，光联网做日报就落后N个版本了](https://www.53ai.com/news/OpenSourceLLM/2026021121649.html)
