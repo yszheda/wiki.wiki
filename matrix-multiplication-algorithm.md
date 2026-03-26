@@ -47,7 +47,19 @@
 
 * https://github.com/xgqdut2016/hpc_project/tree/main/cuda/matrix
 
-## Marlin kernel
+### [DeepGEMM](https://github.com/deepseek-ai/DeepGEMM)
+
+* [DeepGEMM: Unlocking the Efficient FP8 GEMM Library](https://medium.com/@ashlyajith619/deepgemm-unlocking-the-efficient-fp8-gemm-library-a5d7188c251b)
+
+* [Optimizing DeepSeek-V3.2 Throughput on NVIDIA H200 GPUs](https://docs.gpustack.ai/2.1/performance-lab/deepseek-v3.2/h200/)
+
+#### DeepGEMM V2
+
+* [CUDA专场-DeepGEMM 2.0 技术概述 ： 核心特性、整体架构以及在Blackwell 架构上的实现和优化](https://www.bilibili.com/video/BV1JjyEB8EUK/)
+
+* https://github.com/deepseek-ai/DeepGEMM/issues/160
+
+### [Marlin kernel](https://github.com/IST-DASLab/marlin)
 * [Marlin W4A16&W4A8代码走读](https://zhuanlan.zhihu.com/p/707470647)
 
 # BLAS
