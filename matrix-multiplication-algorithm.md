@@ -25,6 +25,10 @@
 * [[CUDA] Using FP8 and FP4 with Transformer Engine](https://docs.nvidia.com/deeplearning/transformer-engine/user-guide/examples/fp8_primer.html)
 * [Per-Tensor and Per-Block Scaling Strategies for Effective FP8 Training](https://developer.nvidia.com/blog/per-tensor-and-per-block-scaling-strategies-for-effective-fp8-training/)
 
+* [DeepSeek-V3 FP8量化浅析](https://zhuanlan.zhihu.com/p/20269638568)
+* https://github.com/NVIDIA/cutlass/pull/1932
+* https://github.com/NVIDIA/cutlass/pull/2037
+
 # Optimization
 * https://github.com/flame/how-to-optimize-gemm/wiki
 * [QNNPACK: Open source library for optimized mobile deep learning](https://engineering.fb.com/2018/10/29/ml-applications/qnnpack/)
