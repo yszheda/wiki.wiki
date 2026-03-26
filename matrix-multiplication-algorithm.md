@@ -20,6 +20,11 @@
 
 ## [Recovering single precision accuracy from Tensor Cores while surpassing the FP32 theoretical peak performance](https://arxiv.org/pdf/2203.03341)
 
+# FP8 FP4 Quantization
+
+* [[CUDA] Using FP8 and FP4 with Transformer Engine](https://docs.nvidia.com/deeplearning/transformer-engine/user-guide/examples/fp8_primer.html)
+* [Per-Tensor and Per-Block Scaling Strategies for Effective FP8 Training](https://developer.nvidia.com/blog/per-tensor-and-per-block-scaling-strategies-for-effective-fp8-training/)
+
 # Optimization
 * https://github.com/flame/how-to-optimize-gemm/wiki
 * [QNNPACK: Open source library for optimized mobile deep learning](https://engineering.fb.com/2018/10/29/ml-applications/qnnpack/)
