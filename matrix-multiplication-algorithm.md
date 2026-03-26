@@ -29,6 +29,9 @@
 * https://github.com/NVIDIA/cutlass/pull/1932
 * https://github.com/NVIDIA/cutlass/pull/2037
 
+* [Blockwise FP8 Fused Gated GEMM](https://zhuanlan.zhihu.com/p/2005308056888701925)
+* [Blockwise FP8 Fused Gated GEMM--v2 优化版](https://zhuanlan.zhihu.com/p/2012194912192442403)
+
 # Optimization
 * https://github.com/flame/how-to-optimize-gemm/wiki
 * [QNNPACK: Open source library for optimized mobile deep learning](https://engineering.fb.com/2018/10/29/ml-applications/qnnpack/)
