@@ -226,6 +226,7 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [缓存与效果的极限拉扯：从MHA、MQA、GQA到MLA](https://kexue.fm/archives/10091)
 * https://github.com/preacher-1/MLA_tutorial/blob/main/mla.ipynb
 
+* [MLA: Redefining KV-Cache Through Low-Rank Projections and On-Demand Decompression](https://huggingface.co/blog/NormalUhr/mla-explanation)
 
 ## swin-transformer
 * https://github.com/microsoft/Swin-Transformer
