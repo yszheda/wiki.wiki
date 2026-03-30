@@ -244,6 +244,8 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [【解读】DeepSeek-R1：RL前真的不需要SFT了吗???](https://zhuanlan.zhihu.com/p/19623772462)
 * [再深挖DeepSeek-R1: Reward is Enough](https://zhuanlan.zhihu.com/p/20053834500)
 
+* [Examining DeepSeek-V3 Python source code](https://www.softwarelitigationconsulting.com/examining-deepseek-r1-python-code-with-google-gemini-2-0-flash-experimental/)
+
 * [Deepseek v3 技术报告万字硬核解读](https://zhuanlan.zhihu.com/p/16323685381)
 * [[Deepseek v3技术报告学习] 1.MLA](https://zhuanlan.zhihu.com/p/15761955155)
 * [[Deepseek v3技术报告学习] 2.MoE结构及MoE的负载均衡](https://zhuanlan.zhihu.com/p/15797610465)
