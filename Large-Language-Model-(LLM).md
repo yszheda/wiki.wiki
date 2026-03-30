@@ -1,3 +1,5 @@
+* [LLM Knowledge Base](https://promptmetheus.com/resources/llm-knowledge-base)
+
 ---
 
 # [A History of Large Language Models](https://gregorygundersen.com/blog/2025/10/01/large-language-models/)
