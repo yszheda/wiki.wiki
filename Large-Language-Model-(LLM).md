@@ -259,6 +259,17 @@ $$
 
 If $c_i$ is $d_c$-dimensional, with $d_c \ll h \times d_k$, then the KV-Cache cost transitions from $h \times d_k$ down to $d_c$.
 
+###### 5. The RoPE Challenge: Why Add a “Position Sticker”?
+
+To preserve the rotation property $R_m R_n^\top = R_{m-n}$, MLA splits each Key (and similarly Query) into two parts:
+
+$$
+k_i^{(s)}
+= \underbrace{(c_i W_{kc}^{(s)})}_{\text{compressed portion}}
+\;\oplus\;
+\underbrace{(x_i W_{kr} R_i)}_{\text{positional portion}},
+$$
+
 ---
 
 ## swin-transformer
