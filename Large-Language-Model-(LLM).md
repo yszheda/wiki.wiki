@@ -234,7 +234,32 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [缓存与效果的极限拉扯：从MHA、MQA、GQA到MLA](https://kexue.fm/archives/10091)
 * https://github.com/preacher-1/MLA_tutorial/blob/main/mla.ipynb
 
-* [MLA: Redefining KV-Cache Through Low-Rank Projections and On-Demand Decompression](https://huggingface.co/blog/NormalUhr/mla-explanation)
+---
+
+##### [MLA: Redefining KV-Cache Through Low-Rank Projections and On-Demand Decompression](https://huggingface.co/blog/NormalUhr/mla-explanation)
+###### 3. The MLA Core: Low-Rank Projections and On-Demand Reconstruction (Without RoPE)
+
+$$
+c_i \= x_i W_c (W_c \in \mathbb{R}^{d_c \times d_c}）
+$$
+
+$$
+k_i^{(s)} = c_i W_{kc}^{(s)}
+\implies
+q_t^{(s)} k_i^{(s)\top}
+= \big(x_t W_q^{(s)}\big)
+\big(c_i W_{kc}^{(s)}\big)^\top
+$$
+
+$$
+(x_t W_q^{(s)})(c_i W_{kc}^{(s)})^\top
+= x_t \big(W_q^{(s)} W_{kc}^{(s)\top}\big) c_i^\top
+= x_t W_{\text{merged}}^{(s)} c_i^\top
+$$
+
+If $c_i$ is $d_c$-dimensional, with $d_c \ll h \times d_k$, then the KV-Cache cost transitions from $h \times d_k$ down to $d_c$.
+
+---
 
 ## swin-transformer
 * https://github.com/microsoft/Swin-Transformer
