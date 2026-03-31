@@ -232,7 +232,10 @@ https://kipp.ly/transformer-inference-arithmetic/
 * [MHA vs MQA vs GQA vs MLA](https://medium.com/@zaiinn440/mha-vs-mqa-vs-gqa-vs-mla-c6cf8285bbec)
 
 * [缓存与效果的极限拉扯：从MHA、MQA、GQA到MLA](https://spaces.ac.cn/archives/10091)
+
 * https://github.com/preacher-1/MLA_tutorial/blob/main/mla.ipynb
+
+* [结合Deepseek代码探讨MLA的改进及收益](https://huggingface.co/blog/Junrulu/mla-codebased-analysis)
 
 ---
 
