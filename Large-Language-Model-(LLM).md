@@ -231,7 +231,7 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 * [MHA vs MQA vs GQA vs MLA](https://medium.com/@zaiinn440/mha-vs-mqa-vs-gqa-vs-mla-c6cf8285bbec)
 
-* [缓存与效果的极限拉扯：从MHA、MQA、GQA到MLA](https://kexue.fm/archives/10091)
+* [缓存与效果的极限拉扯：从MHA、MQA、GQA到MLA](https://spaces.ac.cn/archives/10091)
 * https://github.com/preacher-1/MLA_tutorial/blob/main/mla.ipynb
 
 ---
@@ -266,9 +266,24 @@ To preserve the rotation property $R_m R_n^\top = R_{m-n}$, MLA splits each Key 
 $$
 k_i^{(s)}
 = \underbrace{(c_i W_{kc}^{(s)})}_{\text{compressed portion}}
-\;\oplus\;
+\oplus
 \underbrace{(x_i W_{kr} R_i)}_{\text{positional portion}},
 $$
+
+###### 6. The Comprehensive Benefits of MLA: Storage Innovation, Flexible Retrieval, and Spatial-Temporal Fidelity
+
+Pros:
+* Storage
+* Computation: With on-demand decompression, Key/Value are reconstructed only when necessary—this can be further optimized by merging them into Query.
+* Position: preserves temporal/spatial information without forcing the entire K space to be stored separately.
+
+###### 7. From an Engineering Angle: Key Considerations
+####### 7.1 Balancing VRAM and Speed
+####### 7.2 Tuning RoPE Dimensions
+
+When splitting K into a low-rank zone ($c_i$) vs. RoPE zone, if the RoPE dimension is too small, extremely long contexts may not get enough positional signal. Conversely, if it’s too large, MLA’s compression advantages diminish.
+
+####### 7.3 Numerical Stability and Precision
 
 ---
 
