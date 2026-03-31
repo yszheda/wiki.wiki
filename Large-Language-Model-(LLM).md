@@ -199,6 +199,14 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 ###  (MHA / MQA / GQA / MLA)
 
+
+| Method | KV-Cache Storage | K/V Sharing? | VRAM Savings | Head Diversity |
+| -- | -- | -- | -- | -- |
+| MHA | Store hh copies | Independent per Head | Low (Baseline) | High |
+| MQA | Store 1 copy | Fully Shared K/V | High | Lower |
+| GQA | Store gg copies | Shared by groups | Moderate | Fairly High |
+
+
 * [理解Attention:从起源到MHA,MQA和GQA](https://zhuanlan.zhihu.com/p/686149289)
 
 ---
