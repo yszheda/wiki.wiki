@@ -236,6 +236,7 @@ https://kipp.ly/transformer-inference-arithmetic/
 * https://github.com/preacher-1/MLA_tutorial/blob/main/mla.ipynb
 
 * [结合Deepseek代码探讨MLA的改进及收益](https://huggingface.co/blog/Junrulu/mla-codebased-analysis)
+* [flashinfer: feat: support MLA decode #551](https://github.com/flashinfer-ai/flashinfer/pull/551)
 
 ---
 
