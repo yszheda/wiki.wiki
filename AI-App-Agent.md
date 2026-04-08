@@ -72,13 +72,20 @@
 * https://github.com/obra/superpowers
 * https://github.com/ChromeDevTools/chrome-devtools-mcp
 
+### Skills
+
+* https://github.com/anthropics/skills
+
+* https://agentskills.io/home
+* https://github.com/addyosmani/agent-skills
+
+
 ### Remote Control
 * [happy-coder](https://github.com/slopus/happy)
 * [hapi](https://github.com/tiann/hapi)
 
 ## Gemini
 
-# Agent Skills
 
 # RAG
 * https://github.com/agentset-ai/agentset
