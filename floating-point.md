@@ -2,6 +2,9 @@
 * [在线IEEE浮点二进制计算器工具](https://tooltt.com/ieee/)
 
 * [What Every Computer Scientist Should Know About Floating-Point Arithmetic](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)
+
+* [Floating point from scratch: Hard Mode](https://essenceia.github.io/projects/floating_dragon/)
+
 * [Precision & Performance: Floating Point and IEEE 754 Compliance for NVIDIA GPUs](http://developer.download.nvidia.com/assets/cuda/files/NVIDIA-CUDA-Floating-Point.pdf)
 * [The Table Maker's Dilemma: our search for worst cases.](http://perso.ens-lyon.fr/jean-michel.muller/Intro-to-TMD.htm)
 * https://en.wikipedia.org/wiki/Rounding
