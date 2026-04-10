@@ -67,9 +67,14 @@
 * [Why XML Tags Are so Fundamental to Claude](https://glthr.com/XML-fundamental-to-Claude)
 
 ### Plugins
-* https://github.com/theredsix/agent-browser-protocol
-* https://github.com/tanweai/pua
 * https://github.com/obra/superpowers
+* https://github.com/garrytan/gstack
+
+* https://github.com/tanweai/pua
+
+#### Browser MCP
+
+* https://github.com/theredsix/agent-browser-protocol
 * https://github.com/ChromeDevTools/chrome-devtools-mcp
 
 ### Skills
