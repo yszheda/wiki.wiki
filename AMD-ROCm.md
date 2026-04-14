@@ -7,6 +7,8 @@
 * https://github.com/ROCm/FlyDSL
 * https://github.com/ROCm/iris
 
+* [从零开始的 AMD GPU 上裸金属编程](https://zhuanlan.zhihu.com/p/2025480936976838756)
+
 # Paiton
 
 * https://ai.eliovp.com/paiton
