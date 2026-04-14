@@ -1,0 +1,5 @@
+# AQL (Architected Queuing Language)
+
+* https://rocm.docs.amd.com/projects/HIP/en/docs-6.2.2/doxygen/html/group__aql.html
+
+* [Heterogeneous Systems Architecture – memory sharing and task dispatching](https://streamhpc.com/blog/2016-06-02/hsa-memory-sharing-and-task-dispatching/)
