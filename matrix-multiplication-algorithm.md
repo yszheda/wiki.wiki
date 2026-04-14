@@ -74,6 +74,10 @@
 ### [Marlin kernel](https://github.com/IST-DASLab/marlin)
 * [Marlin W4A16&W4A8代码走读](https://zhuanlan.zhihu.com/p/707470647)
 
+## Autotuning
+
+* [Improving GEMM Kernel Auto-Tuning Efficiency on NVIDIA GPUs with Heuristics and CUTLASS 4.2](https://developer.nvidia.com/blog/improving-gemm-kernel-auto-tuning-efficiency-on-nvidia-gpus-with-heuristics-and-cutlass-4-2/)
+
 # BLAS
 * https://stackoverflow.com/questions/1303182/how-does-blas-get-such-extreme-performance
 * https://www.quora.com/What-algorithm-does-BLAS-use-for-matrix-multiplication-Of-all-the-considerations-e-g-cache-popular-instruction-sets-Big-O-etc-which-one-turned-out-to-be-the-primary-bottleneck
