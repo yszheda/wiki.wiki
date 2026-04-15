@@ -77,6 +77,8 @@
 * https://github.com/theredsix/agent-browser-protocol
 * https://github.com/ChromeDevTools/chrome-devtools-mcp
 
+https://github.com/browserless/browserless
+
 ### Skills
 
 * https://github.com/anthropics/skills
