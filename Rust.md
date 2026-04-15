@@ -22,3 +22,9 @@
 
 # Mutex
 * [Inside Rust's std and parking_lot mutexes - who wins?](https://blog.cuongle.dev/p/inside-rusts-std-and-parking-lot-mutexes-who-win)
+
+# Heterogenous
+
+* [Rust threads on the GPU](https://www.vectorware.com/blog/threads-on-gpu/)
+* [Rust zero-cost abstractions vs. SIMD](https://turbopuffer.com/blog/zero-cost)
+* [SIMD programming in pure Rust](https://kerkour.com/introduction-rust-simd)
