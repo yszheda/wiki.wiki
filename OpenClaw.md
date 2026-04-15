@@ -165,6 +165,7 @@ openclaw gateway restart
 * ["🐈 nanobot: The Ultra-Lightweight OpenClaw"](https://github.com/HKUDS/nanobot)
 * [OpenFang: Open-source Agent OS built in Rust.](https://github.com/RightNow-AI/openfang)
 * [maxclaw: OpenClaw-Style Local-First AI Agent in Go - Low-Memory, Private, UI-Ready, Out-of-the-Box](https://github.com/Lichas/maxclaw)
+* https://github.com/rcarmo/piclaw
 
 ## Commensal 
 * [CoPaw by alibaba](https://github.com/agentscope-ai/CoPaw)
