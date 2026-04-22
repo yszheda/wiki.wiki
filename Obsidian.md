@@ -20,6 +20,7 @@
 ## claude code
 * https://github.com/iansinnott/obsidian-claude-code-mcp
 * https://github.com/deivid11/obsidian-claude-code-plugin
+* https://github.com/AgriciDaniel/claude-obsidian
 
 ## atlassian
 * https://github.com/Alamion/obsidian-jira-sync
