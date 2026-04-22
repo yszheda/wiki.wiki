@@ -19,6 +19,11 @@
 * https://en.wikipedia.org/wiki/Bfloat16_floating-point_format
 * [What is the difference between FP16 and BF16? Here a good explanation for you](https://medium.com/@furkangozukara/what-is-the-difference-between-fp16-and-bf16-here-a-good-explanation-for-you-d75ac7ec30fa)
 
+# FP4
+
+* [4-bit floating point FP4](https://www.johndcook.com/blog/2026/04/17/fp4/)
+* [Gaussian distributed weights for LLMs](https://www.johndcook.com/blog/2026/04/18/qlora/)
+
 # GPU
 * [Hopper架构FP22累加器探究](https://zhuanlan.zhihu.com/p/1920571577222824057)
 * [从Ampere新特性TF32聊GPU浮点运算](https://zhuanlan.zhihu.com/p/339515688)
