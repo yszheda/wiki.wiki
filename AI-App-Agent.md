@@ -62,7 +62,11 @@
 
 ## Claude Code
 
+* https://github.com/shanraisshan/claude-code-best-practice
+
 * [Claude Code: An analysis](https://southbridge-research.notion.site/claude-code-an-agentic-cleanroom-analysis)
+
+* [[2026/2/10] How I Use Claude Code](https://boristane.com/blog/how-i-use-claude-code/)
 
 * [Why XML Tags Are so Fundamental to Claude](https://glthr.com/XML-fundamental-to-Claude)
 
