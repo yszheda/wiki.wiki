@@ -28,3 +28,5 @@
 * [Rust threads on the GPU](https://www.vectorware.com/blog/threads-on-gpu/)
 * [Rust zero-cost abstractions vs. SIMD](https://turbopuffer.com/blog/zero-cost)
 * [SIMD programming in pure Rust](https://kerkour.com/introduction-rust-simd)
+
+## [cuda-oxide](https://github.com/NVlabs/cuda-oxide)
