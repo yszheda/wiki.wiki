@@ -101,6 +101,10 @@ https://github.com/browserless/browserless
 # RAG
 * https://github.com/agentset-ai/agentset
 
+# Agent CLI
+
+* [A browser CLI for your AI Agents](https://browse.sh/)
+
 # PKB (Personal Knowledge Base)
 
 * [DeepSeek搭建个人AI知识库（三种方案比较）](https://zhuanlan.zhihu.com/p/23078574757)
