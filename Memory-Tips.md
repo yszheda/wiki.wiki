@@ -44,7 +44,39 @@ Unlike `brk()`, `mmap()` calls don't necessarily mean growth, as they may be fre
 
 # UMA & NUMA
 
-* [Uniform Memory Access (UMA) vs Non-uniform Memory Access (NUMA)](https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-uniform-memory-access-uma-and-non-uniform-memory-access-numa/)
+## [Uniform Memory Access (UMA) vs Non-uniform Memory Access (NUMA)](https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-uniform-memory-access-uma-and-non-uniform-memory-access-numa/)
+
+* UMA
+  * Pros:
+    * Easy to Implement
+    * Low Latency
+    * Low Cost
+  * Cons:
+    * Limited Scalability
+    * Limited Bandwidth
+    * Limited Memory Capacity
+* NUMA
+  * Pros:
+    * Improved performance
+    * Scalability
+    * Reduced memory contention
+  * Cons:
+    * Complexity
+    * Higher cost
+    * Performance variability
+
+Feature | UMA (Uniform Memory Access) | NUMA (Non-Uniform Memory Access)
+-- | -- | --
+Memory Access Time | Same (uniform) for all processors | Varies depending on memory location
+Memory Controller | Single shared memory controller | Multiple memory controllers (one per node)
+Performance | Slower for large systems due to contention | Faster and scalable for large systems
+Bandwidth | Limited | Higher due to distributed memory
+Scalability | Low | High
+Architecture Usage | General-purpose and time-sharing systems | High-performance and parallel systems
+Interconnection | Bus-based (Single, Multiple, Crossbar) | Hierarchical/Tree-based interconnect
+Memory Organization | Centralized memory | Distributed memory
+Examples | Sun Starfire, Compaq Alpha Server, HP V Series | Cray, TC-2000, BBN systems
+
 
 ---
 
