@@ -22,10 +22,8 @@ Unlike `brk()`, `mmap()` calls don't necessarily mean growth, as they may be fre
 * [What every programmer should know about memory, Part 1](https://lwn.net/Articles/250967/)
 * https://github.com/121786404/C_Memory
 
-
 # Profile
 * [Profiling heap usage](http://goog-perftools.sourceforge.net/doc/heap_profiler.html)
-
 
 # SRAM DRAM
 
@@ -43,3 +41,12 @@ Unlike `brk()`, `mmap()` calls don't necessarily mean growth, as they may be fre
 
 # Working Set
 * [Working Set Size Estimation](http://www.brendangregg.com/wss.html)
+
+# UMA & NUMA
+
+* [Uniform Memory Access (UMA) vs Non-uniform Memory Access (NUMA)](https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-uniform-memory-access-uma-and-non-uniform-memory-access-numa/)
+
+---
+
+
+* [NUMA Deep Dive Part 1: From UMA to NUMA](https://frankdenneman.ai/2016-07-07-numa-deep-dive-part-1-uma-numa/)
