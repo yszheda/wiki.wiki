@@ -77,8 +77,20 @@ Interconnection | Bus-based (Single, Multiple, Crossbar) | Hierarchical/Tree-bas
 Memory Organization | Centralized memory | Distributed memory
 Examples | Sun Starfire, Compaq Alpha Server, HP V Series | Cray, TC-2000, BBN systems
 
-
 ---
 
+## The 2016 NUMA Deep Dive Series
 
-* [NUMA Deep Dive Part 1: From UMA to NUMA](https://frankdenneman.ai/2016-07-07-numa-deep-dive-part-1-uma-numa/)
+### [NUMA Deep Dive Part 1: From UMA to NUMA](https://frankdenneman.ai/2016-07-07-numa-deep-dive-part-1-uma-numa/)
+
+To improve scalability and performance three critical changes are made to the shared-memory multiprocessors architecture;
+* Non-Uniform Memory Access organization
+* Point-to-Point interconnect topology
+* Scalable cache coherence solutions
+
+Non-interleaved enabled NUMA = SUMA
+<img width="750" height="236" alt="image" src="https://github.com/user-attachments/assets/920172f1-176c-4913-85d7-5b66dc654f39" />
+
+### [NUMA Deep Dive Part 2: System Architecture](https://frankdenneman.ai/2016-07-08-numa-deep-dive-part-2-system-architecture/)
+
+### [NUMA Deep Dive Part 3: Cache Coherency](https://frankdenneman.ai/2016-07-11-numa-deep-dive-part-3-cache-coherency/)
