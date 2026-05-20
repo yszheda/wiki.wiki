@@ -94,3 +94,7 @@ Non-interleaved enabled NUMA = SUMA
 ### [NUMA Deep Dive Part 2: System Architecture](https://frankdenneman.ai/2016-07-08-numa-deep-dive-part-2-system-architecture/)
 
 ### [NUMA Deep Dive Part 3: Cache Coherency](https://frankdenneman.ai/2016-07-11-numa-deep-dive-part-3-cache-coherency/)
+
+
+# [Architecting AI Infrastructure](https://frankdenneman.ai/ai-infrastructure/)
+# [Understanding AI Memory](https://frankdenneman.ai/understanding-ai-memory/)
