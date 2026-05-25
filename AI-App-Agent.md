@@ -63,6 +63,7 @@
 ## Claude Code
 
 * https://github.com/shanraisshan/claude-code-best-practice
+* https://github.com/shareAI-lab/learn-claude-code
 
 * [Claude Code: An analysis](https://southbridge-research.notion.site/claude-code-an-agentic-cleanroom-analysis)
 
