@@ -98,6 +98,11 @@ https://github.com/browserless/browserless
 
 ## Gemini
 
+## DeepSeek Code CLI
+* [awesome-deepseek-agent](https://github.com/deepseek-ai/awesome-deepseek-agent)
+* https://github.com/usewhale/DeepSeek-Code-Whale
+* https://github.com/esengine/DeepSeek-Reasonix
+
 
 # RAG
 * https://github.com/agentset-ai/agentset
