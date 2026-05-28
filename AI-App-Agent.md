@@ -4,6 +4,12 @@
 
 * [tropes-md: A single file containing all cataloged AI writing tropes.](https://tropes.fyi/tropes-md)
 
+# Spec-Driven Development (SDD)
+
+* [[2026/4/7] Spec Kit Agents: Context-Grounded Agentic Workflows](https://arxiv.org/abs/2604.05278v1)
+
+* [github/spec-kit](https://github.com/github/spec-kit)
+
 # Model Context Protocol (MCP)
 * https://mcp.so/zh
 * https://imcp.pro/
