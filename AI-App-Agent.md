@@ -97,6 +97,12 @@ https://github.com/browserless/browserless
 * https://agentskills.io/home
 * https://github.com/addyosmani/agent-skills
 
+---
+
+* [mattpocock/skills](https://github.com/mattpocock/skills)
+* [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills)
+
+---
 
 ### Remote Control
 * [happy-coder](https://github.com/slopus/happy)
