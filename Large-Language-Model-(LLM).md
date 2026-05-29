@@ -241,6 +241,8 @@ https://kipp.ly/transformer-inference-arithmetic/
 
 #### Multi-head Latent Attention (MLA)
 
+<img width="1550" height="858" alt="image" src="https://github.com/user-attachments/assets/c254a245-7cc3-4d28-a45c-98917f30a0a7" />
+
 * [MHA vs MQA vs GQA vs MLA](https://medium.com/@zaiinn440/mha-vs-mqa-vs-gqa-vs-mla-c6cf8285bbec)
 
 * [缓存与效果的极限拉扯：从MHA、MQA、GQA到MLA](https://spaces.ac.cn/archives/10091)
@@ -253,6 +255,7 @@ https://kipp.ly/transformer-inference-arithmetic/
 ---
 
 ##### [MLA: Redefining KV-Cache Through Low-Rank Projections and On-Demand Decompression](https://huggingface.co/blog/NormalUhr/mla-explanation)
+
 ###### 3. The MLA Core: Low-Rank Projections and On-Demand Reconstruction (Without RoPE)
 
 $$
@@ -294,7 +297,9 @@ Pros:
 * Position: preserves temporal/spatial information without forcing the entire K space to be stored separately.
 
 ###### 7. From an Engineering Angle: Key Considerations
+
 ####### 7.1 Balancing VRAM and Speed
+
 ####### 7.2 Tuning RoPE Dimensions
 
 When splitting K into a low-rank zone ($c_i$) vs. RoPE zone, if the RoPE dimension is too small, extremely long contexts may not get enough positional signal. Conversely, if it’s too large, MLA’s compression advantages diminish.
@@ -302,6 +307,13 @@ When splitting K into a low-rank zone ($c_i$) vs. RoPE zone, if the RoPE dimensi
 ####### 7.3 Numerical Stability and Precision
 
 ---
+
+### Sliding Window Attention (SWA)
+
+### Deepseek Sparse Attention (DSA)
+
+<img width="1456" height="1550" alt="image" src="https://github.com/user-attachments/assets/d0f87da2-9d96-49f0-8d13-b213e5bcffa6" />
+
 
 ## swin-transformer
 * https://github.com/microsoft/Swin-Transformer
