@@ -13,6 +13,16 @@
 * [LLM Inference Series: 3. KV caching explained](https://medium.com/@plienhar/llm-inference-series-3-kv-caching-unveiled-048152e461c8)
 * [LLM Inference Series: 4. KV caching, a deeper look](https://medium.com/@plienhar/llm-inference-series-4-kv-caching-a-deeper-look-4ba9a77746c8)
 
+### [Understanding and Coding the KV Cache in LLMs from Scratch](https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms)
+#### Optimizing the KV Cache Implementation
+##### Common Pitfalls When Scaling the Cache
+* Memory fragmentation and repeated allocations
+* Linear growth in memory usage
+
+##### Tip 1: Pre-allocate Memory
+##### Tip 2: Truncate Cache via Sliding Window
+
+
 ## Continuous Batching
 
 Pros:
