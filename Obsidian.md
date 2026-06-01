@@ -26,3 +26,5 @@
 * https://github.com/Alamion/obsidian-jira-sync
 * https://github.com/angelperezasenjo/obsidian-to-jira
 * https://github.com/BoxThatBeat/obsidian-agile-task-notes
+
+## [vault-operator: Karpathy LLM Wiki pattern integrated into Obsidian agenic workflow](https://github.com/pssah4/vault-operator)
