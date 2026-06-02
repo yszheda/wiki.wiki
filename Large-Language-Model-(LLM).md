@@ -7,6 +7,7 @@
 * https://github.com/peremartra/Large-Language-Model-Notebooks-Course
 * https://github.com/Lordog/dive-into-llms
 
+* [[Standford][CS336][Spring 2026] Language Modeling from Scratch](https://cs336.stanford.edu/)
 * [[Princeton][Fall 2025][COS 597A] Efficient Systems for Foundation Models](https://tridao.me/cos597a/)
 * [[CMU] Deep Learning Systems: Algorithms and Implementation](https://dlsyscourse.org/)
 * [[CMU][15-779] Advanced Topics in Machine Learning Systems (LLM Edition)](https://www.cs.cmu.edu/~zhihaoj2/15-779/)
