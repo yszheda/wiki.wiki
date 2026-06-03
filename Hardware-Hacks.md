@@ -13,6 +13,7 @@
 # Reverse Engineering
 
 * [I didn't reverse-engineer the protocol for my blood pressure monitor in 24 hours](https://james.belchamber.com/articles/blood-pressure-monitor-reverse-engineering/)
+* [Capstone – multi-platform, multi-architecture disassembly framework](https://www.capstone-engine.org/)
 
 ## Ghidra
 
