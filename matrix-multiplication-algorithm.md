@@ -7,9 +7,10 @@
 
 * [Eigen](http://eigen.tuxfamily.org/dox/index.html)
 
-
 * [BLAS-level CPU Performance in 100 Lines of C](https://cs.stanford.edu/people/shadjis/blas.html)
 * https://github.com/HazyResearch/blocking-tutorial
+
+* https://github.com/yuninxia/awesome-gemm
 
 # Emulation of FP32 and FP64 matmuls
 ## [DGEMM on Integer Matrix Multiplication Unit](https://arxiv.org/abs/2306.11975)
