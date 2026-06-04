@@ -81,6 +81,8 @@
 * https://github.com/obra/superpowers
 * https://github.com/garrytan/gstack
 
+* https://github.com/Lum1104/Understand-Anything
+
 * https://github.com/tanweai/pua
 
 #### Browser MCP
