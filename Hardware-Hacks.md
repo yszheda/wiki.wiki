@@ -53,6 +53,8 @@
 
 * [ESPectre 👻 - Motion detection system based on Wi-Fi spectre analysis (CSI), with Home Assistant integration.](https://github.com/francescopace/espectre)
 
+* [muxcard: A literal credit-card sized computer with E-Paper display, ESP32 and NFC.](https://github.com/krauseler/muxcard)
+
 ### M5Stack
 
 * https://m5stack.com/
