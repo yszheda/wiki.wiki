@@ -95,6 +95,8 @@ audio_reconstructed = decoder(z_quantized)  # [B, T]
 
 ### [LFM2-Audio: An End-to-End Audio Foundation Model](https://www.liquid.ai/blog/lfm2-audio-an-end-to-end-audio-foundation-model)
 
+### [MisoTTS](https://www.misolabs.ai/blog/miso-tts-8b)
+
 ## Projects
 
 ### [FunAudioLLM/CosyVoice: Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability.](https://github.com/FunAudioLLM/CosyVoice)
