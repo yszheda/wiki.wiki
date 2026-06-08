@@ -23,6 +23,10 @@
 ##### Tip 2: Truncate Cache via Sliding Window
 
 
+### Speculative KV Cache
+
+* [Speculative KV coding: losslessly compressing KV cache by up to ~4× using a predictor model](https://fergusfinn.com/blog/kv-entropy-coder/)
+
 ## Continuous Batching
 
 Pros:
