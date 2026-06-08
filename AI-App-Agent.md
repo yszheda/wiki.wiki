@@ -77,6 +77,8 @@
 
 * [Why XML Tags Are so Fundamental to Claude](https://glthr.com/XML-fundamental-to-Claude)
 
+* [Agents, Commands and Pipelines for Claude code & other harnesses](https://github.com/aself101/agents-and-pipelines)
+
 ### Plugins
 * https://github.com/obra/superpowers
 * https://github.com/garrytan/gstack
