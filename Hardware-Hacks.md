@@ -74,6 +74,8 @@
 ## Raspberry Pi
 * [Building the Ultimate Cyberdeck: My Custom Hackberry PI](https://eclypsium.com/blog/build-the-ultimate-cyberdeck-hackberry-pi/)
 
+* [rust-rpico2-embassy-examples](https://github.com/melastmohican/rust-rpico2-embassy-examples)
+
 # Ethernet
 ## Power over Ethernet (PoE)
 
