@@ -50,6 +50,8 @@
 
 # Code Agents
 
+## Practices
+
 * [Embracing the parallel coding agent lifestyle](https://simonwillison.net/2025/Oct/5/parallel-coding-agents/)
 * [How I run 4–8 parallel coding agents with tmux and Markdown specs](https://schipper.ai/posts/parallel-coding-agents/)
 
@@ -57,11 +59,15 @@
 
 * [I Improved 15 LLMs at Coding in One Afternoon. Only the Harness Changed.](https://blog.can.ac/2026/02/12/the-harness-problem/)
 
+## Tools
+
 * https://github.com/built-by-as/FleetCode
 
 * https://github.com/can1357/oh-my-pi
 
 * [Conductor: Run parallel coding agents on your Mac.](https://www.conductor.build/)
+
+* https://github.com/alibaba/open-code-review
 
 ## Codex
 
@@ -146,6 +152,8 @@ https://github.com/browserless/browserless
 * [5 分钟用满血 DeepSeek R1 搭建个人 AI 知识库（含本地部署）](https://zhuanlan.zhihu.com/p/21151376958)
 
 * [lore-engine: Multimodal AI pipeline that transforms educational content—PDFs, videos, handwritten notes, and transcripts—into comprehensive, searchable markdown notes. Turn 10 hours of lectures into 2 hours of focused reading.](https://github.com/Slydite/lore-engine)
+
+* [Lathe: An experiment in using LLMs to teach you, rather than think for you.](https://github.com/devenjarvis/lathe)
 
 * https://github.com/deta/surf
 
