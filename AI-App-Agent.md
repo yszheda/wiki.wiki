@@ -59,6 +59,8 @@
 
 * [I Improved 15 LLMs at Coding in One Afternoon. Only the Harness Changed.](https://blog.can.ac/2026/02/12/the-harness-problem/)
 
+* https://github.com/aself101/agents-and-pipelines
+
 ## Tools
 
 * https://github.com/built-by-as/FleetCode
