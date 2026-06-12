@@ -61,6 +61,8 @@
 
 * https://github.com/can1357/oh-my-pi
 
+* [Conductor: Run parallel coding agents on your Mac.](https://www.conductor.build/)
+
 ## Codex
 
 * https://github.com/openai/codex
@@ -80,12 +82,23 @@
 * [Agents, Commands and Pipelines for Claude code & other harnesses](https://github.com/aself101/agents-and-pipelines)
 
 ### Plugins
+
 * https://github.com/obra/superpowers
 * https://github.com/garrytan/gstack
+
+* https://claude.com/plugins/playwright
+
+* https://claude.com/plugins/context7
+
+* https://claude.com/plugins/commit-commands
+
+* https://claude.com/plugins/feature-dev
 
 * https://github.com/Lum1104/Understand-Anything
 
 * https://github.com/tanweai/pua
+
+* https://claude.com/plugins/frontend-design
 
 #### Browser MCP
 
