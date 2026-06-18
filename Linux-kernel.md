@@ -34,6 +34,8 @@
 # IO
 ## io_uring
 
+* [Magic Buffers and io_uring Registered Buffers](https://www.mindfruit.co.uk/posts/2025/10/magic-buffers-and-io-uring-write-fixed/)
+
 ---
 
 ### [《操作系统与存储：解析Linux内核全新异步IO引擎——io_uring设计与实现》（一）](https://zhuanlan.zhihu.com/p/334658432)
