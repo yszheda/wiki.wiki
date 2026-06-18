@@ -235,6 +235,9 @@ Page Table Isolation - PTI: keeps a reduced userspace view without normal kernel
 
 ---
 
+# `rseq` (Restartable Sequences)
+
+* [Restartable Sequences](https://justine.lol/rseq/)
 
 # System call
 ## `exec`
