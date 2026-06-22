@@ -1,5 +1,5 @@
 * [LLM Knowledge Base](https://promptmetheus.com/resources/llm-knowledge-base)
-* ***[["A History of Large Language Models" Notes]]***
+* ***[[A History of Large Language Models Notes]]***
 
 ---
 
