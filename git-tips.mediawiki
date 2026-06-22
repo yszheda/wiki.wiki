@@ -668,3 +668,95 @@ git lfs install --force
 
 === error: Updating the following directories would lose untracked files in them ===
 * [https://stackoverflow.com/questions/42373656/git-pull-yields-error-updating-the-following-directories-would-lose-untracked git pull yields "error: Updating the following directories would lose untracked files in it" on specific repository]
+
+=== error: invalid path '...' (Windows 非法文件名字符) ===
+
+场景：在 Windows 上 `git pull` 时报错，原因是远程仓库中存在含 Windows 非法字符（如 `?`、`"`、`<`、`>`、`|`、`:`、`*`）的文件路径。
+
+错误示例：
+```
+error: invalid path 'Miscellany/2026-06-13-What Does It Mean to "Write Like You Talk"?/What Does It Mean to "Write Like You Talk"?.md'
+```
+
+无法直接 `git checkout` 或 `git reset`，因为 Windows 文件系统本身拒绝创建含这些字符的文件。即使设置 `git config core.protectNTFS false`，Windows 底层仍然无法创建该文件。
+
+解决方案：用 git plumbing 命令直接在 git 对象层面重命名，绕过文件系统限制，无需 `gh` CLI 或访问其他操作系统。
+
+==== 1. 定位问题文件 ====
+```bash
+# 确认远程分支指向
+git ls-remote origin
+
+# 拉取远程对象（不会触碰工作目录）
+git fetch origin
+
+# 在远程树中找出含非法字符的路径
+git ls-tree -r --name-only origin/master | grep -i "关键词"
+# 输出（git 会自动 C-style 转义）:
+# "Miscellany/2026-06-13-What Does It Mean to \"Write Like You Talk\"?/What Does It Mean to \"Write Like You Talk\"?.md"
+```
+
+==== 2. 提取 blob SHA ====
+```bash
+# 从根树开始逐层下钻
+ROOT_TREE=$(git rev-parse origin/master^{tree})
+
+# 找到问题文件夹所在的父目录树
+git ls-tree $ROOT_TREE | grep Miscellany
+# 040000 tree 6d769f76...  Miscellany
+
+# 在父目录树中找到问题文件夹
+git ls-tree 6d769f76... | grep "Write Like You Talk"
+# 040000 tree a38b5988...  "2026-06-13-What Does It Mean to \"Write Like You Talk\"?"
+
+# 找到文件夹内的文件 blob
+git ls-tree a38b5988...
+# 100644 blob a70ce371...  "What Does It Mean to \"Write Like You Talk\"?.md"
+```
+
+==== 3. 自底向上重建目录树 ====
+
+关键：每层树只包含直接子项，不要嵌套多余的中间层。
+
+```bash
+# ① 创建新文件树（直接包含 blob，不要再包一层同名文件夹）
+NEW_FOLDER_TREE=$(printf '100644 blob a70ce371...\tWhat Does It Mean to Write Like You Talk.md\n' | git mktree)
+
+# ② 创建新的父目录树（替换含非法字符的文件夹条目）
+NEW_MISC_TREE=$(
+{
+  git ls-tree 6d769f76... | grep -v 'Write Like You Talk'
+  printf '040000 tree %s\t2026-06-13-What Does It Mean to Write Like You Talk\n' "$NEW_FOLDER_TREE"
+} | sort -k4 | git mktree)
+
+# ③ 创建新的根树
+NEW_ROOT_TREE=$(
+{
+  git ls-tree $ROOT_TREE | grep -v 'Miscellany$'
+  printf '040000 tree %s\tMiscellany\n' "$NEW_MISC_TREE"
+} | sort -k4 | git mktree)
+```
+
+==== 4. 创建 commit 并推送 ====
+```bash
+# 用 commit-tree 创建 commit，parent 指向当前 origin/master
+NEW_COMMIT=$(echo "Rename file with invalid Windows path characters" | \
+  git commit-tree $NEW_ROOT_TREE -p <origin/master SHA>)
+
+# 验证路径正确
+git ls-tree -r --name-only $NEW_COMMIT | grep "关键词"
+
+# 更新本地分支引用并推送
+git update-ref refs/heads/master $NEW_COMMIT
+git push origin master
+```
+
+==== 5. 同步本地工作目录 ====
+```bash
+# reset 使工作目录与新 commit 一致
+git reset --hard HEAD
+
+# 验证 pull 正常
+git pull origin master
+# Already up to date.
+```
