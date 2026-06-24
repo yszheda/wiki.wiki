@@ -143,6 +143,7 @@ https://github.com/browserless/browserless
 
 # RAG
 * https://github.com/agentset-ai/agentset
+* https://github.com/infiniflow/ragflow
 
 # Agent CLI
 
