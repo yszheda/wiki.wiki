@@ -83,6 +83,10 @@ ssh localhost -t "$CMDS"
 
 * [Why does SSH send 100 packets per keystroke?](https://eieio.games/blog/ssh-sends-100-packets-per-keystroke/)
 
+# SSH Tunnel
+
+* [A Practical Guide to SSH Tunnels: Local and Remote Port Forwarding](https://labs.iximiuz.com/tutorials/ssh-tunnels)
+
 # Trouble-shooting
 ## sshd re-exec requires execution with an absolute path
 ```
