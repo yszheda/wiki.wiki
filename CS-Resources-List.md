@@ -42,6 +42,11 @@
 * https://www.alphaxiv.org/assistant
 * https://pasa-agent.ai/
 
+# Books
+
+* https://github.com/tpn/pdfs
+* https://github.com/lab420/bookshelf-1
+
 # Blogs
 
 ## en
