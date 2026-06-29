@@ -71,6 +71,8 @@
 
 * https://github.com/alibaba/open-code-review
 
+* [wayfinder-router: Simple CLI tool for deterministic routing of queries between local and hosted LLM models](https://github.com/itsthelore/wayfinder-router)
+
 ## Codex
 
 * https://github.com/openai/codex
