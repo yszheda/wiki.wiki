@@ -39,6 +39,11 @@ $ git write-tree
 git config --add core.filemode false
 ```
 
+```
+$ Prevent Windows from overwriting Unix `+x` permission
+git config --local core.fileMode false
+```
+
 === Color ===
 ```
 git config --global color.ui auto
