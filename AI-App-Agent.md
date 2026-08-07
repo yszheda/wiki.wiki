@@ -143,6 +143,10 @@ https://github.com/browserless/browserless
 * https://github.com/usewhale/DeepSeek-Code-Whale
 * https://github.com/esengine/DeepSeek-Reasonix
 
+## [Pi Coding Agent](https://pi.dev/)
+
+
+
 # RAG
 * https://github.com/agentset-ai/agentset
 * https://github.com/infiniflow/ragflow
@@ -176,3 +180,9 @@ https://github.com/browserless/browserless
 https://www.lovart.ai/home
 
 https://www.muset.ai/
+
+# Local Model
+
+* [Local Qwen isn't a worse Opus, it's a different tool (alexellis.io)](https://news.ycombinator.com/item?id=48580209)
+* [Running local models is good now (vickiboykis.com)](https://news.ycombinator.com/item?id=48555993)
+* [Ask HN: Has anyone replaced Claude/GPT with a local model for daily coding?](https://news.ycombinator.com/item?id=48542100)
