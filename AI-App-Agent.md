@@ -145,7 +145,7 @@ https://github.com/browserless/browserless
 
 ## [Pi Coding Agent](https://pi.dev/)
 
-
+* [Pi’s Minimalism Is Its Advantage](https://earendil.com/posts/pi-autoresearch-and-databricks/)
 
 # RAG
 * https://github.com/agentset-ai/agentset
