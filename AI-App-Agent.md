@@ -138,10 +138,10 @@ https://github.com/browserless/browserless
 ## Gemini
 
 ## DeepSeek Code CLI
+* [ds4: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm](https://github.com/antirez/ds4)
 * [awesome-deepseek-agent](https://github.com/deepseek-ai/awesome-deepseek-agent)
 * https://github.com/usewhale/DeepSeek-Code-Whale
 * https://github.com/esengine/DeepSeek-Reasonix
-
 
 # RAG
 * https://github.com/agentset-ai/agentset
