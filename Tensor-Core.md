@@ -189,3 +189,16 @@ A CTA pair maps to a Texture Processing Cluster (TPC), which consists of two SMs
 ### NC/32HW32 Memory Layout
 
 * https://docs.nvidia.com/deeplearning/cudnn/frontend/latest/developer/core-concepts.html#nc-32hw32-memory-layout
+
+---
+
+# TMA (Tensor Memory Accelerator)
+
+---
+
+## [reed的专栏 CUDA高性能编程: 高性能计算中CUDA软硬件体系](https://www.zhihu.com/column/c_1696937812497235968)
+
+### [cute 之 Hopper TMA](https://zhuanlan.zhihu.com/p/1985678344352731952)
+### [cute 之 Hopper MBarrier](https://zhuanlan.zhihu.com/p/1962636004235153810)
+### [cute 之 TMA Descriptor编码与隐藏的第21bit](https://zhuanlan.zhihu.com/p/2037200219700449995)
+---
