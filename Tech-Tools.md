@@ -11,8 +11,11 @@
 ## the_silver_searcher (`ag`)
 * [Help installing ag on a machine without sudo access #341](https://github.com/ggreer/the_silver_searcher/issues/341)
 
-## ripgrep (rg)
-* https://github.com/BurntSushi/ripgrep
+## [ripgrep (rg)](https://github.com/BurntSushi/ripgrep)
+
+## [sd: Intuitive find & replace CLI (sed alternative)](https://github.com/chmln/sd)
+
+## [fd: A simple, fast and user-friendly alternative to 'find'](https://github.com/sharkdp/fd)
 
 ## fzf
 * https://github.com/junegunn/fzf
