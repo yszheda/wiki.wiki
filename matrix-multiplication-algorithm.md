@@ -60,6 +60,8 @@
 
 * https://github.com/xgqdut2016/hpc_project/tree/main/cuda/matrix
 
+* [一个到达cuBLAS 98%性能的Hopper DenseGEMM kernel的cutlass实现](https://zhuanlan.zhihu.com/p/2065029913896400426)
+
 ### [DeepGEMM](https://github.com/deepseek-ai/DeepGEMM)
 
 * [DeepGEMM: Unlocking the Efficient FP8 GEMM Library](https://medium.com/@ashlyajith619/deepgemm-unlocking-the-efficient-fp8-gemm-library-a5d7188c251b)
