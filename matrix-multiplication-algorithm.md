@@ -58,6 +58,8 @@
 * [Nvidia CUDA Core-CUDA HGEMV Optimization : How to extremely optimize CUDA HGEMV with CUDA Core?](https://bruce-lee-ly.medium.com/nvidia-cuda-core-cuda-hgemv-optimization-51c25927ad43)
 * [Nvidia Tensor Core-CUDA HGEMM Advanced Optimization : How to extremely optimize CUDA HGEMM with Tensor Core?](https://bruce-lee-ly.medium.com/nvidia-tensor-core-cuda-hgemm-advanced-optimization-5a17eb77dd85)
 
+* [A gentle introduction to GEMM using MMA tensor cores](https://am17an.bearblog.dev/a-gentle-introduction-to-gemm-using-mma-tensor-cores/)
+
 * https://github.com/xgqdut2016/hpc_project/tree/main/cuda/matrix
 
 * [一个到达cuBLAS 98%性能的Hopper DenseGEMM kernel的cutlass实现](https://zhuanlan.zhihu.com/p/2065029913896400426)
