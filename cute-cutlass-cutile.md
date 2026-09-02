@@ -159,6 +159,8 @@ Memory Level Parallelism (MLP)
 
 * [CuTe ldmatrix](https://leimao.github.io/blog/CuTe-ldmatrix/)
 
+* [[pytorch blog] Deep Dive on CUTLASS Ping-Pong GEMM Kernel](https://pytorch.org/blog/cutlass-ping-pong-gemm-kernel/)
+
 ---
 
 # nv developer blog
