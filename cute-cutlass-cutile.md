@@ -33,6 +33,15 @@ https://github.com/NVIDIA/cutlass
 
 ---
 
+---
+
+## Learn CUTLASS the hard way!
+
+* [Learn CUTLASS the hard way!](https://www.kapilsharma.dev/posts/learn-cutlass-the-hard-way/)
+* [Learn CUTLASS the hard way - part 2!](https://www.kapilsharma.dev/posts/learn-cutlass-the-hard-way-2/)
+
+---
+
 
 * [Nvidia Cute 实战-WarpSpecialization Gemm](https://zhuanlan.zhihu.com/p/8488333314)
 
