@@ -73,6 +73,9 @@
 
 * [wayfinder-router: Simple CLI tool for deterministic routing of queries between local and hosted LLM models](https://github.com/itsthelore/wayfinder-router)
 
+* [herdr](https://herdr.dev/)
+* https://github.com/curryfromuestc/curryflows
+
 ## Codex
 
 * https://github.com/openai/codex
