@@ -33,6 +33,11 @@
 * [Blockwise FP8 Fused Gated GEMM](https://zhuanlan.zhihu.com/p/2005308056888701925)
 * [Blockwise FP8 Fused Gated GEMM--v2 优化版](https://zhuanlan.zhihu.com/p/2012194912192442403)
 
+## colfax tutorials
+
+* [CUTLASS Tutorial: Hardware-supported Block-scaling with NVIDIA Blackwell GPUs](https://research.colfax-intl.com/cutlass-tutorial-hardware-supported-block-scaling-with-nvidia-blackwell-gpus/)
+* [NVFP4 Blockscaled GEMM on NVIDIA RTX Pro Blackwell GPUs (SM12x)](https://research.colfax-intl.com/cutlass-tutorial-nvfp4-blockscaled-gemm-on-nvidia-rtx-pro-blackwell-gpus-sm12x/)
+
 # Optimization
 * https://github.com/flame/how-to-optimize-gemm/wiki
 * [QNNPACK: Open source library for optimized mobile deep learning](https://engineering.fb.com/2018/10/29/ml-applications/qnnpack/)
